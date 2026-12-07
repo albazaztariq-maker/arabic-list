@@ -173,7 +173,7 @@ kept = {}
 for ch, p, ok in results:
     if not ok: continue
     nm = clean(ch["name"])
-    if nm.lower() == "nat geo": nm = "Nat Geo"  # keep original name: this relay feed is not the Arabic Abu Dhabi channel
+    if nm.lower() == "nat geo": nm = "Nat Geo Czech HD 1080"  # his naming: Czech feed, name carries the measured resolution
     if p >= 700 or (SPECIAL.search(nm) and p >= 500) or (SPECIAL.search(nm) and p == 0):
         k = nm.lower()
         if k not in kept or p > kept[k][1]:
@@ -185,6 +185,7 @@ kept.sort(key=lambda r: (-r[2], r[0].lower()))
 out = ["#EXTM3U"]
 for nm, url, p in kept:
     tag = f" ({p}p)" if p else ""
+    if nm.rstrip().endswith(str(p)): tag = ""  # name already carries the resolution
     out.append(f'#EXTINF:-1 group-title="عربية عالية الجودة",{nm}{tag}')
     out.append(url)
 for nm, u, ref in EXTRA_PINS:
