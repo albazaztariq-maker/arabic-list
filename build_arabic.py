@@ -19,7 +19,7 @@ PINNED = ["abu dhabi tv","abu dhabi sports 1","abu dhabi sports 2","dubai tv","d
           "dubai racing 3","dubai zaman","sama dubai","noor dubai",
           "al-sharqiya news","al-sharqiya","al sharqiya","al sharqiya news",
           "rotana cinema egypt","rotana comedy","rotana drama","rotana khalijia",
-          "rotana cinema egypt","rotana comedy","rotana drama","rotana khalijia"]
+          "rotana cinema egypt","rotana comedy","rotana drama","rotana khalijia", "national geographic abu dhabi"]
 SPECIAL = re.compile(r"rotana|\bosn\b|star action|nrt", re.I)  # kept from 540p up / unmeasured
 
 # Kurdish sports from inside Kurdistan (streams published on MYTVO) - pinned in his order, event-based
@@ -31,6 +31,11 @@ EXTRA_PINS = [
  ("5. Dasinya Sport", "https://lbgo.bozztv.com/ssh101/live/MyTvo/playlist.m3u8", ""),
 ]
 EXTRA_NAMES = {"nrt sport", "ava sport", "gewher sport", "biner zaxo sport", "dasinya sport"}
+
+# Foreign Nat Geo Wild (Czech Antik feed, segment-verified) - pinned at his request for AiSubs translation
+EXTRA_UA = [
+ ("Nat Geo Wild (Czech)", "http://88.212.15.50/live/test_ngw/playlist.m3u8", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"),
+]
 
 def fetch_text(url, timeout=60):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
@@ -185,6 +190,10 @@ for nm, u, ref in EXTRA_PINS:
     attr = f' http-referrer="{ref}"' if ref else ''
     out.append(f'#EXTINF:-1{attr} group-title="رياضية كردية",{nm}')
     if ref: out.append(f'#EXTVLCOPT:http-referrer={ref}')
+    out.append(u)
+for nm, u, ua in EXTRA_UA:
+    out.append(f'#EXTINF:-1 http-user-agent="{ua}" group-title="وثائقيات عالمية",{nm}')
+    out.append(f'#EXTVLCOPT:http-user-agent={ua}')
     out.append(u)
 for e in pinned:
     out.append(f'#EXTINF:-1 group-title="قنوات للتجربة على التلفزيون",{clean(e["name"])}')
