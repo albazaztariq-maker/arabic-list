@@ -18,7 +18,8 @@ PINNED = ["abu dhabi tv","abu dhabi sports 1","abu dhabi sports 2","dubai tv","d
           "dubai sports 1","dubai sports 2","dubai sports 3","dubai racing 1","dubai racing 2",
           "dubai racing 3","dubai zaman","sama dubai","noor dubai",
           "al-sharqiya news","al-sharqiya","al sharqiya","al sharqiya news",
-          "rotana cinema egypt","rotana comedy","rotana drama","rotana khalijia"]
+          "rotana cinema egypt","rotana comedy","rotana drama","rotana khalijia",
+          "national geographic (mexico)"]
 SPECIAL = re.compile(r"rotana|\bosn\b|star action|nrt", re.I)  # kept from 540p up / unmeasured
 
 def fetch_text(url, timeout=60):
