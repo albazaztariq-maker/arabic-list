@@ -172,7 +172,7 @@ kept = {}
 for ch, p, ok in results:
     if not ok: continue
     nm = clean(ch["name"])
-    if nm.lower() == "nat geo": nm = "NatGeo AbuDhabi"
+    if nm.lower() == "nat geo": nm = "Nat Geo"  # keep original name: this relay feed is not the Arabic Abu Dhabi channel
     if p >= 700 or (SPECIAL.search(nm) and p >= 500) or (SPECIAL.search(nm) and p == 0):
         k = nm.lower()
         if k not in kept or p > kept[k][1]:
