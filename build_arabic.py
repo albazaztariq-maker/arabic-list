@@ -16,10 +16,10 @@ PICK = re.compile(r"abu dhabi|dubai|sharqiya|rotana|\bosn\b|star action|nat geo|
 # Always include (fail from GitHub servers, Gulf-geo) - judged on the user's TV
 PINNED = ["abu dhabi tv","abu dhabi sports 1","abu dhabi sports 2","dubai tv","dubai one",
           "dubai sports 1","dubai sports 2","dubai sports 3","dubai racing 1","dubai racing 2",
-          "dubai racing 3","dubai zaman","sama dubai","noor dubai","national geographic abu dhabi",
+          "dubai racing 3","dubai zaman","sama dubai","noor dubai",
           "al-sharqiya news","al-sharqiya","al sharqiya","al sharqiya news",
           "rotana cinema egypt","rotana comedy","rotana drama","rotana khalijia"]
-SPECIAL = re.compile(r"rotana|\bosn\b|star action", re.I)  # kept from 540p up
+SPECIAL = re.compile(r"rotana|\bosn\b|star action|nrt", re.I)  # kept from 540p up / unmeasured
 
 def fetch_text(url, timeout=60):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
@@ -136,6 +136,8 @@ print("pinned:", len(pinned))
 cands = []
 for k, e in pool.items():
     if e["url"] in pinned_urls: continue
+    if re.search(r'nat ?geo|national geographic', e["name"], re.I) and clean(e["name"]).lower() != "nat geo":
+        continue  # foreign NatGeo feeds do not belong to the Arabic list
     if is_radio(e["name"]): continue
     if "[geo-blocked]" in e["name"].lower(): continue
     cands.append(e)
