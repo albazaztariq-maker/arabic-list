@@ -155,6 +155,7 @@ for k, e in pool.items():
     if re.search(r'nat ?geo|national geographic', e["name"], re.I) and clean(e["name"]).lower() != "nat geo":
         continue  # foreign NatGeo feeds do not belong to the Arabic list
     if is_radio(e["name"]): continue
+    if clean(e["name"]).lower() == "osn": continue  # OSN removed at his request 2026-12-08
     if "[geo-blocked]" in e["name"].lower(): continue
     cands.append(e)
 # Sky News Arabia: keep only the main variant
