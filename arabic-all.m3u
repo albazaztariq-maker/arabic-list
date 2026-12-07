@@ -43,8 +43,6 @@ https://amg30483-amg30483c23-amgplt0794.playout.now3.amagi.tv/ts-ap-s1-n1/playli
 https://live.cdnbridge.tv/Almasirah/Almasirah_all/playlist.m3u8
 #EXTINF:-1 group-title="عربية عالية الجودة",Al Najah News (1080p)
 https://streaming.najah.edu:8443/hls/AlNajah.m3u8
-#EXTINF:-1 group-title="عربية عالية الجودة",Al Qamar TV (1080p)
-https://streamer3.premio.link/alqamar/playlist.m3u8
 #EXTINF:-1 group-title="عربية عالية الجودة",Al Rayyan Old TV (1080p)
 https://alrayyancdn.vidgyor.com/pub-nooldraybinbdh/liveabr/playlist_dvr.m3u8
 #EXTINF:-1 group-title="عربية عالية الجودة",Al Rayyan TV (1080p)
@@ -65,6 +63,8 @@ https://hlspackager.akamaized.net/live/DB/ALYAUM_TV/HLS/ALYAUM_TV.m3u8
 https://alaimma.tv/live/index.m3u8
 #EXTINF:-1 group-title="عربية عالية الجودة",Al-Fady TV (1080p)
 https://5d658d7e9f562.streamlock.net/alfadytv.tv/alfadytv.smil/playlist.m3u8
+#EXTINF:-1 group-title="عربية عالية الجودة",Al-Manar (1080p)
+https://edge.fastpublish.me/live/index.m3u8
 #EXTINF:-1 group-title="عربية عالية الجودة",Al-Souriya TV (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62776225433b8c3d406/index.m3u8
 #EXTINF:-1 group-title="عربية عالية الجودة",Alabbassia TV (1080p)
@@ -111,6 +111,8 @@ https://softverse.b-cdn.net/Assirat/assiratobs/playlist.m3u8
 https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8
 #EXTINF:-1 group-title="عربية عالية الجودة",AVA Family (1080p)
 https://familyhls.avatv.live/hls/stream.m3u8
+#EXTINF:-1 group-title="عربية عالية الجودة",Avar TV (1080p)
+https://avr.host247.net/live/AvarTv/playlist.m3u8
 #EXTINF:-1 group-title="عربية عالية الجودة",Bab Al Hara (1080p)
 https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8
 #EXTINF:-1 group-title="عربية عالية الجودة",BabyFirst (1080p)
@@ -199,8 +201,6 @@ https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Tourism/playlist.m3u8
 https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8
 #EXTINF:-1 group-title="عربية عالية الجودة",KTV 1 (1080p)
 https://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist.m3u8
-#EXTINF:-1 group-title="عربية عالية الجودة",KTV Al Qurain (1080p)
-https://kwtktvaqta.cdn.mangomolo.com/ktvaq/smil:tktvaq.stream.smil/chunklist.m3u8
 #EXTINF:-1 group-title="عربية عالية الجودة",KTV Arabe (1080p)
 https://kwtktvata.cdn.mangomolo.com/ktva/smil:tktva.stream.smil/chunklist.m3u8
 #EXTINF:-1 group-title="عربية عالية الجودة",KTV Ethraa (1080p)
@@ -209,8 +209,6 @@ https://kwtethta.cdn.mangomolo.com/eth/smil:eth.stream.smil/chunklist.m3u8
 https://kwtkbta.cdn.mangomolo.com/kb/smil:kb.stream.smil/chunklist.m3u8
 #EXTINF:-1 group-title="عربية عالية الجودة",KTV Sport (1080p)
 https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8
-#EXTINF:-1 group-title="عربية عالية الجودة",KTV Sport Plus (1080p)
-https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8
 #EXTINF:-1 group-title="عربية عالية الجودة",Kurdistan 24 (1080p)
 https://hlspackager.akamaized.net/live/DB/K24/HLS/K24.m3u8
 #EXTINF:-1 group-title="عربية عالية الجودة",Kurdsat (1080p)
@@ -289,8 +287,8 @@ http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8
 https://svs.itworkscdn.net/nour1satlive/livestream/playlist.m3u8
 #EXTINF:-1 group-title="عربية عالية الجودة",Nour Al Sharq (1080p)
 https://svs.itworkscdn.net/nour8satlive/livestream/playlist.m3u8
-#EXTINF:-1 group-title="عربية عالية الجودة",Oman Sports TV (1080p)
-https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8
+#EXTINF:-1 group-title="عربية عالية الجودة",Oman TV (1080p)
+https://partneta.cdn.mgmlcdn.com/omantv/smil:omantv.stream.smil/chunklist.m3u8
 #EXTINF:-1 group-title="عربية عالية الجودة",Oman TV Cultural (1080p)
 https://partwota.cdn.mgmlcdn.com/omcultural/smil:omcultural.stream.smil/chunklist.m3u8
 #EXTINF:-1 group-title="عربية عالية الجودة",Oman TV Mubashir (1080p)
@@ -347,8 +345,6 @@ https://svs.itworkscdn.net/smc2live/smc2tv.smil/playlist.m3u8
 https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8
 #EXTINF:-1 group-title="عربية عالية الجودة",Sky News Arabia (1080p)
 https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8
-#EXTINF:-1 group-title="عربية عالية الجودة",Syria TV (1080p)
-https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8
 #EXTINF:-1 group-title="عربية عالية الجودة",Takbeer TV (1080p)
 https://cd198.anystream.uk:9092/iqapp/t5kb86tv/playlist.m3u8
 #EXTINF:-1 group-title="عربية عالية الجودة",Tanasuh TV (1080p)
@@ -379,6 +375,8 @@ https://cdn1.logichost.in/ajmantv/live/playlist.m3u8
 http://htvajyal.mada.ps:8888/ajyal/index.m3u8
 #EXTINF:-1 group-title="عربية عالية الجودة",Al Hayat TV (720p)
 https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/playlist.m3u8
+#EXTINF:-1 group-title="عربية عالية الجودة",Al Masirah Mubacher (720p)
+https://live2.cdnbridge.tv/AlmasirahMubasher/Mubasher_All/playlist.m3u8
 #EXTINF:-1 group-title="عربية عالية الجودة",Al Quran Al Kareem TV (720p)
 http://m.live.net.sa:1935/live/quran/gmswf.m3u8
 #EXTINF:-1 group-title="عربية عالية الجودة",Al Sunnah Al Nabawiyah TV (720p)
@@ -431,10 +429,19 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_classic/live.livx/playli
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_clip/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="عربية عالية الجودة",Rotana Music (540p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="عربية عالية الجودة",NRT Sport
-https://andam.uk/ytlive/nrtsport/index.m3u8
 #EXTINF:-1 group-title="عربية عالية الجودة",Rotana Tarab Jordan City View
 http://45.63.116.205/hls3/stream1.m3u8
+#EXTINF:-1 group-title="رياضية كردية",1. NRT Sport
+https://andam.uk/ytlive/nrtsport/index.m3u8
+#EXTINF:-1 http-referrer="https://mytvo.com/" group-title="رياضية كردية",2. AVA Sport
+#EXTVLCOPT:http-referrer=https://mytvo.com/
+https://odd-hall-14dd.mytvo1.workers.dev/live/ch2.m3u8
+#EXTINF:-1 group-title="رياضية كردية",3. Gewher Sport
+https://cdn.karwan.tv/gewher-sport/index.m3u8
+#EXTINF:-1 group-title="رياضية كردية",4. Biner Zaxo Sport
+https://183.giatvcdn.com/ssh101/ssh101/binertvzaxo/playlist.m3u8
+#EXTINF:-1 group-title="رياضية كردية",5. Dasinya Sport
+https://lbgo.bozztv.com/ssh101/live/MyTvo/playlist.m3u8
 #EXTINF:-1 group-title="قنوات للتجربة على التلفزيون",Al Sharqiya
 http://185.9.2.18/chid_144/index.m3u8
 #EXTINF:-1 group-title="قنوات للتجربة على التلفزيون",Al Sharqiya News
@@ -479,5 +486,3 @@ https://dmiffthvll.cdn.mangomolo.com/dubaizaman/smil:dubaizaman.stream.smil/play
 https://dmieigthvll.cdn.mgmlcdn.com/samadubaiht/smil:samadubai.stream.smil/playlist.m3u8
 #EXTINF:-1 group-title="قنوات للتجربة على التلفزيون",Noor Dubai
 https://dmiffthvll.cdn.mangomolo.com/noordubaitv/smil:noordubaitv.smil/playlist.m3u8
-#EXTINF:-1 group-title="قنوات للتجربة على التلفزيون",National Geographic (Mexico)
-http://138.121.15.230:9002/NAT-GEO/index.m3u8
