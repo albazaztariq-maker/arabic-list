@@ -136,8 +136,8 @@ print("pinned:", len(pinned))
 cands = []
 for k, e in pool.items():
     if e["url"] in pinned_urls: continue
-    if re.search(r'nat ?geo|national geographic', e["name"], re.I) and clean(e["name"]).lower() != "nat geo":
-        continue  # foreign NatGeo feeds do not belong to the Arabic list
+    if re.search(r'nat ?geo|national geographic', e["name"], re.I) and clean(e["name"]).lower() not in ("nat geo", "national geographic (mexico)"):
+        continue  # foreign NatGeo feeds do not belong to the Arabic list (Mexico kept at his request)
     if is_radio(e["name"]): continue
     if "[geo-blocked]" in e["name"].lower(): continue
     cands.append(e)
