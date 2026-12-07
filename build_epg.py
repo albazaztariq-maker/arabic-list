@@ -82,6 +82,7 @@ def main():
     # ---- pass 1: channel inventories ----
     inv = {}       # match key -> channel id
     chan_els = {}  # channel id -> element (deep copy)
+    icons = {}     # channel id -> logo url
     for url in SOURCES:
         try:
             data = fetch_gz(url)
@@ -95,6 +96,9 @@ def main():
             if not cid or cid in chan_els:
                 continue
             chan_els[cid] = ch
+            ic = ch.find("icon")
+            if ic is not None and ic.get("src"):
+                icons[cid] = ic.get("src")
             for dn in ch.findall("display-name"):
                 if dn.text:
                     for k in keys(dn.text):
@@ -152,6 +156,9 @@ def main():
         ln = lines[i]
         if "tvg-id=" not in ln:
             lines[i] = ln.replace("#EXTINF:-1", f'#EXTINF:-1 tvg-id="{cid}"', 1)
+            ln = lines[i]
+        if "tvg-logo=" not in ln and icons.get(cid):
+            lines[i] = ln.replace("#EXTINF:-1", f'#EXTINF:-1 tvg-logo="{icons[cid]}"', 1)
     open(M3U, "w", encoding="utf-8").write("\n".join(lines) + "\n")
     print("wrote", OUT, "and stamped", M3U)
 
