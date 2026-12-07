@@ -1,0 +1,175 @@
+import re, subprocess, urllib.request
+from urllib.parse import urljoin
+from concurrent.futures import ThreadPoolExecutor
+
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+OUT = "arabic-all.m3u"
+SOURCES = {
+    "ara": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+    "iq": "https://iptv-org.github.io/iptv/countries/iq.m3u",
+    "ae": "https://iptv-org.github.io/iptv/countries/ae.m3u",
+    "freetv": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
+    "full": "https://iptv-org.github.io/iptv/index.country.m3u",
+}
+# Arabic-interest picks taken from the big/world lists
+PICK = re.compile(r"abu dhabi|dubai|sharqiya|rotana|\bosn\b|star action|nat geo|national geographic", re.I)
+# Always include (fail from GitHub servers, Gulf-geo) - judged on the user's TV
+PINNED = ["abu dhabi tv","abu dhabi sports 1","abu dhabi sports 2","dubai tv","dubai one",
+          "dubai sports 1","dubai sports 2","dubai sports 3","dubai racing 1","dubai racing 2",
+          "dubai racing 3","dubai zaman","sama dubai","noor dubai","national geographic abu dhabi",
+          "al-sharqiya news","al-sharqiya","al sharqiya","al sharqiya news",
+          "rotana cinema egypt","rotana comedy","rotana drama","rotana khalijia"]
+SPECIAL = re.compile(r"rotana|\bosn\b|star action", re.I)  # kept from 540p up
+
+def fetch_text(url, timeout=60):
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    return urllib.request.urlopen(req, timeout=timeout).read().decode("utf-8", "ignore")
+
+def parse(text):
+    lines = text.splitlines(); out = []; i = 0
+    while i < len(lines):
+        ln = lines[i]
+        if ln.startswith("#EXTINF"):
+            name = ln.rsplit(",", 1)[-1].strip()
+            ua = ref = None
+            m = re.search(r'http-user-agent="([^"]+)"', ln)
+            if m: ua = m.group(1)
+            m = re.search(r'http-referrer="([^"]+)"', ln)
+            if m: ref = m.group(1)
+            i += 1; url = None
+            while i < len(lines):
+                l2 = lines[i]
+                if l2.startswith("#EXTVLCOPT"):
+                    m = re.search(r'http-user-agent=(.+)$', l2)
+                    if m: ua = m.group(1).strip()
+                    m = re.search(r'http-referrer=(.+)$', l2)
+                    if m: ref = m.group(1).strip()
+                    i += 1
+                elif l2.strip() == "" or l2.startswith("#"): i += 1
+                else: url = l2.strip(); i += 1; break
+            if url: out.append({"name": name, "url": url, "ua": ua, "ref": ref})
+        else: i += 1
+    return out
+
+def clean(n):
+    n = re.sub(r'\s*\[[^\]]*\]\s*', '', n)
+    n = re.sub(r'\s*\((\d{3,4}p|4K|UHD|HD|SD)\)\s*$', '', n, flags=re.I)
+    n = re.sub(r'\s*[ⓈⒼ]\s*$', '', n)
+    return re.sub(r'\s+', ' ', n).strip()
+
+def is_radio(n):
+    nl = n.lower()
+    return ("radio" in nl) or bool(re.search(r'\bfm\b', nl)) or nl.startswith("mfm")
+
+def fetch(url, ua=None, ref=None, timeout=9, rng=None, read=131072):
+    h = {"User-Agent": ua or UA}
+    if ref: h["Referer"] = ref
+    if rng: h["Range"] = rng
+    req = urllib.request.Request(url, headers=h)
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.status, r.read(read)
+
+def seg_probe(seg_url, ua, ref):
+    try:
+        req = urllib.request.Request(seg_url, headers={"User-Agent": ua or UA, "Range": "bytes=0-400000"})
+        data = urllib.request.urlopen(req, timeout=12).read()
+        open("/tmp/seg.ts", "wb").write(data)
+        r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0",
+                            "-show_entries", "stream=width,height", "-of", "csv=p=0", "/tmp/seg.ts"],
+                           capture_output=True, text=True, timeout=20)
+        m = re.search(r'(\d{3,5}),(\d{3,5})', r.stdout)
+        if m:
+            w, h = int(m.group(1)), int(m.group(2))
+            return h if w >= h else w
+    except Exception:
+        pass
+    return 0
+
+def test(ch):
+    url, ua, ref = ch["url"], ch.get("ua"), ch.get("ref")
+    try:
+        s, body = fetch(url, ua, ref)
+        t = body.decode("utf-8", "ignore")
+        if "#EXTM3U" not in t: return (ch, 0, False)
+        ress = re.findall(r'RESOLUTION=(\d+)x(\d+)', t)
+        p = 0
+        if ress:
+            w, h = max(((int(a), int(b)) for a, b in ress), key=lambda x: x[0] * x[1])
+            p = h if w >= h else w
+        items = [l.strip() for l in t.splitlines() if l.strip() and not l.startswith("#")]
+        if not items: return (ch, p, False)
+        if "#EXT-X-STREAM-INF" in t:
+            vurl = urljoin(url, items[0]); s2, b2 = fetch(vurl, ua, ref)
+            t2 = b2.decode("utf-8", "ignore")
+            if "#EXTM3U" not in t2: return (ch, p, False)
+            segs = [l.strip() for l in t2.splitlines() if l.strip() and not l.startswith("#")]
+            if not segs: return (ch, p, False)
+            seg = urljoin(vurl, segs[0])
+        else:
+            seg = urljoin(url, items[0])
+        s, _ = fetch(seg, ua, ref, rng="bytes=0-2047")
+        if s not in (200, 206): return (ch, p, False)
+        if not p: p = seg_probe(seg, ua, ref)
+        return (ch, p, True)
+    except Exception:
+        return (ch, 0, False)
+
+pool = {}
+for key, url in SOURCES.items():
+    try: entries = parse(fetch_text(url))
+    except Exception as e:
+        print("source fail", key, e); continue
+    for e in entries:
+        if key in ("freetv", "full") and not PICK.search(e["name"]):
+            continue
+        k = clean(e["name"]).lower()
+        if k not in pool: pool[k] = e
+print("pool:", len(pool))
+
+pinned = []
+pinned_urls = set()
+for k, e in pool.items():
+    if k in PINNED and e["url"] not in pinned_urls:
+        pinned.append(e); pinned_urls.add(e["url"])
+print("pinned:", len(pinned))
+
+cands = []
+for k, e in pool.items():
+    if e["url"] in pinned_urls: continue
+    if is_radio(e["name"]): continue
+    if "[geo-blocked]" in e["name"].lower(): continue
+    cands.append(e)
+# Sky News Arabia: keep only the main variant
+sky = [e for e in cands if clean(e["name"]).lower().startswith("sky news arabia")]
+if sky:
+    main_sky = [e for e in sky if clean(e["name"]).lower() == "sky news arabia"]
+    drop = [e for e in sky if e not in main_sky] if main_sky else sky[1:]
+    cands = [e for e in cands if e not in drop]
+print("candidates:", len(cands))
+
+results = []
+with ThreadPoolExecutor(max_workers=15) as ex:
+    results = list(ex.map(test, cands))
+kept = {}
+for ch, p, ok in results:
+    if not ok: continue
+    nm = clean(ch["name"])
+    if nm.lower() == "nat geo": nm = "NatGeo AbuDhabi"
+    if p >= 700 or (SPECIAL.search(nm) and p >= 500) or (SPECIAL.search(nm) and p == 0):
+        k = nm.lower()
+        if k not in kept or p > kept[k][1]:
+            kept[k] = (nm, ch["url"], p)
+kept = list(kept.values())
+print("kept tested:", len(kept))
+
+kept.sort(key=lambda r: (-r[2], r[0].lower()))
+out = ["#EXTM3U"]
+for nm, url, p in kept:
+    tag = f" ({p}p)" if p else ""
+    out.append(f'#EXTINF:-1 group-title="عربية عالية الجودة",{nm}{tag}')
+    out.append(url)
+for e in pinned:
+    out.append(f'#EXTINF:-1 group-title="قنوات للتجربة على التلفزيون",{clean(e["name"])}')
+    out.append(e["url"])
+open(OUT, "w").write("\n".join(out) + "\n")
+print("wrote", OUT, "total:", len(kept) + len(pinned))
