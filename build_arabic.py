@@ -19,8 +19,18 @@ PINNED = ["abu dhabi tv","abu dhabi sports 1","abu dhabi sports 2","dubai tv","d
           "dubai racing 3","dubai zaman","sama dubai","noor dubai",
           "al-sharqiya news","al-sharqiya","al sharqiya","al sharqiya news",
           "rotana cinema egypt","rotana comedy","rotana drama","rotana khalijia",
-          "national geographic (mexico)"]
+          "rotana cinema egypt","rotana comedy","rotana drama","rotana khalijia"]
 SPECIAL = re.compile(r"rotana|\bosn\b|star action|nrt", re.I)  # kept from 540p up / unmeasured
+
+# Kurdish sports from inside Kurdistan (streams published on MYTVO) - pinned in his order, event-based
+EXTRA_PINS = [
+ ("1. NRT Sport", "https://andam.uk/ytlive/nrtsport/index.m3u8", ""),
+ ("2. AVA Sport", "https://odd-hall-14dd.mytvo1.workers.dev/live/ch2.m3u8", "https://mytvo.com/"),
+ ("3. Gewher Sport", "https://cdn.karwan.tv/gewher-sport/index.m3u8", ""),
+ ("4. Biner Zaxo Sport", "https://183.giatvcdn.com/ssh101/ssh101/binertvzaxo/playlist.m3u8", ""),
+ ("5. Dasinya Sport", "https://lbgo.bozztv.com/ssh101/live/MyTvo/playlist.m3u8", ""),
+]
+EXTRA_NAMES = {"nrt sport", "ava sport", "gewher sport", "biner zaxo sport", "dasinya sport"}
 
 def fetch_text(url, timeout=60):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
@@ -137,8 +147,8 @@ print("pinned:", len(pinned))
 cands = []
 for k, e in pool.items():
     if e["url"] in pinned_urls: continue
-    if re.search(r'nat ?geo|national geographic', e["name"], re.I) and clean(e["name"]).lower() not in ("nat geo", "national geographic (mexico)"):
-        continue  # foreign NatGeo feeds do not belong to the Arabic list (Mexico kept at his request)
+    if re.search(r'nat ?geo|national geographic', e["name"], re.I) and clean(e["name"]).lower() != "nat geo":
+        continue  # foreign NatGeo feeds do not belong to the Arabic list
     if is_radio(e["name"]): continue
     if "[geo-blocked]" in e["name"].lower(): continue
     cands.append(e)
@@ -162,7 +172,7 @@ for ch, p, ok in results:
         k = nm.lower()
         if k not in kept or p > kept[k][1]:
             kept[k] = (nm, ch["url"], p)
-kept = list(kept.values())
+kept = [r for r in kept.values() if r[0].lower() not in EXTRA_NAMES]
 print("kept tested:", len(kept))
 
 kept.sort(key=lambda r: (-r[2], r[0].lower()))
@@ -171,6 +181,11 @@ for nm, url, p in kept:
     tag = f" ({p}p)" if p else ""
     out.append(f'#EXTINF:-1 group-title="عربية عالية الجودة",{nm}{tag}')
     out.append(url)
+for nm, u, ref in EXTRA_PINS:
+    attr = f' http-referrer="{ref}"' if ref else ''
+    out.append(f'#EXTINF:-1{attr} group-title="رياضية كردية",{nm}')
+    if ref: out.append(f'#EXTVLCOPT:http-referrer={ref}')
+    out.append(u)
 for e in pinned:
     out.append(f'#EXTINF:-1 group-title="قنوات للتجربة على التلفزيون",{clean(e["name"])}')
     out.append(e["url"])
