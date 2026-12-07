@@ -192,7 +192,7 @@ for nm, u, ref in EXTRA_PINS:
     if ref: out.append(f'#EXTVLCOPT:http-referrer={ref}')
     out.append(u)
 for nm, u, ua in EXTRA_UA:
-    out.append(f'#EXTINF:-1 http-user-agent="{ua}" group-title="وثائقيات عالمية",{nm}')
+    out.append(f'#EXTINF:-1 http-user-agent="{ua}" group-title="عربية عالية الجودة",{nm}')
     out.append(f'#EXTVLCOPT:http-user-agent={ua}')
     out.append(u)
 for e in pinned:
