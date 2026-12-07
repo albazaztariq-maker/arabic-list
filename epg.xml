@@ -255,6 +255,12 @@
     <display-name lang="en">Nour Al Sharq (1080p)</display-name>
     <url>http://www.sat.tv</url>
   </channel>
+  <channel id="Oman.TV.HD.ae">
+    <display-name lang="en">Oman TV (1080p)</display-name>
+    <icon src="https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/ecl-268.png" />
+    <icon src="https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/ecl-268.png" />
+    <url>http://www.sat.tv</url>
+  </channel>
   <channel id="On.E.HD.ae">
     <display-name lang="en">One TV (1080p)</display-name>
     <icon src="https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/ecl-273.png" />
@@ -281,6 +287,12 @@
   </channel>
   <channel id="Sat-7.Arabic.ae">
     <display-name lang="en">Sat 7 Arabic (1080p)</display-name>
+    <url>http://www.sat.tv</url>
+  </channel>
+  <channel id="Sat-7.Kids.ae">
+    <display-name lang="en">Sat 7 Kids (1080p)</display-name>
+    <icon src="https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/ecl-32047.png" />
+    <icon src="https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/ecl-32047.png" />
     <url>http://www.sat.tv</url>
   </channel>
   <channel id="SBC.HD.ae">
@@ -23669,6 +23681,1302 @@
     <category lang="en">Game</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6192.svg" />
   </programme>
+  <programme start="20261207003000 +0000" stop="20261207004000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Lasting Virtue</title>
+    <desc lang="en">Religion A program guiding Muslims to strengthen their faith and enrich their reflections during fasting.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2108228.jpg" />
+  </programme>
+  <programme start="20261207004000 +0000" stop="20261207010600 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Notable Figures Of Oman</title>
+    <desc lang="en">History A historical journey tracing the lives of pioneering Omani companions and successors who carried the message of Islam across distant lands, contributing to the spread of its values and the foundations of Islamic civilization.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261207010600 +0000" stop="20261207020000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">From Oman</title>
+    <desc lang="en">Politics Up to the minute coverage of all the latest issues and events happening inside Sultanate Oman.</desc>
+    <category lang="en">Talk</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-222545.jpg" />
+  </programme>
+  <programme start="20261207020000 +0000" stop="20261207024500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Nashimat From The Desert</title>
+    <desc lang="en">A Bedouin drama that tells different stories from the depths of the desert, which is known for its hardness and authenticity throughout the ages. Mohammed Al Abbadi, Dawoud Jalajel.</desc>
+    <date>2022</date>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+    <episode-num system="onscreen">E1</episode-num>
+  </programme>
+  <programme start="20261207024500 +0000" stop="20261207032000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Because I Love You So Much</title>
+    <desc lang="en">An in-depth look at couples' lives and complex relationships in an apartment building reveals desires, secrets, and moral dilemmas that may bring two people together and separate others. Ibrahim Al Harbi, Hamad Al Omani.</desc>
+    <date>2024</date>
+    <category lang="en">Series</category>
+    <category lang="en">Romance</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+    <episode-num system="onscreen">E2</episode-num>
+  </programme>
+  <programme start="20261207032000 +0000" stop="20261207040000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Sadaf</title>
+    <desc lang="en">In the 1970s, Detective Shaheen investigates the mysterious disappearance of several women, as the kidnapper leaves behind photos of them at the crime scene as the only clue, increasing the mystery and containing unexpected secrets. Abdel Rahman Al Aqel, Hussain Al Mahdi, Buthaina Al Raisi, Ahmad Iraj, Abdulah Bahman, Ghadeer Al Sabti, Khaled Al Ajereb, Fay Al Sharqawi, Naser Abbas, Fahad Basem, Smood Al Mo'men, Nour Mahmoud, Abbas Khalifi, Zaman Abduallah, Ahmed Al Sadoun, Haneen Hamed, Hasan Ibrahim, Mohammad Anwar Mohammad, Abdullah Al Edan, Mohammad Anwar Mohammad.</desc>
+    <date>2025</date>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-1703295.jpg" />
+    <episode-num system="onscreen">E1</episode-num>
+  </programme>
+  <programme start="20261207040000 +0000" stop="20261207041500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Hadith Qudsi</title>
+    <desc lang="en">Religion Explaining the hadith qudsi.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261207041500 +0000" stop="20261207043000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Elite Team</title>
+    <desc lang="en">Comedy A young boy and his team of animal companions embark on missions across the city, using their high-tech vehicles and ingenuity to help those in need while teaching valuable lessons in safety through the challenges they encounter.</desc>
+    <category lang="en">Children</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6191.svg" />
+  </programme>
+  <programme start="20261207043000 +0000" stop="20261207044500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Ward And The Firefighting Team</title>
+    <desc lang="en">Animation When firefighter Ward and his cheerful crew rush to help children in trouble, every rescue turns into a fun-filled lesson on safety, teamwork, and courage.</desc>
+    <category lang="en">Children</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2452142.jpg" />
+  </programme>
+  <programme start="20261207044500 +0000" stop="20261207052500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">The Orphan</title>
+    <desc lang="en">After his father is killed in a family dispute over inheritance, orphaned Arsan grows up under his uncle Hayel's control. He seeks the truth about his father's death, confronts his uncle to reclaim his rights, and faces a difficult romance. Samer Ismail, Shokran Mortaja.</desc>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+    <episode-num system="onscreen">E2</episode-num>
+  </programme>
+  <programme start="20261207052500 +0000" stop="20261207053000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">People's Dreams</title>
+    <desc lang="en">Debate Presenting interviews with the people of Oman and delving into the country's stunning landmarks, acclaimed as one of the leading tourist destinations. Mohammed Ben Hemdan Al Dhahli, Ibrahim Ben Khalaf Al Shereiqi.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2085669.jpg" />
+  </programme>
+  <programme start="20261207053000 +0000" stop="20261207065500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Morning Coffee</title>
+    <desc lang="en">Talk shows Your morning guide to know everything about the new events in Oman. Abdallah Ben Ali Al Sabbah.</desc>
+    <category lang="en">Entertainment</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-222464.jpg" />
+  </programme>
+  <programme start="20261207065500 +0000" stop="20261207073000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Eleven O'clock News</title>
+    <desc lang="en">Investigation Following all the top stories in all aspects till this hour in detail to keep the viewer updated with all the events that occur.</desc>
+    <category lang="en">News</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2330948.jpg" />
+  </programme>
+  <programme start="20261207073000 +0000" stop="20261207081500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">The Sight Of My Eyes</title>
+    <desc lang="en">A merchant grandfather raises his grandson away from his parents and sends him to Bahrain with his friend to be examined by the doctors there. Unexpectedly, his friend dies and the kid suffers to find his real identity out. Amal Abbas, Shamaa Mohammad.</desc>
+    <date>2013</date>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+    <episode-num system="onscreen">E7</episode-num>
+  </programme>
+  <programme start="20261207081500 +0000" stop="20261207082700 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">From Oman</title>
+    <desc lang="en">Politics Up to the minute coverage of all the latest issues and events happening inside Sultanate Oman.</desc>
+    <category lang="en">Talk</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-222545.jpg" />
+  </programme>
+  <programme start="20261207082700 +0000" stop="20261207090000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Arts</title>
+    <desc lang="en">Arts Mashael Al Qasimeyah takes us on an enriching journey to learn about the latest news in art, cinema, theater, and music in the Gulf countries and around the world. Mashail Al Qasemya.</desc>
+    <category lang="en">Culture</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2665851.jpg" />
+  </programme>
+  <programme start="20261207090000 +0000" stop="20261207090500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">A Story From Every Country</title>
+    <desc lang="en">Languages Short journeys across the globe explore the unique customs and traditions of different cultures, sharing inspiring stories and offering a glimpse into everyday life and the shared heritage of people around the world.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+  <programme start="20261207090500 +0000" stop="20261207092500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">A Story From Every Country</title>
+    <desc lang="en">Languages Short journeys across the globe explore the unique customs and traditions of different cultures, sharing inspiring stories and offering a glimpse into everyday life and the shared heritage of people around the world.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+  <programme start="20261207092500 +0000" stop="20261207093000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">After That</title>
+    <desc lang="en">People Discussing the most vital topics to society through and presenting different perspectives.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-222879.jpg" />
+  </programme>
+  <programme start="20261207093000 +0000" stop="20261207100000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">The Corpus</title>
+    <desc lang="en">Culture Presenting a drizzle of stories about writers on board the ship of literature, exploring the history of this art form and its creators. Mohamed Al Shahry.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-1993524.jpg" />
+  </programme>
+  <programme start="20261207100000 +0000" stop="20261207103500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">News</title>
+    <desc lang="en">Investigation Up-to-date coverage of the latest major events in the Arab and international scene packed with revealing field reports.</desc>
+    <category lang="en">News</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-34261.jpg" />
+  </programme>
+  <programme start="20261207103500 +0000" stop="20261207112000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Nashimat From The Desert</title>
+    <desc lang="en">A Bedouin drama that tells different stories from the depths of the desert, which is known for its hardness and authenticity throughout the ages. Mohammed Al Abbadi, Dawoud Jalajel.</desc>
+    <date>2022</date>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+    <episode-num system="onscreen">E2</episode-num>
+  </programme>
+  <programme start="20261207112000 +0000" stop="20261207114500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Metal Technology</title>
+    <desc lang="en">Sciences In each new episode, we delve into the captivating properties of different metals, uncovering their sources and exploring their diverse applications and functions.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261207114500 +0000" stop="20261207120000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Hadith Qudsi</title>
+    <desc lang="en">Religion Explaining the hadith qudsi.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261207120000 +0000" stop="20261207121500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Elite Team</title>
+    <desc lang="en">Comedy A young boy and his team of animal companions embark on missions across the city, using their high-tech vehicles and ingenuity to help those in need while teaching valuable lessons in safety through the challenges they encounter.</desc>
+    <category lang="en">Children</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6191.svg" />
+  </programme>
+  <programme start="20261207121500 +0000" stop="20261207123000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Forest Of Knowledge</title>
+    <desc lang="en">Children Presenting impressive facts to young learners about the surrounding including animals, nature, and the most significant inventions.</desc>
+    <category lang="en">Culture</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
+    <episode-num system="onscreen">E15</episode-num>
+  </programme>
+  <programme start="20261207123000 +0000" stop="20261207130000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Ward And The Firefighting Team</title>
+    <desc lang="en">Animation When firefighter Ward and his cheerful crew rush to help children in trouble, every rescue turns into a fun-filled lesson on safety, teamwork, and courage.</desc>
+    <category lang="en">Children</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2452142.jpg" />
+  </programme>
+  <programme start="20261207130000 +0000" stop="20261207135000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Oman News</title>
+    <desc lang="en">Investigation Know the latest new about Oman with detailed reports and interviews with specialists to comment on it.</desc>
+    <category lang="en">News</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2357682.jpg" />
+  </programme>
+  <programme start="20261207135000 +0000" stop="20261207143000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Because I Love You So Much</title>
+    <desc lang="en">An in-depth look at couples' lives and complex relationships in an apartment building reveals desires, secrets, and moral dilemmas that may bring two people together and separate others. Ibrahim Al Harbi, Hamad Al Omani.</desc>
+    <date>2024</date>
+    <category lang="en">Series</category>
+    <category lang="en">Romance</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+    <episode-num system="onscreen">E3</episode-num>
+  </programme>
+  <programme start="20261207143000 +0000" stop="20261207144500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Notable Figures Of Oman</title>
+    <desc lang="en">History A historical journey tracing the lives of pioneering Omani companions and successors who carried the message of Islam across distant lands, contributing to the spread of its values and the foundations of Islamic civilization.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261207144500 +0000" stop="20261207150000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">We Have An Impact</title>
+    <desc lang="en">History Through innovative AI and graphic design, the series breathes new life into the stories of Omani pioneers whose legacies continue to shape humanity.</desc>
+    <category lang="en">Culture</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
+  </programme>
+  <programme start="20261207150000 +0000" stop="20261207153000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">News In English</title>
+    <desc lang="en">Investigation The latest news around world in English.</desc>
+    <category lang="en">News</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-34821.jpg" />
+  </programme>
+  <programme start="20261207153000 +0000" stop="20261207161500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">The Orphan</title>
+    <desc lang="en">After his father is killed in a family dispute over inheritance, orphaned Arsan grows up under his uncle Hayel's control. He seeks the truth about his father's death, confronts his uncle to reclaim his rights, and faces a difficult romance. Samer Ismail, Shokran Mortaja.</desc>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+    <episode-num system="onscreen">E3</episode-num>
+  </programme>
+  <programme start="20261207161500 +0000" stop="20261207163000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Youth Talk</title>
+    <desc lang="en">Debate A group of young people shares their ideas ambitions interactively, which creates a space for dialogue, opinion-sharing, and initiative.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261207163000 +0000" stop="20261207170000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">After That</title>
+    <desc lang="en">People Discussing the most vital topics to society through and presenting different perspectives.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-222879.jpg" />
+  </programme>
+  <programme start="20261207170000 +0000" stop="20261207180000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">From Oman</title>
+    <desc lang="en">Politics Up to the minute coverage of all the latest issues and events happening inside Sultanate Oman.</desc>
+    <category lang="en">Talk</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6206.svg" />
+    <episode-num system="onscreen">E157</episode-num>
+  </programme>
+  <programme start="20261207180000 +0000" stop="20261207190000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">News</title>
+    <desc lang="en">Investigation Up-to-date coverage of the latest major events in the Arab and international scene packed with revealing field reports.</desc>
+    <category lang="en">News</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-34261.jpg" />
+  </programme>
+  <programme start="20261207190000 +0000" stop="20261207193000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Indwelling</title>
+    <desc lang="en">Debate Islamic lessons on teaching couples love and kindness, and how to face modern life challenges in a simple and enjoyable way.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2452145.jpg" />
+  </programme>
+  <programme start="20261207193000 +0000" stop="20261207200000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">The Sight Of My Eyes</title>
+    <desc lang="en">A merchant grandfather raises his grandson away from his parents and sends him to Bahrain with his friend to be examined by the doctors there. Unexpectedly, his friend dies and the kid suffers to find his real identity out. Amal Abbas, Shamaa Mohammad.</desc>
+    <date>2013</date>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+    <episode-num system="onscreen">E7</episode-num>
+  </programme>
+  <programme start="20261207200000 +0000" stop="20261207201000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">The Sight Of My Eyes</title>
+    <desc lang="en">A merchant grandfather raises his grandson away from his parents and sends him to Bahrain with his friend to be examined by the doctors there. Unexpectedly, his friend dies and the kid suffers to find his real identity out. Amal Abbas, Shamaa Mohammad.</desc>
+    <date>2013</date>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+    <episode-num system="onscreen">E12</episode-num>
+  </programme>
+  <programme start="20261207201000 +0000" stop="20261207210000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Luxury Life</title>
+    <desc lang="en">In the heart of the enchanting nature of different countries and regions isolated from the world, some lodges have been carefully designed and built in a modern, distinctive style that harmonizes with nature, offering anyone seeking this state of relaxation a place of relaxation.</desc>
+    <category lang="en">Entertainment</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6196.svg" />
+    <episode-num system="onscreen">E7</episode-num>
+  </programme>
+  <programme start="20261207210000 +0000" stop="20261207213000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">News</title>
+    <desc lang="en">Investigation The latest, most prominent, and the closest news to the street with the experts' analysis at 1 p.m.</desc>
+    <category lang="en">News</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-196720.jpg" />
+  </programme>
+  <programme start="20261207213000 +0000" stop="20261207215000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">The Corpus</title>
+    <desc lang="en">Culture Presenting a drizzle of stories about writers on board the ship of literature, exploring the history of this art form and its creators. Mohamed Al Shahry.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-1993524.jpg" />
+  </programme>
+  <programme start="20261207215000 +0000" stop="20261207222000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">We Were Here</title>
+    <desc lang="en">It revisits past TV productions in an engaging way, showcasing their journey and success through interviews with their creators. The show connects generations and highlights the evolution of the media landscape in the Sultanate. aseel Nasib.</desc>
+    <date>2025</date>
+    <category lang="en">Show</category>
+    <category lang="en">Debate</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-1823915.jpg" />
+  </programme>
+  <programme start="20261207222000 +0000" stop="20261207230000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Sadaf</title>
+    <desc lang="en">In the 1970s, Detective Shaheen investigates the mysterious disappearance of several women, as the kidnapper leaves behind photos of them at the crime scene as the only clue, increasing the mystery and containing unexpected secrets. Abdel Rahman Al Aqel, Hussain Al Mahdi, Buthaina Al Raisi, Ahmad Iraj, Abdulah Bahman, Ghadeer Al Sabti, Khaled Al Ajereb, Fay Al Sharqawi, Naser Abbas, Fahad Basem, Smood Al Mo'men, Nour Mahmoud, Abbas Khalifi, Zaman Abduallah, Ahmed Al Sadoun, Haneen Hamed, Hasan Ibrahim, Mohammad Anwar Mohammad, Abdullah Al Edan, Mohammad Anwar Mohammad.</desc>
+    <date>2025</date>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-1703295.jpg" />
+    <episode-num system="onscreen">E2</episode-num>
+  </programme>
+  <programme start="20261207230000 +0000" stop="20261207235000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Morning Coffee</title>
+    <desc lang="en">Talk shows Your morning guide to know everything about the new events in Oman. Abdallah Ben Ali Al Sabbah.</desc>
+    <category lang="en">Entertainment</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-222464.jpg" />
+  </programme>
+  <programme start="20261207235000 +0000" stop="20261208003000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Proof Of Lineage</title>
+    <desc lang="en">A mother fights powerful and wealthy figures to prove her only child's lineage. But as accusations of insanity begin to undermine her memory and sanity, she is forced to face everyone on her own. Dorra Zarrouq, Nabil Issa.</desc>
+    <date>2024</date>
+    <category lang="en">Series</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+    <episode-num system="onscreen">E5</episode-num>
+  </programme>
+  <programme start="20261208003000 +0000" stop="20261208004000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Lasting Virtue</title>
+    <desc lang="en">Religion A program guiding Muslims to strengthen their faith and enrich their reflections during fasting.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2108228.jpg" />
+  </programme>
+  <programme start="20261208004000 +0000" stop="20261208010600 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Notable Figures Of Oman</title>
+    <desc lang="en">History A historical journey tracing the lives of pioneering Omani companions and successors who carried the message of Islam across distant lands, contributing to the spread of its values and the foundations of Islamic civilization.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261208010600 +0000" stop="20261208020000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">From Oman</title>
+    <desc lang="en">Politics Up to the minute coverage of all the latest issues and events happening inside Sultanate Oman.</desc>
+    <category lang="en">Talk</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-222545.jpg" />
+  </programme>
+  <programme start="20261208020000 +0000" stop="20261208024500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Nashimat From The Desert</title>
+    <desc lang="en">A Bedouin drama that tells different stories from the depths of the desert, which is known for its hardness and authenticity throughout the ages. Mohammed Al Abbadi, Dawoud Jalajel.</desc>
+    <date>2022</date>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+    <episode-num system="onscreen">E1</episode-num>
+  </programme>
+  <programme start="20261208024500 +0000" stop="20261208032000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Luxury Life</title>
+    <desc lang="en">In the heart of the enchanting nature of different countries and regions isolated from the world, some lodges have been carefully designed and built in a modern, distinctive style that harmonizes with nature, offering anyone seeking this state of relaxation a place of relaxation.</desc>
+    <category lang="en">Entertainment</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6196.svg" />
+    <episode-num system="onscreen">E1</episode-num>
+  </programme>
+  <programme start="20261208032000 +0000" stop="20261208040000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Sadaf</title>
+    <desc lang="en">In the 1970s, Detective Shaheen investigates the mysterious disappearance of several women, as the kidnapper leaves behind photos of them at the crime scene as the only clue, increasing the mystery and containing unexpected secrets. Abdel Rahman Al Aqel, Hussain Al Mahdi, Buthaina Al Raisi, Ahmad Iraj, Abdulah Bahman, Ghadeer Al Sabti, Khaled Al Ajereb, Fay Al Sharqawi, Naser Abbas, Fahad Basem, Smood Al Mo'men, Nour Mahmoud, Abbas Khalifi, Zaman Abduallah, Ahmed Al Sadoun, Haneen Hamed, Hasan Ibrahim, Mohammad Anwar Mohammad, Abdullah Al Edan, Mohammad Anwar Mohammad.</desc>
+    <date>2025</date>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-1703295.jpg" />
+    <episode-num system="onscreen">E1</episode-num>
+  </programme>
+  <programme start="20261208040000 +0000" stop="20261208041500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">A Verse And A Prayer</title>
+    <desc lang="en">The Holy Quran is replete with many stories about the honorable prophets, their lives, the obstacles they faced, and the people's reactions of their people to their calls. Nashwa Moustafa, Sawsan Badr.</desc>
+    <date>2022</date>
+    <category lang="en">Series</category>
+    <category lang="en">History</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+    <episode-num system="onscreen">E13</episode-num>
+  </programme>
+  <programme start="20261208041500 +0000" stop="20261208043000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Elite Team</title>
+    <desc lang="en">Comedy A young boy and his team of animal companions embark on missions across the city, using their high-tech vehicles and ingenuity to help those in need while teaching valuable lessons in safety through the challenges they encounter.</desc>
+    <category lang="en">Children</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6191.svg" />
+  </programme>
+  <programme start="20261208043000 +0000" stop="20261208044500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Ward And The Firefighting Team</title>
+    <desc lang="en">Animation When firefighter Ward and his cheerful crew rush to help children in trouble, every rescue turns into a fun-filled lesson on safety, teamwork, and courage.</desc>
+    <category lang="en">Children</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2452142.jpg" />
+  </programme>
+  <programme start="20261208044500 +0000" stop="20261208052500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Qalaa Al Hajar: Sakhra Tribes</title>
+    <desc lang="en">Following the murder of his son Mohamed, Mayor Al Faramawi becomes determined to uncover the truth and punish those responsible, while attempting to maintain his authority and fulfill his responsibilities to both his family and the community he leads. Mohamed Reyad, Sawsan Badr, Abdelaziz Makhyoun, Lekaa Swidan, Mofeed Ashour, Samira Abd El Aziz, Marwa Abdel Monem, Hosny saleh, Nashwa Moustafa.</desc>
+    <date>2025</date>
+    <category lang="en">Series</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2151785.jpg" />
+    <episode-num system="onscreen">E4</episode-num>
+  </programme>
+  <programme start="20261208052500 +0000" stop="20261208053000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">People's Dreams</title>
+    <desc lang="en">Debate Presenting interviews with the people of Oman and delving into the country's stunning landmarks, acclaimed as one of the leading tourist destinations. Mohammed Ben Hemdan Al Dhahli, Ibrahim Ben Khalaf Al Shereiqi.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2085669.jpg" />
+  </programme>
+  <programme start="20261208053000 +0000" stop="20261208065500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Morning Coffee</title>
+    <desc lang="en">Talk shows Your morning guide to know everything about the new events in Oman. Abdallah Ben Ali Al Sabbah.</desc>
+    <category lang="en">Entertainment</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-222464.jpg" />
+  </programme>
+  <programme start="20261208065500 +0000" stop="20261208073000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Eleven O'clock News</title>
+    <desc lang="en">Investigation Following all the top stories in all aspects till this hour in detail to keep the viewer updated with all the events that occur.</desc>
+    <category lang="en">News</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2330948.jpg" />
+  </programme>
+  <programme start="20261208073000 +0000" stop="20261208081500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">The Sight Of My Eyes</title>
+    <desc lang="en">A merchant grandfather raises his grandson away from his parents and sends him to Bahrain with his friend to be examined by the doctors there. Unexpectedly, his friend dies and the kid suffers to find his real identity out. Amal Abbas, Shamaa Mohammad.</desc>
+    <date>2013</date>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+    <episode-num system="onscreen">E7</episode-num>
+  </programme>
+  <programme start="20261208081500 +0000" stop="20261208082700 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">From Oman</title>
+    <desc lang="en">Politics Up to the minute coverage of all the latest issues and events happening inside Sultanate Oman.</desc>
+    <category lang="en">Talk</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-222545.jpg" />
+  </programme>
+  <programme start="20261208082700 +0000" stop="20261208090000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Arts</title>
+    <desc lang="en">Arts Mashael Al Qasimeyah takes us on an enriching journey to learn about the latest news in art, cinema, theater, and music in the Gulf countries and around the world. Mashail Al Qasemya.</desc>
+    <category lang="en">Culture</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2665851.jpg" />
+  </programme>
+  <programme start="20261208090000 +0000" stop="20261208090500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">A Story From Every Country</title>
+    <desc lang="en">Languages Short journeys across the globe explore the unique customs and traditions of different cultures, sharing inspiring stories and offering a glimpse into everyday life and the shared heritage of people around the world.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+  <programme start="20261208090500 +0000" stop="20261208092500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Youth Talk</title>
+    <desc lang="en">Debate A group of young people shares their ideas ambitions interactively, which creates a space for dialogue, opinion-sharing, and initiative.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261208092500 +0000" stop="20261208093000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">After That</title>
+    <desc lang="en">People Discussing the most vital topics to society through and presenting different perspectives.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-222879.jpg" />
+  </programme>
+  <programme start="20261208093000 +0000" stop="20261208100000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Arts</title>
+    <desc lang="en">Arts Mashael Al Qasimeyah takes us on an enriching journey to learn about the latest news in art, cinema, theater, and music in the Gulf countries and around the world. Mashail Al Qasemya.</desc>
+    <category lang="en">Culture</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2665851.jpg" />
+  </programme>
+  <programme start="20261208100000 +0000" stop="20261208103500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">News</title>
+    <desc lang="en">Investigation Up-to-date coverage of the latest major events in the Arab and international scene packed with revealing field reports.</desc>
+    <category lang="en">News</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-34261.jpg" />
+  </programme>
+  <programme start="20261208103500 +0000" stop="20261208112000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Nashimat From The Desert</title>
+    <desc lang="en">A Bedouin drama that tells different stories from the depths of the desert, which is known for its hardness and authenticity throughout the ages. Mohammed Al Abbadi, Dawoud Jalajel.</desc>
+    <date>2022</date>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+    <episode-num system="onscreen">E2</episode-num>
+  </programme>
+  <programme start="20261208112000 +0000" stop="20261208114500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Luxury Life</title>
+    <desc lang="en">In the heart of the enchanting nature of different countries and regions isolated from the world, some lodges have been carefully designed and built in a modern, distinctive style that harmonizes with nature, offering anyone seeking this state of relaxation a place of relaxation.</desc>
+    <category lang="en">Entertainment</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6196.svg" />
+    <episode-num system="onscreen">E1</episode-num>
+  </programme>
+  <programme start="20261208114500 +0000" stop="20261208120000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">A Verse And A Prayer</title>
+    <desc lang="en">The Holy Quran is replete with many stories about the honorable prophets, their lives, the obstacles they faced, and the people's reactions of their people to their calls. Nashwa Moustafa, Sawsan Badr.</desc>
+    <date>2022</date>
+    <category lang="en">Series</category>
+    <category lang="en">History</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2482785.jpg" />
+    <episode-num system="onscreen">E14</episode-num>
+  </programme>
+  <programme start="20261208120000 +0000" stop="20261208121500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Elite Team</title>
+    <desc lang="en">Comedy A young boy and his team of animal companions embark on missions across the city, using their high-tech vehicles and ingenuity to help those in need while teaching valuable lessons in safety through the challenges they encounter.</desc>
+    <category lang="en">Children</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6191.svg" />
+  </programme>
+  <programme start="20261208121500 +0000" stop="20261208123000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Marco Paulo</title>
+    <desc lang="en">Animation Marco goes on interesting adventures to explore new cities.</desc>
+    <category lang="en">Children</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-19035.jpg" />
+  </programme>
+  <programme start="20261208123000 +0000" stop="20261208130000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Ward And The Firefighting Team</title>
+    <desc lang="en">Animation When firefighter Ward and his cheerful crew rush to help children in trouble, every rescue turns into a fun-filled lesson on safety, teamwork, and courage.</desc>
+    <category lang="en">Children</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2452142.jpg" />
+  </programme>
+  <programme start="20261208130000 +0000" stop="20261208135000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Oman News</title>
+    <desc lang="en">Investigation Know the latest new about Oman with detailed reports and interviews with specialists to comment on it.</desc>
+    <category lang="en">News</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2357682.jpg" />
+  </programme>
+  <programme start="20261208135000 +0000" stop="20261208143000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Sadaf</title>
+    <desc lang="en">In the 1970s, Detective Shaheen investigates the mysterious disappearance of several women, as the kidnapper leaves behind photos of them at the crime scene as the only clue, increasing the mystery and containing unexpected secrets. Abdel Rahman Al Aqel, Hussain Al Mahdi, Buthaina Al Raisi, Ahmad Iraj, Abdulah Bahman, Ghadeer Al Sabti, Khaled Al Ajereb, Fay Al Sharqawi, Naser Abbas, Fahad Basem, Smood Al Mo'men, Nour Mahmoud, Abbas Khalifi, Zaman Abduallah, Ahmed Al Sadoun, Haneen Hamed, Hasan Ibrahim, Mohammad Anwar Mohammad, Abdullah Al Edan, Mohammad Anwar Mohammad.</desc>
+    <date>2025</date>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-1703295.jpg" />
+    <episode-num system="onscreen">E2</episode-num>
+  </programme>
+  <programme start="20261208143000 +0000" stop="20261208144500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Notable Figures Of Oman</title>
+    <desc lang="en">History A historical journey tracing the lives of pioneering Omani companions and successors who carried the message of Islam across distant lands, contributing to the spread of its values and the foundations of Islamic civilization.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261208144500 +0000" stop="20261208150000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">People's Dreams</title>
+    <desc lang="en">Debate Presenting interviews with the people of Oman and delving into the country's stunning landmarks, acclaimed as one of the leading tourist destinations. Mohammed Ben Hemdan Al Dhahli, Ibrahim Ben Khalaf Al Shereiqi.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2085669.jpg" />
+  </programme>
+  <programme start="20261208150000 +0000" stop="20261208153000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">News In English</title>
+    <desc lang="en">Investigation The latest news around world in English.</desc>
+    <category lang="en">News</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-34821.jpg" />
+  </programme>
+  <programme start="20261208153000 +0000" stop="20261208161500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Qalaa Al Hajar: Sakhra Tribes</title>
+    <desc lang="en">Following the murder of his son Mohamed, Mayor Al Faramawi becomes determined to uncover the truth and punish those responsible, while attempting to maintain his authority and fulfill his responsibilities to both his family and the community he leads. Mohamed Reyad, Sawsan Badr, Abdelaziz Makhyoun, Lekaa Swidan, Mofeed Ashour, Samira Abd El Aziz, Marwa Abdel Monem, Hosny saleh, Nashwa Moustafa.</desc>
+    <date>2025</date>
+    <category lang="en">Series</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2151785.jpg" />
+    <episode-num system="onscreen">E5</episode-num>
+  </programme>
+  <programme start="20261208161500 +0000" stop="20261208163000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Every Country Has A Story.</title>
+    <desc lang="en">Culture Exploring stories, secrets, and traditions from different countries and Oman's diverse regions, while uncovering the cultural and historical details that give each place its unique character.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+  <programme start="20261208163000 +0000" stop="20261208170000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">After That</title>
+    <desc lang="en">People Discussing the most vital topics to society through and presenting different perspectives.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-222879.jpg" />
+  </programme>
+  <programme start="20261208170000 +0000" stop="20261208180000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">From Oman</title>
+    <desc lang="en">Politics Up to the minute coverage of all the latest issues and events happening inside Sultanate Oman.</desc>
+    <category lang="en">Talk</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-222545.jpg" />
+  </programme>
+  <programme start="20261208180000 +0000" stop="20261208190000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">News</title>
+    <desc lang="en">Investigation Up-to-date coverage of the latest major events in the Arab and international scene packed with revealing field reports.</desc>
+    <category lang="en">News</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-34261.jpg" />
+  </programme>
+  <programme start="20261208190000 +0000" stop="20261208193000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Youth Talk</title>
+    <desc lang="en">Debate A group of young people shares their ideas ambitions interactively, which creates a space for dialogue, opinion-sharing, and initiative.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261208193000 +0000" stop="20261208200000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">The Sight Of My Eyes</title>
+    <desc lang="en">A merchant grandfather raises his grandson away from his parents and sends him to Bahrain with his friend to be examined by the doctors there. Unexpectedly, his friend dies and the kid suffers to find his real identity out. Amal Abbas, Shamaa Mohammad.</desc>
+    <date>2013</date>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+    <episode-num system="onscreen">E7</episode-num>
+  </programme>
+  <programme start="20261208200000 +0000" stop="20261208201000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">The Sight Of My Eyes</title>
+    <desc lang="en">A merchant grandfather raises his grandson away from his parents and sends him to Bahrain with his friend to be examined by the doctors there. Unexpectedly, his friend dies and the kid suffers to find his real identity out. Amal Abbas, Shamaa Mohammad.</desc>
+    <date>2013</date>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+    <episode-num system="onscreen">E12</episode-num>
+  </programme>
+  <programme start="20261208201000 +0000" stop="20261208210000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Luxury Life</title>
+    <desc lang="en">In the heart of the enchanting nature of different countries and regions isolated from the world, some lodges have been carefully designed and built in a modern, distinctive style that harmonizes with nature, offering anyone seeking this state of relaxation a place of relaxation.</desc>
+    <category lang="en">Entertainment</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6196.svg" />
+    <episode-num system="onscreen">E7</episode-num>
+  </programme>
+  <programme start="20261208210000 +0000" stop="20261208213000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">News</title>
+    <desc lang="en">Investigation The latest, most prominent, and the closest news to the street with the experts' analysis at 1 p.m.</desc>
+    <category lang="en">News</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-196720.jpg" />
+  </programme>
+  <programme start="20261208213000 +0000" stop="20261208215000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">The Corpus</title>
+    <desc lang="en">Culture Presenting a drizzle of stories about writers on board the ship of literature, exploring the history of this art form and its creators. Mohamed Al Shahry.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-1993524.jpg" />
+  </programme>
+  <programme start="20261208215000 +0000" stop="20261208222000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">We Were Here</title>
+    <desc lang="en">It revisits past TV productions in an engaging way, showcasing their journey and success through interviews with their creators. The show connects generations and highlights the evolution of the media landscape in the Sultanate. aseel Nasib.</desc>
+    <date>2025</date>
+    <category lang="en">Show</category>
+    <category lang="en">Debate</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-1823915.jpg" />
+  </programme>
+  <programme start="20261208222000 +0000" stop="20261208230000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Sadaf</title>
+    <desc lang="en">In the 1970s, Detective Shaheen investigates the mysterious disappearance of several women, as the kidnapper leaves behind photos of them at the crime scene as the only clue, increasing the mystery and containing unexpected secrets. Abdel Rahman Al Aqel, Hussain Al Mahdi, Buthaina Al Raisi, Ahmad Iraj, Abdulah Bahman, Ghadeer Al Sabti, Khaled Al Ajereb, Fay Al Sharqawi, Naser Abbas, Fahad Basem, Smood Al Mo'men, Nour Mahmoud, Abbas Khalifi, Zaman Abduallah, Ahmed Al Sadoun, Haneen Hamed, Hasan Ibrahim, Mohammad Anwar Mohammad, Abdullah Al Edan, Mohammad Anwar Mohammad.</desc>
+    <date>2025</date>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-1703295.jpg" />
+    <episode-num system="onscreen">E2</episode-num>
+  </programme>
+  <programme start="20261208230000 +0000" stop="20261208235000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Morning Coffee</title>
+    <desc lang="en">Talk shows Your morning guide to know everything about the new events in Oman. Abdallah Ben Ali Al Sabbah.</desc>
+    <category lang="en">Entertainment</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-222464.jpg" />
+  </programme>
+  <programme start="20261208235000 +0000" stop="20261209003000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Proof Of Lineage</title>
+    <desc lang="en">A mother fights powerful and wealthy figures to prove her only child's lineage. But as accusations of insanity begin to undermine her memory and sanity, she is forced to face everyone on her own. Dorra Zarrouq, Nabil Issa.</desc>
+    <date>2024</date>
+    <category lang="en">Series</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+    <episode-num system="onscreen">E5</episode-num>
+  </programme>
+  <programme start="20261209003000 +0000" stop="20261209004000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Lasting Virtue</title>
+    <desc lang="en">Religion A program guiding Muslims to strengthen their faith and enrich their reflections during fasting.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2108228.jpg" />
+  </programme>
+  <programme start="20261209004000 +0000" stop="20261209010600 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Notable Figures Of Oman</title>
+    <desc lang="en">History A historical journey tracing the lives of pioneering Omani companions and successors who carried the message of Islam across distant lands, contributing to the spread of its values and the foundations of Islamic civilization.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261209010600 +0000" stop="20261209020000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">From Oman</title>
+    <desc lang="en">Politics Up to the minute coverage of all the latest issues and events happening inside Sultanate Oman.</desc>
+    <category lang="en">Talk</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-222545.jpg" />
+  </programme>
+  <programme start="20261209020000 +0000" stop="20261209024500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Nashimat From The Desert</title>
+    <desc lang="en">A Bedouin drama that tells different stories from the depths of the desert, which is known for its hardness and authenticity throughout the ages. Mohammed Al Abbadi, Dawoud Jalajel.</desc>
+    <date>2022</date>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+    <episode-num system="onscreen">E1</episode-num>
+  </programme>
+  <programme start="20261209024500 +0000" stop="20261209032000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Luxury Life</title>
+    <desc lang="en">In the heart of the enchanting nature of different countries and regions isolated from the world, some lodges have been carefully designed and built in a modern, distinctive style that harmonizes with nature, offering anyone seeking this state of relaxation a place of relaxation.</desc>
+    <category lang="en">Entertainment</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6196.svg" />
+    <episode-num system="onscreen">E1</episode-num>
+  </programme>
+  <programme start="20261209032000 +0000" stop="20261209040000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Sadaf</title>
+    <desc lang="en">In the 1970s, Detective Shaheen investigates the mysterious disappearance of several women, as the kidnapper leaves behind photos of them at the crime scene as the only clue, increasing the mystery and containing unexpected secrets. Abdel Rahman Al Aqel, Hussain Al Mahdi, Buthaina Al Raisi, Ahmad Iraj, Abdulah Bahman, Ghadeer Al Sabti, Khaled Al Ajereb, Fay Al Sharqawi, Naser Abbas, Fahad Basem, Smood Al Mo'men, Nour Mahmoud, Abbas Khalifi, Zaman Abduallah, Ahmed Al Sadoun, Haneen Hamed, Hasan Ibrahim, Mohammad Anwar Mohammad, Abdullah Al Edan, Mohammad Anwar Mohammad.</desc>
+    <date>2025</date>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+    <episode-num system="onscreen">E1</episode-num>
+  </programme>
+  <programme start="20261209040000 +0000" stop="20261209041500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">A Verse And A Prayer</title>
+    <desc lang="en">The Holy Quran is replete with many stories about the honorable prophets, their lives, the obstacles they faced, and the people's reactions of their people to their calls. Nashwa Moustafa, Sawsan Badr.</desc>
+    <date>2022</date>
+    <category lang="en">Series</category>
+    <category lang="en">History</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+    <episode-num system="onscreen">E13</episode-num>
+  </programme>
+  <programme start="20261209041500 +0000" stop="20261209043000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Elite Team</title>
+    <desc lang="en">Comedy A young boy and his team of animal companions embark on missions across the city, using their high-tech vehicles and ingenuity to help those in need while teaching valuable lessons in safety through the challenges they encounter.</desc>
+    <category lang="en">Children</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6191.svg" />
+  </programme>
+  <programme start="20261209043000 +0000" stop="20261209044500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Ward And The Firefighting Team</title>
+    <desc lang="en">Animation When firefighter Ward and his cheerful crew rush to help children in trouble, every rescue turns into a fun-filled lesson on safety, teamwork, and courage.</desc>
+    <category lang="en">Children</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6191.svg" />
+  </programme>
+  <programme start="20261209044500 +0000" stop="20261209052500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Qalaa Al Hajar: Sakhra Tribes</title>
+    <desc lang="en">Following the murder of his son Mohamed, Mayor Al Faramawi becomes determined to uncover the truth and punish those responsible, while attempting to maintain his authority and fulfill his responsibilities to both his family and the community he leads. Mohamed Reyad, Sawsan Badr, Abdelaziz Makhyoun, Lekaa Swidan, Mofeed Ashour, Samira Abd El Aziz, Marwa Abdel Monem, Hosny saleh, Nashwa Moustafa.</desc>
+    <date>2025</date>
+    <category lang="en">Series</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+    <episode-num system="onscreen">E4</episode-num>
+  </programme>
+  <programme start="20261209052500 +0000" stop="20261209053000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">People's Dreams</title>
+    <desc lang="en">Debate Presenting interviews with the people of Oman and delving into the country's stunning landmarks, acclaimed as one of the leading tourist destinations. Mohammed Ben Hemdan Al Dhahli, Ibrahim Ben Khalaf Al Shereiqi.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261209053000 +0000" stop="20261209065500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Morning Coffee</title>
+    <desc lang="en">Talk shows Your morning guide to know everything about the new events in Oman. Abdallah Ben Ali Al Sabbah.</desc>
+    <category lang="en">Entertainment</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6196.svg" />
+  </programme>
+  <programme start="20261209065500 +0000" stop="20261209073000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Eleven O'clock News</title>
+    <desc lang="en">Investigation Following all the top stories in all aspects till this hour in detail to keep the viewer updated with all the events that occur.</desc>
+    <category lang="en">News</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6201.svg" />
+  </programme>
+  <programme start="20261209073000 +0000" stop="20261209081500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">The Sight Of My Eyes</title>
+    <desc lang="en">A merchant grandfather raises his grandson away from his parents and sends him to Bahrain with his friend to be examined by the doctors there. Unexpectedly, his friend dies and the kid suffers to find his real identity out. Amal Abbas, Shamaa Mohammad.</desc>
+    <date>2013</date>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+    <episode-num system="onscreen">E7</episode-num>
+  </programme>
+  <programme start="20261209081500 +0000" stop="20261209082700 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">From Oman</title>
+    <desc lang="en">Politics Up to the minute coverage of all the latest issues and events happening inside Sultanate Oman.</desc>
+    <category lang="en">Talk</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6206.svg" />
+  </programme>
+  <programme start="20261209082700 +0000" stop="20261209090000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Arts</title>
+    <desc lang="en">Arts Mashael Al Qasimeyah takes us on an enriching journey to learn about the latest news in art, cinema, theater, and music in the Gulf countries and around the world. Mashail Al Qasemya.</desc>
+    <category lang="en">Culture</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
+  </programme>
+  <programme start="20261209090000 +0000" stop="20261209090500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">A Story From Every Country</title>
+    <desc lang="en">Languages Short journeys across the globe explore the unique customs and traditions of different cultures, sharing inspiring stories and offering a glimpse into everyday life and the shared heritage of people around the world.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+  <programme start="20261209090500 +0000" stop="20261209092500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Youth Talk</title>
+    <desc lang="en">Debate A group of young people shares their ideas ambitions interactively, which creates a space for dialogue, opinion-sharing, and initiative.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261209092500 +0000" stop="20261209093000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">After That</title>
+    <desc lang="en">People Discussing the most vital topics to society through and presenting different perspectives.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261209093000 +0000" stop="20261209100000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Arts</title>
+    <desc lang="en">Arts Mashael Al Qasimeyah takes us on an enriching journey to learn about the latest news in art, cinema, theater, and music in the Gulf countries and around the world. Mashail Al Qasemya.</desc>
+    <category lang="en">Culture</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
+  </programme>
+  <programme start="20261209100000 +0000" stop="20261209103500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">News</title>
+    <desc lang="en">Investigation Up-to-date coverage of the latest major events in the Arab and international scene packed with revealing field reports.</desc>
+    <category lang="en">News</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6201.svg" />
+  </programme>
+  <programme start="20261209103500 +0000" stop="20261209112000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Nashimat From The Desert</title>
+    <desc lang="en">A Bedouin drama that tells different stories from the depths of the desert, which is known for its hardness and authenticity throughout the ages. Mohammed Al Abbadi, Dawoud Jalajel.</desc>
+    <date>2022</date>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+    <episode-num system="onscreen">E2</episode-num>
+  </programme>
+  <programme start="20261209112000 +0000" stop="20261209114500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Luxury Life</title>
+    <desc lang="en">In the heart of the enchanting nature of different countries and regions isolated from the world, some lodges have been carefully designed and built in a modern, distinctive style that harmonizes with nature, offering anyone seeking this state of relaxation a place of relaxation.</desc>
+    <category lang="en">Entertainment</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6196.svg" />
+    <episode-num system="onscreen">E1</episode-num>
+  </programme>
+  <programme start="20261209114500 +0000" stop="20261209120000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">A Verse And A Prayer</title>
+    <desc lang="en">The Holy Quran is replete with many stories about the honorable prophets, their lives, the obstacles they faced, and the people's reactions of their people to their calls. Nashwa Moustafa, Sawsan Badr.</desc>
+    <date>2022</date>
+    <category lang="en">Series</category>
+    <category lang="en">History</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+    <episode-num system="onscreen">E14</episode-num>
+  </programme>
+  <programme start="20261209120000 +0000" stop="20261209121500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Elite Team</title>
+    <desc lang="en">Comedy A young boy and his team of animal companions embark on missions across the city, using their high-tech vehicles and ingenuity to help those in need while teaching valuable lessons in safety through the challenges they encounter.</desc>
+    <category lang="en">Children</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6191.svg" />
+  </programme>
+  <programme start="20261209121500 +0000" stop="20261209123000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Marco Paulo</title>
+    <desc lang="en">Animation Marco goes on interesting adventures to explore new cities.</desc>
+    <category lang="en">Children</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6191.svg" />
+  </programme>
+  <programme start="20261209123000 +0000" stop="20261209130000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Ward And The Firefighting Team</title>
+    <desc lang="en">Animation When firefighter Ward and his cheerful crew rush to help children in trouble, every rescue turns into a fun-filled lesson on safety, teamwork, and courage.</desc>
+    <category lang="en">Children</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6191.svg" />
+  </programme>
+  <programme start="20261209130000 +0000" stop="20261209135000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Oman News</title>
+    <desc lang="en">Investigation Know the latest new about Oman with detailed reports and interviews with specialists to comment on it.</desc>
+    <category lang="en">News</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6201.svg" />
+  </programme>
+  <programme start="20261209135000 +0000" stop="20261209143000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Sadaf</title>
+    <desc lang="en">In the 1970s, Detective Shaheen investigates the mysterious disappearance of several women, as the kidnapper leaves behind photos of them at the crime scene as the only clue, increasing the mystery and containing unexpected secrets. Abdel Rahman Al Aqel, Hussain Al Mahdi, Buthaina Al Raisi, Ahmad Iraj, Abdulah Bahman, Ghadeer Al Sabti, Khaled Al Ajereb, Fay Al Sharqawi, Naser Abbas, Fahad Basem, Smood Al Mo'men, Nour Mahmoud, Abbas Khalifi, Zaman Abduallah, Ahmed Al Sadoun, Haneen Hamed, Hasan Ibrahim, Mohammad Anwar Mohammad, Abdullah Al Edan, Mohammad Anwar Mohammad.</desc>
+    <date>2025</date>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+    <episode-num system="onscreen">E2</episode-num>
+  </programme>
+  <programme start="20261209143000 +0000" stop="20261209144500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Notable Figures Of Oman</title>
+    <desc lang="en">History A historical journey tracing the lives of pioneering Omani companions and successors who carried the message of Islam across distant lands, contributing to the spread of its values and the foundations of Islamic civilization.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261209144500 +0000" stop="20261209150000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">People's Dreams</title>
+    <desc lang="en">Debate Presenting interviews with the people of Oman and delving into the country's stunning landmarks, acclaimed as one of the leading tourist destinations. Mohammed Ben Hemdan Al Dhahli, Ibrahim Ben Khalaf Al Shereiqi.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261209150000 +0000" stop="20261209153000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">News In English</title>
+    <desc lang="en">Investigation The latest news around world in English.</desc>
+    <category lang="en">News</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6201.svg" />
+  </programme>
+  <programme start="20261209153000 +0000" stop="20261209161500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Qalaa Al Hajar: Sakhra Tribes</title>
+    <desc lang="en">Following the murder of his son Mohamed, Mayor Al Faramawi becomes determined to uncover the truth and punish those responsible, while attempting to maintain his authority and fulfill his responsibilities to both his family and the community he leads. Mohamed Reyad, Sawsan Badr, Abdelaziz Makhyoun, Lekaa Swidan, Mofeed Ashour, Samira Abd El Aziz, Marwa Abdel Monem, Hosny saleh, Nashwa Moustafa.</desc>
+    <date>2025</date>
+    <category lang="en">Series</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+    <episode-num system="onscreen">E5</episode-num>
+  </programme>
+  <programme start="20261209161500 +0000" stop="20261209163000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Every Country Has A Story.</title>
+    <desc lang="en">Culture Exploring stories, secrets, and traditions from different countries and Oman's diverse regions, while uncovering the cultural and historical details that give each place its unique character.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+  <programme start="20261209163000 +0000" stop="20261209170000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">After That</title>
+    <desc lang="en">People Discussing the most vital topics to society through and presenting different perspectives.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261209170000 +0000" stop="20261209180000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">From Oman</title>
+    <desc lang="en">Politics Up to the minute coverage of all the latest issues and events happening inside Sultanate Oman.</desc>
+    <category lang="en">Talk</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6206.svg" />
+  </programme>
+  <programme start="20261209180000 +0000" stop="20261209190000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">News</title>
+    <desc lang="en">Investigation Up-to-date coverage of the latest major events in the Arab and international scene packed with revealing field reports.</desc>
+    <category lang="en">News</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6201.svg" />
+  </programme>
+  <programme start="20261209190000 +0000" stop="20261209193000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Youth Talk</title>
+    <desc lang="en">Debate A group of young people shares their ideas ambitions interactively, which creates a space for dialogue, opinion-sharing, and initiative.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261209193000 +0000" stop="20261209200000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">The Sight Of My Eyes</title>
+    <desc lang="en">A merchant grandfather raises his grandson away from his parents and sends him to Bahrain with his friend to be examined by the doctors there. Unexpectedly, his friend dies and the kid suffers to find his real identity out. Amal Abbas, Shamaa Mohammad.</desc>
+    <date>2013</date>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+    <episode-num system="onscreen">E7</episode-num>
+  </programme>
+  <programme start="20261209200000 +0000" stop="20261209201000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">The Sight Of My Eyes</title>
+    <desc lang="en">A merchant grandfather raises his grandson away from his parents and sends him to Bahrain with his friend to be examined by the doctors there. Unexpectedly, his friend dies and the kid suffers to find his real identity out. Amal Abbas, Shamaa Mohammad.</desc>
+    <date>2013</date>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+    <episode-num system="onscreen">E12</episode-num>
+  </programme>
+  <programme start="20261209201000 +0000" stop="20261209210000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Luxury Life</title>
+    <desc lang="en">In the heart of the enchanting nature of different countries and regions isolated from the world, some lodges have been carefully designed and built in a modern, distinctive style that harmonizes with nature, offering anyone seeking this state of relaxation a place of relaxation.</desc>
+    <category lang="en">Entertainment</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6196.svg" />
+    <episode-num system="onscreen">E7</episode-num>
+  </programme>
+  <programme start="20261209210000 +0000" stop="20261209213000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">News</title>
+    <desc lang="en">Investigation The latest, most prominent, and the closest news to the street with the experts' analysis at 1 p.m.</desc>
+    <category lang="en">News</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6201.svg" />
+  </programme>
+  <programme start="20261209213000 +0000" stop="20261209215000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">The Corpus</title>
+    <desc lang="en">Culture Presenting a drizzle of stories about writers on board the ship of literature, exploring the history of this art form and its creators. Mohamed Al Shahry.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261209215000 +0000" stop="20261209222000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">We Were Here</title>
+    <desc lang="en">It revisits past TV productions in an engaging way, showcasing their journey and success through interviews with their creators. The show connects generations and highlights the evolution of the media landscape in the Sultanate. aseel Nasib.</desc>
+    <date>2025</date>
+    <category lang="en">Show</category>
+    <category lang="en">Debate</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261209222000 +0000" stop="20261209230000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Sadaf</title>
+    <desc lang="en">In the 1970s, Detective Shaheen investigates the mysterious disappearance of several women, as the kidnapper leaves behind photos of them at the crime scene as the only clue, increasing the mystery and containing unexpected secrets. Abdel Rahman Al Aqel, Hussain Al Mahdi, Buthaina Al Raisi, Ahmad Iraj, Abdulah Bahman, Ghadeer Al Sabti, Khaled Al Ajereb, Fay Al Sharqawi, Naser Abbas, Fahad Basem, Smood Al Mo'men, Nour Mahmoud, Abbas Khalifi, Zaman Abduallah, Ahmed Al Sadoun, Haneen Hamed, Hasan Ibrahim, Mohammad Anwar Mohammad, Abdullah Al Edan, Mohammad Anwar Mohammad.</desc>
+    <date>2025</date>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+    <episode-num system="onscreen">E2</episode-num>
+  </programme>
+  <programme start="20261209230000 +0000" stop="20261209235000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Morning Coffee</title>
+    <desc lang="en">Talk shows Your morning guide to know everything about the new events in Oman. Abdallah Ben Ali Al Sabbah.</desc>
+    <category lang="en">Entertainment</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6196.svg" />
+  </programme>
+  <programme start="20261209235000 +0000" stop="20261210003000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Proof Of Lineage</title>
+    <desc lang="en">A mother fights powerful and wealthy figures to prove her only child's lineage. But as accusations of insanity begin to undermine her memory and sanity, she is forced to face everyone on her own. Dorra Zarrouq, Nabil Issa.</desc>
+    <date>2024</date>
+    <category lang="en">Series</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+    <episode-num system="onscreen">E5</episode-num>
+  </programme>
+  <programme start="20261210003000 +0000" stop="20261210004000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Lasting Virtue</title>
+    <desc lang="en">Religion A program guiding Muslims to strengthen their faith and enrich their reflections during fasting.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210004000 +0000" stop="20261210010600 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Notable Figures Of Oman</title>
+    <desc lang="en">History A historical journey tracing the lives of pioneering Omani companions and successors who carried the message of Islam across distant lands, contributing to the spread of its values and the foundations of Islamic civilization.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210010600 +0000" stop="20261210020000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">From Oman</title>
+    <desc lang="en">Politics Up to the minute coverage of all the latest issues and events happening inside Sultanate Oman.</desc>
+    <category lang="en">Talk</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6206.svg" />
+  </programme>
+  <programme start="20261210020000 +0000" stop="20261210024500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Hudson And Rex</title>
+    <desc lang="en">Detective Hudson forms a successful team with a professional german shepherd called, Rex, and together they manage to solve several complicated cases. John Reardon, Mayko Nguyen.</desc>
+    <date>2019</date>
+    <category lang="en">Series</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+  </programme>
+  <programme start="20261210024500 +0000" stop="20261210032000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Luxury Life</title>
+    <desc lang="en">In the heart of the enchanting nature of different countries and regions isolated from the world, some lodges have been carefully designed and built in a modern, distinctive style that harmonizes with nature, offering anyone seeking this state of relaxation a place of relaxation.</desc>
+    <category lang="en">Entertainment</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6196.svg" />
+    <episode-num system="onscreen">E1</episode-num>
+  </programme>
+  <programme start="20261210032000 +0000" stop="20261210040000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Sadaf</title>
+    <desc lang="en">In the 1970s, Detective Shaheen investigates the mysterious disappearance of several women, as the kidnapper leaves behind photos of them at the crime scene as the only clue, increasing the mystery and containing unexpected secrets. Abdel Rahman Al Aqel, Hussain Al Mahdi, Buthaina Al Raisi, Ahmad Iraj, Abdulah Bahman, Ghadeer Al Sabti, Khaled Al Ajereb, Fay Al Sharqawi, Naser Abbas, Fahad Basem, Smood Al Mo'men, Nour Mahmoud, Abbas Khalifi, Zaman Abduallah, Ahmed Al Sadoun, Haneen Hamed, Hasan Ibrahim, Mohammad Anwar Mohammad, Abdullah Al Edan, Mohammad Anwar Mohammad.</desc>
+    <date>2025</date>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+    <episode-num system="onscreen">E1</episode-num>
+  </programme>
+  <programme start="20261210040000 +0000" stop="20261210041500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">A Verse And A Prayer</title>
+    <desc lang="en">The Holy Quran is replete with many stories about the honorable prophets, their lives, the obstacles they faced, and the people's reactions of their people to their calls. Nashwa Moustafa, Sawsan Badr.</desc>
+    <date>2022</date>
+    <category lang="en">Series</category>
+    <category lang="en">History</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+    <episode-num system="onscreen">E13</episode-num>
+  </programme>
+  <programme start="20261210041500 +0000" stop="20261210043000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Elite Team</title>
+    <desc lang="en">Comedy A young boy and his team of animal companions embark on missions across the city, using their high-tech vehicles and ingenuity to help those in need while teaching valuable lessons in safety through the challenges they encounter.</desc>
+    <category lang="en">Children</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6191.svg" />
+  </programme>
+  <programme start="20261210043000 +0000" stop="20261210044500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Ward And The Firefighting Team</title>
+    <desc lang="en">Animation When firefighter Ward and his cheerful crew rush to help children in trouble, every rescue turns into a fun-filled lesson on safety, teamwork, and courage.</desc>
+    <category lang="en">Children</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6191.svg" />
+  </programme>
+  <programme start="20261210044500 +0000" stop="20261210052500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Proof Of Lineage</title>
+    <desc lang="en">A mother fights powerful and wealthy figures to prove her only child's lineage. But as accusations of insanity begin to undermine her memory and sanity, she is forced to face everyone on her own. Dorra Zarrouq, Nabil Issa.</desc>
+    <date>2024</date>
+    <category lang="en">Series</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+    <episode-num system="onscreen">E4</episode-num>
+  </programme>
+  <programme start="20261210052500 +0000" stop="20261210053000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">People's Dreams</title>
+    <desc lang="en">Debate Presenting interviews with the people of Oman and delving into the country's stunning landmarks, acclaimed as one of the leading tourist destinations. Mohammed Ben Hemdan Al Dhahli, Ibrahim Ben Khalaf Al Shereiqi.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210053000 +0000" stop="20261210065500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Morning Coffee</title>
+    <desc lang="en">Talk shows Your morning guide to know everything about the new events in Oman. Abdallah Ben Ali Al Sabbah.</desc>
+    <category lang="en">Entertainment</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6196.svg" />
+  </programme>
+  <programme start="20261210065500 +0000" stop="20261210073000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Eleven O'clock News</title>
+    <desc lang="en">Investigation Following all the top stories in all aspects till this hour in detail to keep the viewer updated with all the events that occur.</desc>
+    <category lang="en">News</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6201.svg" />
+  </programme>
+  <programme start="20261210073000 +0000" stop="20261210081500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">The Sight Of My Eyes</title>
+    <desc lang="en">A merchant grandfather raises his grandson away from his parents and sends him to Bahrain with his friend to be examined by the doctors there. Unexpectedly, his friend dies and the kid suffers to find his real identity out. Amal Abbas, Shamaa Mohammad.</desc>
+    <date>2013</date>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+    <episode-num system="onscreen">E7</episode-num>
+  </programme>
+  <programme start="20261210081500 +0000" stop="20261210082700 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">From Oman</title>
+    <desc lang="en">Politics Up to the minute coverage of all the latest issues and events happening inside Sultanate Oman.</desc>
+    <category lang="en">Talk</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6206.svg" />
+  </programme>
+  <programme start="20261210082700 +0000" stop="20261210090000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Arts</title>
+    <desc lang="en">Arts Mashael Al Qasimeyah takes us on an enriching journey to learn about the latest news in art, cinema, theater, and music in the Gulf countries and around the world. Mashail Al Qasemya.</desc>
+    <category lang="en">Culture</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
+  </programme>
+  <programme start="20261210090000 +0000" stop="20261210090500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">A Story From Every Country</title>
+    <desc lang="en">Languages Short journeys across the globe explore the unique customs and traditions of different cultures, sharing inspiring stories and offering a glimpse into everyday life and the shared heritage of people around the world.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+  <programme start="20261210090500 +0000" stop="20261210092500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">After That</title>
+    <desc lang="en">People Discussing the most vital topics to society through and presenting different perspectives.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210092500 +0000" stop="20261210093000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">After That</title>
+    <desc lang="en">People Discussing the most vital topics to society through and presenting different perspectives.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210093000 +0000" stop="20261210100000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Arts</title>
+    <desc lang="en">Arts Mashael Al Qasimeyah takes us on an enriching journey to learn about the latest news in art, cinema, theater, and music in the Gulf countries and around the world. Mashail Al Qasemya.</desc>
+    <category lang="en">Culture</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
+  </programme>
+  <programme start="20261210100000 +0000" stop="20261210103500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">News</title>
+    <desc lang="en">Investigation Up-to-date coverage of the latest major events in the Arab and international scene packed with revealing field reports.</desc>
+    <category lang="en">News</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6201.svg" />
+  </programme>
+  <programme start="20261210103500 +0000" stop="20261210112000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Hudson And Rex</title>
+    <desc lang="en">Detective Hudson forms a successful team with a professional german shepherd called, Rex, and together they manage to solve several complicated cases. John Reardon, Mayko Nguyen.</desc>
+    <date>2019</date>
+    <category lang="en">Series</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+  </programme>
+  <programme start="20261210112000 +0000" stop="20261210114500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Luxury Life</title>
+    <desc lang="en">In the heart of the enchanting nature of different countries and regions isolated from the world, some lodges have been carefully designed and built in a modern, distinctive style that harmonizes with nature, offering anyone seeking this state of relaxation a place of relaxation.</desc>
+    <category lang="en">Entertainment</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6196.svg" />
+    <episode-num system="onscreen">E1</episode-num>
+  </programme>
+  <programme start="20261210114500 +0000" stop="20261210120000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">A Verse And A Prayer</title>
+    <desc lang="en">The Holy Quran is replete with many stories about the honorable prophets, their lives, the obstacles they faced, and the people's reactions of their people to their calls. Nashwa Moustafa, Sawsan Badr.</desc>
+    <date>2022</date>
+    <category lang="en">Series</category>
+    <category lang="en">History</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+    <episode-num system="onscreen">E14</episode-num>
+  </programme>
+  <programme start="20261210120000 +0000" stop="20261210121500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Elite Team</title>
+    <desc lang="en">Comedy A young boy and his team of animal companions embark on missions across the city, using their high-tech vehicles and ingenuity to help those in need while teaching valuable lessons in safety through the challenges they encounter.</desc>
+    <category lang="en">Children</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6191.svg" />
+  </programme>
+  <programme start="20261210121500 +0000" stop="20261210123000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Marco Paulo</title>
+    <desc lang="en">Animation Marco goes on interesting adventures to explore new cities.</desc>
+    <category lang="en">Children</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6191.svg" />
+  </programme>
+  <programme start="20261210123000 +0000" stop="20261210130000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Ward And The Firefighting Team</title>
+    <desc lang="en">Animation When firefighter Ward and his cheerful crew rush to help children in trouble, every rescue turns into a fun-filled lesson on safety, teamwork, and courage.</desc>
+    <category lang="en">Children</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6191.svg" />
+  </programme>
+  <programme start="20261210130000 +0000" stop="20261210135000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Oman News</title>
+    <desc lang="en">Investigation Know the latest new about Oman with detailed reports and interviews with specialists to comment on it.</desc>
+    <category lang="en">News</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6201.svg" />
+  </programme>
+  <programme start="20261210135000 +0000" stop="20261210143000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Sadaf</title>
+    <desc lang="en">In the 1970s, Detective Shaheen investigates the mysterious disappearance of several women, as the kidnapper leaves behind photos of them at the crime scene as the only clue, increasing the mystery and containing unexpected secrets. Abdel Rahman Al Aqel, Hussain Al Mahdi, Buthaina Al Raisi, Ahmad Iraj, Abdulah Bahman, Ghadeer Al Sabti, Khaled Al Ajereb, Fay Al Sharqawi, Naser Abbas, Fahad Basem, Smood Al Mo'men, Nour Mahmoud, Abbas Khalifi, Zaman Abduallah, Ahmed Al Sadoun, Haneen Hamed, Hasan Ibrahim, Mohammad Anwar Mohammad, Abdullah Al Edan, Mohammad Anwar Mohammad.</desc>
+    <date>2025</date>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+    <episode-num system="onscreen">E2</episode-num>
+  </programme>
+  <programme start="20261210143000 +0000" stop="20261210144500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Notable Figures Of Oman</title>
+    <desc lang="en">History A historical journey tracing the lives of pioneering Omani companions and successors who carried the message of Islam across distant lands, contributing to the spread of its values and the foundations of Islamic civilization.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210144500 +0000" stop="20261210150000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">People's Dreams</title>
+    <desc lang="en">Debate Presenting interviews with the people of Oman and delving into the country's stunning landmarks, acclaimed as one of the leading tourist destinations. Mohammed Ben Hemdan Al Dhahli, Ibrahim Ben Khalaf Al Shereiqi.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210150000 +0000" stop="20261210153000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">News In English</title>
+    <desc lang="en">Investigation The latest news around world in English.</desc>
+    <category lang="en">News</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6201.svg" />
+  </programme>
+  <programme start="20261210153000 +0000" stop="20261210161500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Proof Of Lineage</title>
+    <desc lang="en">A mother fights powerful and wealthy figures to prove her only child's lineage. But as accusations of insanity begin to undermine her memory and sanity, she is forced to face everyone on her own. Dorra Zarrouq, Nabil Issa.</desc>
+    <date>2024</date>
+    <category lang="en">Series</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+    <episode-num system="onscreen">E5</episode-num>
+  </programme>
+  <programme start="20261210161500 +0000" stop="20261210163000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Every Country Has A Story.</title>
+    <desc lang="en">Culture Exploring stories, secrets, and traditions from different countries and Oman's diverse regions, while uncovering the cultural and historical details that give each place its unique character.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+  <programme start="20261210163000 +0000" stop="20261210170000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Indwelling</title>
+    <desc lang="en">Debate Islamic lessons on teaching couples love and kindness, and how to face modern life challenges in a simple and enjoyable way.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210170000 +0000" stop="20261210180000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">From Oman</title>
+    <desc lang="en">Politics Up to the minute coverage of all the latest issues and events happening inside Sultanate Oman.</desc>
+    <category lang="en">Talk</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6206.svg" />
+  </programme>
+  <programme start="20261210180000 +0000" stop="20261210190000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">News</title>
+    <desc lang="en">Investigation Up-to-date coverage of the latest major events in the Arab and international scene packed with revealing field reports.</desc>
+    <category lang="en">News</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6201.svg" />
+  </programme>
+  <programme start="20261210190000 +0000" stop="20261210193000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">After That</title>
+    <desc lang="en">People Discussing the most vital topics to society through and presenting different perspectives.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210193000 +0000" stop="20261210200000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">The Sight Of My Eyes</title>
+    <desc lang="en">A merchant grandfather raises his grandson away from his parents and sends him to Bahrain with his friend to be examined by the doctors there. Unexpectedly, his friend dies and the kid suffers to find his real identity out. Amal Abbas, Shamaa Mohammad.</desc>
+    <date>2013</date>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+    <episode-num system="onscreen">E7</episode-num>
+  </programme>
+  <programme start="20261210200000 +0000" stop="20261210201000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">The Swidden</title>
+    <desc lang="en">Amid a power struggle in the 1950s and 1970s, a family sets off on a journey for a new life. But when a storm sinks their ship, they are scattered across different countries, beginning a quest to reunite. Amina Abdul Rasoul, Mohamed Ben Nour Al Baloushy, Taleb Al-Bloshy, Fakhriya Khamis, Moataz Abu Al Ghanam, Youssef Al Baloushy, Saeed Amer, Amina Abdel Rasoul, Yousif Al Blooshi.</desc>
+    <date>2025</date>
+    <category lang="en">Series</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+  </programme>
+  <programme start="20261210201000 +0000" stop="20261210210000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Metal Technology</title>
+    <desc lang="en">Sciences In each new episode, we delve into the captivating properties of different metals, uncovering their sources and exploring their diverse applications and functions.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+    <episode-num system="onscreen">E1</episode-num>
+  </programme>
+  <programme start="20261210210000 +0000" stop="20261210213000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">News</title>
+    <desc lang="en">Investigation The latest, most prominent, and the closest news to the street with the experts' analysis at 1 p.m.</desc>
+    <category lang="en">News</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6201.svg" />
+  </programme>
+  <programme start="20261210213000 +0000" stop="20261210215000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">After That</title>
+    <desc lang="en">People Discussing the most vital topics to society through and presenting different perspectives.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210215000 +0000" stop="20261210222000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">The Corpus</title>
+    <desc lang="en">Culture Presenting a drizzle of stories about writers on board the ship of literature, exploring the history of this art form and its creators. Mohamed Al Shahry.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210222000 +0000" stop="20261210230000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Sadaf</title>
+    <desc lang="en">In the 1970s, Detective Shaheen investigates the mysterious disappearance of several women, as the kidnapper leaves behind photos of them at the crime scene as the only clue, increasing the mystery and containing unexpected secrets. Abdel Rahman Al Aqel, Hussain Al Mahdi, Buthaina Al Raisi, Ahmad Iraj, Abdulah Bahman, Ghadeer Al Sabti, Khaled Al Ajereb, Fay Al Sharqawi, Naser Abbas, Fahad Basem, Smood Al Mo'men, Nour Mahmoud, Abbas Khalifi, Zaman Abduallah, Ahmed Al Sadoun, Haneen Hamed, Hasan Ibrahim, Mohammad Anwar Mohammad, Abdullah Al Edan, Mohammad Anwar Mohammad.</desc>
+    <date>2025</date>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+    <episode-num system="onscreen">E2</episode-num>
+  </programme>
+  <programme start="20261210230000 +0000" stop="20261210235000 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Morning Coffee</title>
+    <desc lang="en">Talk shows Your morning guide to know everything about the new events in Oman. Abdallah Ben Ali Al Sabbah.</desc>
+    <category lang="en">Entertainment</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6196.svg" />
+  </programme>
+  <programme start="20261210235000 +0000" stop="20261211000500 +0000" channel="Oman.TV.HD.ae">
+    <title lang="en">Proof Of Lineage</title>
+    <desc lang="en">A mother fights powerful and wealthy figures to prove her only child's lineage. But as accusations of insanity begin to undermine her memory and sanity, she is forced to face everyone on her own. Dorra Zarrouq, Nabil Issa.</desc>
+    <date>2024</date>
+    <category lang="en">Series</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+    <episode-num system="onscreen">E5</episode-num>
+  </programme>
   <programme start="20261207003000 +0000" stop="20261207020000 +0000" channel="Al.Rayyan.HD.ae">
     <title lang="en">Man's Prints</title>
     <desc lang="en">Magazine Exploring the unique world of human markers beyond fingerprints. Modern science reveals distinct voice, smell, tongue, ear, and eye prints. Discover how these unique traits are used in advanced technology.</desc>
@@ -44051,6 +45359,924 @@
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
   </programme>
   <programme start="20261210233500 +0000" stop="20261211000000 +0000" channel="Koogi.TV.ae">
+    <title lang="en">Fiqh</title>
+    <desc lang="en">Religion Discussion to educate Muslims about Islamic jurisprudence throughout the different day-to-day aspects of life, explaining the rights and responsibilities of individuals in Islam.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261207030000 +0000" stop="20261207042000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Windows</title>
+    <desc lang="en">Religion The program discusses many societal and Islamic values that concern every Muslim by shedding light on the personal experiences of others. Abdul Aziz Al-Qahtany, Abdul Aziz Al Qahtany.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-152027.jpg" />
+  </programme>
+  <programme start="20261207042000 +0000" stop="20261207050000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Ask Zad</title>
+    <desc lang="en">Religion An elite group answers the questions of viewers in a weekly program in a simple and professional manner. Assim Alhakeem.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-89113.jpg" />
+  </programme>
+  <programme start="20261207050000 +0000" stop="20261207060000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">The Holy Quran</title>
+    <desc lang="en">Islam Verses from the Holy Quran are being recited in a melodious and reverent manner by a distinguished assembly of esteemed and venerable Quran reciters.</desc>
+    <category lang="en">Religion</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-75960.jpg" />
+  </programme>
+  <programme start="20261207060000 +0000" stop="20261207064000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">The Biography</title>
+    <desc lang="en">Religion A study of the situations of the Prophet Muhammad, may God bless him and grant him peace, and his behaviors amid the many things that he has experienced through spreading his message.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-152083.jpg" />
+  </programme>
+  <programme start="20261207064000 +0000" stop="20261207072000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">The Explanation</title>
+    <desc lang="en">Religion An analysis of the Holy Quran and its verses, with explanations to educate Muslims about the word of god.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-65796.jpg" />
+  </programme>
+  <programme start="20261207072000 +0000" stop="20261207090000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Zad Academy</title>
+    <desc lang="en">Religion Accurately depicting the right picture of the Islamic religion as well as raising awareness of Sharia in an easy and uncomplicated way.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2642535.jpg" />
+  </programme>
+  <programme start="20261207090000 +0000" stop="20261207091000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">The Biography</title>
+    <desc lang="en">Religion A study of the situations of the Prophet Muhammad, may God bless him and grant him peace, and his behaviors amid the many things that he has experienced through spreading his message.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-152083.jpg" />
+  </programme>
+  <programme start="20261207091000 +0000" stop="20261207094000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Hebron School</title>
+    <desc lang="en">Religion It discusses important religious and worldly values ​​that help a person build a sound personality, refine his behavior, and strengthen his relationship with God Almighty. Fouad Mrdad.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-1874189.jpg" />
+  </programme>
+  <programme start="20261207094000 +0000" stop="20261207102000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Foundations Of Education</title>
+    <desc lang="en">People The program discusses many Islamic values and ethics that benefit every Muslim, and which are the basis of proper education. Khaled bin Ahmed Al-Saadi.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-89629.jpg" />
+  </programme>
+  <programme start="20261207102000 +0000" stop="20261207122000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Fiqh</title>
+    <desc lang="en">Religion Discussion to educate Muslims about Islamic jurisprudence throughout the different day-to-day aspects of life, explaining the rights and responsibilities of individuals in Islam.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-152026.jpg" />
+  </programme>
+  <programme start="20261207122000 +0000" stop="20261207124000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">We Learned From His Morals</title>
+    <desc lang="en">Religion Through an analysis of noble hadiths reported by the Companions, Dr. Salah bin Salem Baothman presents an in-depth look at the Prophet Mohamed's, peace be upon him, moral stance and virtuous attributes.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-209618.jpg" />
+  </programme>
+  <programme start="20261207124000 +0000" stop="20261207130000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Topics Of Interest To You</title>
+    <desc lang="en">Religion The host provides an informative discussion on Islamic topics and occasions while linking science and logic to the religion. Saad Ben Naser Al Shethri.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2179065.jpg" />
+  </programme>
+  <programme start="20261207130000 +0000" stop="20261207140000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Ask Zad</title>
+    <desc lang="en">Religion An elite group answers the questions of viewers in a weekly program in a simple and professional manner. Assim Alhakeem.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-89113.jpg" />
+  </programme>
+  <programme start="20261207140000 +0000" stop="20261207145000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">The Biography</title>
+    <desc lang="en">Religion A study of the situations of the Prophet Muhammad, may God bless him and grant him peace, and his behaviors amid the many things that he has experienced through spreading his message.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-152083.jpg" />
+  </programme>
+  <programme start="20261207145000 +0000" stop="20261207151000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Quintuples</title>
+    <desc lang="en">Religion Promoting a set of principles that could assist the modern man face challenges and even advance in his life. Fouad Mrdad.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-37737.jpg" />
+  </programme>
+  <programme start="20261207151000 +0000" stop="20261207152200 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Allah Perfected Me</title>
+    <desc lang="en">Religion ٝAli- Ashobaily narrates short stories from Islamic history, elucidating the morals for Muslims to learn from.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-209459.jpg" />
+  </programme>
+  <programme start="20261207152200 +0000" stop="20261207155200 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Al Maghreb Prayer</title>
+    <desc lang="en">Prayers Live feed of Al Maghreb prayer.</desc>
+    <category lang="en">Religion</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-88929.jpg" />
+  </programme>
+  <programme start="20261207155200 +0000" stop="20261207160000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Foundations Of Education</title>
+    <desc lang="en">People The program discusses many Islamic values and ethics that benefit every Muslim, and which are the basis of proper education. Khaled bin Ahmed Al-Saadi.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-89629.jpg" />
+  </programme>
+  <programme start="20261207160000 +0000" stop="20261207165200 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Ask Zad</title>
+    <desc lang="en">Religion An elite group answers the questions of viewers in a weekly program in a simple and professional manner. Assim Alhakeem.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-89113.jpg" />
+  </programme>
+  <programme start="20261207165200 +0000" stop="20261207174500 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">The Evening Prayer</title>
+    <desc lang="en">Prayers Live feed of the Adhan and prayer of Al Ishaa.</desc>
+    <category lang="en">Religion</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-15211.jpg" />
+  </programme>
+  <programme start="20261207174500 +0000" stop="20261207183000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Faith</title>
+    <desc lang="en">Religion Lectures on the studies surrounding the Islamic faith, to protect its origins and correct false beliefs within religion.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-152113.jpg" />
+  </programme>
+  <programme start="20261207183000 +0000" stop="20261207192000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Discover And Develop Yourself</title>
+    <desc lang="en">People A break from daily life for individuals to identify their strengths and weaknesses, facilitating self-understanding and proper coping strategies.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-265333.jpg" />
+  </programme>
+  <programme start="20261207192000 +0000" stop="20261207193000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Meeting Our Loved Ones</title>
+    <desc lang="en">Religion By communicating with Islamic centers abroad, Sheikh Muhammad Salih Al-Munajjid selects topics of interest to Muslims living abroad, including religious, social, economic, and moral issues.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2426934.jpg" />
+  </programme>
+  <programme start="20261207193000 +0000" stop="20261207194500 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Family Jurisprudence</title>
+    <desc lang="en">Religion Asaad Bin Oumran Al Oumran discusses the most important issues and topics of concern to the family from an Islamic perspective, relying on legal rulings in jurisprudence to help every Muslim family organize its life in the best possible way. Asaad Bin Oumran Al Oumran.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2179064.jpg" />
+  </programme>
+  <programme start="20261207194500 +0000" stop="20261207204500 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Imam Nafea Reading</title>
+    <desc lang="en">Religion Imam Nafie recites the Holy Qur'anic verses to help Muslims improve their daily lives. Moaaz Safwat Salem.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-222742.jpg" />
+  </programme>
+  <programme start="20261207204500 +0000" stop="20261207210000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Topics Of Interest To You</title>
+    <desc lang="en">Religion The host provides an informative discussion on Islamic topics and occasions while linking science and logic to the religion. Saad Ben Naser Al Shethri.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2179065.jpg" />
+  </programme>
+  <programme start="20261207210000 +0000" stop="20261207213000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">The Holy Quran</title>
+    <desc lang="en">Islam Verses from the Holy Quran are being recited in a melodious and reverent manner by a distinguished assembly of esteemed and venerable Quran reciters.</desc>
+    <category lang="en">Religion</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-75960.jpg" />
+  </programme>
+  <programme start="20261207213000 +0000" stop="20261207220000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">My Family</title>
+    <desc lang="en">Debate Highlighting the most important topics, issues, and problems related to the family. It also addresses a number of the challenges facing the family, and the importance of returning to religion and morality to preserve the family's foundation.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2642533.jpg" />
+  </programme>
+  <programme start="20261207220000 +0000" stop="20261207221500 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Imam Nafea Reading</title>
+    <desc lang="en">Religion Imam Nafie recites the Holy Qur'anic verses to help Muslims improve their daily lives. Moaaz Safwat Salem.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-222742.jpg" />
+  </programme>
+  <programme start="20261207221500 +0000" stop="20261207224500 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">The Biography</title>
+    <desc lang="en">Religion A study of the situations of the Prophet Muhammad, may God bless him and grant him peace, and his behaviors amid the many things that he has experienced through spreading his message.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-152083.jpg" />
+  </programme>
+  <programme start="20261207224500 +0000" stop="20261207230000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Healthy Life</title>
+    <desc lang="en">Fitness &amp; Health Mishaal Al-Maliki highlights the best ways to live a healthy life, discusses several common diseases and how to prevent them, and offers tips to protect us from disease.</desc>
+    <category lang="en">Lifestyle</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2247697.jpg" />
+  </programme>
+  <programme start="20261207230000 +0000" stop="20261207233500 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Imam Nafea Reading</title>
+    <desc lang="en">Religion Imam Nafie recites the Holy Qur'anic verses to help Muslims improve their daily lives. Moaaz Safwat Salem.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-222742.jpg" />
+  </programme>
+  <programme start="20261207233500 +0000" stop="20261208000000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Fiqh</title>
+    <desc lang="en">Religion Discussion to educate Muslims about Islamic jurisprudence throughout the different day-to-day aspects of life, explaining the rights and responsibilities of individuals in Islam.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-152026.jpg" />
+  </programme>
+  <programme start="20261208000000 +0000" stop="20261208002000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Imam Nafea Reading</title>
+    <desc lang="en">Religion Imam Nafie recites the Holy Qur'anic verses to help Muslims improve their daily lives. Moaaz Safwat Salem.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-222742.jpg" />
+  </programme>
+  <programme start="20261208002000 +0000" stop="20261208004000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">We Learned From His Morals</title>
+    <desc lang="en">Religion Through an analysis of noble hadiths reported by the Companions, Dr. Salah bin Salem Baothman presents an in-depth look at the Prophet Mohamed's, peace be upon him, moral stance and virtuous attributes.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-209618.jpg" />
+  </programme>
+  <programme start="20261208004000 +0000" stop="20261208010000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Quintuples</title>
+    <desc lang="en">Religion Promoting a set of principles that could assist the modern man face challenges and even advance in his life. Fouad Mrdad.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-37737.jpg" />
+  </programme>
+  <programme start="20261208010000 +0000" stop="20261208012500 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Allah Perfected Me</title>
+    <desc lang="en">Religion ٝAli- Ashobaily narrates short stories from Islamic history, elucidating the morals for Muslims to learn from.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-209459.jpg" />
+  </programme>
+  <programme start="20261208012500 +0000" stop="20261208015200 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Topics Of Interest To You</title>
+    <desc lang="en">Religion The host provides an informative discussion on Islamic topics and occasions while linking science and logic to the religion. Saad Ben Naser Al Shethri.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2179065.jpg" />
+  </programme>
+  <programme start="20261208015200 +0000" stop="20261208024500 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Dawn Prayer</title>
+    <desc lang="en">Prayers Live prayer for Dawn.</desc>
+    <category lang="en">Religion</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-12182.jpg" />
+  </programme>
+  <programme start="20261208024500 +0000" stop="20261208030000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Quintuples</title>
+    <desc lang="en">Religion Promoting a set of principles that could assist the modern man face challenges and even advance in his life. Fouad Mrdad.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-37737.jpg" />
+  </programme>
+  <programme start="20261208030000 +0000" stop="20261208042000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Windows</title>
+    <desc lang="en">Religion The program discusses many societal and Islamic values that concern every Muslim by shedding light on the personal experiences of others. Abdul Aziz Al-Qahtany, Abdul Aziz Al Qahtany.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-152027.jpg" />
+  </programme>
+  <programme start="20261208042000 +0000" stop="20261208050000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Ask Zad</title>
+    <desc lang="en">Religion An elite group answers the questions of viewers in a weekly program in a simple and professional manner. Assim Alhakeem.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-89113.jpg" />
+  </programme>
+  <programme start="20261208050000 +0000" stop="20261208060000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">The Holy Quran</title>
+    <desc lang="en">Islam Verses from the Holy Quran are being recited in a melodious and reverent manner by a distinguished assembly of esteemed and venerable Quran reciters.</desc>
+    <category lang="en">Religion</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-75960.jpg" />
+  </programme>
+  <programme start="20261208060000 +0000" stop="20261208064000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">The Biography</title>
+    <desc lang="en">Religion A study of the situations of the Prophet Muhammad, may God bless him and grant him peace, and his behaviors amid the many things that he has experienced through spreading his message.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-152083.jpg" />
+  </programme>
+  <programme start="20261208064000 +0000" stop="20261208072000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">The Explanation</title>
+    <desc lang="en">Religion An analysis of the Holy Quran and its verses, with explanations to educate Muslims about the word of god.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-65796.jpg" />
+  </programme>
+  <programme start="20261208072000 +0000" stop="20261208090000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Zad Academy</title>
+    <desc lang="en">Religion Accurately depicting the right picture of the Islamic religion as well as raising awareness of Sharia in an easy and uncomplicated way.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2642535.jpg" />
+  </programme>
+  <programme start="20261208090000 +0000" stop="20261208091000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">The Biography</title>
+    <desc lang="en">Religion A study of the situations of the Prophet Muhammad, may God bless him and grant him peace, and his behaviors amid the many things that he has experienced through spreading his message.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-152083.jpg" />
+  </programme>
+  <programme start="20261208091000 +0000" stop="20261208094000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Hebron School</title>
+    <desc lang="en">Religion It discusses important religious and worldly values ​​that help a person build a sound personality, refine his behavior, and strengthen his relationship with God Almighty. Fouad Mrdad.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-1874189.jpg" />
+  </programme>
+  <programme start="20261208094000 +0000" stop="20261208102000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Foundations Of Education</title>
+    <desc lang="en">People The program discusses many Islamic values and ethics that benefit every Muslim, and which are the basis of proper education. Khaled bin Ahmed Al-Saadi.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-89629.jpg" />
+  </programme>
+  <programme start="20261208102000 +0000" stop="20261208122000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Fiqh</title>
+    <desc lang="en">Religion Discussion to educate Muslims about Islamic jurisprudence throughout the different day-to-day aspects of life, explaining the rights and responsibilities of individuals in Islam.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-152026.jpg" />
+  </programme>
+  <programme start="20261208122000 +0000" stop="20261208124000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">We Learned From His Morals</title>
+    <desc lang="en">Religion Through an analysis of noble hadiths reported by the Companions, Dr. Salah bin Salem Baothman presents an in-depth look at the Prophet Mohamed's, peace be upon him, moral stance and virtuous attributes.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-209618.jpg" />
+  </programme>
+  <programme start="20261208124000 +0000" stop="20261208130000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Topics Of Interest To You</title>
+    <desc lang="en">Religion The host provides an informative discussion on Islamic topics and occasions while linking science and logic to the religion. Saad Ben Naser Al Shethri.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2179065.jpg" />
+  </programme>
+  <programme start="20261208130000 +0000" stop="20261208140000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Ask Zad</title>
+    <desc lang="en">Religion An elite group answers the questions of viewers in a weekly program in a simple and professional manner. Assim Alhakeem.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-89113.jpg" />
+  </programme>
+  <programme start="20261208140000 +0000" stop="20261208145000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">The Biography</title>
+    <desc lang="en">Religion A study of the situations of the Prophet Muhammad, may God bless him and grant him peace, and his behaviors amid the many things that he has experienced through spreading his message.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-152083.jpg" />
+  </programme>
+  <programme start="20261208145000 +0000" stop="20261208151000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Quintuples</title>
+    <desc lang="en">Religion Promoting a set of principles that could assist the modern man face challenges and even advance in his life. Fouad Mrdad.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-37737.jpg" />
+  </programme>
+  <programme start="20261208151000 +0000" stop="20261208152200 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Allah Perfected Me</title>
+    <desc lang="en">Religion ٝAli- Ashobaily narrates short stories from Islamic history, elucidating the morals for Muslims to learn from.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-209459.jpg" />
+  </programme>
+  <programme start="20261208152200 +0000" stop="20261208155200 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Al Maghreb Prayer</title>
+    <desc lang="en">Prayers Live feed of Al Maghreb prayer.</desc>
+    <category lang="en">Religion</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-88929.jpg" />
+  </programme>
+  <programme start="20261208155200 +0000" stop="20261208160000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Foundations Of Education</title>
+    <desc lang="en">People The program discusses many Islamic values and ethics that benefit every Muslim, and which are the basis of proper education. Khaled bin Ahmed Al-Saadi.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-89629.jpg" />
+  </programme>
+  <programme start="20261208160000 +0000" stop="20261208165200 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Ask Zad</title>
+    <desc lang="en">Religion An elite group answers the questions of viewers in a weekly program in a simple and professional manner. Assim Alhakeem.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-89113.jpg" />
+  </programme>
+  <programme start="20261208165200 +0000" stop="20261208174500 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">The Evening Prayer</title>
+    <desc lang="en">Prayers Live feed of the Adhan and prayer of Al Ishaa.</desc>
+    <category lang="en">Religion</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-15211.jpg" />
+  </programme>
+  <programme start="20261208174500 +0000" stop="20261208183000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Faith</title>
+    <desc lang="en">Religion Lectures on the studies surrounding the Islamic faith, to protect its origins and correct false beliefs within religion.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-152113.jpg" />
+  </programme>
+  <programme start="20261208183000 +0000" stop="20261208192000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Discover And Develop Yourself</title>
+    <desc lang="en">People A break from daily life for individuals to identify their strengths and weaknesses, facilitating self-understanding and proper coping strategies.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-265333.jpg" />
+  </programme>
+  <programme start="20261208192000 +0000" stop="20261208193000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Meeting Our Loved Ones</title>
+    <desc lang="en">Religion By communicating with Islamic centers abroad, Sheikh Muhammad Salih Al-Munajjid selects topics of interest to Muslims living abroad, including religious, social, economic, and moral issues.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2426934.jpg" />
+  </programme>
+  <programme start="20261208193000 +0000" stop="20261208194500 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Family Jurisprudence</title>
+    <desc lang="en">Religion Asaad Bin Oumran Al Oumran discusses the most important issues and topics of concern to the family from an Islamic perspective, relying on legal rulings in jurisprudence to help every Muslim family organize its life in the best possible way. Asaad Bin Oumran Al Oumran.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2179064.jpg" />
+  </programme>
+  <programme start="20261208194500 +0000" stop="20261208204500 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Imam Nafea Reading</title>
+    <desc lang="en">Religion Imam Nafie recites the Holy Qur'anic verses to help Muslims improve their daily lives. Moaaz Safwat Salem.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-222742.jpg" />
+  </programme>
+  <programme start="20261208204500 +0000" stop="20261208210000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Topics Of Interest To You</title>
+    <desc lang="en">Religion The host provides an informative discussion on Islamic topics and occasions while linking science and logic to the religion. Saad Ben Naser Al Shethri.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2179065.jpg" />
+  </programme>
+  <programme start="20261208210000 +0000" stop="20261208213000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">The Holy Quran</title>
+    <desc lang="en">Islam Verses from the Holy Quran are being recited in a melodious and reverent manner by a distinguished assembly of esteemed and venerable Quran reciters.</desc>
+    <category lang="en">Religion</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-75960.jpg" />
+  </programme>
+  <programme start="20261208213000 +0000" stop="20261208220000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">My Family</title>
+    <desc lang="en">Debate Highlighting the most important topics, issues, and problems related to the family. It also addresses a number of the challenges facing the family, and the importance of returning to religion and morality to preserve the family's foundation.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2642533.jpg" />
+  </programme>
+  <programme start="20261208220000 +0000" stop="20261208221500 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Imam Nafea Reading</title>
+    <desc lang="en">Religion Imam Nafie recites the Holy Qur'anic verses to help Muslims improve their daily lives. Moaaz Safwat Salem.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-222742.jpg" />
+  </programme>
+  <programme start="20261208221500 +0000" stop="20261208224500 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">The Biography</title>
+    <desc lang="en">Religion A study of the situations of the Prophet Muhammad, may God bless him and grant him peace, and his behaviors amid the many things that he has experienced through spreading his message.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-152083.jpg" />
+  </programme>
+  <programme start="20261208224500 +0000" stop="20261208230000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Healthy Life</title>
+    <desc lang="en">Fitness &amp; Health Mishaal Al-Maliki highlights the best ways to live a healthy life, discusses several common diseases and how to prevent them, and offers tips to protect us from disease.</desc>
+    <category lang="en">Lifestyle</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2247697.jpg" />
+  </programme>
+  <programme start="20261208230000 +0000" stop="20261208233500 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Imam Nafea Reading</title>
+    <desc lang="en">Religion Imam Nafie recites the Holy Qur'anic verses to help Muslims improve their daily lives. Moaaz Safwat Salem.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-222742.jpg" />
+  </programme>
+  <programme start="20261208233500 +0000" stop="20261209000000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Fiqh</title>
+    <desc lang="en">Religion Discussion to educate Muslims about Islamic jurisprudence throughout the different day-to-day aspects of life, explaining the rights and responsibilities of individuals in Islam.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-152026.jpg" />
+  </programme>
+  <programme start="20261209000000 +0000" stop="20261209002000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Imam Nafea Reading</title>
+    <desc lang="en">Religion Imam Nafie recites the Holy Qur'anic verses to help Muslims improve their daily lives. Moaaz Safwat Salem.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-222742.jpg" />
+  </programme>
+  <programme start="20261209002000 +0000" stop="20261209004000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">We Learned From His Morals</title>
+    <desc lang="en">Religion Through an analysis of noble hadiths reported by the Companions, Dr. Salah bin Salem Baothman presents an in-depth look at the Prophet Mohamed's, peace be upon him, moral stance and virtuous attributes.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-209618.jpg" />
+  </programme>
+  <programme start="20261209004000 +0000" stop="20261209010000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Quintuples</title>
+    <desc lang="en">Religion Promoting a set of principles that could assist the modern man face challenges and even advance in his life. Fouad Mrdad.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-37737.jpg" />
+  </programme>
+  <programme start="20261209010000 +0000" stop="20261209012500 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Allah Perfected Me</title>
+    <desc lang="en">Religion ٝAli- Ashobaily narrates short stories from Islamic history, elucidating the morals for Muslims to learn from.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-209459.jpg" />
+  </programme>
+  <programme start="20261209012500 +0000" stop="20261209015200 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Topics Of Interest To You</title>
+    <desc lang="en">Religion The host provides an informative discussion on Islamic topics and occasions while linking science and logic to the religion. Saad Ben Naser Al Shethri.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2179065.jpg" />
+  </programme>
+  <programme start="20261209015200 +0000" stop="20261209024500 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Dawn Prayer</title>
+    <desc lang="en">Prayers Live prayer for Dawn.</desc>
+    <category lang="en">Religion</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-12182.jpg" />
+  </programme>
+  <programme start="20261209024500 +0000" stop="20261209030000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Quintuples</title>
+    <desc lang="en">Religion Promoting a set of principles that could assist the modern man face challenges and even advance in his life. Fouad Mrdad.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-37737.jpg" />
+  </programme>
+  <programme start="20261209030000 +0000" stop="20261209042000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Windows</title>
+    <desc lang="en">Religion The program discusses many societal and Islamic values that concern every Muslim by shedding light on the personal experiences of others. Abdul Aziz Al-Qahtany, Abdul Aziz Al Qahtany.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-152027.jpg" />
+  </programme>
+  <programme start="20261209042000 +0000" stop="20261209050000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Ask Zad</title>
+    <desc lang="en">Religion An elite group answers the questions of viewers in a weekly program in a simple and professional manner. Assim Alhakeem.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-89113.jpg" />
+  </programme>
+  <programme start="20261209050000 +0000" stop="20261209060000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">The Holy Quran</title>
+    <desc lang="en">Islam Verses from the Holy Quran are being recited in a melodious and reverent manner by a distinguished assembly of esteemed and venerable Quran reciters.</desc>
+    <category lang="en">Religion</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-75960.jpg" />
+  </programme>
+  <programme start="20261209060000 +0000" stop="20261209064000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">The Biography</title>
+    <desc lang="en">Religion A study of the situations of the Prophet Muhammad, may God bless him and grant him peace, and his behaviors amid the many things that he has experienced through spreading his message.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261209064000 +0000" stop="20261209072000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">The Explanation</title>
+    <desc lang="en">Religion An analysis of the Holy Quran and its verses, with explanations to educate Muslims about the word of god.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261209072000 +0000" stop="20261209090000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Zad Academy</title>
+    <desc lang="en">Religion Accurately depicting the right picture of the Islamic religion as well as raising awareness of Sharia in an easy and uncomplicated way.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261209090000 +0000" stop="20261209091000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">The Biography</title>
+    <desc lang="en">Religion A study of the situations of the Prophet Muhammad, may God bless him and grant him peace, and his behaviors amid the many things that he has experienced through spreading his message.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261209091000 +0000" stop="20261209094000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Hebron School</title>
+    <desc lang="en">Religion It discusses important religious and worldly values ​​that help a person build a sound personality, refine his behavior, and strengthen his relationship with God Almighty. Fouad Mrdad.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261209094000 +0000" stop="20261209102000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Foundations Of Education</title>
+    <desc lang="en">People The program discusses many Islamic values and ethics that benefit every Muslim, and which are the basis of proper education. Khaled bin Ahmed Al-Saadi.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261209102000 +0000" stop="20261209122000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Fiqh</title>
+    <desc lang="en">Religion Discussion to educate Muslims about Islamic jurisprudence throughout the different day-to-day aspects of life, explaining the rights and responsibilities of individuals in Islam.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261209122000 +0000" stop="20261209124000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">We Learned From His Morals</title>
+    <desc lang="en">Religion Through an analysis of noble hadiths reported by the Companions, Dr. Salah bin Salem Baothman presents an in-depth look at the Prophet Mohamed's, peace be upon him, moral stance and virtuous attributes.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261209124000 +0000" stop="20261209130000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Topics Of Interest To You</title>
+    <desc lang="en">Religion The host provides an informative discussion on Islamic topics and occasions while linking science and logic to the religion. Saad Ben Naser Al Shethri.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261209130000 +0000" stop="20261209140000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Ask Zad</title>
+    <desc lang="en">Religion An elite group answers the questions of viewers in a weekly program in a simple and professional manner. Assim Alhakeem.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261209140000 +0000" stop="20261209145000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">The Biography</title>
+    <desc lang="en">Religion A study of the situations of the Prophet Muhammad, may God bless him and grant him peace, and his behaviors amid the many things that he has experienced through spreading his message.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261209145000 +0000" stop="20261209151000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Quintuples</title>
+    <desc lang="en">Religion Promoting a set of principles that could assist the modern man face challenges and even advance in his life. Fouad Mrdad.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261209151000 +0000" stop="20261209152200 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Allah Perfected Me</title>
+    <desc lang="en">Religion ٝAli- Ashobaily narrates short stories from Islamic history, elucidating the morals for Muslims to learn from.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261209152200 +0000" stop="20261209155200 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Al Maghreb Prayer</title>
+    <desc lang="en">Prayers Live feed of Al Maghreb prayer.</desc>
+    <category lang="en">Religion</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6202.svg" />
+  </programme>
+  <programme start="20261209155200 +0000" stop="20261209160000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Foundations Of Education</title>
+    <desc lang="en">People The program discusses many Islamic values and ethics that benefit every Muslim, and which are the basis of proper education. Khaled bin Ahmed Al-Saadi.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261209160000 +0000" stop="20261209165200 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Ask Zad</title>
+    <desc lang="en">Religion An elite group answers the questions of viewers in a weekly program in a simple and professional manner. Assim Alhakeem.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261209165200 +0000" stop="20261209174500 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">The Evening Prayer</title>
+    <desc lang="en">Prayers Live feed of the Adhan and prayer of Al Ishaa.</desc>
+    <category lang="en">Religion</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6202.svg" />
+  </programme>
+  <programme start="20261209174500 +0000" stop="20261209183000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Faith</title>
+    <desc lang="en">Religion Lectures on the studies surrounding the Islamic faith, to protect its origins and correct false beliefs within religion.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261209183000 +0000" stop="20261209192000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Discover And Develop Yourself</title>
+    <desc lang="en">People A break from daily life for individuals to identify their strengths and weaknesses, facilitating self-understanding and proper coping strategies.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261209192000 +0000" stop="20261209193000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Meeting Our Loved Ones</title>
+    <desc lang="en">Religion By communicating with Islamic centers abroad, Sheikh Muhammad Salih Al-Munajjid selects topics of interest to Muslims living abroad, including religious, social, economic, and moral issues.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261209193000 +0000" stop="20261209194500 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Family Jurisprudence</title>
+    <desc lang="en">Religion Asaad Bin Oumran Al Oumran discusses the most important issues and topics of concern to the family from an Islamic perspective, relying on legal rulings in jurisprudence to help every Muslim family organize its life in the best possible way. Asaad Bin Oumran Al Oumran.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261209194500 +0000" stop="20261209204500 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Imam Nafea Reading</title>
+    <desc lang="en">Religion Imam Nafie recites the Holy Qur'anic verses to help Muslims improve their daily lives. Moaaz Safwat Salem.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261209204500 +0000" stop="20261209210000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Topics Of Interest To You</title>
+    <desc lang="en">Religion The host provides an informative discussion on Islamic topics and occasions while linking science and logic to the religion. Saad Ben Naser Al Shethri.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261209210000 +0000" stop="20261209213000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">The Holy Quran</title>
+    <desc lang="en">Islam Verses from the Holy Quran are being recited in a melodious and reverent manner by a distinguished assembly of esteemed and venerable Quran reciters.</desc>
+    <category lang="en">Religion</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6202.svg" />
+  </programme>
+  <programme start="20261209213000 +0000" stop="20261209220000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">My Family</title>
+    <desc lang="en">Debate Highlighting the most important topics, issues, and problems related to the family. It also addresses a number of the challenges facing the family, and the importance of returning to religion and morality to preserve the family's foundation.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261209221500 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Imam Nafea Reading</title>
+    <desc lang="en">Religion Imam Nafie recites the Holy Qur'anic verses to help Muslims improve their daily lives. Moaaz Safwat Salem.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261209221500 +0000" stop="20261209224500 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">The Biography</title>
+    <desc lang="en">Religion A study of the situations of the Prophet Muhammad, may God bless him and grant him peace, and his behaviors amid the many things that he has experienced through spreading his message.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261209224500 +0000" stop="20261209230000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Healthy Life</title>
+    <desc lang="en">Fitness &amp; Health Mishaal Al-Maliki highlights the best ways to live a healthy life, discusses several common diseases and how to prevent them, and offers tips to protect us from disease.</desc>
+    <category lang="en">Lifestyle</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6198.svg" />
+  </programme>
+  <programme start="20261209230000 +0000" stop="20261209233500 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Imam Nafea Reading</title>
+    <desc lang="en">Religion Imam Nafie recites the Holy Qur'anic verses to help Muslims improve their daily lives. Moaaz Safwat Salem.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261209233500 +0000" stop="20261210000000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Fiqh</title>
+    <desc lang="en">Religion Discussion to educate Muslims about Islamic jurisprudence throughout the different day-to-day aspects of life, explaining the rights and responsibilities of individuals in Islam.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210000000 +0000" stop="20261210002000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Imam Nafea Reading</title>
+    <desc lang="en">Religion Imam Nafie recites the Holy Qur'anic verses to help Muslims improve their daily lives. Moaaz Safwat Salem.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210002000 +0000" stop="20261210004000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">We Learned From His Morals</title>
+    <desc lang="en">Religion Through an analysis of noble hadiths reported by the Companions, Dr. Salah bin Salem Baothman presents an in-depth look at the Prophet Mohamed's, peace be upon him, moral stance and virtuous attributes.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210004000 +0000" stop="20261210010000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Quintuples</title>
+    <desc lang="en">Religion Promoting a set of principles that could assist the modern man face challenges and even advance in his life. Fouad Mrdad.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210010000 +0000" stop="20261210012500 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Allah Perfected Me</title>
+    <desc lang="en">Religion ٝAli- Ashobaily narrates short stories from Islamic history, elucidating the morals for Muslims to learn from.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210012500 +0000" stop="20261210015200 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Topics Of Interest To You</title>
+    <desc lang="en">Religion The host provides an informative discussion on Islamic topics and occasions while linking science and logic to the religion. Saad Ben Naser Al Shethri.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210015200 +0000" stop="20261210024500 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Dawn Prayer</title>
+    <desc lang="en">Prayers Live prayer for Dawn.</desc>
+    <category lang="en">Religion</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6202.svg" />
+  </programme>
+  <programme start="20261210024500 +0000" stop="20261210030000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Quintuples</title>
+    <desc lang="en">Religion Promoting a set of principles that could assist the modern man face challenges and even advance in his life. Fouad Mrdad.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210030000 +0000" stop="20261210042000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Windows</title>
+    <desc lang="en">Religion The program discusses many societal and Islamic values that concern every Muslim by shedding light on the personal experiences of others. Abdul Aziz Al-Qahtany, Abdul Aziz Al Qahtany.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210042000 +0000" stop="20261210050000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Ask Zad</title>
+    <desc lang="en">Religion An elite group answers the questions of viewers in a weekly program in a simple and professional manner. Assim Alhakeem.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210050000 +0000" stop="20261210060000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">The Holy Quran</title>
+    <desc lang="en">Islam Verses from the Holy Quran are being recited in a melodious and reverent manner by a distinguished assembly of esteemed and venerable Quran reciters.</desc>
+    <category lang="en">Religion</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6202.svg" />
+  </programme>
+  <programme start="20261210060000 +0000" stop="20261210064000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">The Biography</title>
+    <desc lang="en">Religion A study of the situations of the Prophet Muhammad, may God bless him and grant him peace, and his behaviors amid the many things that he has experienced through spreading his message.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210064000 +0000" stop="20261210072000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">The Explanation</title>
+    <desc lang="en">Religion An analysis of the Holy Quran and its verses, with explanations to educate Muslims about the word of god.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210072000 +0000" stop="20261210090000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Zad Academy</title>
+    <desc lang="en">Religion Accurately depicting the right picture of the Islamic religion as well as raising awareness of Sharia in an easy and uncomplicated way.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210090000 +0000" stop="20261210091000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">The Biography</title>
+    <desc lang="en">Religion A study of the situations of the Prophet Muhammad, may God bless him and grant him peace, and his behaviors amid the many things that he has experienced through spreading his message.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210091000 +0000" stop="20261210094000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Hebron School</title>
+    <desc lang="en">Religion It discusses important religious and worldly values ​​that help a person build a sound personality, refine his behavior, and strengthen his relationship with God Almighty. Fouad Mrdad.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210094000 +0000" stop="20261210102000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Foundations Of Education</title>
+    <desc lang="en">People The program discusses many Islamic values and ethics that benefit every Muslim, and which are the basis of proper education. Khaled bin Ahmed Al-Saadi.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210102000 +0000" stop="20261210122000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Fiqh</title>
+    <desc lang="en">Religion Discussion to educate Muslims about Islamic jurisprudence throughout the different day-to-day aspects of life, explaining the rights and responsibilities of individuals in Islam.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210122000 +0000" stop="20261210124000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">We Learned From His Morals</title>
+    <desc lang="en">Religion Through an analysis of noble hadiths reported by the Companions, Dr. Salah bin Salem Baothman presents an in-depth look at the Prophet Mohamed's, peace be upon him, moral stance and virtuous attributes.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210124000 +0000" stop="20261210130000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Topics Of Interest To You</title>
+    <desc lang="en">Religion The host provides an informative discussion on Islamic topics and occasions while linking science and logic to the religion. Saad Ben Naser Al Shethri.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210130000 +0000" stop="20261210140000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Ask Zad</title>
+    <desc lang="en">Religion An elite group answers the questions of viewers in a weekly program in a simple and professional manner. Assim Alhakeem.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210140000 +0000" stop="20261210145000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">The Biography</title>
+    <desc lang="en">Religion A study of the situations of the Prophet Muhammad, may God bless him and grant him peace, and his behaviors amid the many things that he has experienced through spreading his message.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210145000 +0000" stop="20261210151000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Quintuples</title>
+    <desc lang="en">Religion Promoting a set of principles that could assist the modern man face challenges and even advance in his life. Fouad Mrdad.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210151000 +0000" stop="20261210152200 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Allah Perfected Me</title>
+    <desc lang="en">Religion ٝAli- Ashobaily narrates short stories from Islamic history, elucidating the morals for Muslims to learn from.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210152200 +0000" stop="20261210155200 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Al Maghreb Prayer</title>
+    <desc lang="en">Prayers Live feed of Al Maghreb prayer.</desc>
+    <category lang="en">Religion</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6202.svg" />
+  </programme>
+  <programme start="20261210155200 +0000" stop="20261210160000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Foundations Of Education</title>
+    <desc lang="en">People The program discusses many Islamic values and ethics that benefit every Muslim, and which are the basis of proper education. Khaled bin Ahmed Al-Saadi.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210160000 +0000" stop="20261210165200 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Ask Zad</title>
+    <desc lang="en">Religion An elite group answers the questions of viewers in a weekly program in a simple and professional manner. Assim Alhakeem.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210165200 +0000" stop="20261210174500 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">The Evening Prayer</title>
+    <desc lang="en">Prayers Live feed of the Adhan and prayer of Al Ishaa.</desc>
+    <category lang="en">Religion</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6202.svg" />
+  </programme>
+  <programme start="20261210174500 +0000" stop="20261210183000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Faith</title>
+    <desc lang="en">Religion Lectures on the studies surrounding the Islamic faith, to protect its origins and correct false beliefs within religion.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210183000 +0000" stop="20261210192000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Discover And Develop Yourself</title>
+    <desc lang="en">People A break from daily life for individuals to identify their strengths and weaknesses, facilitating self-understanding and proper coping strategies.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210192000 +0000" stop="20261210193000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Meeting Our Loved Ones</title>
+    <desc lang="en">Religion By communicating with Islamic centers abroad, Sheikh Muhammad Salih Al-Munajjid selects topics of interest to Muslims living abroad, including religious, social, economic, and moral issues.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210193000 +0000" stop="20261210194500 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Family Jurisprudence</title>
+    <desc lang="en">Religion Asaad Bin Oumran Al Oumran discusses the most important issues and topics of concern to the family from an Islamic perspective, relying on legal rulings in jurisprudence to help every Muslim family organize its life in the best possible way. Asaad Bin Oumran Al Oumran.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210194500 +0000" stop="20261210204500 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Imam Nafea Reading</title>
+    <desc lang="en">Religion Imam Nafie recites the Holy Qur'anic verses to help Muslims improve their daily lives. Moaaz Safwat Salem.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210204500 +0000" stop="20261210210000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Topics Of Interest To You</title>
+    <desc lang="en">Religion The host provides an informative discussion on Islamic topics and occasions while linking science and logic to the religion. Saad Ben Naser Al Shethri.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210210000 +0000" stop="20261210213000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">The Holy Quran</title>
+    <desc lang="en">Islam Verses from the Holy Quran are being recited in a melodious and reverent manner by a distinguished assembly of esteemed and venerable Quran reciters.</desc>
+    <category lang="en">Religion</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6202.svg" />
+  </programme>
+  <programme start="20261210213000 +0000" stop="20261210220000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">My Family</title>
+    <desc lang="en">Debate Highlighting the most important topics, issues, and problems related to the family. It also addresses a number of the challenges facing the family, and the importance of returning to religion and morality to preserve the family's foundation.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210220000 +0000" stop="20261210221500 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Imam Nafea Reading</title>
+    <desc lang="en">Religion Imam Nafie recites the Holy Qur'anic verses to help Muslims improve their daily lives. Moaaz Safwat Salem.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210221500 +0000" stop="20261210224500 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">The Biography</title>
+    <desc lang="en">Religion A study of the situations of the Prophet Muhammad, may God bless him and grant him peace, and his behaviors amid the many things that he has experienced through spreading his message.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210224500 +0000" stop="20261210230000 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Healthy Life</title>
+    <desc lang="en">Fitness &amp; Health Mishaal Al-Maliki highlights the best ways to live a healthy life, discusses several common diseases and how to prevent them, and offers tips to protect us from disease.</desc>
+    <category lang="en">Lifestyle</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6198.svg" />
+  </programme>
+  <programme start="20261210230000 +0000" stop="20261210233500 +0000" channel="Sat-7.Kids.ae">
+    <title lang="en">Imam Nafea Reading</title>
+    <desc lang="en">Religion Imam Nafie recites the Holy Qur'anic verses to help Muslims improve their daily lives. Moaaz Safwat Salem.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210233500 +0000" stop="20261211000000 +0000" channel="Sat-7.Kids.ae">
     <title lang="en">Fiqh</title>
     <desc lang="en">Religion Discussion to educate Muslims about Islamic jurisprudence throughout the different day-to-day aspects of life, explaining the rights and responsibilities of individuals in Islam.</desc>
     <category lang="en">Show</category>
