@@ -52,6 +52,8 @@ def parse(text):
             if m: ua = m.group(1)
             m = re.search(r'http-referrer="([^"]+)"', ln)
             if m: ref = m.group(1)
+            m = re.search(r'tvg-logo="([^"]+)"', ln)
+            logo = m.group(1) if m else None
             i += 1; url = None
             while i < len(lines):
                 l2 = lines[i]
@@ -63,7 +65,7 @@ def parse(text):
                     i += 1
                 elif l2.strip() == "" or l2.startswith("#"): i += 1
                 else: url = l2.strip(); i += 1; break
-            if url: out.append({"name": name, "url": url, "ua": ua, "ref": ref})
+            if url: out.append({"name": name, "url": url, "ua": ua, "ref": ref, "logo": logo})
         else: i += 1
     return out
 
@@ -177,27 +179,28 @@ for ch, p, ok in results:
     if p >= 700 or (SPECIAL.search(nm) and p >= 500) or (SPECIAL.search(nm) and p == 0):
         k = nm.lower()
         if k not in kept or p > kept[k][1]:
-            kept[k] = (nm, ch["url"], p)
+            kept[k] = (nm, ch["url"], p, ch.get("logo") or "")
 kept = [r for r in kept.values() if r[0].lower() not in EXTRA_NAMES]
 print("kept tested:", len(kept))
 
 kept.sort(key=lambda r: (-r[2], r[0].lower()))
-WILD = ("Nat Geo Wild HD", "http://88.212.15.50/live/test_ngw/playlist.m3u8", 0)
+WILD = ("Nat Geo Wild HD", "http://88.212.15.50/live/test_ngw/playlist.m3u8", 0, "")
 for _i, _r in enumerate(kept):
     if _r[0] == "Nat Geo Czech HD 1080":
         kept.insert(_i + 1, WILD); break
 else:
     kept.append(WILD)
-MBCA = ("MBC Action HD 1080", "http://37.122.156.107:4000/play/a07h/index.m3u8", 0)
+MBCA = ("MBC Action HD 1080", "http://37.122.156.107:4000/play/a07h/index.m3u8", 0, "")
 if not any(r[0].lower() == "mbc action" for r in kept):
     _mbc = [i for i, r in enumerate(kept) if r[0].lower().startswith("mbc")]
     if _mbc: kept.insert(_mbc[-1] + 1, MBCA)
     else: kept.append(MBCA)
 out = ["#EXTM3U"]
-for nm, url, p in kept:
+for nm, url, p, logo in kept:
     tag = f" ({p}p)" if p else ""
     if nm.rstrip().endswith(str(p)): tag = ""  # name already carries the resolution
-    out.append(f'#EXTINF:-1 group-title="عربية عالية الجودة",{nm}{tag}')
+    la = f' tvg-logo="{logo}"' if logo else ''
+    out.append(f'#EXTINF:-1{la} group-title="عربية عالية الجودة",{nm}{tag}')
     out.append(url)
 for nm, u, ref in EXTRA_PINS:
     attr = f' http-referrer="{ref}"' if ref else ''
@@ -212,7 +215,9 @@ for nm, u, ua in EXTRA_PIN_UA:
     out.append(f'#EXTVLCOPT:http-user-agent={ua}')
     out.append(u)
 for e in pinned:
-    out.append(f'#EXTINF:-1 group-title="قنوات للتجربة على التلفزيون",{clean(e["name"])}')
+    _lg = e.get("logo")
+    _la = f' tvg-logo="{_lg}"' if _lg else ''
+    out.append(f'#EXTINF:-1{_la} group-title="قنوات للتجربة على التلفزيون",{clean(e["name"])}')
     out.append(e["url"])
 open(OUT, "w").write("\n".join(out) + "\n")
 print("wrote", OUT, "total:", len(kept) + len(pinned))
