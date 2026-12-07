@@ -182,6 +182,12 @@ kept = [r for r in kept.values() if r[0].lower() not in EXTRA_NAMES]
 print("kept tested:", len(kept))
 
 kept.sort(key=lambda r: (-r[2], r[0].lower()))
+WILD = ("Nat Geo Wild HD", "http://88.212.15.50/live/test_ngw/playlist.m3u8", 0)
+for _i, _r in enumerate(kept):
+    if _r[0] == "Nat Geo Czech HD 1080":
+        kept.insert(_i + 1, WILD); break
+else:
+    kept.append(WILD)
 out = ["#EXTM3U"]
 for nm, url, p in kept:
     tag = f" ({p}p)" if p else ""
@@ -192,10 +198,6 @@ for nm, u, ref in EXTRA_PINS:
     attr = f' http-referrer="{ref}"' if ref else ''
     out.append(f'#EXTINF:-1{attr} group-title="رياضية كردية",{nm}')
     if ref: out.append(f'#EXTVLCOPT:http-referrer={ref}')
-    out.append(u)
-for nm, u, ua in EXTRA_UA:
-    out.append(f'#EXTINF:-1 http-user-agent="{ua}" group-title="عربية عالية الجودة",{nm}')
-    out.append(f'#EXTVLCOPT:http-user-agent={ua}')
     out.append(u)
 for e in pinned:
     out.append(f'#EXTINF:-1 group-title="قنوات للتجربة على التلفزيون",{clean(e["name"])}')
