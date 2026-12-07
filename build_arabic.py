@@ -188,6 +188,11 @@ for _i, _r in enumerate(kept):
         kept.insert(_i + 1, WILD); break
 else:
     kept.append(WILD)
+MBCA = ("MBC Action HD 1080", "http://37.122.156.107:4000/play/a07h/index.m3u8", 0)
+if not any(r[0].lower() == "mbc action" for r in kept):
+    _mbc = [i for i, r in enumerate(kept) if r[0].lower().startswith("mbc")]
+    if _mbc: kept.insert(_mbc[-1] + 1, MBCA)
+    else: kept.append(MBCA)
 out = ["#EXTM3U"]
 for nm, url, p in kept:
     tag = f" ({p}p)" if p else ""
@@ -198,6 +203,13 @@ for nm, u, ref in EXTRA_PINS:
     attr = f' http-referrer="{ref}"' if ref else ''
     out.append(f'#EXTINF:-1{attr} group-title="رياضية كردية",{nm}')
     if ref: out.append(f'#EXTVLCOPT:http-referrer={ref}')
+    out.append(u)
+EXTRA_PIN_UA = [
+ ("Star Movies", "http://znty.dyndns.org:5010/hls/foxm.m3u8", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"),
+]
+for nm, u, ua in EXTRA_PIN_UA:
+    out.append(f'#EXTINF:-1 http-user-agent="{ua}" group-title="قنوات للتجربة على التلفزيون",{nm}')
+    out.append(f'#EXTVLCOPT:http-user-agent={ua}')
     out.append(u)
 for e in pinned:
     out.append(f'#EXTINF:-1 group-title="قنوات للتجربة على التلفزيون",{clean(e["name"])}')
