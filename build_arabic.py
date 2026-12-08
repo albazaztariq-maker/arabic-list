@@ -231,7 +231,7 @@ def shahid_group(nm, url):
     return "شاهد | عامة وأخبار"
 out = ["#EXTM3U"]
 for nm, url, p, logo in kept:
-    tag = f" ({p}p)" if p else ""
+    tag = f" HD ({p}p)" if p and p >= 720 else (f" ({p}p)" if p else "")
     if nm.rstrip().endswith(str(p)): tag = ""  # name already carries the resolution
     la = f' tvg-logo="{logo}"' if logo else ''
     out.append(f'#EXTINF:-1{la} group-title="{family_group(nm) or shahid_group(nm, url) or "عربية عالية الجودة"}",{nm}{tag}')
@@ -248,7 +248,8 @@ _kept_names = {re.sub(r"\s*\(\d{3,4}p\)\s*$", "", n).lower() for n, _, _, _ in k
 for nm, u, lg in SHAHID_EXTRA:
     if re.sub(r"\s*\(\d{3,4}p\)\s*$", "", nm).lower() in _kept_names: continue
     la = f' tvg-logo="{lg}"' if lg else ''
-    out.append(f'#EXTINF:-1{la} group-title="{shahid_group(nm, u) or "عربية عالية الجودة"}",{nm}')
+    disp = re.sub(r"\s*\((\d{3,4})p\)$", lambda m: f" HD ({m.group(1)}p)" if int(m.group(1)) >= 720 else m.group(0), nm)
+    out.append(f'#EXTINF:-1{la} group-title="{shahid_group(nm, u) or "عربية عالية الجودة"}",{disp}')
     out.append(u)
 FAMILY_EXTRA = [
  ("Asharq Documentary (1080p)", "https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8", "https://i.imgur.com/v6VsFEt.png"),
@@ -256,7 +257,8 @@ FAMILY_EXTRA = [
 for nm, u, lg in FAMILY_EXTRA:
     if re.sub(r"\s*\(\d{3,4}p\)\s*$", "", nm).lower() in _kept_names: continue
     la = f' tvg-logo="{lg}"' if lg else ''
-    out.append(f'#EXTINF:-1{la} group-title="الشرق",{nm}')
+    disp = re.sub(r"\s*\((\d{3,4})p\)$", lambda m: f" HD ({m.group(1)}p)" if int(m.group(1)) >= 720 else m.group(0), nm)
+    out.append(f'#EXTINF:-1{la} group-title="الشرق",{disp}')
     out.append(u)
 for nm, u, ref in EXTRA_PINS:
     attr = f' http-referrer="{ref}"' if ref else ''
