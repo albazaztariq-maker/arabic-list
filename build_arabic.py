@@ -197,6 +197,15 @@ if not any(r[0].lower() == "mbc action" for r in kept):
     if _mbc: kept.insert(_mbc[-1] + 1, MBC2)
     if _mbc: kept.insert(_mbc[-1] + 2, MBCA)
     else: kept.append(MBCA)
+SHAHID = {
+ "rotana cinema ksa": "https://shls-rotanacinema-ksa-prod-dub.shahid.net/out/v1/6cee1c57ea7841e697eb15cefc98e0a6/index.m3u8",
+ "rotana classic": "https://shls-rotanaclassic-prod-dub.shahid.net/out/v1/4eebed211c8441228321b4f67a46c5a5/index.m3u8",
+}
+kept = [(nm, SHAHID.get(nm.lower(), url), p, logo) for nm, url, p, logo in kept]
+PIN_OVERRIDE = {
+ "rotana cinema egypt": "https://shls-rotanacinema-egy-prod-dub.shahid.net/out/v1/c39c0ecbcbdb46e890e91106776397a8/index.m3u8",
+ "rotana khalijia": "https://shls-rotanakhalijia-prod-dub.shahid.net/out/v1/a639fd49db684f1b8c063d398101a888/index.m3u8",
+}
 out = ["#EXTM3U"]
 for nm, url, p, logo in kept:
     tag = f" ({p}p)" if p else ""
@@ -220,6 +229,6 @@ for e in pinned:
     _lg = e.get("logo")
     _la = f' tvg-logo="{_lg}"' if _lg else ''
     out.append(f'#EXTINF:-1{_la} group-title="قنوات للتجربة على التلفزيون",{clean(e["name"])}')
-    out.append(e["url"])
+    out.append(PIN_OVERRIDE.get(clean(e["name"]).lower(), e["url"]))
 open(OUT, "w").write("\n".join(out) + "\n")
 print("wrote", OUT, "total:", len(kept) + len(pinned))
