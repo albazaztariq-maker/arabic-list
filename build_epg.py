@@ -252,13 +252,25 @@ def main():
             cache = json.load(open(CACHE, encoding="utf-8"))
         except Exception:
             cache = {}
-    texts = set()
+    PRIO_CH = {"National.Geographic.HD.cz"}
+    prio, titles, descs = [], [], []
     for prog in tv.findall("programme"):
         for tag in ("title", "desc"):
             for e in prog.findall(tag):
                 if e.text and e.text.strip():
-                    texts.add(e.text.strip())
-    todo = [t for t in texts if t not in cache]
+                    s = e.text.strip()
+                    if prog.get("channel") in PRIO_CH:
+                        prio.append(s)
+                    elif tag == "title":
+                        titles.append(s)
+                    else:
+                        descs.append(s)
+    seen = set()
+    todo = []
+    for s in prio + titles + descs:
+        if s not in cache and s not in seen:
+            seen.add(s)
+            todo.append(s)
     if todo:
         cache.update(translate_texts(todo))
         json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
