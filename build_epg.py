@@ -22,6 +22,7 @@ SOURCES = [
     "https://epgshare01.online/epgshare01/epg_ripper_ALJAZEERA1.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz",
+    "https://epg.pw/xmltv/epg_DE.xml",
 ]
 M3U = "arabic-all.m3u"
 OUT = "epg.xml"
@@ -32,7 +33,7 @@ LOGO_BASE = "https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/ma
 ALIASES = {
     "al jazeera": "AlJazeera.Arabic.net",
     "nat geo czech 1080": "National.Geographic.HD.cz",
-    "nat geo wild": "National.Geographic.Wild.HD.Europe.cz",
+    "nat geo wild": "76783",
     "national geographic abu dhabi": "Nat.Geo.Abu.Dhabi.HD.ae",
     "mbc action 1080": "MBC.Action.ae",
     "mbc 2 1080": "MBC.2.ae",
@@ -65,7 +66,10 @@ def keys(s):
 def fetch_gz(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     raw = urllib.request.urlopen(req, timeout=120).read()
-    return gzip.decompress(raw)
+    try:
+        return gzip.decompress(raw)
+    except Exception:
+        return raw
 
 
 CACHE = "translations_cache.json"
@@ -252,7 +256,7 @@ def main():
             cache = json.load(open(CACHE, encoding="utf-8"))
         except Exception:
             cache = {}
-    PRIO_CH = {"National.Geographic.HD.cz"}
+    PRIO_CH = {"National.Geographic.HD.cz", "76783"}
     prio, titles, descs = [], [], []
     for prog in tv.findall("programme"):
         for tag in ("title", "desc"):
