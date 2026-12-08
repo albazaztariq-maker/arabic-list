@@ -21,6 +21,6 @@ jobs:
         run: |
           git config user.name "arabic-list bot"
           git config user.email "actions@github.com"
-          git add arabic-all.m3u epg.xml
+          git add arabic-all.m3u epg.xml translations_cache.json
           git diff --cached --quiet || git commit -m "daily rebuild"
           git push
