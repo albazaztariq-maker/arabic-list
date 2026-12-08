@@ -198,10 +198,11 @@ if not any(r[0].lower() == "mbc action" for r in kept):
     if _mbc: kept.insert(_mbc[-1] + 2, MBCA)
     else: kept.append(MBCA)
 SHAHID = {
- "rotana cinema ksa": "https://shls-rotanacinema-ksa-prod-dub.shahid.net/out/v1/6cee1c57ea7841e697eb15cefc98e0a6/index.m3u8",
- "rotana classic": "https://shls-rotanaclassic-prod-dub.shahid.net/out/v1/4eebed211c8441228321b4f67a46c5a5/index.m3u8",
+ "rotana cinema ksa": ("https://shls-rotanacinema-ksa-prod-dub.shahid.net/out/v1/6cee1c57ea7841e697eb15cefc98e0a6/index.m3u8", 1080),
+ "rotana classic": ("https://shls-rotanaclassic-prod-dub.shahid.net/out/v1/4eebed211c8441228321b4f67a46c5a5/index.m3u8", 1080),
 }
-kept = [(nm, SHAHID.get(nm.lower(), url), p, logo) for nm, url, p, logo in kept]
+kept = [(nm, SHAHID[nm.lower()][0], SHAHID[nm.lower()][1], logo) if nm.lower() in SHAHID else (nm, url, p, logo) for nm, url, p, logo in kept]
+kept.sort(key=lambda r: (-r[2], r[0].lower()))
 PIN_OVERRIDE = {
  "rotana cinema egypt": "https://shls-rotanacinema-egy-prod-dub.shahid.net/out/v1/c39c0ecbcbdb46e890e91106776397a8/index.m3u8",
  "rotana khalijia": "https://shls-rotanakhalijia-prod-dub.shahid.net/out/v1/a639fd49db684f1b8c063d398101a888/index.m3u8",
