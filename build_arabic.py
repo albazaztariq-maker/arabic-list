@@ -214,6 +214,20 @@ for nm, url, p, logo in kept:
     la = f' tvg-logo="{logo}"' if logo else ''
     out.append(f'#EXTINF:-1{la} group-title="عربية عالية الجودة",{nm}{tag}')
     out.append(url)
+SHAHID_EXTRA = [
+ ("MBC 4 (1080p)", "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8", "https://i.imgur.com/BcXASJp.png"),
+ ("MBC Bollywood (1080p)", "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8", "https://i.imgur.com/TTAGFHG.png"),
+ ("Aflam (1080p)", "https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8", "https://i.imgur.com/cTLj7Yt.png"),
+ ("Bab Al Hara (1080p)", "https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8", "https://i.imgur.com/QtlnZbq.png"),
+ ("Maraya (1080p)", "https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8", "https://shahid.mbc.net/mediaObject/d089a559-4f41-4def-a786-f98fcfbf0464?height=auto&width=288&croppingPoint=&version=1&type=png"),
+ ("Thikrayat TV (1080p)", "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thikrayat/8cfa8fe0c96275735745b89c683b27e3/index.m3u8", "https://i.imgur.com/AKa1X9d.png"),
+]
+_kept_names = {re.sub(r"\s*\(\d{3,4}p\)\s*$", "", n).lower() for n, _, _, _ in kept}
+for nm, u, lg in SHAHID_EXTRA:
+    if re.sub(r"\s*\(\d{3,4}p\)\s*$", "", nm).lower() in _kept_names: continue
+    la = f' tvg-logo="{lg}"' if lg else ''
+    out.append(f'#EXTINF:-1{la} group-title="عربية عالية الجودة",{nm}')
+    out.append(u)
 for nm, u, ref in EXTRA_PINS:
     attr = f' http-referrer="{ref}"' if ref else ''
     out.append(f'#EXTINF:-1{attr} group-title="رياضية كردية",{nm}')
@@ -225,6 +239,17 @@ EXTRA_PIN_UA = [
 for nm, u, ua in EXTRA_PIN_UA:
     out.append(f'#EXTINF:-1 http-user-agent="{ua}" group-title="قنوات للتجربة على التلفزيون",{nm}')
     out.append(f'#EXTVLCOPT:http-user-agent={ua}')
+    out.append(u)
+SHAHID_TVCHECK = [
+ ("MBC 3", "https://shls-mbc3-prod-dub.shahid.net/out/v1/d5bbe570e1514d3d9a142657d33d85e6/index.m3u8", "https://i.imgur.com/FVNVC73.png"),
+ ("MBC Max", "https://shls-mbcmax-prod-dub.shahid.net/out/v1/13815a7cda864c249a88c38e66a2e653/index.m3u8", "https://i.imgur.com/X6EliFm.png"),
+ ("Rotana+", "https://shls-rotanaplus-prod-dub.shahid.net/out/v1/1fc6103458be480b96e6a574b00fe1c0/index.m3u8", "https://rotana.net/assets/themes/TriTheme-new/images/channels/hd.png"),
+]
+_pin_names = {clean(e["name"]).lower() for e in pinned}
+for nm, u, lg in SHAHID_TVCHECK:
+    if nm.lower() in _pin_names: continue
+    la = f' tvg-logo="{lg}"' if lg else ''
+    out.append(f'#EXTINF:-1{la} group-title="قنوات للتجربة على التلفزيون",{nm}')
     out.append(u)
 for e in pinned:
     _lg = e.get("logo")
