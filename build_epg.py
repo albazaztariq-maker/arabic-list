@@ -7,7 +7,11 @@
 Runs daily in GitHub Actions after build_arabic.py.
 """
 import gzip
+import json
+import os
 import re
+import time
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 
@@ -55,6 +59,92 @@ def fetch_gz(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     raw = urllib.request.urlopen(req, timeout=120).read()
     return gzip.decompress(raw)
+
+
+CACHE = "translations_cache.json"
+AR_RE = re.compile(r"[\u0600-\u06FF]")
+LETTER_RE = re.compile(r"[A-Za-z\u00C0-\u024F\u0400-\u04FF]")
+_state = {"google_dead": False, "memory_dead": False, "deadline": 0.0}
+
+
+def _google(q):
+    url = "https://translate.googleapis.com/translate_a/single?" + urllib.parse.urlencode(
+        {"client": "gtx", "sl": "auto", "tl": "ar", "dt": "t", "q": q})
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    d = json.loads(urllib.request.urlopen(req, timeout=25).read().decode("utf-8"))
+    return "".join(seg[0] for seg in d[0] if seg and seg[0])
+
+
+def _mymemory(q):
+    url = "https://api.mymemory.translated.net/get?" + urllib.parse.urlencode(
+        {"q": q, "langpair": "en|ar"})
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    d = json.loads(urllib.request.urlopen(req, timeout=25).read().decode("utf-8"))
+    t = (d.get("responseData") or {}).get("translatedText") or ""
+    return t if t and "QUERY LENGTH LIMIT" not in t and "INVALID" not in t else ""
+
+
+def _one(q):
+    if not _state["google_dead"]:
+        try:
+            return _google(q)
+        except Exception:
+            _state["google_dead"] = True
+            print("google translate unavailable, switching to mymemory")
+    if not _state["memory_dead"]:
+        try:
+            return _mymemory(q)
+        except Exception:
+            _state["memory_dead"] = True
+            print("mymemory unavailable")
+    return ""
+
+
+def translate_texts(texts):
+    """Translate unique strings to Arabic; returns {src: ar}. Never raises."""
+    out = {}
+    _state["deadline"] = time.time() + 20 * 60
+    todo = [t for t in texts if LETTER_RE.search(t) and not AR_RE.search(t)]
+    print("to translate:", len(todo))
+    # titles first (short): batch via google when alive
+    short = [t for t in todo if len(t) <= 90]
+    long_ = [t for t in todo if len(t) > 90]
+    i = 0
+    while i < len(short):
+        if time.time() > _state["deadline"] or (_state["google_dead"] and _state["memory_dead"]):
+            break
+        batch = short[i:i + 40]
+        done = False
+        if not _state["google_dead"] and len(batch) > 1:
+            try:
+                res = _google("\n".join(batch))
+                parts = res.split("\n")
+                if len(parts) == len(batch):
+                    for s, a in zip(batch, parts):
+                        if a.strip():
+                            out[s] = a.strip()
+                    done = True
+            except Exception:
+                _state["google_dead"] = True
+                print("google batch failed, switching to singles/mymemory")
+        if not done:
+            for s in batch:
+                if time.time() > _state["deadline"]:
+                    break
+                a = _one(s)
+                if a.strip():
+                    out[s] = a.strip()
+                time.sleep(0.15)
+        i += 40
+    for s in long_:
+        if time.time() > _state["deadline"] or (_state["google_dead"] and _state["memory_dead"]):
+            break
+        a = _one(s[:900])
+        if a.strip():
+            out[s] = a.strip()
+        time.sleep(0.15)
+    print("translated this run:", len(out))
+    return out
 
 
 def pick_lang(prog, tag):
@@ -147,6 +237,34 @@ def main():
                 tv.append(prog)
                 total_prog += 1
     print("programmes:", total_prog)
+
+    # ---- translate all programme text to Arabic (cached across runs) ----
+    cache = {}
+    if os.path.exists(CACHE):
+        try:
+            cache = json.load(open(CACHE, encoding="utf-8"))
+        except Exception:
+            cache = {}
+    texts = set()
+    for prog in tv.findall("programme"):
+        for tag in ("title", "desc"):
+            for e in prog.findall(tag):
+                if e.text and e.text.strip():
+                    texts.add(e.text.strip())
+    todo = [t for t in texts if t not in cache]
+    if todo:
+        cache.update(translate_texts(todo))
+        json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
+    applied = 0
+    for prog in tv.findall("programme"):
+        for tag in ("title", "desc"):
+            for e in prog.findall(tag):
+                if e.text and e.text.strip() in cache:
+                    e.text = cache[e.text.strip()]
+                    e.set("lang", "ar")
+                    applied += 1
+    print("arabic applied to elements:", applied, "| cache size:", len(cache))
+
     ET.ElementTree(tv).write(OUT, encoding="utf-8", xml_declaration=True)
 
     # ---- stamp the M3U ----
