@@ -26,6 +26,7 @@ SOURCES = [
 M3U = "arabic-all.m3u"
 OUT = "epg.xml"
 EPG_URL = "https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/epg.xml"
+LOGO_BASE = "https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/"
 
 # normalized playlist name -> EPG channel id (verified against the guides)
 ALIASES = {
@@ -278,6 +279,25 @@ def main():
             ln = lines[i]
         if "tvg-logo=" not in ln and icons.get(cid):
             lines[i] = ln.replace("#EXTINF:-1", f'#EXTINF:-1 tvg-logo="{icons[cid]}"', 1)
+    # ---- high-res logo overrides (self-hosted in this repo) ----
+    try:
+        lmap = {norm(k): v for k, v in json.load(open("logos_map.json", encoding="utf-8")).items()}
+    except Exception:
+        lmap = {}
+    if lmap:
+        n_logo = 0
+        for i, name in entries:
+            fn = lmap.get(norm(re.sub(r"^\d+\.\s*", "", name)))
+            if fn:
+                u = LOGO_BASE + fn
+                ln = lines[i]
+                if "tvg-logo=" in ln:
+                    lines[i] = re.sub(r'tvg-logo="[^"]*"', 'tvg-logo="' + u + '"', ln, count=1)
+                else:
+                    lines[i] = ln.replace("#EXTINF:-1", '#EXTINF:-1 tvg-logo="' + u + '"', 1)
+                n_logo += 1
+        print("logo overrides applied:", n_logo)
+
     open(M3U, "w", encoding="utf-8").write("\n".join(lines) + "\n")
     print("wrote", OUT, "and stamped", M3U)
 
