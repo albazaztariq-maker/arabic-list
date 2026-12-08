@@ -34,6 +34,7 @@ ALIASES = {
     "nat geo wild": "National.Geographic.Wild.HD.Europe.cz",
     "national geographic abu dhabi": "Nat.Geo.Abu.Dhabi.HD.ae",
     "mbc action 1080": "MBC.Action.ae",
+    "mbc 2 1080": "MBC.2.ae",
 }
 
 
