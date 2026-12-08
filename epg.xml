@@ -58,6 +58,18 @@
     <icon src="https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/ecl-1680619.png" />
     <url>http://www.sat.tv</url>
   </channel>
+  <channel id="Almasirah.TV.ae">
+    <display-name lang="en">Al Masirah (1080p)</display-name>
+    <icon src="https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/ecl-80530.png" />
+    <icon src="https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/ecl-80530.png" />
+    <url>http://www.sat.tv</url>
+  </channel>
+  <channel id="Al.Qamar.TV.ae">
+    <display-name lang="en">Al Qamar TV (1080p)</display-name>
+    <icon src="https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/ecl-226469.png" />
+    <icon src="https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/ecl-226469.png" />
+    <url>http://www.sat.tv</url>
+  </channel>
   <channel id="Al.Rayyan.HD.ae">
     <display-name lang="en">Al Rayyan TV (1080p)</display-name>
     <icon src="https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/ecl-98240.png" />
@@ -98,6 +110,12 @@
     <display-name lang="en">Asharq Discovery (1080p)</display-name>
     <icon src="https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/ecl-78454.png" />
     <icon src="https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/ecl-78454.png" />
+    <url>http://www.sat.tv</url>
+  </channel>
+  <channel id="Asharq.Documentary.HD.ae">
+    <display-name lang="en">Asharq Documentary (1080p)</display-name>
+    <icon src="https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/ecl-12853.png" />
+    <icon src="https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/ecl-12853.png" />
     <url>http://www.sat.tv</url>
   </channel>
   <channel id="Asharq.News.HD.ae">
@@ -31571,6 +31589,496 @@
     <category lang="en">Culture</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
   </programme>
+  <programme start="20261208020000 +0000" stop="20261208040000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">الفصول الأربعة في الغابات</title>
+    <desc lang="en">Nature Different creatures interact with nature; some appear and others hide each season, providing variety in the forest.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-1015349.jpg" />
+  </programme>
+  <programme start="20261208040000 +0000" stop="20261208050000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">معركة البقاء على قيد الحياة في البحر الأبيض المتوسط</title>
+    <desc lang="ar">الطبيعة على الرغم من المخاطر والتهديدات التي تتعرض لها الكائنات البحرية يوميًا في البحر الأبيض المتوسط بسبب نفايات المصانع والمزارع، فإن هذه الكائنات تكافح من أجل البقاء من خلال التكيف والتطور البيولوجي.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-124084.jpg" />
+  </programme>
+  <programme start="20261208050000 +0000" stop="20261208063000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">مغرم بالخيول البرية</title>
+    <desc lang="ar">الناس رحلة مذهلة عبر الطبيعة الساحرة للقارة الأمريكية الشمالية، موطن شعب التسولكوتين، المعروفين باسم شعب الخيول بسبب ارتباطهم الخالد والفريد بالخيول.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2511149.jpg" />
+  </programme>
+  <programme start="20261208063000 +0000" stop="20261208073000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">رحلة مع العود</title>
+    <desc lang="ar">الكوميديا الموسيقية يتمتع العود بتاريخ مجيد في الحضارات القديمة، وكان له أشكال مختلفة استخدمها الموسيقيون وألهمت الكثير من الناس لصنع آلات موسيقية جديدة.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-1699006.jpg" />
+  </programme>
+  <programme start="20261208073000 +0000" stop="20261208080000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">الإذاعة العربية</title>
+    <desc lang="en">History Delving into the history of Arab radio, highlighting its role in conveying the voice of the people, shaping their consciousness, and expressing their revolutions and demands. It also presents the role of radio in communication and preserving the heritage and art of the diverse Arab peoples.</desc>
+    <category lang="en">Culture</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
+  </programme>
+  <programme start="20261208080000 +0000" stop="20261208090000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">معركة مرض السكري في أستراليا</title>
+    <desc lang="en">Fitness &amp; Health An Australian physician and a physiologist are revolutionizing the world of diseases by presenting a scientifically based diet that can eliminate type 2 diabetes.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-585793.jpg" />
+  </programme>
+  <programme start="20261208090000 +0000" stop="20261208110000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">أرضنا الغاضبة</title>
+    <desc lang="en">Nature Showcasing the scale of devastation and destruction that can result from natural disasters such as hurricanes, floods, volcanoes, earthquakes, and wildfires, highlighting the consequences of these events and their direct impact on human life and the continuity of societies.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+  <programme start="20261208110000 +0000" stop="20261208120000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">حماية كهف سون دونغ</title>
+    <desc lang="ar">الطبيعة رحلة إلى قلب كهف فونغ نها-كي بانغ، الواقع في شمال فيتنام والمدرج ضمن مواقع التراث العالمي لليونسكو. يُعدّ هذا الكهف، الأكبر في العالم، معجزةً استثنائية، حيث يضم بحيرةً وغابةً وسحبًا ونظامًا بيئيًا نادرًا.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2527097.jpg" />
+  </programme>
+  <programme start="20261208120000 +0000" stop="20261208130000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">10 في المائة من سكان العالم، أغلبهم في حالة فقر</title>
+    <desc lang="ar">بيئة.&amp;amp;nbsp;</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+  <programme start="20261208130000 +0000" stop="20261208140000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">السلطة السياسية</title>
+    <desc lang="ar">الأشخاص الذين يلقون الضوء على التأثير الكبير للعائلات اللبنانية العريقة على الحياة الاجتماعية والسياسية.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-1242006.jpg" />
+  </programme>
+  <programme start="20261208140000 +0000" stop="20261208150000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">قصة مسجد</title>
+    <desc lang="en">History We travel through the mosques of the world to learn their untold stories, contemplate their designs and decorations, and explore through them the cultural and social transformations that they have witnessed over time.</desc>
+    <category lang="en">Culture</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
+  </programme>
+  <programme start="20261208150000 +0000" stop="20261208160000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">الهلال في مواجهة النازية</title>
+    <desc lang="ar">التاريخ خلال الغزو النازي لفرنسا، وجد مئات اليهود ملجأً في المسجد الكبير في باريس والمؤسسات الإسلامية الأخرى، حيث خاطر المسلمون بشجاعة بحياتهم لحمايتهم من الأسر والموت.</desc>
+    <category lang="en">Culture</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2099692.jpg" />
+  </programme>
+  <programme start="20261208160000 +0000" stop="20261208170000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">المجتمع الرقمي</title>
+    <desc lang="en">Sciences Examines the impact of digital content on Arab society by following top content creators and how they shape the audience's awareness, questions, and values.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2553834.jpg" />
+  </programme>
+  <programme start="20261208170000 +0000" stop="20261208180000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">الرحلة المستحيلة</title>
+    <desc lang="ar">الطبيعة في قلب البرية الجليدية، يكافح 28 مغامرًا شجاعًا من أجل البقاء على قيد الحياة بعد أن تقطعت بهم السبل. يعيد تيم جارفس إحياء رحلتهم المستحيلة في تحدٍ أسطوري.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-1572909.jpg" />
+  </programme>
+  <programme start="20261208180000 +0000" stop="20261208183000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">الرحلة المستحيلة</title>
+    <desc lang="ar">الطبيعة في قلب البرية الجليدية، يكافح 28 مغامرًا شجاعًا من أجل البقاء على قيد الحياة بعد أن تقطعت بهم السبل. يعيد تيم جارفس إحياء رحلتهم المستحيلة في تحدٍ أسطوري.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-1572909.jpg" />
+  </programme>
+  <programme start="20261208183000 +0000" stop="20261208190000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">شعب التحتاتشي.. أبناء الغابة</title>
+    <desc lang="ar">الطبيعة في غابات بحر إيجة في جنوب تركيا، تمارس طائفة غريبة من عمال قطع الأشجار طقوسًا خاصة عند قطع الأشجار في موسمها، حيث يصلون ويقدمون القرابين لأنهم يعتقدون أن لكل شجرة روحها الخاصة.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-228322.jpg" />
+  </programme>
+  <programme start="20261208190000 +0000" stop="20261208200000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">أسرار عميقة في الجليد</title>
+    <desc lang="ar">ينطلق علماء الطبيعة في رحلة إلى أبرد الأماكن وأكثرها تجمدًا، حيث يكتشفون الجثث المحنطة والكنوز المفقودة والفيروسات الغامضة تحت طبقات الجليد، باستخدام أحدث الأدوات والتقنيات التي تمنحنا لمحات عن الماضي.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2511150.jpg" />
+  </programme>
+  <programme start="20261208200000 +0000" stop="20261209000000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">الهلال في مواجهة النازية</title>
+    <desc lang="ar">التاريخ خلال الغزو النازي لفرنسا، وجد مئات اليهود ملجأً في المسجد الكبير في باريس والمؤسسات الإسلامية الأخرى، حيث خاطر المسلمون بشجاعة بحياتهم لحمايتهم من الأسر والموت.</desc>
+    <category lang="en">Culture</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2099692.jpg" />
+  </programme>
+  <programme start="20261209000000 +0000" stop="20261209010000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">خيوط من الذهب</title>
+    <desc lang="en">People In the jute mills near Kolkata, where harsh conditions persist, the threatened industry and its environmental toll unfold, raising the question of whether change can emerge from hardship.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-1779474.jpg" />
+  </programme>
+  <programme start="20261209010000 +0000" stop="20261209013000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">خيوط من الذهب</title>
+    <desc lang="en">People In the jute mills near Kolkata, where harsh conditions persist, the threatened industry and its environmental toll unfold, raising the question of whether change can emerge from hardship.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-1779474.jpg" />
+  </programme>
+  <programme start="20261209013000 +0000" stop="20261209020000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">الرعاة في جميع أنحاء العالم</title>
+    <desc lang="ar">ينطلق مارك ميشيل وفريقه في رحلة عالمية، ويغوصون في حياة خمس مجتمعات رعوية متنوعة لاستكشاف ثقافاتها الفريدة والتحديات التي تواجهها وتقاليدها الراسخة.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-940468.jpg" />
+  </programme>
+  <programme start="20261209020000 +0000" stop="20261209040000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">الفصول الأربعة في الغابات</title>
+    <desc lang="en">Nature Different creatures interact with nature; some appear and others hide each season, providing variety in the forest.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-1015349.jpg" />
+  </programme>
+  <programme start="20261209040000 +0000" stop="20261209050000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">معركة البقاء على قيد الحياة في البحر الأبيض المتوسط</title>
+    <desc lang="ar">الطبيعة على الرغم من المخاطر والتهديدات التي تتعرض لها الكائنات البحرية يوميًا في البحر الأبيض المتوسط بسبب نفايات المصانع والمزارع، فإن هذه الكائنات تكافح من أجل البقاء من خلال التكيف والتطور البيولوجي.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-124084.jpg" />
+  </programme>
+  <programme start="20261209050000 +0000" stop="20261209063000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">مغرم بالخيول البرية</title>
+    <desc lang="ar">الناس رحلة مذهلة عبر الطبيعة الساحرة للقارة الأمريكية الشمالية، موطن شعب التسولكوتين، المعروفين باسم شعب الخيول بسبب ارتباطهم الخالد والفريد بالخيول.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2511149.jpg" />
+  </programme>
+  <programme start="20261209063000 +0000" stop="20261209073000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">رحلة مع العود</title>
+    <desc lang="ar">الكوميديا الموسيقية يتمتع العود بتاريخ مجيد في الحضارات القديمة، وكان له أشكال مختلفة استخدمها الموسيقيون وألهمت الكثير من الناس لصنع آلات موسيقية جديدة.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-1699006.jpg" />
+  </programme>
+  <programme start="20261209073000 +0000" stop="20261209080000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">الإذاعة العربية</title>
+    <desc lang="en">History Delving into the history of Arab radio, highlighting its role in conveying the voice of the people, shaping their consciousness, and expressing their revolutions and demands. It also presents the role of radio in communication and preserving the heritage and art of the diverse Arab peoples.</desc>
+    <category lang="en">Culture</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
+  </programme>
+  <programme start="20261209080000 +0000" stop="20261209090000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">معركة مرض السكري في أستراليا</title>
+    <desc lang="en">Fitness &amp; Health An Australian physician and a physiologist are revolutionizing the world of diseases by presenting a scientifically based diet that can eliminate type 2 diabetes.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-585793.jpg" />
+  </programme>
+  <programme start="20261209090000 +0000" stop="20261209110000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">أرضنا الغاضبة</title>
+    <desc lang="en">Nature Showcasing the scale of devastation and destruction that can result from natural disasters such as hurricanes, floods, volcanoes, earthquakes, and wildfires, highlighting the consequences of these events and their direct impact on human life and the continuity of societies.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+  <programme start="20261209110000 +0000" stop="20261209120000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">حماية كهف سون دونغ</title>
+    <desc lang="ar">الطبيعة رحلة إلى قلب كهف فونغ نها-كي بانغ، الواقع في شمال فيتنام والمدرج ضمن مواقع التراث العالمي لليونسكو. يُعدّ هذا الكهف، الأكبر في العالم، معجزةً استثنائية، حيث يضم بحيرةً وغابةً وسحبًا ونظامًا بيئيًا نادرًا.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2527097.jpg" />
+  </programme>
+  <programme start="20261209120000 +0000" stop="20261209130000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">مايسونوف... في مواجهة العنصرية</title>
+    <desc lang="ar">، أصبح العرب والمسلمون هدفًا للشك والمضايقة والعنصرية يوميًا، مما عرّض احترام الحريات لاختبار صعب.</desc>
+    <date>2015</date>
+    <category lang="en">Documentary</category>
+    <category lang="en">Investigation After some students from Maisonneuve College in Montreal</category>
+    <category lang="en">Canada</category>
+    <category lang="en">attempted to join armed groups in Syria in</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+  <programme start="20261209130000 +0000" stop="20261209140000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">الحضارة بين الحروف</title>
+    <desc lang="en">History Tracing the history of Arabic calligraphy back to its beginnings, when it transformed from drawings to lines, then to letters formed by dots, conveying a rich civilization through the beautiful inscriptions that decorated mosques and the letters written on numerous manuscripts.</desc>
+    <category lang="en">Culture</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
+  </programme>
+  <programme start="20261209140000 +0000" stop="20261209150000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">إمبراطورية مكعبات الليغو</title>
+    <desc lang="ar">التكنولوجيا من ورشة عمل صغيرة في بلدة بيلوند الريفية، الدنمارك، تطورت ليغو إلى ظاهرة عالمية، ألهمت الإبداع وشكلت مخيلة الناس عبر الأجيال.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+  <programme start="20261209150000 +0000" stop="20261209160000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">الهلال في مواجهة النازية</title>
+    <desc lang="ar">التاريخ خلال الغزو النازي لفرنسا، وجد مئات اليهود ملجأً في المسجد الكبير في باريس والمؤسسات الإسلامية الأخرى، حيث خاطر المسلمون بشجاعة بحياتهم لحمايتهم من الأسر والموت.</desc>
+    <category lang="en">Culture</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2099692.jpg" />
+  </programme>
+  <programme start="20261209160000 +0000" stop="20261209170000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">المجتمع الرقمي</title>
+    <desc lang="en">Sciences Examines the impact of digital content on Arab society by following top content creators and how they shape the audience's awareness, questions, and values.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2553834.jpg" />
+  </programme>
+  <programme start="20261209170000 +0000" stop="20261209180000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">الرحلة المستحيلة</title>
+    <desc lang="ar">الطبيعة في قلب البرية الجليدية، يكافح 28 مغامرًا شجاعًا من أجل البقاء على قيد الحياة بعد أن تقطعت بهم السبل. يعيد تيم جارفس إحياء رحلتهم المستحيلة في تحدٍ أسطوري.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-1572909.jpg" />
+  </programme>
+  <programme start="20261209180000 +0000" stop="20261209183000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">الرحلة المستحيلة</title>
+    <desc lang="ar">الطبيعة في قلب البرية الجليدية، يكافح 28 مغامرًا شجاعًا من أجل البقاء على قيد الحياة بعد أن تقطعت بهم السبل. يعيد تيم جارفس إحياء رحلتهم المستحيلة في تحدٍ أسطوري.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-1572909.jpg" />
+  </programme>
+  <programme start="20261209183000 +0000" stop="20261209190000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">شعب التحتاتشي.. أبناء الغابة</title>
+    <desc lang="ar">الطبيعة في غابات بحر إيجة في جنوب تركيا، تمارس طائفة غريبة من عمال قطع الأشجار طقوسًا خاصة عند قطع الأشجار في موسمها، حيث يصلون ويقدمون القرابين لأنهم يعتقدون أن لكل شجرة روحها الخاصة.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-228322.jpg" />
+  </programme>
+  <programme start="20261209190000 +0000" stop="20261209200000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">أسرار عميقة في الجليد</title>
+    <desc lang="ar">ينطلق علماء الطبيعة في رحلة إلى أبرد الأماكن وأكثرها تجمدًا، حيث يكتشفون الجثث المحنطة والكنوز المفقودة والفيروسات الغامضة تحت طبقات الجليد، باستخدام أحدث الأدوات والتقنيات التي تمنحنا لمحات عن الماضي.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2511150.jpg" />
+  </programme>
+  <programme start="20261209200000 +0000" stop="20261210000000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">الهلال في مواجهة النازية</title>
+    <desc lang="ar">التاريخ خلال الغزو النازي لفرنسا، وجد مئات اليهود ملجأً في المسجد الكبير في باريس والمؤسسات الإسلامية الأخرى، حيث خاطر المسلمون بشجاعة بحياتهم لحمايتهم من الأسر والموت.</desc>
+    <category lang="en">Culture</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2099692.jpg" />
+  </programme>
+  <programme start="20261210000000 +0000" stop="20261210010000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">خيوط من الذهب</title>
+    <desc lang="en">People In the jute mills near Kolkata, where harsh conditions persist, the threatened industry and its environmental toll unfold, raising the question of whether change can emerge from hardship.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-1779474.jpg" />
+  </programme>
+  <programme start="20261210010000 +0000" stop="20261210013000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">خيوط من الذهب</title>
+    <desc lang="en">People In the jute mills near Kolkata, where harsh conditions persist, the threatened industry and its environmental toll unfold, raising the question of whether change can emerge from hardship.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-1779474.jpg" />
+  </programme>
+  <programme start="20261210013000 +0000" stop="20261210020000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">الرعاة في جميع أنحاء العالم</title>
+    <desc lang="ar">ينطلق مارك ميشيل وفريقه في رحلة عالمية، ويغوصون في حياة خمس مجتمعات رعوية متنوعة لاستكشاف ثقافاتها الفريدة والتحديات التي تواجهها وتقاليدها الراسخة.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-940468.jpg" />
+  </programme>
+  <programme start="20261210020000 +0000" stop="20261210040000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">الفصول الأربعة في الغابات</title>
+    <desc lang="en">Nature Different creatures interact with nature; some appear and others hide each season, providing variety in the forest.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-1015349.jpg" />
+  </programme>
+  <programme start="20261210040000 +0000" stop="20261210050000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">معركة البقاء على قيد الحياة في البحر الأبيض المتوسط</title>
+    <desc lang="ar">الطبيعة على الرغم من المخاطر والتهديدات التي تتعرض لها الكائنات البحرية يوميًا في البحر الأبيض المتوسط بسبب نفايات المصانع والمزارع، فإن هذه الكائنات تكافح من أجل البقاء من خلال التكيف والتطور البيولوجي.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-124084.jpg" />
+  </programme>
+  <programme start="20261210050000 +0000" stop="20261210063000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">مغرم بالخيول البرية</title>
+    <desc lang="ar">الناس رحلة مذهلة عبر الطبيعة الساحرة للقارة الأمريكية الشمالية، موطن شعب التسولكوتين، المعروفين باسم شعب الخيول بسبب ارتباطهم الخالد والفريد بالخيول.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+  <programme start="20261210063000 +0000" stop="20261210080000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">رحلة مع العود</title>
+    <desc lang="ar">الكوميديا الموسيقية يتمتع العود بتاريخ مجيد في الحضارات القديمة، وكان له أشكال مختلفة استخدمها الموسيقيون وألهمت الكثير من الناس لصنع آلات موسيقية جديدة.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+  <programme start="20261210080000 +0000" stop="20261210090000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">كرة سيالكوت</title>
+    <desc lang="ar">الرياضة تشتهر مدينة سيالكوت الباكستانية بصناعة كرة القدم حيث تنتج 60% من الإنتاج العالمي، ولكن وراء هذا النجاح توجد قصص وأسرار.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+  <programme start="20261210090000 +0000" stop="20261210110000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">أرضنا الغاضبة</title>
+    <desc lang="en">Nature Showcasing the scale of devastation and destruction that can result from natural disasters such as hurricanes, floods, volcanoes, earthquakes, and wildfires, highlighting the consequences of these events and their direct impact on human life and the continuity of societies.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+  <programme start="20261210110000 +0000" stop="20261210120000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">حماية كهف سون دونغ</title>
+    <desc lang="ar">الطبيعة رحلة إلى قلب كهف فونغ نها-كي بانغ، الواقع في شمال فيتنام والمدرج ضمن مواقع التراث العالمي لليونسكو. يُعدّ هذا الكهف، الأكبر في العالم، معجزةً استثنائية، حيث يضم بحيرةً وغابةً وسحبًا ونظامًا بيئيًا نادرًا.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+  <programme start="20261210120000 +0000" stop="20261210130000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">10 في المائة من سكان العالم، أغلبهم في حالة فقر</title>
+    <desc lang="ar">بيئة.&amp;amp;nbsp;</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+  <programme start="20261210130000 +0000" stop="20261210140000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">السلطة السياسية</title>
+    <desc lang="ar">الأشخاص الذين يلقون الضوء على التأثير الكبير للعائلات اللبنانية العريقة على الحياة الاجتماعية والسياسية.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+  <programme start="20261210140000 +0000" stop="20261210150000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">قصة مسجد</title>
+    <desc lang="en">History We travel through the mosques of the world to learn their untold stories, contemplate their designs and decorations, and explore through them the cultural and social transformations that they have witnessed over time.</desc>
+    <category lang="en">Culture</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
+  </programme>
+  <programme start="20261210150000 +0000" stop="20261210160000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">الهلال في مواجهة النازية</title>
+    <desc lang="ar">التاريخ خلال الغزو النازي لفرنسا، وجد مئات اليهود ملجأً في المسجد الكبير في باريس والمؤسسات الإسلامية الأخرى، حيث خاطر المسلمون بشجاعة بحياتهم لحمايتهم من الأسر والموت.</desc>
+    <category lang="en">Culture</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
+  </programme>
+  <programme start="20261210160000 +0000" stop="20261210170000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">المجتمع الرقمي</title>
+    <desc lang="en">Sciences Examines the impact of digital content on Arab society by following top content creators and how they shape the audience's awareness, questions, and values.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+  <programme start="20261210170000 +0000" stop="20261210180000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">الرحلة المستحيلة</title>
+    <desc lang="ar">الطبيعة في قلب البرية الجليدية، يكافح 28 مغامرًا شجاعًا من أجل البقاء على قيد الحياة بعد أن تقطعت بهم السبل. يعيد تيم جارفس إحياء رحلتهم المستحيلة في تحدٍ أسطوري.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+  <programme start="20261210180000 +0000" stop="20261210183000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">الرحلة المستحيلة</title>
+    <desc lang="ar">الطبيعة في قلب البرية الجليدية، يكافح 28 مغامرًا شجاعًا من أجل البقاء على قيد الحياة بعد أن تقطعت بهم السبل. يعيد تيم جارفس إحياء رحلتهم المستحيلة في تحدٍ أسطوري.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+  <programme start="20261210183000 +0000" stop="20261210190000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">شعب التحتاتشي.. أبناء الغابة</title>
+    <desc lang="ar">الطبيعة في غابات بحر إيجة في جنوب تركيا، تمارس طائفة غريبة من عمال قطع الأشجار طقوسًا خاصة عند قطع الأشجار في موسمها، حيث يصلون ويقدمون القرابين لأنهم يعتقدون أن لكل شجرة روحها الخاصة.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+  <programme start="20261210190000 +0000" stop="20261210200000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">أسرار عميقة في الجليد</title>
+    <desc lang="ar">ينطلق علماء الطبيعة في رحلة إلى أبرد الأماكن وأكثرها تجمدًا، حيث يكتشفون الجثث المحنطة والكنوز المفقودة والفيروسات الغامضة تحت طبقات الجليد، باستخدام أحدث الأدوات والتقنيات التي تمنحنا لمحات عن الماضي.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+  <programme start="20261210200000 +0000" stop="20261211000000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">الهلال في مواجهة النازية</title>
+    <desc lang="ar">التاريخ خلال الغزو النازي لفرنسا، وجد مئات اليهود ملجأً في المسجد الكبير في باريس والمؤسسات الإسلامية الأخرى، حيث خاطر المسلمون بشجاعة بحياتهم لحمايتهم من الأسر والموت.</desc>
+    <category lang="en">Culture</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
+  </programme>
+  <programme start="20261211000000 +0000" stop="20261211010000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">خيوط من الذهب</title>
+    <desc lang="en">People In the jute mills near Kolkata, where harsh conditions persist, the threatened industry and its environmental toll unfold, raising the question of whether change can emerge from hardship.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+  <programme start="20261211010000 +0000" stop="20261211013000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">خيوط من الذهب</title>
+    <desc lang="en">People In the jute mills near Kolkata, where harsh conditions persist, the threatened industry and its environmental toll unfold, raising the question of whether change can emerge from hardship.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+  <programme start="20261211013000 +0000" stop="20261211020000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">الرعاة في جميع أنحاء العالم</title>
+    <desc lang="ar">ينطلق مارك ميشيل وفريقه في رحلة عالمية، ويغوصون في حياة خمس مجتمعات رعوية متنوعة لاستكشاف ثقافاتها الفريدة والتحديات التي تواجهها وتقاليدها الراسخة.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+  <programme start="20261211020000 +0000" stop="20261211040000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">الفصول الأربعة في الغابات</title>
+    <desc lang="en">Nature Different creatures interact with nature; some appear and others hide each season, providing variety in the forest.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+  <programme start="20261211040000 +0000" stop="20261211050000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">معركة البقاء على قيد الحياة في البحر الأبيض المتوسط</title>
+    <desc lang="ar">الطبيعة على الرغم من المخاطر والتهديدات التي تتعرض لها الكائنات البحرية يوميًا في البحر الأبيض المتوسط بسبب نفايات المصانع والمزارع، فإن هذه الكائنات تكافح من أجل البقاء من خلال التكيف والتطور البيولوجي.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+  <programme start="20261211050000 +0000" stop="20261211060000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">مغرم بالخيول البرية</title>
+    <desc lang="ar">الناس رحلة مذهلة عبر الطبيعة الساحرة للقارة الأمريكية الشمالية، موطن شعب التسولكوتين، المعروفين باسم شعب الخيول بسبب ارتباطهم الخالد والفريد بالخيول.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+  <programme start="20261211060000 +0000" stop="20261211070000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">المجتمع الرقمي</title>
+    <desc lang="en">Sciences Examines the impact of digital content on Arab society by following top content creators and how they shape the audience's awareness, questions, and values.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+  <programme start="20261211070000 +0000" stop="20261211080000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">الغزاة في أمريكا اللاتينية</title>
+    <desc lang="en">History A comprehensive, in-depth look of how the Spanish conquest of the Inca Empire unfolded, detailing the dramatic collapse of the Inca Empire, the largest civilization in the Americas.</desc>
+    <category lang="en">Culture</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
+  </programme>
+  <programme start="20261211080000 +0000" stop="20261211090000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">قصة الشاي في آسيا</title>
+    <desc lang="ar">الثقافة استعراض أصل الشاي بأشكاله المختلفة في الصين، حيث تؤثر الاختلافات البسيطة في التربة والمناخ على ما إذا كان الشاي أخضرًا أو أسود، وقد ازداد انتشاره إلى الحد الذي أصبح فيه متاحًا في الأماكن العامة في الصين والمنازل التقليدية في اليابان ثم كوريا.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+  <programme start="20261211090000 +0000" stop="20261211110000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">أسرار العلم الحديث</title>
+    <desc lang="ar">العلوم على الرغم من التطورات العلمية التدريجية في العديد من المجالات، لا يزال العلم في حيرة من أمره بسبب الظواهر الكونية غير المتوقعة مثل العواصف الشمسية. لا يزال البحث عن العديد من الألغاز مستمرًا، ولكن يجب أن يكون العلم مستعدًا للتعامل مع عواقب الاكتشافات.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+  <programme start="20261211110000 +0000" stop="20261211113000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">حماية كهف سون دونغ</title>
+    <desc lang="ar">الطبيعة رحلة إلى قلب كهف فونغ نها-كي بانغ، الواقع في شمال فيتنام والمدرج ضمن مواقع التراث العالمي لليونسكو. يُعدّ هذا الكهف، الأكبر في العالم، معجزةً استثنائية، حيث يضم بحيرةً وغابةً وسحبًا ونظامًا بيئيًا نادرًا.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+  <programme start="20261211113000 +0000" stop="20261211120000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">أسرار جبل أوليمبوس</title>
+    <desc lang="en">Nature An exciting and enjoyable exploratory adventure in one of the strangest places in the world: Mount Olympus, once the home of the gods in Greek mythology. Now, scientists are working tirelessly to understand its strange phenomena.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+  <programme start="20261211120000 +0000" stop="20261211130000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">غموض سانتوريني</title>
+    <desc lang="ar">ينطلق باحثون في مجال الطبيعة من جميع أنحاء العالم في مهمة ذات مخاطر عالية لاستكشاف بركان سانتوريني المتقلب، حيث يغوصون تحت سطح البحر لجمع الأدلة والكشف عن الإجابات على الأسئلة التي أثارت فضول المؤرخين والعلماء لعقود.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+  <programme start="20261211130000 +0000" stop="20261211140000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">السلطة السياسية</title>
+    <desc lang="ar">الأشخاص الذين يلقون الضوء على التأثير الكبير للعائلات اللبنانية العريقة على الحياة الاجتماعية والسياسية.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+  <programme start="20261211140000 +0000" stop="20261211150000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">قصة مسجد</title>
+    <desc lang="en">History We travel through the mosques of the world to learn their untold stories, contemplate their designs and decorations, and explore through them the cultural and social transformations that they have witnessed over time.</desc>
+    <category lang="en">Culture</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
+  </programme>
+  <programme start="20261211150000 +0000" stop="20261211160000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">الهلال في مواجهة النازية</title>
+    <desc lang="ar">التاريخ خلال الغزو النازي لفرنسا، وجد مئات اليهود ملجأً في المسجد الكبير في باريس والمؤسسات الإسلامية الأخرى، حيث خاطر المسلمون بشجاعة بحياتهم لحمايتهم من الأسر والموت.</desc>
+    <category lang="en">Culture</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
+  </programme>
+  <programme start="20261211160000 +0000" stop="20261211170000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">المجتمع الرقمي</title>
+    <desc lang="en">Sciences Examines the impact of digital content on Arab society by following top content creators and how they shape the audience's awareness, questions, and values.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+  <programme start="20261211170000 +0000" stop="20261211180000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">الرحلة المستحيلة</title>
+    <desc lang="ar">الطبيعة في قلب البرية الجليدية، يكافح 28 مغامرًا شجاعًا من أجل البقاء على قيد الحياة بعد أن تقطعت بهم السبل. يعيد تيم جارفس إحياء رحلتهم المستحيلة في تحدٍ أسطوري.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+  <programme start="20261211180000 +0000" stop="20261211183000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">الرحلة المستحيلة</title>
+    <desc lang="ar">الطبيعة في قلب البرية الجليدية، يكافح 28 مغامرًا شجاعًا من أجل البقاء على قيد الحياة بعد أن تقطعت بهم السبل. يعيد تيم جارفس إحياء رحلتهم المستحيلة في تحدٍ أسطوري.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+  <programme start="20261211183000 +0000" stop="20261211190000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">شعب التحتاتشي.. أبناء الغابة</title>
+    <desc lang="ar">الطبيعة في غابات بحر إيجة في جنوب تركيا، تمارس طائفة غريبة من عمال قطع الأشجار طقوسًا خاصة عند قطع الأشجار في موسمها، حيث يصلون ويقدمون القرابين لأنهم يعتقدون أن لكل شجرة روحها الخاصة.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+  <programme start="20261211190000 +0000" stop="20261211200000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">أسرار عميقة في الجليد</title>
+    <desc lang="ar">ينطلق علماء الطبيعة في رحلة إلى أبرد الأماكن وأكثرها تجمدًا، حيث يكتشفون الجثث المحنطة والكنوز المفقودة والفيروسات الغامضة تحت طبقات الجليد، باستخدام أحدث الأدوات والتقنيات التي تمنحنا لمحات عن الماضي.</desc>
+    <category lang="en">Documentary</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
+  </programme>
+  <programme start="20261211200000 +0000" stop="20261212000000 +0000" channel="Asharq.Documentary.HD.ae">
+    <title lang="ar">الهلال في مواجهة النازية</title>
+    <desc lang="ar">التاريخ خلال الغزو النازي لفرنسا، وجد مئات اليهود ملجأً في المسجد الكبير في باريس والمؤسسات الإسلامية الأخرى، حيث خاطر المسلمون بشجاعة بحياتهم لحمايتهم من الأسر والموت.</desc>
+    <category lang="en">Culture</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
+  </programme>
   <programme start="20261208030000 +0000" stop="20261208040000 +0000" channel="Palestine.Edu.HD.ae">
     <title lang="ar">آخر طاهٍ باقٍ</title>
     <desc lang="ar">الطهي تحت ضغط شديد ومع وقت محدود، يتنافس عدد من الطهاة لإثبات جدارتهم في التعامل مع صعوبات التحدي الذي يواجهونه. تدفعهم الشيف ستيفاني باستمرار إلى اتباع استراتيجيات جديدة مع مطالبة بمهارة استثنائية.</desc>
@@ -38404,6 +38912,246 @@
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
   </programme>
   <programme start="20261211210000 +0000" stop="20261212130000 +0000" channel="Halab.Today.TV.ae">
+    <title lang="ar">جورنال تيليفيزييه</title>
+    <desc lang="ar">لا يوجد وصف متاح.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261208130000 +0000" stop="20261208140000 +0000" channel="Almasirah.TV.ae">
+    <title lang="ar">جورنال تيليفيزييه</title>
+    <desc lang="ar">لا يوجد وصف متاح.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-2479079.jpg" />
+  </programme>
+  <programme start="20261208140000 +0000" stop="20261208150000 +0000" channel="Almasirah.TV.ae">
+    <title lang="en">موجز الأنباء</title>
+    <desc lang="ar">لا يوجد وصف متاح.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-2479080.jpg" />
+  </programme>
+  <programme start="20261208150000 +0000" stop="20261208160000 +0000" channel="Almasirah.TV.ae">
+    <title lang="en">موجز الأنباء</title>
+    <desc lang="ar">لا يوجد وصف متاح.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-2479080.jpg" />
+  </programme>
+  <programme start="20261208160000 +0000" stop="20261208170000 +0000" channel="Almasirah.TV.ae">
+    <title lang="en">موجز الأنباء</title>
+    <desc lang="ar">لا يوجد وصف متاح.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-2479080.jpg" />
+  </programme>
+  <programme start="20261208170000 +0000" stop="20261208180000 +0000" channel="Almasirah.TV.ae">
+    <title lang="en">خمسين دقيقة</title>
+    <desc lang="ar">لا يوجد وصف متاح.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-2479081.jpg" />
+  </programme>
+  <programme start="20261208180000 +0000" stop="20261208190000 +0000" channel="Almasirah.TV.ae">
+    <title lang="ar">جورنال تيليفيزييه</title>
+    <desc lang="ar">لا يوجد وصف متاح.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-2479079.jpg" />
+  </programme>
+  <programme start="20261208190000 +0000" stop="20261208200000 +0000" channel="Almasirah.TV.ae">
+    <title lang="en">مستقبل وطن</title>
+    <desc lang="ar">لا يوجد وصف متاح.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-2479082.jpg" />
+  </programme>
+  <programme start="20261208200000 +0000" stop="20261208200500 +0000" channel="Almasirah.TV.ae">
+    <title lang="en">موجز الأنباء</title>
+    <desc lang="ar">لا يوجد وصف متاح.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-2479080.jpg" />
+  </programme>
+  <programme start="20261208200500 +0000" stop="20261208210000 +0000" channel="Almasirah.TV.ae">
+    <title lang="en">عدسة سهيل</title>
+    <desc lang="ar">لا يوجد وصف متاح.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-2479083.jpg" />
+  </programme>
+  <programme start="20261208210000 +0000" stop="20261209130000 +0000" channel="Almasirah.TV.ae">
+    <title lang="ar">جورنال تيليفيزييه</title>
+    <desc lang="ar">لا يوجد وصف متاح.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-2479079.jpg" />
+  </programme>
+  <programme start="20261209130000 +0000" stop="20261209140000 +0000" channel="Almasirah.TV.ae">
+    <title lang="ar">جورنال تيليفيزييه</title>
+    <desc lang="ar">لا يوجد وصف متاح.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-2479079.jpg" />
+  </programme>
+  <programme start="20261209140000 +0000" stop="20261209150000 +0000" channel="Almasirah.TV.ae">
+    <title lang="en">موجز الأنباء</title>
+    <desc lang="ar">لا يوجد وصف متاح.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-2479080.jpg" />
+  </programme>
+  <programme start="20261209150000 +0000" stop="20261209160000 +0000" channel="Almasirah.TV.ae">
+    <title lang="en">موجز الأنباء</title>
+    <desc lang="ar">لا يوجد وصف متاح.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-2479080.jpg" />
+  </programme>
+  <programme start="20261209160000 +0000" stop="20261209170000 +0000" channel="Almasirah.TV.ae">
+    <title lang="en">موجز الأنباء</title>
+    <desc lang="ar">لا يوجد وصف متاح.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-2479080.jpg" />
+  </programme>
+  <programme start="20261209170000 +0000" stop="20261209180000 +0000" channel="Almasirah.TV.ae">
+    <title lang="en">خمسين دقيقة</title>
+    <desc lang="ar">لا يوجد وصف متاح.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-2479081.jpg" />
+  </programme>
+  <programme start="20261209180000 +0000" stop="20261209190000 +0000" channel="Almasirah.TV.ae">
+    <title lang="ar">جورنال تيليفيزييه</title>
+    <desc lang="ar">لا يوجد وصف متاح.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-2479079.jpg" />
+  </programme>
+  <programme start="20261209190000 +0000" stop="20261209200000 +0000" channel="Almasirah.TV.ae">
+    <title lang="en">مستقبل وطن</title>
+    <desc lang="ar">لا يوجد وصف متاح.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-2479082.jpg" />
+  </programme>
+  <programme start="20261209200000 +0000" stop="20261209200500 +0000" channel="Almasirah.TV.ae">
+    <title lang="en">موجز الأنباء</title>
+    <desc lang="ar">لا يوجد وصف متاح.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-2479080.jpg" />
+  </programme>
+  <programme start="20261209200500 +0000" stop="20261209210000 +0000" channel="Almasirah.TV.ae">
+    <title lang="en">عدسة سهيل</title>
+    <desc lang="ar">لا يوجد وصف متاح.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-2479083.jpg" />
+  </programme>
+  <programme start="20261209210000 +0000" stop="20261210130000 +0000" channel="Almasirah.TV.ae">
+    <title lang="ar">جورنال تيليفيزييه</title>
+    <desc lang="ar">لا يوجد وصف متاح.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210130000 +0000" stop="20261210140000 +0000" channel="Almasirah.TV.ae">
+    <title lang="ar">جورنال تيليفيزييه</title>
+    <desc lang="ar">لا يوجد وصف متاح.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210140000 +0000" stop="20261210150000 +0000" channel="Almasirah.TV.ae">
+    <title lang="en">موجز الأنباء</title>
+    <desc lang="ar">لا يوجد وصف متاح.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210150000 +0000" stop="20261210160000 +0000" channel="Almasirah.TV.ae">
+    <title lang="en">موجز الأنباء</title>
+    <desc lang="ar">لا يوجد وصف متاح.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210160000 +0000" stop="20261210170000 +0000" channel="Almasirah.TV.ae">
+    <title lang="en">موجز الأنباء</title>
+    <desc lang="ar">لا يوجد وصف متاح.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210170000 +0000" stop="20261210180000 +0000" channel="Almasirah.TV.ae">
+    <title lang="en">خمسين دقيقة</title>
+    <desc lang="ar">لا يوجد وصف متاح.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210180000 +0000" stop="20261210190000 +0000" channel="Almasirah.TV.ae">
+    <title lang="ar">جورنال تيليفيزييه</title>
+    <desc lang="ar">لا يوجد وصف متاح.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210190000 +0000" stop="20261210200000 +0000" channel="Almasirah.TV.ae">
+    <title lang="en">مستقبل وطن</title>
+    <desc lang="ar">لا يوجد وصف متاح.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210200000 +0000" stop="20261210200500 +0000" channel="Almasirah.TV.ae">
+    <title lang="en">موجز الأنباء</title>
+    <desc lang="ar">لا يوجد وصف متاح.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210200500 +0000" stop="20261210210000 +0000" channel="Almasirah.TV.ae">
+    <title lang="en">عدسة سهيل</title>
+    <desc lang="ar">لا يوجد وصف متاح.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210210000 +0000" stop="20261211130000 +0000" channel="Almasirah.TV.ae">
+    <title lang="ar">جورنال تيليفيزييه</title>
+    <desc lang="ar">لا يوجد وصف متاح.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261211130000 +0000" stop="20261211140000 +0000" channel="Almasirah.TV.ae">
+    <title lang="ar">جورنال تيليفيزييه</title>
+    <desc lang="ar">لا يوجد وصف متاح.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261211140000 +0000" stop="20261211150000 +0000" channel="Almasirah.TV.ae">
+    <title lang="en">موجز الأنباء</title>
+    <desc lang="ar">لا يوجد وصف متاح.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261211150000 +0000" stop="20261211160000 +0000" channel="Almasirah.TV.ae">
+    <title lang="en">موجز الأنباء</title>
+    <desc lang="ar">لا يوجد وصف متاح.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261211160000 +0000" stop="20261211170000 +0000" channel="Almasirah.TV.ae">
+    <title lang="en">موجز الأنباء</title>
+    <desc lang="ar">لا يوجد وصف متاح.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261211170000 +0000" stop="20261211180000 +0000" channel="Almasirah.TV.ae">
+    <title lang="en">خمسين دقيقة</title>
+    <desc lang="ar">لا يوجد وصف متاح.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261211180000 +0000" stop="20261211190000 +0000" channel="Almasirah.TV.ae">
+    <title lang="ar">جورنال تيليفيزييه</title>
+    <desc lang="ar">لا يوجد وصف متاح.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261211190000 +0000" stop="20261211200000 +0000" channel="Almasirah.TV.ae">
+    <title lang="en">مستقبل وطن</title>
+    <desc lang="ar">لا يوجد وصف متاح.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261211200000 +0000" stop="20261211200500 +0000" channel="Almasirah.TV.ae">
+    <title lang="en">موجز الأنباء</title>
+    <desc lang="ar">لا يوجد وصف متاح.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261211200500 +0000" stop="20261211210000 +0000" channel="Almasirah.TV.ae">
+    <title lang="en">عدسة سهيل</title>
+    <desc lang="ar">لا يوجد وصف متاح.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261211210000 +0000" stop="20261212130000 +0000" channel="Almasirah.TV.ae">
     <title lang="ar">جورنال تيليفيزييه</title>
     <desc lang="ar">لا يوجد وصف متاح.</desc>
     <category lang="en">Show</category>
@@ -48946,6 +49694,609 @@
     <desc lang="ar">مناقشة دينية لتثقيف المسلمين حول الفقه الإسلامي في مختلف جوانب الحياة اليومية، وشرح حقوق الأفراد ومسؤولياتهم في الإسلام.</desc>
     <category lang="en">Show</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261208003000 +0000" stop="20261208013000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">الرماية</title>
+    <desc lang="ar">في رحلته من صعيد مصر إلى القاهرة، بحثًا عن الانتقام، يلتقي جابر بمهرة، وهي أخت مخلصة مثقلة بمسؤولية الأسرة، وعلى الرغم من كل الصعاب، يبدأ الحب في التفتح بينهما. ياسمين عبد العزيز، أحمد العوضي، سهير المرشدي، إيمان السيد، تامر مجدي، ماجد المصري، انتصار، بدرية طلبة، مصطفى فكري، ناصر عبد الرحمن، ياسمين عبد العزيز، ياسمين عبد العزيز.</desc>
+    <date>2023</date>
+    <category lang="en">Series</category>
+    <category lang="en">Romance</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-118045.jpg" />
+  </programme>
+  <programme start="20261208013000 +0000" stop="20261208020000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">الخلاصة</title>
+    <desc lang="ar">مناظرة مناقشة آخر التطورات السياسية والاقتصادية والاجتماعية يوميًا واستضافة المعنيين بالحدث، بالإضافة إلى العديد من الخبراء الذين يساهمون بتحليلات متعمقة للقضايا الراهنة. أحمد اليمحي، عبادة الحمامي.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-87583.jpg" />
+  </programme>
+  <programme start="20261208020000 +0000" stop="20261208030000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">"سليبي هالو"</title>
+    <desc lang="ar">بعد قرنين ونصف قرن من وفاته، يستيقظ إيكابود كراين من قبره لحل لغز ناتج عن تعويذة دموية أُلقيت خلال الثورة. ويكتشف أنه عند استيقاظه، عاد الفارسُ بلا رأس لإرهاب المدينة. نيكول بيهاري، توم ميسون.</desc>
+    <date>2014</date>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+  </programme>
+  <programme start="20261208030000 +0000" stop="20261208040000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">الرؤيا العليا</title>
+    <desc lang="ar">يعود كوزاي إلى مسقط رأسه بعد 20 عامًا مع بناته الثلاث بعد أن تركته زوجته وتركتَه معدمًا، وهو غير مدرك أن تصرفه سيُشعل من جديد عداءً طويل الأمد بين عائلته وعائلة خطيبته السابقة، يلديز. إسماعيل دميرجي، أصليهان غونر.</desc>
+    <date>2019</date>
+    <category lang="en">Series</category>
+    <category lang="en">Romance</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+  </programme>
+  <programme start="20261208040000 +0000" stop="20261208050000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">فهد البطل</title>
+    <desc lang="ar">بعد أن شهد فهد مقتل والده واختطاف شقيقه، وسجنه للدفاع عن شرف أخته، شرع في السعي للانتقام، ومع ذلك، فإن أولئك الذين يثق بهم أكثر من غيرهم يخونونه، مما يدفعه إلى خوض معركة لا هوادة فيها. أحمد العوضي، ميرنا نور الدين.</desc>
+    <date>2025</date>
+    <category lang="en">Series</category>
+    <category lang="en">Action</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+  </programme>
+  <programme start="20261208050000 +0000" stop="20261208060000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">الرماية</title>
+    <desc lang="ar">في رحلته من صعيد مصر إلى القاهرة، بحثًا عن الانتقام، يلتقي جابر بمهرة، وهي أخت مخلصة مثقلة بمسؤولية الأسرة، وعلى الرغم من كل الصعاب، يبدأ الحب في التفتح بينهما. ياسمين عبد العزيز، أحمد العوضي، سهير المرشدي، إيمان السيد، تامر مجدي، ماجد المصري، انتصار، بدرية طلبة، مصطفى فكري، ناصر عبد الرحمن، ياسمين عبد العزيز، ياسمين عبد العزيز.</desc>
+    <date>2023</date>
+    <category lang="en">Series</category>
+    <category lang="en">Romance</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-118045.jpg" />
+  </programme>
+  <programme start="20261208060000 +0000" stop="20261208080000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">مانكوس</title>
+    <desc lang="en">Show Talented participants compete to perform Al Mankos melody one of Nabati's poetry melodies, which is the first of its kind in the Arab world. The winner is the one who can pass all stages of the competition.</desc>
+    <category lang="en">Game</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6192.svg" />
+  </programme>
+  <programme start="20261208080000 +0000" stop="20261208083000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">نَشْرَةٌ إخْبارِيّة</title>
+    <desc lang="en">Investigation Presenting the latest Arab and international developments in politics and economics and providing news reports and opinions of experts and specialists on significant events.</desc>
+    <category lang="en">News</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-156245.jpg" />
+  </programme>
+  <programme start="20261208083000 +0000" stop="20261208090000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">من المصدر</title>
+    <desc lang="en">Discusses the most important issues and events that concern public opinion, investigates them, and presents the facts while revealing secrets based on primary and official sources. Also interviews specialists and analyzes his findings. Maitha Sabah.</desc>
+    <date>2026</date>
+    <category lang="en">Show</category>
+    <category lang="en">Debate</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261208090000 +0000" stop="20261208100000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">أطلس الأماكن الملعونة</title>
+    <desc lang="en">History Follow the adventurer Sam Sheridan on his dangerous missions to discover the most cursed places in the world. He tells their stories, meets the people who live there, and with science, he tries to explain the curse's existence's reasons.</desc>
+    <category lang="en">Culture</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
+  </programme>
+  <programme start="20261208100000 +0000" stop="20261208110000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">الرؤيا العليا</title>
+    <desc lang="ar">يعود كوزاي إلى مسقط رأسه بعد 20 عامًا مع بناته الثلاث بعد أن تركته زوجته وتركتَه معدمًا، وهو غير مدرك أن تصرفه سيُشعل من جديد عداءً طويل الأمد بين عائلته وعائلة خطيبته السابقة، يلديز. إسماعيل دميرجي، أصليهان غونر.</desc>
+    <date>2019</date>
+    <category lang="en">Series</category>
+    <category lang="en">Romance</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+  </programme>
+  <programme start="20261208110000 +0000" stop="20261208113000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">نَشْرَةٌ إخْبارِيّة</title>
+    <desc lang="en">Investigation Presenting the latest Arab and international developments in politics and economics and providing news reports and opinions of experts and specialists on significant events.</desc>
+    <category lang="en">News</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-156245.jpg" />
+  </programme>
+  <programme start="20261208113000 +0000" stop="20261208120000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">أبوظبي من وراء الكواليس</title>
+    <desc lang="ar">الأفراد يتابع الفيلم العمال المتميزين والماهرين في عملهم في جميع أنحاء أبوظبي، بما في ذلك أولئك الذين يصممون وينفذون أعمدة الإنارة في المدينة، وأولئك الذين يتولون التخلص من النفايات الطبية، وعمال التوصيل، ودوريات فرسان أبوظبي، وغيرهم. عيسى الكعبي.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-2482894.jpg" />
+  </programme>
+  <programme start="20261208120000 +0000" stop="20261208130000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">الرماية</title>
+    <desc lang="ar">في رحلته من صعيد مصر إلى القاهرة، بحثًا عن الانتقام، يلتقي جابر بمهرة، وهي أخت مخلصة مثقلة بمسؤولية الأسرة، وعلى الرغم من كل الصعاب، يبدأ الحب في التفتح بينهما. ياسمين عبد العزيز، أحمد العوضي، سهير المرشدي، إيمان السيد، تامر مجدي، ماجد المصري، انتصار، بدرية طلبة، مصطفى فكري، ناصر عبد الرحمن، ياسمين عبد العزيز، ياسمين عبد العزيز.</desc>
+    <date>2023</date>
+    <category lang="en">Series</category>
+    <category lang="en">Romance</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-118045.jpg" />
+  </programme>
+  <programme start="20261208130000 +0000" stop="20261208140000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">فهد البطل</title>
+    <desc lang="ar">بعد أن شهد فهد مقتل والده واختطاف شقيقه، وسجنه للدفاع عن شرف أخته، شرع في السعي للانتقام، ومع ذلك، فإن أولئك الذين يثق بهم أكثر من غيرهم يخونونه، مما يدفعه إلى خوض معركة لا هوادة فيها. أحمد العوضي، ميرنا نور الدين.</desc>
+    <date>2025</date>
+    <category lang="en">Series</category>
+    <category lang="en">Action</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+  </programme>
+  <programme start="20261208140000 +0000" stop="20261208150000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">نَشْرَةٌ إخْبارِيّة</title>
+    <desc lang="en">Investigation Presenting the latest Arab and international developments in politics and economics and providing news reports and opinions of experts and specialists on significant events.</desc>
+    <category lang="en">News</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-156245.jpg" />
+  </programme>
+  <programme start="20261208150000 +0000" stop="20261208160000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">أبوظبي مساءً</title>
+    <desc lang="en">Debate It discusses the most important topics on the local scene, provides news on trends, fashion, art, sports, and technology, and showcases unique youth talents. Rehab abdullah, Mohamed Al Ajmani, Ziad Al Ayoubi, Rehab Abdullah.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-991302.jpg" />
+  </programme>
+  <programme start="20261208160000 +0000" stop="20261208170000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">الصفحة الرئيسية الأخبار الليلة</title>
+    <desc lang="en">A distinctive coverage of all the events and developments in the Arab area, especially the United Arab Emirates and the Gulf region. It also highlights the most important political, economic, and social news. Manal Ahmed.</desc>
+    <date>2007</date>
+    <category lang="en">News</category>
+    <category lang="en">Investigation</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-71651.jpg" />
+  </programme>
+  <programme start="20261208170000 +0000" stop="20261208183000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">أمير الشعراء</title>
+    <desc lang="en">Poets from across the Arab world showcase their finest classical Arabic poems before a jury, competing for the prestigious title of “Prince of Poets” and a substantial cash prize in the region's largest poetry competition.</desc>
+    <date>2026</date>
+    <category lang="en">Game</category>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6192.svg" />
+  </programme>
+  <programme start="20261208183000 +0000" stop="20261208190000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">الخلاصة</title>
+    <desc lang="ar">مناظرة مناقشة آخر التطورات السياسية والاقتصادية والاجتماعية يوميًا واستضافة المعنيين بالحدث، بالإضافة إلى العديد من الخبراء الذين يساهمون بتحليلات متعمقة للقضايا الراهنة. أحمد اليمحي، عبادة الحمامي.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-87583.jpg" />
+  </programme>
+  <programme start="20261208190000 +0000" stop="20261208200000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">الرؤيا العليا</title>
+    <desc lang="ar">يعود كوزاي إلى مسقط رأسه بعد 20 عامًا مع بناته الثلاث بعد أن تركته زوجته وتركتَه معدمًا، وهو غير مدرك أن تصرفه سيُشعل من جديد عداءً طويل الأمد بين عائلته وعائلة خطيبته السابقة، يلديز. إسماعيل دميرجي، أصليهان غونر.</desc>
+    <date>2019</date>
+    <category lang="en">Series</category>
+    <category lang="en">Romance</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+  </programme>
+  <programme start="20261208200000 +0000" stop="20261208210000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">"سليبي هالو"</title>
+    <desc lang="ar">بعد قرنين ونصف قرن من وفاته، يستيقظ إيكابود كراين من قبره لحل لغز ناتج عن تعويذة دموية أُلقيت خلال الثورة. ويكتشف أنه عند استيقاظه، عاد الفارسُ بلا رأس لإرهاب المدينة. نيكول بيهاري، توم ميسون.</desc>
+    <date>2014</date>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+  </programme>
+  <programme start="20261208210000 +0000" stop="20261208220000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">أبوظبي مساءً</title>
+    <desc lang="en">Debate It discusses the most important topics on the local scene, provides news on trends, fashion, art, sports, and technology, and showcases unique youth talents. Rehab abdullah, Mohamed Al Ajmani, Ziad Al Ayoubi, Rehab Abdullah.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-991302.jpg" />
+  </programme>
+  <programme start="20261208220000 +0000" stop="20261208230000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">الصفحة الرئيسية الأخبار الليلة</title>
+    <desc lang="en">A distinctive coverage of all the events and developments in the Arab area, especially the United Arab Emirates and the Gulf region. It also highlights the most important political, economic, and social news. Manal Ahmed.</desc>
+    <date>2007</date>
+    <category lang="en">News</category>
+    <category lang="en">Investigation</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-71651.jpg" />
+  </programme>
+  <programme start="20261208230000 +0000" stop="20261209005000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">أمير الشعراء</title>
+    <desc lang="en">Poets from across the Arab world showcase their finest classical Arabic poems before a jury, competing for the prestigious title of “Prince of Poets” and a substantial cash prize in the region's largest poetry competition.</desc>
+    <date>2026</date>
+    <category lang="en">Game</category>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6192.svg" />
+  </programme>
+  <programme start="20261209005000 +0000" stop="20261209013500 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">فهد البطل</title>
+    <desc lang="ar">بعد أن شهد فهد مقتل والده واختطاف شقيقه، وسجنه للدفاع عن شرف أخته، شرع في السعي للانتقام، ومع ذلك، فإن أولئك الذين يثق بهم أكثر من غيرهم يخونونه، مما يدفعه إلى خوض معركة لا هوادة فيها. أحمد العوضي، ميرنا نور الدين.</desc>
+    <date>2025</date>
+    <category lang="en">Series</category>
+    <category lang="en">Action</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+  </programme>
+  <programme start="20261209013500 +0000" stop="20261209020000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">الخلاصة</title>
+    <desc lang="ar">مناظرة مناقشة آخر التطورات السياسية والاقتصادية والاجتماعية يوميًا واستضافة المعنيين بالحدث، بالإضافة إلى العديد من الخبراء الذين يساهمون بتحليلات متعمقة للقضايا الراهنة. أحمد اليمحي، عبادة الحمامي.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-87583.jpg" />
+  </programme>
+  <programme start="20261209020000 +0000" stop="20261209030000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">"سليبي هالو"</title>
+    <desc lang="ar">بعد قرنين ونصف قرن من وفاته، يستيقظ إيكابود كراين من قبره لحل لغز ناتج عن تعويذة دموية أُلقيت خلال الثورة. ويكتشف أنه عند استيقاظه، عاد الفارسُ بلا رأس لإرهاب المدينة. نيكول بيهاري، توم ميسون.</desc>
+    <date>2014</date>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+  </programme>
+  <programme start="20261209030000 +0000" stop="20261209040000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">الرؤيا العليا</title>
+    <desc lang="ar">يعود كوزاي إلى مسقط رأسه بعد 20 عامًا مع بناته الثلاث بعد أن تركته زوجته وتركتَه معدمًا، وهو غير مدرك أن تصرفه سيُشعل من جديد عداءً طويل الأمد بين عائلته وعائلة خطيبته السابقة، يلديز. إسماعيل دميرجي، أصليهان غونر.</desc>
+    <date>2019</date>
+    <category lang="en">Series</category>
+    <category lang="en">Romance</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+  </programme>
+  <programme start="20261209040000 +0000" stop="20261209050000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">فهد البطل</title>
+    <desc lang="ar">بعد أن شهد فهد مقتل والده واختطاف شقيقه، وسجنه للدفاع عن شرف أخته، شرع في السعي للانتقام، ومع ذلك، فإن أولئك الذين يثق بهم أكثر من غيرهم يخونونه، مما يدفعه إلى خوض معركة لا هوادة فيها. أحمد العوضي، ميرنا نور الدين.</desc>
+    <date>2025</date>
+    <category lang="en">Series</category>
+    <category lang="en">Action</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+  </programme>
+  <programme start="20261209050000 +0000" stop="20261209060000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">الموجات</title>
+    <desc lang="ar">مناقشة القضايا الاجتماعية والأسرية لتحليل عوامل الخطر والأنماط السلوكية التي تهدد الروابط الأسرية والهياكل المجتمعية بمساعدة الخبراء والباحثين. أميرة محمد.</desc>
+    <date>2026</date>
+    <category lang="en">Show</category>
+    <category lang="en">Debate</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261209060000 +0000" stop="20261209070000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">غوك يطبخ الطعام الصيني</title>
+    <desc lang="ar">البرنامج بالنسبة لعشاق المطبخ الصيني، انضموا إلى غوك وان في رحلته حول العالم وهو يستكشف المطاعم الصينية في مختلف البلدان ويكتشف كيف تطورت الأطباق الصينية التقليدية لتناسب الثقافات المختلفة.</desc>
+    <category lang="en">Cooking</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6193.svg" />
+  </programme>
+  <programme start="20261209070000 +0000" stop="20261209080000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">قافية</title>
+    <desc lang="ar">الفنون استضافة متخصصين في الشعر والثقافة لمناقشة تفاصيل القصائد التقليدية وإبداع مختلف الشعراء في استخدام الوزن والقافية. كما يتعمق في تفاصيل رحلتهم ونجاحهم. عبد الله الكربي.</desc>
+    <category lang="en">Culture</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
+  </programme>
+  <programme start="20261209080000 +0000" stop="20261209083000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">نَشْرَةٌ إخْبارِيّة</title>
+    <desc lang="en">Investigation Presenting the latest Arab and international developments in politics and economics and providing news reports and opinions of experts and specialists on significant events.</desc>
+    <category lang="en">News</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6201.svg" />
+  </programme>
+  <programme start="20261209083000 +0000" stop="20261209100000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">أمير الشعراء</title>
+    <desc lang="en">Poets from across the Arab world showcase their finest classical Arabic poems before a jury, competing for the prestigious title of “Prince of Poets” and a substantial cash prize in the region's largest poetry competition.</desc>
+    <date>2026</date>
+    <category lang="en">Game</category>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6192.svg" />
+  </programme>
+  <programme start="20261209100000 +0000" stop="20261209110000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">الرؤيا العليا</title>
+    <desc lang="ar">يعود كوزاي إلى مسقط رأسه بعد 20 عامًا مع بناته الثلاث بعد أن تركته زوجته وتركتَه معدمًا، وهو غير مدرك أن تصرفه سيُشعل من جديد عداءً طويل الأمد بين عائلته وعائلة خطيبته السابقة، يلديز. إسماعيل دميرجي، أصليهان غونر.</desc>
+    <date>2019</date>
+    <category lang="en">Series</category>
+    <category lang="en">Romance</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+  </programme>
+  <programme start="20261209110000 +0000" stop="20261209113000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">نَشْرَةٌ إخْبارِيّة</title>
+    <desc lang="en">Investigation Presenting the latest Arab and international developments in politics and economics and providing news reports and opinions of experts and specialists on significant events.</desc>
+    <category lang="en">News</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6201.svg" />
+  </programme>
+  <programme start="20261209113000 +0000" stop="20261209120000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">من المصدر</title>
+    <desc lang="en">Discusses the most important issues and events that concern public opinion, investigates them, and presents the facts while revealing secrets based on primary and official sources. Also interviews specialists and analyzes his findings. Maitha Sabah.</desc>
+    <date>2026</date>
+    <category lang="en">Show</category>
+    <category lang="en">Debate</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261209120000 +0000" stop="20261209130000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">الممر</title>
+    <desc lang="en">People Inviting celebrities into categorized lanes to ask them personal questions regarding each category to get to know them better and learn from their experiences. Haytham Ezzo.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261209130000 +0000" stop="20261209140000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">فهد البطل</title>
+    <desc lang="ar">بعد أن شهد فهد مقتل والده واختطاف شقيقه، وسجنه للدفاع عن شرف أخته، شرع في السعي للانتقام، ومع ذلك، فإن أولئك الذين يثق بهم أكثر من غيرهم يخونونه، مما يدفعه إلى خوض معركة لا هوادة فيها. أحمد العوضي، ميرنا نور الدين.</desc>
+    <date>2025</date>
+    <category lang="en">Series</category>
+    <category lang="en">Action</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+  </programme>
+  <programme start="20261209140000 +0000" stop="20261209150000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">نَشْرَةٌ إخْبارِيّة</title>
+    <desc lang="en">Investigation Presenting the latest Arab and international developments in politics and economics and providing news reports and opinions of experts and specialists on significant events.</desc>
+    <category lang="en">News</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6201.svg" />
+  </programme>
+  <programme start="20261209150000 +0000" stop="20261209160000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">أبوظبي مساءً</title>
+    <desc lang="en">Debate It discusses the most important topics on the local scene, provides news on trends, fashion, art, sports, and technology, and showcases unique youth talents. Rehab abdullah, Mohamed Al Ajmani, Ziad Al Ayoubi, Rehab Abdullah.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261209160000 +0000" stop="20261209170000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">الصفحة الرئيسية الأخبار الليلة</title>
+    <desc lang="en">A distinctive coverage of all the events and developments in the Arab area, especially the United Arab Emirates and the Gulf region. It also highlights the most important political, economic, and social news. Manal Ahmed.</desc>
+    <date>2007</date>
+    <category lang="en">News</category>
+    <category lang="en">Investigation</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6201.svg" />
+  </programme>
+  <programme start="20261209170000 +0000" stop="20261209173000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">بيوتنا</title>
+    <desc lang="ar">التركيز على القضايا الاجتماعية الأكثر إلحاحًا التي يواجهها الناس من خلال سرد العديد من القصص الإنسانية واستضافة العديد من الخبراء لمناقشة الحلول الممكنة لكل مشكلة، وبالتالي إفادة المشاهدين. عبد الله الزرعوني.</desc>
+    <date>2026</date>
+    <category lang="en">Show</category>
+    <category lang="en">Debate</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261209173000 +0000" stop="20261209183000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">الرماية</title>
+    <desc lang="ar">في رحلته من صعيد مصر إلى القاهرة، بحثًا عن الانتقام، يلتقي جابر بمهرة، وهي أخت مخلصة مثقلة بمسؤولية الأسرة، وعلى الرغم من كل الصعاب، يبدأ الحب في التفتح بينهما. ياسمين عبد العزيز، أحمد العوضي، سهير المرشدي، إيمان السيد، تامر مجدي، ماجد المصري، انتصار، بدرية طلبة، مصطفى فكري، ناصر عبد الرحمن، ياسمين عبد العزيز، ياسمين عبد العزيز.</desc>
+    <date>2023</date>
+    <category lang="en">Series</category>
+    <category lang="en">Romance</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+  </programme>
+  <programme start="20261209183000 +0000" stop="20261209190000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">الخلاصة</title>
+    <desc lang="ar">مناظرة مناقشة آخر التطورات السياسية والاقتصادية والاجتماعية يوميًا واستضافة المعنيين بالحدث، بالإضافة إلى العديد من الخبراء الذين يساهمون بتحليلات متعمقة للقضايا الراهنة. أحمد اليمحي، عبادة الحمامي.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261209190000 +0000" stop="20261209200000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">الرؤيا العليا</title>
+    <desc lang="ar">يعود كوزاي إلى مسقط رأسه بعد 20 عامًا مع بناته الثلاث بعد أن تركته زوجته وتركتَه معدمًا، وهو غير مدرك أن تصرفه سيُشعل من جديد عداءً طويل الأمد بين عائلته وعائلة خطيبته السابقة، يلديز. إسماعيل دميرجي، أصليهان غونر.</desc>
+    <date>2019</date>
+    <category lang="en">Series</category>
+    <category lang="en">Romance</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+  </programme>
+  <programme start="20261209200000 +0000" stop="20261209210000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">"سليبي هالو"</title>
+    <desc lang="ar">بعد قرنين ونصف قرن من وفاته، يستيقظ إيكابود كراين من قبره لحل لغز ناتج عن تعويذة دموية أُلقيت خلال الثورة. ويكتشف أنه عند استيقاظه، عاد الفارسُ بلا رأس لإرهاب المدينة. نيكول بيهاري، توم ميسون.</desc>
+    <date>2013</date>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+  </programme>
+  <programme start="20261209210000 +0000" stop="20261209220000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">أبوظبي مساءً</title>
+    <desc lang="en">Debate It discusses the most important topics on the local scene, provides news on trends, fashion, art, sports, and technology, and showcases unique youth talents. Rehab abdullah, Mohamed Al Ajmani, Ziad Al Ayoubi, Rehab Abdullah.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261209220000 +0000" stop="20261209230000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">الصفحة الرئيسية الأخبار الليلة</title>
+    <desc lang="en">A distinctive coverage of all the events and developments in the Arab area, especially the United Arab Emirates and the Gulf region. It also highlights the most important political, economic, and social news. Manal Ahmed.</desc>
+    <date>2007</date>
+    <category lang="en">News</category>
+    <category lang="en">Investigation</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6201.svg" />
+  </programme>
+  <programme start="20261209230000 +0000" stop="20261209233000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">بيوتنا</title>
+    <desc lang="ar">التركيز على القضايا الاجتماعية الأكثر إلحاحًا التي يواجهها الناس من خلال سرد العديد من القصص الإنسانية واستضافة العديد من الخبراء لمناقشة الحلول الممكنة لكل مشكلة، وبالتالي إفادة المشاهدين. عبد الله الزرعوني.</desc>
+    <date>2026</date>
+    <category lang="en">Show</category>
+    <category lang="en">Debate</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261209233000 +0000" stop="20261210003000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">فهد البطل</title>
+    <desc lang="ar">بعد أن شهد فهد مقتل والده واختطاف شقيقه، وسجنه للدفاع عن شرف أخته، شرع في السعي للانتقام، ومع ذلك، فإن أولئك الذين يثق بهم أكثر من غيرهم يخونونه، مما يدفعه إلى خوض معركة لا هوادة فيها. أحمد العوضي، ميرنا نور الدين.</desc>
+    <date>2025</date>
+    <category lang="en">Series</category>
+    <category lang="en">Action</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+  </programme>
+  <programme start="20261210003000 +0000" stop="20261210012400 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">الرماية</title>
+    <desc lang="ar">في رحلته من صعيد مصر إلى القاهرة، بحثًا عن الانتقام، يلتقي جابر بمهرة، وهي أخت مخلصة مثقلة بمسؤولية الأسرة، وعلى الرغم من كل الصعاب، يبدأ الحب في التفتح بينهما. ياسمين عبد العزيز، أحمد العوضي، سهير المرشدي، إيمان السيد، تامر مجدي، ماجد المصري، انتصار، بدرية طلبة، مصطفى فكري، ناصر عبد الرحمن، ياسمين عبد العزيز، ياسمين عبد العزيز.</desc>
+    <date>2023</date>
+    <category lang="en">Series</category>
+    <category lang="en">Romance</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+  </programme>
+  <programme start="20261210012400 +0000" stop="20261210020000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">طاقم زهرة</title>
+    <desc lang="ar">تقديم أهم وأحدث الأخبار والموضوعات الترفيهية، مع تسليط الضوء أيضًا على المقابلات الجذابة التي نُشرت في الأصل في مجلة زهرة الخليج مع فنانات ونجوم إماراتيات من عالم الموضة والجمال. Rehab Abdullah.</desc>
+    <date>2026</date>
+    <category lang="en">Talk</category>
+    <category lang="en">Fashion</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6206.svg" />
+  </programme>
+  <programme start="20261210020000 +0000" stop="20261210030000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">"سليبي هالو"</title>
+    <desc lang="ar">بعد قرنين ونصف قرن من وفاته، يستيقظ إيكابود كراين من قبره لحل لغز ناتج عن تعويذة دموية أُلقيت خلال الثورة. ويكتشف أنه عند استيقاظه، عاد الفارسُ بلا رأس لإرهاب المدينة. نيكول بيهاري، توم ميسون.</desc>
+    <date>2014</date>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+  </programme>
+  <programme start="20261210030000 +0000" stop="20261210040000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">أطلس الأماكن الملعونة</title>
+    <desc lang="en">History Follow the adventurer Sam Sheridan on his dangerous missions to discover the most cursed places in the world. He tells their stories, meets the people who live there, and with science, he tries to explain the curse's existence's reasons.</desc>
+    <category lang="en">Culture</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
+  </programme>
+  <programme start="20261210040000 +0000" stop="20261210050000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">فهد البطل</title>
+    <desc lang="ar">بعد أن شهد فهد مقتل والده واختطاف شقيقه، وسجنه للدفاع عن شرف أخته، شرع في السعي للانتقام، ومع ذلك، فإن أولئك الذين يثق بهم أكثر من غيرهم يخونونه، مما يدفعه إلى خوض معركة لا هوادة فيها. أحمد العوضي، ميرنا نور الدين.</desc>
+    <date>2025</date>
+    <category lang="en">Series</category>
+    <category lang="en">Action</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+  </programme>
+  <programme start="20261210050000 +0000" stop="20261210055500 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">الرماية</title>
+    <desc lang="ar">في رحلته من صعيد مصر إلى القاهرة، بحثًا عن الانتقام، يلتقي جابر بمهرة، وهي أخت مخلصة مثقلة بمسؤولية الأسرة، وعلى الرغم من كل الصعاب، يبدأ الحب في التفتح بينهما. ياسمين عبد العزيز، أحمد العوضي، سهير المرشدي، إيمان السيد، تامر مجدي، ماجد المصري، انتصار، بدرية طلبة، مصطفى فكري، ناصر عبد الرحمن، ياسمين عبد العزيز، ياسمين عبد العزيز.</desc>
+    <date>2023</date>
+    <category lang="en">Series</category>
+    <category lang="en">Romance</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+  </programme>
+  <programme start="20261210055500 +0000" stop="20261210070400 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">الممر</title>
+    <desc lang="en">People Inviting celebrities into categorized lanes to ask them personal questions regarding each category to get to know them better and learn from their experiences. Haytham Ezzo.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210070400 +0000" stop="20261210080000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">الموجات</title>
+    <desc lang="ar">مناقشة القضايا الاجتماعية والأسرية لتحليل عوامل الخطر والأنماط السلوكية التي تهدد الروابط الأسرية والهياكل المجتمعية بمساعدة الخبراء والباحثين. أميرة محمد.</desc>
+    <date>2026</date>
+    <category lang="en">Show</category>
+    <category lang="en">Debate</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210080000 +0000" stop="20261210083000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">نَشْرَةٌ إخْبارِيّة</title>
+    <desc lang="en">Investigation Presenting the latest Arab and international developments in politics and economics and providing news reports and opinions of experts and specialists on significant events.</desc>
+    <category lang="en">News</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6201.svg" />
+  </programme>
+  <programme start="20261210083000 +0000" stop="20261210084300 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">دقائق</title>
+    <desc lang="en">In just a few minutes, the most significant scientific achievements and technological innovations around the world are discussed. It also explains some scientific phenomena and terms so that non-specialized people can understand. Mohamed Rabie.</desc>
+    <date>2026</date>
+    <category lang="en">Show</category>
+    <category lang="en">Sciences</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210084300 +0000" stop="20261210091000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">صلاة الجمعة.</title>
+    <desc lang="en">Prayers A live broadcast of the weekly Friday Prayer captures the communal spirit and spiritual devotion of Muslims around the world as they gather in mosques to connect with their faith.</desc>
+    <category lang="en">Religion</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6202.svg" />
+  </programme>
+  <programme start="20261210091000 +0000" stop="20261210093200 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">النسائم</title>
+    <desc lang="ar">مناقشة أهم الموضوعات المجتمعية والأسرية، ولا سيما العلاقات الزوجية والطريقة الصحيحة لضمان السلامة النفسية والبدنية للأطفال، من منظور إسلامي، بالاستناد إلى القرآن والسنة. جورج صقر، ماريا الحطالي.</desc>
+    <date>2025</date>
+    <category lang="en">Show</category>
+    <category lang="en">Debate</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210093200 +0000" stop="20261210100000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">بيوتنا</title>
+    <desc lang="ar">التركيز على القضايا الاجتماعية الأكثر إلحاحًا التي يواجهها الناس من خلال سرد العديد من القصص الإنسانية واستضافة العديد من الخبراء لمناقشة الحلول الممكنة لكل مشكلة، وبالتالي إفادة المشاهدين. عبد الله الزرعوني.</desc>
+    <date>2026</date>
+    <category lang="en">Show</category>
+    <category lang="en">Debate</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+    <episode-num system="onscreen">E12</episode-num>
+  </programme>
+  <programme start="20261210100000 +0000" stop="20261210110000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">قافية</title>
+    <desc lang="ar">الفنون استضافة متخصصين في الشعر والثقافة لمناقشة تفاصيل القصائد التقليدية وإبداع مختلف الشعراء في استخدام الوزن والقافية. كما يتعمق في تفاصيل رحلتهم ونجاحهم. عبد الله الكربي.</desc>
+    <category lang="en">Culture</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
+  </programme>
+  <programme start="20261210110000 +0000" stop="20261210113000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">نَشْرَةٌ إخْبارِيّة</title>
+    <desc lang="en">Investigation Presenting the latest Arab and international developments in politics and economics and providing news reports and opinions of experts and specialists on significant events.</desc>
+    <category lang="en">News</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6201.svg" />
+  </programme>
+  <programme start="20261210113000 +0000" stop="20261210115000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">أبوظبي من وراء الكواليس</title>
+    <desc lang="ar">الأفراد يتابع الفيلم العمال المتميزين والماهرين في عملهم في جميع أنحاء أبوظبي، بما في ذلك أولئك الذين يصممون وينفذون أعمدة الإنارة في المدينة، وأولئك الذين يتولون التخلص من النفايات الطبية، وعمال التوصيل، ودوريات فرسان أبوظبي، وغيرهم. عيسى الكعبي.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210115000 +0000" stop="20261210120000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">الشباب الإماراتي</title>
+    <desc lang="en">Some distinguished Emirati youth share stories of their excellence and distinction in various fields, not only inside the country but also outside. They offer essential advice to their peers to achieve their goals. Ahmed Bin Hyay Almansoury.</desc>
+    <date>2023</date>
+    <category lang="en">Show</category>
+    <category lang="en">People</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210120000 +0000" stop="20261210130000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">الرماية</title>
+    <desc lang="ar">في رحلته من صعيد مصر إلى القاهرة، بحثًا عن الانتقام، يلتقي جابر بمهرة، وهي أخت مخلصة مثقلة بمسؤولية الأسرة، وعلى الرغم من كل الصعاب، يبدأ الحب في التفتح بينهما. ياسمين عبد العزيز، أحمد العوضي، سهير المرشدي، إيمان السيد، تامر مجدي، ماجد المصري، انتصار، بدرية طلبة، مصطفى فكري، ناصر عبد الرحمن، ياسمين عبد العزيز، ياسمين عبد العزيز.</desc>
+    <date>2023</date>
+    <category lang="en">Series</category>
+    <category lang="en">Romance</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+  </programme>
+  <programme start="20261210130000 +0000" stop="20261210140000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">فهد البطل</title>
+    <desc lang="ar">بعد أن شهد فهد مقتل والده واختطاف شقيقه، وسجنه للدفاع عن شرف أخته، شرع في السعي للانتقام، ومع ذلك، فإن أولئك الذين يثق بهم أكثر من غيرهم يخونونه، مما يدفعه إلى خوض معركة لا هوادة فيها. أحمد العوضي، ميرنا نور الدين.</desc>
+    <date>2025</date>
+    <category lang="en">Series</category>
+    <category lang="en">Action</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+  </programme>
+  <programme start="20261210140000 +0000" stop="20261210150000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">نَشْرَةٌ إخْبارِيّة</title>
+    <desc lang="en">Investigation Presenting the latest Arab and international developments in politics and economics and providing news reports and opinions of experts and specialists on significant events.</desc>
+    <category lang="en">News</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6201.svg" />
+  </programme>
+  <programme start="20261210150000 +0000" stop="20261210160000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">أبوظبي مساءً</title>
+    <desc lang="en">Debate It discusses the most important topics on the local scene, provides news on trends, fashion, art, sports, and technology, and showcases unique youth talents. Rehab abdullah, Mohamed Al Ajmani, Ziad Al Ayoubi, Rehab Abdullah.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210160000 +0000" stop="20261210170000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">الصفحة الرئيسية الأخبار الليلة</title>
+    <desc lang="en">A distinctive coverage of all the events and developments in the Arab area, especially the United Arab Emirates and the Gulf region. It also highlights the most important political, economic, and social news. Manal Ahmed.</desc>
+    <date>2007</date>
+    <category lang="en">News</category>
+    <category lang="en">Investigation</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6201.svg" />
+  </programme>
+  <programme start="20261210170000 +0000" stop="20261210173000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">طاقم زهرة</title>
+    <desc lang="ar">تقديم أهم وأحدث الأخبار والموضوعات الترفيهية، مع تسليط الضوء أيضًا على المقابلات الجذابة التي نُشرت في الأصل في مجلة زهرة الخليج مع فنانات ونجوم إماراتيات من عالم الموضة والجمال. Rehab Abdullah.</desc>
+    <date>2026</date>
+    <category lang="en">Talk</category>
+    <category lang="en">Fashion</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6206.svg" />
+  </programme>
+  <programme start="20261210173000 +0000" stop="20261210183300 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">الرماية</title>
+    <desc lang="ar">في رحلته من صعيد مصر إلى القاهرة، بحثًا عن الانتقام، يلتقي جابر بمهرة، وهي أخت مخلصة مثقلة بمسؤولية الأسرة، وعلى الرغم من كل الصعاب، يبدأ الحب في التفتح بينهما. ياسمين عبد العزيز، أحمد العوضي، سهير المرشدي، إيمان السيد، تامر مجدي، ماجد المصري، انتصار، بدرية طلبة، مصطفى فكري، ناصر عبد الرحمن، ياسمين عبد العزيز، ياسمين عبد العزيز.</desc>
+    <date>2023</date>
+    <category lang="en">Series</category>
+    <category lang="en">Romance</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+  </programme>
+  <programme start="20261210183300 +0000" stop="20261210190000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">أبوظبي من وراء الكواليس</title>
+    <desc lang="ar">الأفراد يتابع الفيلم العمال المتميزين والماهرين في عملهم في جميع أنحاء أبوظبي، بما في ذلك أولئك الذين يصممون وينفذون أعمدة الإنارة في المدينة، وأولئك الذين يتولون التخلص من النفايات الطبية، وعمال التوصيل، ودوريات فرسان أبوظبي، وغيرهم. عيسى الكعبي.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210190000 +0000" stop="20261210200000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">الرؤيا العليا</title>
+    <desc lang="ar">يعود كوزاي إلى مسقط رأسه بعد 20 عامًا مع بناته الثلاث بعد أن تركته زوجته وتركتَه معدمًا، وهو غير مدرك أن تصرفه سيُشعل من جديد عداءً طويل الأمد بين عائلته وعائلة خطيبته السابقة، يلديز. إسماعيل دميرجي، أصليهان غونر.</desc>
+    <date>2019</date>
+    <category lang="en">Series</category>
+    <category lang="en">Romance</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+  </programme>
+  <programme start="20261210200000 +0000" stop="20261210210000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">"سليبي هالو"</title>
+    <desc lang="ar">بعد قرنين ونصف قرن من وفاته، يستيقظ إيكابود كراين من قبره لحل لغز ناتج عن تعويذة دموية أُلقيت خلال الثورة. ويكتشف أنه عند استيقاظه، عاد الفارسُ بلا رأس لإرهاب المدينة. نيكول بيهاري، توم ميسون.</desc>
+    <date>2014</date>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
+  </programme>
+  <programme start="20261210210000 +0000" stop="20261210220000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">أبوظبي مساءً</title>
+    <desc lang="en">Debate It discusses the most important topics on the local scene, provides news on trends, fashion, art, sports, and technology, and showcases unique youth talents. Rehab abdullah, Mohamed Al Ajmani, Ziad Al Ayoubi, Rehab Abdullah.</desc>
+    <category lang="en">Show</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
+  </programme>
+  <programme start="20261210220000 +0000" stop="20261210230000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">الصفحة الرئيسية الأخبار الليلة</title>
+    <desc lang="en">A distinctive coverage of all the events and developments in the Arab area, especially the United Arab Emirates and the Gulf region. It also highlights the most important political, economic, and social news. Manal Ahmed.</desc>
+    <date>2007</date>
+    <category lang="en">News</category>
+    <category lang="en">Investigation</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6201.svg" />
+  </programme>
+  <programme start="20261210230000 +0000" stop="20261210233000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">طاقم زهرة</title>
+    <desc lang="ar">تقديم أهم وأحدث الأخبار والموضوعات الترفيهية، مع تسليط الضوء أيضًا على المقابلات الجذابة التي نُشرت في الأصل في مجلة زهرة الخليج مع فنانات ونجوم إماراتيات من عالم الموضة والجمال. Rehab Abdullah.</desc>
+    <date>2026</date>
+    <category lang="en">Talk</category>
+    <category lang="en">Fashion</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6206.svg" />
+  </programme>
+  <programme start="20261210233000 +0000" stop="20261211003000 +0000" channel="Al.Qamar.TV.ae">
+    <title lang="ar">فهد البطل</title>
+    <desc lang="ar">بعد أن شهد فهد مقتل والده واختطاف شقيقه، وسجنه للدفاع عن شرف أخته، شرع في السعي للانتقام، ومع ذلك، فإن أولئك الذين يثق بهم أكثر من غيرهم يخونونه، مما يدفعه إلى خوض معركة لا هوادة فيها. أحمد العوضي، ميرنا نور الدين.</desc>
+    <date>2025</date>
+    <category lang="en">Series</category>
+    <category lang="en">Action</category>
+    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
   </programme>
   <programme start="20261208003000 +0000" stop="20261208013000 +0000" channel="Imam.Hussein.TV.2.ae">
     <title lang="ar">الرماية</title>
