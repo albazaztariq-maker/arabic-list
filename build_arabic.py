@@ -207,12 +207,30 @@ PIN_OVERRIDE = {
  "rotana cinema egypt": "https://shls-rotanacinema-egy-prod-dub.shahid.net/out/v1/c39c0ecbcbdb46e890e91106776397a8/index.m3u8",
  "rotana khalijia": "https://shls-rotanakhalijia-prod-dub.shahid.net/out/v1/a639fd49db684f1b8c063d398101a888/index.m3u8",
 }
+
+def _base(nm):
+    return re.sub(r"\s*\(\d{3,4}p\)\s*$", "", nm).strip().lower()
+SHAHID_CATS = {
+ "أفلام": {"aflam", "movies action", "movies thriller", "mbc bollywood", "mbc max", "rotana cinema ksa", "rotana cinema egypt", "rotana classic", "rotana+"},
+ "مسلسلات ودراما": {"bab al hara", "maraya", "thikrayat tv", "mbc drama", "mbc drama uae", "mbc drama usa", "mbc+ drama", "mbc masr drama", "rotana khalijia", "rotana drama"},
+ "MBC": {"mbc 1", "mbc 1 egypt", "mbc 1 na", "mbc 1 egypt na", "mbc 2", "mbc action", "mbc 4", "mbc 5", "mbc iraq", "mbc masr", "mbc masr 2", "mbc masr usa", "mbc persia"},
+ "أطفال": {"mbc 3"},
+ "موسيقى وطرب": {"mbc mood"},
+}
+def shahid_group(nm, url):
+    if "shahid.net" not in url and "edgenextcdn.net" not in url:
+        return None
+    b = _base(nm)
+    for g, names in SHAHID_CATS.items():
+        if b in names:
+            return "شاهد | " + g
+    return "شاهد | عامة وأخبار"
 out = ["#EXTM3U"]
 for nm, url, p, logo in kept:
     tag = f" ({p}p)" if p else ""
     if nm.rstrip().endswith(str(p)): tag = ""  # name already carries the resolution
     la = f' tvg-logo="{logo}"' if logo else ''
-    out.append(f'#EXTINF:-1{la} group-title="عربية عالية الجودة",{nm}{tag}')
+    out.append(f'#EXTINF:-1{la} group-title="{shahid_group(nm, url) or "عربية عالية الجودة"}",{nm}{tag}')
     out.append(url)
 SHAHID_EXTRA = [
  ("MBC 4 (1080p)", "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8", "https://i.imgur.com/BcXASJp.png"),
@@ -226,7 +244,7 @@ _kept_names = {re.sub(r"\s*\(\d{3,4}p\)\s*$", "", n).lower() for n, _, _, _ in k
 for nm, u, lg in SHAHID_EXTRA:
     if re.sub(r"\s*\(\d{3,4}p\)\s*$", "", nm).lower() in _kept_names: continue
     la = f' tvg-logo="{lg}"' if lg else ''
-    out.append(f'#EXTINF:-1{la} group-title="عربية عالية الجودة",{nm}')
+    out.append(f'#EXTINF:-1{la} group-title="{shahid_group(nm, u) or "عربية عالية الجودة"}",{nm}')
     out.append(u)
 for nm, u, ref in EXTRA_PINS:
     attr = f' http-referrer="{ref}"' if ref else ''
@@ -249,12 +267,13 @@ _pin_names = {clean(e["name"]).lower() for e in pinned}
 for nm, u, lg in SHAHID_TVCHECK:
     if nm.lower() in _pin_names: continue
     la = f' tvg-logo="{lg}"' if lg else ''
-    out.append(f'#EXTINF:-1{la} group-title="قنوات للتجربة على التلفزيون",{nm}')
+    out.append(f'#EXTINF:-1{la} group-title="{shahid_group(nm, u) or "قنوات للتجربة على التلفزيون"}",{nm}')
     out.append(u)
 for e in pinned:
     _lg = e.get("logo")
     _la = f' tvg-logo="{_lg}"' if _lg else ''
-    out.append(f'#EXTINF:-1{_la} group-title="قنوات للتجربة على التلفزيون",{clean(e["name"])}')
-    out.append(PIN_OVERRIDE.get(clean(e["name"]).lower(), e["url"]))
+    _fu = PIN_OVERRIDE.get(clean(e["name"]).lower(), e["url"])
+    out.append(f'#EXTINF:-1{_la} group-title="{shahid_group(clean(e["name"]), _fu) or "قنوات للتجربة على التلفزيون"}",{clean(e["name"])}')
+    out.append(_fu)
 open(OUT, "w").write("\n".join(out) + "\n")
 print("wrote", OUT, "total:", len(kept) + len(pinned))
