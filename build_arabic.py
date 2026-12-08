@@ -217,6 +217,10 @@ SHAHID_CATS = {
  "أطفال": {"mbc 3"},
  "موسيقى وطرب": {"mbc mood", "fairuz", "majid al mohandis", "rabeh saqer", "tarab"},
 }
+def family_group(nm):
+    if _base(nm) in {"asharq news", "asharq discovery", "asharq documentary"}:
+        return "الشرق"
+    return None
 def shahid_group(nm, url):
     if "shahid.net" not in url and "edgenextcdn.net" not in url:
         return None
@@ -230,7 +234,7 @@ for nm, url, p, logo in kept:
     tag = f" ({p}p)" if p else ""
     if nm.rstrip().endswith(str(p)): tag = ""  # name already carries the resolution
     la = f' tvg-logo="{logo}"' if logo else ''
-    out.append(f'#EXTINF:-1{la} group-title="{shahid_group(nm, url) or "عربية عالية الجودة"}",{nm}{tag}')
+    out.append(f'#EXTINF:-1{la} group-title="{family_group(nm) or shahid_group(nm, url) or "عربية عالية الجودة"}",{nm}{tag}')
     out.append(url)
 SHAHID_EXTRA = [
  ("MBC 4 (1080p)", "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8", "https://i.imgur.com/BcXASJp.png"),
@@ -245,6 +249,14 @@ for nm, u, lg in SHAHID_EXTRA:
     if re.sub(r"\s*\(\d{3,4}p\)\s*$", "", nm).lower() in _kept_names: continue
     la = f' tvg-logo="{lg}"' if lg else ''
     out.append(f'#EXTINF:-1{la} group-title="{shahid_group(nm, u) or "عربية عالية الجودة"}",{nm}')
+    out.append(u)
+FAMILY_EXTRA = [
+ ("Asharq Documentary (1080p)", "https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8", "https://i.imgur.com/v6VsFEt.png"),
+]
+for nm, u, lg in FAMILY_EXTRA:
+    if re.sub(r"\s*\(\d{3,4}p\)\s*$", "", nm).lower() in _kept_names: continue
+    la = f' tvg-logo="{lg}"' if lg else ''
+    out.append(f'#EXTINF:-1{la} group-title="الشرق",{nm}')
     out.append(u)
 for nm, u, ref in EXTRA_PINS:
     attr = f' http-referrer="{ref}"' if ref else ''
