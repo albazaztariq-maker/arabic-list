@@ -190,13 +190,13 @@ for _i, _r in enumerate(kept):
         kept.insert(_i + 1, WILD); break
 else:
     kept.append(WILD)
-MBCA = ("MBC Action HD 1080", "https://shls-mbcaction-prod-dub.shahid.net/out/v1/68dd761538e5460096c42422199d050b/index.m3u8", 0, "https://i.imgur.com/OWZAghw.png")
-if not any(r[0].lower() == "mbc action" for r in kept):
-    _mbc = [i for i, r in enumerate(kept) if r[0].lower().startswith("mbc")]
-    MBC2 = ("MBC 2 HD 1080", "https://shls-mbc2-prod-dub.shahid.net/out/v1/b4befe19798745fe986f5a9bfba62126/index.m3u8", 0, "https://i.imgur.com/n9mSHuP.png")
-    if _mbc: kept.insert(_mbc[-1] + 1, MBC2)
-    if _mbc: kept.insert(_mbc[-1] + 2, MBCA)
-    else: kept.append(MBCA)
+# MBC 2 + MBC Action: Shahid prod-dub feeds verified DEAD from MENA probes (Baghdad/Dubai,
+# 2026-12-08: MBC2 no connection, Action HTTP 403; relays and tvanywhere also dead).
+# Kept in the TV-check group only, in case a working source returns.
+MBC_DEAD = [
+ ("MBC 2 HD 1080", "https://shls-mbc2-prod-dub.shahid.net/out/v1/b4befe19798745fe986f5a9bfba62126/index.m3u8", "https://i.imgur.com/n9mSHuP.png"),
+ ("MBC Action HD 1080", "https://shls-mbcaction-prod-dub.shahid.net/out/v1/68dd761538e5460096c42422199d050b/index.m3u8", "https://i.imgur.com/OWZAghw.png"),
+]
 SHAHID = {
  "rotana cinema ksa": ("https://shls-rotanacinema-ksa-prod-dub.shahid.net/out/v1/6cee1c57ea7841e697eb15cefc98e0a6/index.m3u8", 1080),
  "rotana classic": ("https://shls-rotanaclassic-prod-dub.shahid.net/out/v1/4eebed211c8441228321b4f67a46c5a5/index.m3u8", 1080),
@@ -212,10 +212,10 @@ def _base(nm):
     return re.sub(r"\s*\(\d{3,4}p\)\s*$", "", nm).strip().lower()
 SHAHID_CATS = {
  "أفلام": {"aflam", "movies action", "movies thriller", "mbc bollywood", "mbc max", "rotana cinema ksa", "rotana cinema egypt", "rotana classic", "rotana+"},
- "مسلسلات ودراما": {"bab al hara", "maraya", "thikrayat tv", "mbc drama", "mbc drama uae", "mbc drama usa", "mbc+ drama", "mbc masr drama", "rotana khalijia", "rotana drama"},
+ "مسلسلات ودراما": {"bab al hara", "maraya", "thikrayat tv", "mbc drama", "mbc drama uae", "mbc drama (united arab emirates)", "mbc drama usa", "mbc+ drama", "mbc masr drama", "rotana khalijia", "rotana drama"},
  "MBC": {"mbc 1", "mbc 1 egypt", "mbc 1 na", "mbc 1 egypt na", "mbc 2", "mbc action", "mbc 4", "mbc 5", "mbc iraq", "mbc masr", "mbc masr 2", "mbc masr usa", "mbc persia"},
  "أطفال": {"mbc 3"},
- "موسيقى وطرب": {"mbc mood"},
+ "موسيقى وطرب": {"mbc mood", "fairuz", "majid al mohandis", "rabeh saqer", "tarab"},
 }
 def shahid_group(nm, url):
     if "shahid.net" not in url and "edgenextcdn.net" not in url:
@@ -268,6 +268,12 @@ for nm, u, lg in SHAHID_TVCHECK:
     if nm.lower() in _pin_names: continue
     la = f' tvg-logo="{lg}"' if lg else ''
     out.append(f'#EXTINF:-1{la} group-title="{shahid_group(nm, u) or "قنوات للتجربة على التلفزيون"}",{nm}')
+    out.append(u)
+for nm, u, lg in MBC_DEAD:
+    _k = re.sub(r"\s*(hd\s*)?\d{3,4}\s*$", "", nm.lower())
+    if _k in _kept_names: continue
+    la = f' tvg-logo="{lg}"' if lg else ''
+    out.append(f'#EXTINF:-1{la} group-title="قنوات للتجربة على التلفزيون",{nm}')
     out.append(u)
 for e in pinned:
     _lg = e.get("logo")
