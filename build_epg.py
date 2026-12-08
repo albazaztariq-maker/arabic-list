@@ -40,6 +40,7 @@ ALIASES = {
     "mbc 3": "MBC.3.ae",
     "mbc bollywood": "MBC.Bollywood.ae",
     "mbc max": "MBC.Max.ae",
+    "asharq documentary": "Asharq.Documentary.HD.ae",
 }
 
 
