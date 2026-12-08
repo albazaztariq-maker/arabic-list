@@ -190,10 +190,12 @@ for _i, _r in enumerate(kept):
         kept.insert(_i + 1, WILD); break
 else:
     kept.append(WILD)
-MBCA = ("MBC Action HD 1080", "http://37.122.156.107:4000/play/a07h/index.m3u8", 0, "")
+MBCA = ("MBC Action HD 1080", "https://shls-mbcaction-prod-dub.shahid.net/out/v1/68dd761538e5460096c42422199d050b/index.m3u8", 0, "https://i.imgur.com/OWZAghw.png")
 if not any(r[0].lower() == "mbc action" for r in kept):
     _mbc = [i for i, r in enumerate(kept) if r[0].lower().startswith("mbc")]
-    if _mbc: kept.insert(_mbc[-1] + 1, MBCA)
+    MBC2 = ("MBC 2 HD 1080", "https://shls-mbc2-prod-dub.shahid.net/out/v1/b4befe19798745fe986f5a9bfba62126/index.m3u8", 0, "https://i.imgur.com/n9mSHuP.png")
+    if _mbc: kept.insert(_mbc[-1] + 1, MBC2)
+    if _mbc: kept.insert(_mbc[-1] + 2, MBCA)
     else: kept.append(MBCA)
 out = ["#EXTM3U"]
 for nm, url, p, logo in kept:
