@@ -36,6 +36,10 @@ ALIASES = {
     "national geographic abu dhabi": "Nat.Geo.Abu.Dhabi.HD.ae",
     "mbc action 1080": "MBC.Action.ae",
     "mbc 2 1080": "MBC.2.ae",
+    "mbc 4": "MBC.4.ae",
+    "mbc 3": "MBC.3.ae",
+    "mbc bollywood": "MBC.Bollywood.ae",
+    "mbc max": "MBC.Max.ae",
 }
 
 
