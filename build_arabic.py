@@ -20,7 +20,12 @@ PINNED = ["abu dhabi tv","abu dhabi sports 1","abu dhabi sports 2","dubai tv","d
           "al-sharqiya news","al-sharqiya","al sharqiya","al sharqiya news",
           "rotana cinema egypt","rotana comedy","rotana drama","rotana khalijia",
           "rotana cinema egypt","rotana comedy","rotana drama","rotana khalijia", "national geographic abu dhabi"]
-SPECIAL = re.compile(r"rotana|\bosn\b|star action|nrt", re.I)  # kept from 540p up / unmeasured
+SPECIAL = re.compile(r"rotana|\bosn\b|star action|nrt|bbc earth|nat geo|national geographic|animal planet|travel channel|food network|hgtv|\btlc\b|cartoon network|\btcm\b|sudan|tayba|mcm top|cinema 1", re.I)  # kept from 540p up / unmeasured
+
+_country_by_url = {}
+_country_by_name = {}
+_cat_by_url = {}
+_cat_by_name = {}
 
 # Kurdish sports from inside Kurdistan (streams published on MYTVO) - pinned in his order, event-based
 EXTRA_PINS = [
@@ -54,6 +59,8 @@ def parse(text):
             if m: ref = m.group(1)
             m = re.search(r'tvg-logo="([^"]+)"', ln)
             logo = m.group(1) if m else None
+            gm = re.search(r'group-title="([^"]*)"', ln)
+            group = gm.group(1) if gm else ""
             i += 1; url = None
             while i < len(lines):
                 l2 = lines[i]
@@ -65,7 +72,7 @@ def parse(text):
                     i += 1
                 elif l2.strip() == "" or l2.startswith("#"): i += 1
                 else: url = l2.strip(); i += 1; break
-            if url: out.append({"name": name, "url": url, "ua": ua, "ref": ref, "logo": logo})
+            if url: out.append({"name": name, "url": url, "ua": ua, "ref": ref, "logo": logo, "group": group})
         else: i += 1
     return out
 
@@ -132,13 +139,117 @@ def test(ch):
     except Exception:
         return (ch, 0, False)
 
+# ---- Country | category grouping (2026-12-17, Hussein's request) ----
+# Country is the main group name, programme type inside it, famous-playlist style.
+COUNTRY_AR = {
+ "iraq":"العراق","saudi arabia":"السعودية","egypt":"مصر","united arab emirates":"الإمارات",
+ "qatar":"قطر","kuwait":"الكويت","jordan":"الأردن","lebanon":"لبنان","syria":"سوريا",
+ "palestine":"فلسطين","yemen":"اليمن","oman":"عُمان","bahrain":"البحرين","algeria":"الجزائر",
+ "morocco":"المغرب","tunisia":"تونس","libya":"ليبيا","sudan":"السودان","south sudan":"جنوب السودان",
+ "mauritania":"موريتانيا","czechia":"التشيك","czech republic":"التشيك","france":"فرنسا",
+ "united kingdom":"بريطانيا","united states":"أمريكا","germany":"ألمانيا","turkey":"تركيا",
+ "iran":"إيران","israel":"فلسطين","cyprus":"قبرص","greece":"اليونان","sweden":"السويد",
+ "australia":"أستراليا","philippines":"الفلبين","international":"دولي","belgium":"بلجيكا",
+ "brazil":"البرازيل","monaco":"موناكو","portugal":"البرتغال","switzerland":"سويسرا",
+ "canada":"كندا","turkiye":"تركيا","afghanistan":"أفغانستان","western sahara":"الصحراء الغربية","india":"الهند","pakistan":"باكستان","spain":"إسبانيا","italy":"إيطاليا",
+ "netherlands":"هولندا","russia":"روسيا","china":"الصين","japan":"اليابان","south korea":"كوريا الجنوبية",
+}
+COUNTRY_RANK = ["العراق","السعودية","مصر","الإمارات","قطر","الكويت","الأردن","لبنان","سوريا","فلسطين",
+ "اليمن","عُمان","البحرين","الجزائر","المغرب","تونس","ليبيا","السودان","جنوب السودان","موريتانيا",
+ "التشيك","فرنسا","بريطانيا","أمريكا"]
+CAT_RANK = ["رياضة","أفلام","مسلسلات ودراما","وثائقيات واكتشاف","أطفال","أخبار","موسيقى وطرب",
+ "طبخ ومنزل","سفر وسياحة","دينية","ثقافة وتعليم","ترفيه","عامة"]
+CAT_INDEX_AR = {"sports":"رياضة","movies":"أفلام","series":"مسلسلات ودراما","documentary":"وثائقيات واكتشاف",
+ "science":"وثائقيات واكتشاف","outdoor":"وثائقيات واكتشاف","kids":"أطفال","animation":"أطفال",
+ "news":"أخبار","business":"أخبار","weather":"أخبار","music":"موسيقى وطرب","cooking":"طبخ ومنزل",
+ "lifestyle":"طبخ ومنزل","travel":"سفر وسياحة","religious":"دينية","culture":"ثقافة وتعليم",
+ "education":"ثقافة وتعليم","entertainment":"ترفيه","comedy":"ترفيه","family":"ترفيه",
+ "classic":"أفلام","general":"عامة","undefined":"عامة","public":"عامة","legislative":"عامة",
+ "shop":"عامة","relax":"موسيقى وطرب","auto":"رياضة"}
+def _load_lookups():
+    try:
+        for e in parse(fetch_text("https://iptv-org.github.io/iptv/index.category.m3u")):
+            _cat_by_url[e["url"]] = e.get("group", "")
+            _cat_by_name.setdefault(clean(e["name"]).lower(), e.get("group", ""))
+    except Exception as ex:
+        print("category index fail", ex)
+
+def _country_of(nm, url):
+    n = nm.lower()
+    # brand / feed overrides first (index marks many of these International)
+    if "bein sports 1 france" in n: return "فرنسا"
+    if re.search(r"\bbein\b|alkass|al jazeera|jeem|baraem", n): return "قطر"
+    if "mbc iraq" in n or "sharqiya" in n: return "العراق"
+    if re.search(r"mbc masr|mbc 1 egypt", n): return "مصر"
+    if "mbc drama uae" in n or "united arab emirates" in n: return "الإمارات"
+    if "mbc 5" in n: return "المغرب"
+    if "mbc persia" in n: return "إيران"
+    if re.search(r"\bmbc\b|rotana|asharq|al arabiya|al hadath|aflam|bab al hara|maraya|thikrayat|fairuz|majid al mohandis|rabeh saqer|tarab", n): return "السعودية"
+    if re.search(r"\bosn\b|dubai|abu dhabi|sharjah|fann|fatafeat|cinema [12]\b|al yawm|sky news arabia", n): return "الإمارات"
+    if "nat geo czech" in n or "nat geo wild" in n and "middle east" not in n: return "التشيك"
+    if "national geographic abu dhabi" in n: return "الإمارات"
+    if re.search(r"bbc earth|animal planet|travel channel|food network|hgtv|\btlc\b|\btcm\b|cartoon network|star movies|investigation discovery|national geographic middle east|nat geo wild middle east|mcm top", n): return "دولي"
+    if "filipino" in n: return "الفلبين"
+    if "sudan" in n or "tayba" in n: return "السودان"
+    raw = _country_by_url.get(url) or _country_by_name.get(clean(nm).lower()) or ""
+    return COUNTRY_AR.get(raw.strip().lower(), raw.strip() or "دولي")
+
+def _category_of(nm, url):
+    n = nm.lower()
+    if re.search(r"sport|alkass|racing|bein sports", n): return "رياضة"
+    if re.search(r"nat geo|national geographic|bbc earth|animal planet|discovery|documentary", n): return "وثائقيات واكتشاف"
+    if re.search(r"travel channel", n): return "سفر وسياحة"
+    if re.search(r"food network|fatafeat|hgtv|\btlc\b|cooking", n): return "طبخ ومنزل"
+    if re.search(r"cartoon|kids|mbc 3|jeem|baraem|baby|nick|spacetoon|4kids", n): return "أطفال"
+    if re.search(r"cinema|movies|aflam|\bfilm\b|\btcm\b|mbc 2|mbc max|bollywood|star movies|rotana\+", n): return "أفلام"
+    if re.search(r"drama|series|bab al hara|maraya|thikrayat|showcase|yahala|mbc 4", n): return "مسلسلات ودراما"
+    if re.search(r"news|al jazeera|al arabiya|al hadath|sky news|asharq news|ekhbariya", n): return "أخبار"
+    if re.search(r"music|tarab|fairuz|majid|rabeh|rotana clip|mcm|\bfann\b|mezze", n): return "موسيقى وطرب"
+    if re.search(r"quran|islam|tayba", n): return "دينية"
+    if re.search(r"gourmet", n): return "طبخ ومنزل"
+    raw = _cat_by_url.get(url) or _cat_by_name.get(clean(nm).lower()) or ""
+    return CAT_INDEX_AR.get(raw.strip().lower(), "عامة")
+
+def _base(nm):
+    return re.sub(r"\s*\(\d{3,4}p\)\s*$", "", nm).strip().lower()
+
+GROUP_RANK = ["beIN Sports","Alkass","رياضة","MBC","OSN","Rotana","شاهد","الشرق","الجزيرة",
+ "أبوظبي","دبي","وثائقيات واكتشاف","أطفال","أفلام","مسلسلات ودراما","أخبار","موسيقى وطرب",
+ "طبخ ومنزل","سفر وسياحة","دينية","ثقافة وتعليم","ترفيه","عامة"]
+def classify_group(nm, url):
+    # Network/content grouping (Hussein's clarification 2026-12-17):
+    # each network is its own top-level group; the rest by programme type.
+    n = nm.lower()
+    if re.search(r"bein sports", n): return "beIN Sports"
+    if re.search(r"\bbein\b", n): return "beIN"
+    if "alkass" in n: return "Alkass"
+    if re.search(r"\bmbc\b|mbc\+", n): return "MBC"
+    if re.search(r"\bosn\b", n): return "OSN"
+    if "rotana" in n: return "Rotana"
+    if _base(nm) in {"asharq news", "asharq discovery", "asharq documentary"}: return "الشرق"
+    if "al jazeera" in n: return "الجزيرة"
+    if "abu dhabi" in n: return "أبوظبي"
+    if re.search(r"dubai|sama dubai|noor dubai", n): return "دبي"
+    if "shahid.net" in url or "edgenextcdn.net" in url: return "شاهد"
+    return _category_of(nm, url)
+
+def group_sort_key(nm, url, p=0):
+    g = classify_group(nm, url)
+    gr = GROUP_RANK.index(g) if g in GROUP_RANK else (25 if g == "beIN" else 50)
+    return (gr, g, -p, nm.lower())
+
+_load_lookups()
+
 pool = {}
 for key, url in SOURCES.items():
     try: entries = parse(fetch_text(url))
     except Exception as e:
         print("source fail", key, e); continue
     for e in entries:
-        if key in ("freetv", "full") and not PICK.search(e["name"]):
+        if key == "full":
+            _country_by_url[e["url"]] = e.get("group", "")
+            _country_by_name.setdefault(clean(e["name"]).lower(), e.get("group", ""))
+        if key in ("freetv", "full") and not PICK.search(e["name"]) and "omxx" not in e["url"]:
             continue
         k = clean(e["name"]).lower()
         if k not in pool: pool[k] = e
@@ -154,8 +265,11 @@ print("pinned:", len(pinned))
 cands = []
 for k, e in pool.items():
     if e["url"] in pinned_urls: continue
-    if re.search(r'nat ?geo|national geographic', e["name"], re.I) and clean(e["name"]).lower() != "nat geo":
-        continue  # foreign NatGeo feeds do not belong to the Arabic list
+    if "mexico" in e["name"].lower():
+        continue  # National Geographic Mexico excluded forever (his request)
+    if re.search(r'nat ?geo|national geographic', e["name"], re.I) and clean(e["name"]).lower() != "nat geo" \
+            and not ("omxx" in e["url"] and "middle east" in e["name"].lower()):
+        continue  # foreign NatGeo feeds do not belong; omxx Middle East feeds do (2026-12-17)
     if is_radio(e["name"]): continue
     if clean(e["name"]).lower() == "osn": continue  # OSN removed at his request 2026-12-08
     if "[geo-blocked]" in e["name"].lower(): continue
@@ -183,7 +297,7 @@ for ch, p, ok in results:
 kept = [r for r in kept.values() if r[0].lower() not in EXTRA_NAMES]
 print("kept tested:", len(kept))
 
-kept.sort(key=lambda r: (-r[2], r[0].lower()))
+kept.sort(key=lambda r: group_sort_key(r[0], r[1], r[2]))
 WILD = ("Nat Geo Wild HD", "http://88.212.15.50/live/test_ngw/playlist.m3u8", 0, "")
 for _i, _r in enumerate(kept):
     if _r[0] == "Nat Geo Czech HD 1080":
@@ -202,7 +316,7 @@ SHAHID = {
  "rotana classic": ("https://shls-rotanaclassic-prod-dub.shahid.net/out/v1/4eebed211c8441228321b4f67a46c5a5/index.m3u8", 1080),
 }
 kept = [(nm, SHAHID[nm.lower()][0], SHAHID[nm.lower()][1], logo) if nm.lower() in SHAHID else (nm, url, p, logo) for nm, url, p, logo in kept]
-kept.sort(key=lambda r: (-r[2], r[0].lower()))
+kept.sort(key=lambda r: group_sort_key(r[0], r[1], r[2]))
 PIN_OVERRIDE = {
  "rotana cinema egypt": "https://shls-rotanacinema-egy-prod-dub.shahid.net/out/v1/c39c0ecbcbdb46e890e91106776397a8/index.m3u8",
  "rotana khalijia": "https://shls-rotanakhalijia-prod-dub.shahid.net/out/v1/a639fd49db684f1b8c063d398101a888/index.m3u8",
@@ -217,6 +331,7 @@ SHAHID_CATS = {
  "أطفال": {"mbc 3"},
  "موسيقى وطرب": {"mbc mood", "fairuz", "majid al mohandis", "rabeh saqer", "tarab"},
 }
+
 def family_group(nm):
     if _base(nm) in {"asharq news", "asharq discovery", "asharq documentary"}:
         return "الشرق"
@@ -234,7 +349,7 @@ for nm, url, p, logo in kept:
     tag = f" HD ({p}p)" if p and p >= 720 else (f" ({p}p)" if p else "")
     if nm.rstrip().endswith(str(p)): tag = ""  # name already carries the resolution
     la = f' tvg-logo="{logo}"' if logo else ''
-    out.append(f'#EXTINF:-1{la} group-title="{family_group(nm) or shahid_group(nm, url) or "عربية عالية الجودة"}",{nm}{tag}')
+    out.append(f'#EXTINF:-1{la} group-title="{classify_group(nm, url)}",{nm}{tag}')
     out.append(url)
 SHAHID_EXTRA = [
  ("MBC 4 (1080p)", "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8", "https://i.imgur.com/BcXASJp.png"),
@@ -249,7 +364,7 @@ for nm, u, lg in SHAHID_EXTRA:
     if re.sub(r"\s*\(\d{3,4}p\)\s*$", "", nm).lower() in _kept_names: continue
     la = f' tvg-logo="{lg}"' if lg else ''
     disp = re.sub(r"\s*\((\d{3,4})p\)$", lambda m: f" HD ({m.group(1)}p)" if int(m.group(1)) >= 720 else m.group(0), nm)
-    out.append(f'#EXTINF:-1{la} group-title="{shahid_group(nm, u) or "عربية عالية الجودة"}",{disp}')
+    out.append(f'#EXTINF:-1{la} group-title="{classify_group(nm, u)}",{disp}')
     out.append(u)
 FAMILY_EXTRA = [
  ("Asharq Documentary (1080p)", "https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8", "https://i.imgur.com/v6VsFEt.png"),
@@ -258,7 +373,7 @@ for nm, u, lg in FAMILY_EXTRA:
     if re.sub(r"\s*\(\d{3,4}p\)\s*$", "", nm).lower() in _kept_names: continue
     la = f' tvg-logo="{lg}"' if lg else ''
     disp = re.sub(r"\s*\((\d{3,4})p\)$", lambda m: f" HD ({m.group(1)}p)" if int(m.group(1)) >= 720 else m.group(0), nm)
-    out.append(f'#EXTINF:-1{la} group-title="الشرق",{disp}')
+    out.append(f'#EXTINF:-1{la} group-title="{classify_group(nm, u)}",{disp}')
     out.append(u)
 for nm, u, ref in EXTRA_PINS:
     attr = f' http-referrer="{ref}"' if ref else ''
@@ -281,7 +396,7 @@ _pin_names = {clean(e["name"]).lower() for e in pinned}
 for nm, u, lg in SHAHID_TVCHECK:
     if nm.lower() in _pin_names: continue
     la = f' tvg-logo="{lg}"' if lg else ''
-    out.append(f'#EXTINF:-1{la} group-title="{shahid_group(nm, u) or "قنوات للتجربة على التلفزيون"}",{nm}')
+    out.append(f'#EXTINF:-1{la} group-title="{classify_group(nm, u)}",{nm}')
     out.append(u)
 for nm, u, lg in MBC_DEAD:
     _k = re.sub(r"\s*(hd\s*)?\d{3,4}\s*$", "", nm.lower())
@@ -293,7 +408,7 @@ for e in pinned:
     _lg = e.get("logo")
     _la = f' tvg-logo="{_lg}"' if _lg else ''
     _fu = PIN_OVERRIDE.get(clean(e["name"]).lower(), e["url"])
-    out.append(f'#EXTINF:-1{_la} group-title="{shahid_group(clean(e["name"]), _fu) or "قنوات للتجربة على التلفزيون"}",{clean(e["name"])}')
+    out.append(f'#EXTINF:-1{_la} group-title="{classify_group(clean(e['name']), _fu) if ("shahid.net" in _fu or "edgenextcdn.net" in _fu) else "قنوات للتجربة على التلفزيون"}",{clean(e["name"])}')
     out.append(_fu)
 open(OUT, "w").write("\n".join(out) + "\n")
 print("wrote", OUT, "total:", len(kept) + len(pinned))
