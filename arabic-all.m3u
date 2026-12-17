@@ -1,12 +1,18 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/epg.xml" x-tvg-url="https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/epg.xml"
 #EXTINF:-1 tvg-id="beIN.SPORTS.1.tr" tvg-logo="https://i.imgur.com/Vtk2cGI.png" group-title="beIN Sports",beIN Sports 1 HD (1080p)
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Vtk2cGI.png" group-title="beIN Sports",beIN Sports 1 احتياطي HD (720p)
+http://27.124.71.27/beIN_Sports_1/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Vtk2cGI.png" group-title="beIN Sports",beIN Sports 1 France HD (1080p)
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8
 #EXTINF:-1 tvg-id="beIN.SPORTS.2.tr" tvg-logo="https://i.imgur.com/vUJZSvs.png" group-title="beIN Sports",beIN Sports 2 HD (1080p)
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/vUJZSvs.png" group-title="beIN Sports",beIN Sports 2 احتياطي HD (720p)
+http://27.124.71.27/beIN_Sports_2/index.m3u8
 #EXTINF:-1 tvg-id="beIN.SPORTS.3.tr" tvg-logo="https://i.imgur.com/UYSMao3.png" group-title="beIN Sports",beIN Sports 3 HD (720p)
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/UYSMao3.png" group-title="beIN Sports",beIN Sports 3 احتياطي HD (720p)
+http://27.124.71.27/beIN_Sports_3/index.m3u8
 #EXTINF:-1 tvg-id="beIN.SPORTS.4.tr" tvg-logo="https://i.imgur.com/vwAgJNi.png" group-title="beIN Sports",beIN Sports 4 HD (1080p)
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2Rha5aY.png" group-title="beIN Sports",beIN Sports 5 HD (1080p)
