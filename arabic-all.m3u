@@ -67,133 +67,133 @@ https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8
 https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ZkuZmIo.png" group-title="🏅 رياضة",Bahrain Sports 2 HD (720p)
 https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8
-#EXTINF:-1 tvg-id="MBC.1.ae" tvg-logo="https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/mbc-1.png" group-title="📺 MBC",MBC 1 HD (1080p)
+#EXTINF:-1 tvg-id="MBC.1.ae" tvg-logo="https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/mbc-1.png" group-title="💜 MBC",MBC 1 HD (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/CiA3plN.png" group-title="📺 MBC",MBC 1 Egypt HD (1080p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/CiA3plN.png" group-title="💜 MBC",MBC 1 Egypt HD (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-na/eec141533c90dd34722c503a296dd0d8/index.m3u8
-#EXTINF:-1 tvg-id="MBC.3.ae" tvg-logo="https://i.imgur.com/PVt8OPN.png" group-title="📺 MBC",MBC 3 HD (1080p)
+#EXTINF:-1 tvg-id="MBC.3.ae" tvg-logo="https://i.imgur.com/PVt8OPN.png" group-title="💜 MBC",MBC 3 HD (1080p)
 http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8
-#EXTINF:-1 tvg-id="MBC.4.ae" tvg-logo="https://i.imgur.com/BcXASJp.png" group-title="📺 MBC",MBC 4 HD (1080p)
+#EXTINF:-1 tvg-id="MBC.4.ae" tvg-logo="https://i.imgur.com/BcXASJp.png" group-title="💜 MBC",MBC 4 HD (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/mbc-5.png" group-title="📺 MBC",MBC 5 HD (1080p)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/mbc-5.png" group-title="💜 MBC",MBC 5 HD (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/g5PWnqp.png" group-title="📺 MBC",MBC Drama (United Arab Emirates) HD (1080p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/g5PWnqp.png" group-title="💜 MBC",MBC Drama (United Arab Emirates) HD (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/g5PWnqp.png" group-title="📺 MBC",MBC Drama USA HD (1080p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/g5PWnqp.png" group-title="💜 MBC",MBC Drama USA HD (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama-usa/ea2f5db904aff224b7066e59c7f585a2/index.m3u8
-#EXTINF:-1 tvg-id="MBC.Iraq.HD.ae" tvg-logo="https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/mbc-iraq.png" group-title="📺 MBC",MBC Iraq HD (1080p)
+#EXTINF:-1 tvg-id="MBC.Iraq.HD.ae" tvg-logo="https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/mbc-iraq.png" group-title="💜 MBC",MBC Iraq HD (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/index.m3u8
-#EXTINF:-1 tvg-id="MBC.Masr.HD.ae" tvg-logo="https://i.imgur.com/o2elx0u.png" group-title="📺 MBC",MBC Masr HD (1080p)
+#EXTINF:-1 tvg-id="MBC.Masr.HD.ae" tvg-logo="https://i.imgur.com/o2elx0u.png" group-title="💜 MBC",MBC Masr HD (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8
-#EXTINF:-1 tvg-id="MBC.Masr.2.HD.ae" tvg-logo="https://i.imgur.com/KHo7Gtn.png" group-title="📺 MBC",MBC Masr 2 HD (1080p)
+#EXTINF:-1 tvg-id="MBC.Masr.2.HD.ae" tvg-logo="https://i.imgur.com/KHo7Gtn.png" group-title="💜 MBC",MBC Masr 2 HD (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8
-#EXTINF:-1 tvg-id="MBC.Masr.Drama.HD.ae" tvg-logo="https://media0070.elcinema.com/tvguide/1399_1.png" group-title="📺 MBC",MBC Masr Drama HD (1080p)
+#EXTINF:-1 tvg-id="MBC.Masr.Drama.HD.ae" tvg-logo="https://media0070.elcinema.com/tvguide/1399_1.png" group-title="💜 MBC",MBC Masr Drama HD (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/o2elx0u.png" group-title="📺 MBC",MBC Masr USA HD (1080p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/o2elx0u.png" group-title="💜 MBC",MBC Masr USA HD (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-usa/cd8d40acdab28aac0582faa3bd3983f1/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/A02CptP.png" group-title="📺 MBC",MBC Max HD (1080p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/A02CptP.png" group-title="💜 MBC",MBC Max HD (1080p)
 http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8
-#EXTINF:-1 tvg-logo="https://shahid.mbc.net/mediaObject/c2b6a882-458b-446e-b0fe-f97f7992149a?height=auto&width=144&croppingPoint=&version=1&type=png" group-title="📺 MBC",MBC Mood HD (1080p)
+#EXTINF:-1 tvg-logo="https://shahid.mbc.net/mediaObject/c2b6a882-458b-446e-b0fe-f97f7992149a?height=auto&width=144&croppingPoint=&version=1&type=png" group-title="💜 MBC",MBC Mood HD (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/mbc-persia.png" group-title="📺 MBC",MBC Persia HD (1080p)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/mbc-persia.png" group-title="💜 MBC",MBC Persia HD (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8
-#EXTINF:-1 tvg-id="MBC.Drama.ae" tvg-logo="https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/mbc-drama.png" group-title="📺 MBC",MBC+ Drama HD (1080p)
+#EXTINF:-1 tvg-id="MBC.Drama.ae" tvg-logo="https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/mbc-drama.png" group-title="💜 MBC",MBC+ Drama HD (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/SWa6PX4.png" group-title="📺 MBC",MBC+ Power HD (1080p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/SWa6PX4.png" group-title="💜 MBC",MBC+ Power HD (1080p)
 http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_power/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/SfA0YaR.png" group-title="📺 MBC",MBC+ Variety HD (720p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/SfA0YaR.png" group-title="💜 MBC",MBC+ Variety HD (720p)
 http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8
-#EXTINF:-1 tvg-id="MBC.Bollywood.ae" tvg-logo="https://i.imgur.com/TTAGFHG.png" group-title="📺 MBC",MBC Bollywood HD (1080p)
+#EXTINF:-1 tvg-id="MBC.Bollywood.ae" tvg-logo="https://i.imgur.com/TTAGFHG.png" group-title="💜 MBC",MBC Bollywood HD (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
-#EXTINF:-1 tvg-id="MBC.3.ae" tvg-logo="https://i.imgur.com/FVNVC73.png" group-title="📺 MBC",MBC 3
+#EXTINF:-1 tvg-id="MBC.3.ae" tvg-logo="https://i.imgur.com/FVNVC73.png" group-title="💜 MBC",MBC 3
 https://shls-mbc3-prod-dub.shahid.net/out/v1/d5bbe570e1514d3d9a142657d33d85e6/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/X6EliFm.png" group-title="📺 MBC",MBC Max
+#EXTINF:-1 tvg-logo="https://i.imgur.com/X6EliFm.png" group-title="💜 MBC",MBC Max
 https://shls-mbcmax-prod-dub.shahid.net/out/v1/13815a7cda864c249a88c38e66a2e653/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/cTLj7Yt.png" group-title="▶️ شاهد",Aflam HD (1080p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/cTLj7Yt.png" group-title="💚 شاهد",Aflam HD (1080p)
 https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/WcRlHQm.png" group-title="▶️ شاهد",Al Ekhbariya HD (1080p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/WcRlHQm.png" group-title="💚 شاهد",Al Ekhbariya HD (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8
-#EXTINF:-1 tvg-id="Al.Hadath.ae" tvg-logo="https://i.imgur.com/De4SEWE.png" group-title="▶️ شاهد",Al Hadath HD (1080p)
+#EXTINF:-1 tvg-id="Al.Hadath.ae" tvg-logo="https://i.imgur.com/De4SEWE.png" group-title="💚 شاهد",Al Hadath HD (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-hadath/2ff87ec4c2f3ede35295a20637d9f8fd/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/al-saudiya.png" group-title="▶️ شاهد",Al Saudiya HD (1080p)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/al-saudiya.png" group-title="💚 شاهد",Al Saudiya HD (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/sEOjApe.png" group-title="▶️ شاهد",Al Saudiya Alaan HD (1080p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/sEOjApe.png" group-title="💚 شاهد",Al Saudiya Alaan HD (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-ksa-now/71ed3aa814c643306c0a8bc4fcc7d17f/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/8FILgXT.jpeg" group-title="▶️ شاهد",Al-Souriya TV HD (1080p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/8FILgXT.jpeg" group-title="💚 شاهد",Al-Souriya TV HD (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62776225433b8c3d406/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/QtlnZbq.png" group-title="▶️ شاهد",Bab Al Hara HD (1080p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QtlnZbq.png" group-title="💚 شاهد",Bab Al Hara HD (1080p)
 https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://shahid.mbc.net/mediaObject/4e042cb6-500b-4e4c-a8ca-21a5a7a7a71b" group-title="▶️ شاهد",Big Time Plus HD (1080p)
+#EXTINF:-1 tvg-logo="https://shahid.mbc.net/mediaObject/4e042cb6-500b-4e4c-a8ca-21a5a7a7a71b" group-title="💚 شاهد",Big Time Plus HD (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-big-time-plus/924283f994779a311c1389698ff7e736/index.m3u8
-#EXTINF:-1 tvg-logo="https://shahid.mbc.net/mediaObject/f809d51c-e83d-43c9-8236-78731c2216ad?type=png" group-title="▶️ شاهد",Fairuz HD (1080p)
+#EXTINF:-1 tvg-logo="https://shahid.mbc.net/mediaObject/f809d51c-e83d-43c9-8236-78731c2216ad?type=png" group-title="💚 شاهد",Fairuz HD (1080p)
 https://shd-amg-fast.edgenextcdn.net/tx029/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.discogs.com/Fk9Bm8gTYJYeVXIJKX-EOGmYQ90sVQPtkIW5ZK4fydo/rs:fit/g:sm/q:90/h:372/w:412/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2OTY4/MzMtMTU2ODk0NjI5/MC01Njk2LmpwZWc.jpeg" group-title="▶️ شاهد",Majid Al Mohandis HD (1080p)
+#EXTINF:-1 tvg-logo="https://i.discogs.com/Fk9Bm8gTYJYeVXIJKX-EOGmYQ90sVQPtkIW5ZK4fydo/rs:fit/g:sm/q:90/h:372/w:412/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2OTY4/MzMtMTU2ODk0NjI5/MC01Njk2LmpwZWc.jpeg" group-title="💚 شاهد",Majid Al Mohandis HD (1080p)
 https://shd-amg-fast.edgenextcdn.net/tx019/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://shahid.mbc.net/mediaObject/d089a559-4f41-4def-a786-f98fcfbf0464?height=auto&width=288&croppingPoint=&version=1&type=png" group-title="▶️ شاهد",Maraya HD (1080p)
+#EXTINF:-1 tvg-logo="https://shahid.mbc.net/mediaObject/d089a559-4f41-4def-a786-f98fcfbf0464?height=auto&width=288&croppingPoint=&version=1&type=png" group-title="💚 شاهد",Maraya HD (1080p)
 https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/NIVhISa.png" group-title="▶️ شاهد",Movies Action HD (1080p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/NIVhISa.png" group-title="💚 شاهد",Movies Action HD (1080p)
 https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/JWihdcl.png" group-title="▶️ شاهد",Movies Thriller HD (1080p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/JWihdcl.png" group-title="💚 شاهد",Movies Thriller HD (1080p)
 https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/mtv-lebanon.png" group-title="▶️ شاهد",MTV Lebanon HD (1080p)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/mtv-lebanon.png" group-title="💚 شاهد",MTV Lebanon HD (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mtv-lebanon/b8ebb2a5affb812f1541712adde10e26/index.m3u8
-#EXTINF:-1 tvg-logo="https://shahid.mbc.net/mediaObject/b98b0635-c8ed-4a7c-9efa-5856e278f54b?type=png" group-title="▶️ شاهد",Rabeh Saqer HD (1080p)
+#EXTINF:-1 tvg-logo="https://shahid.mbc.net/mediaObject/b98b0635-c8ed-4a7c-9efa-5856e278f54b?type=png" group-title="💚 شاهد",Rabeh Saqer HD (1080p)
 https://shd-amg-fast.edgenextcdn.net/tx004/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://shahid.mbc.net/mediaObject/55f69983-5b4b-47c7-9c25-06ed5ad860a4?height=auto&width=512&croppingPoint=&version=1&type=jpeg" group-title="▶️ شاهد",Saudi Thaqafiya TV HD (1080p)
+#EXTINF:-1 tvg-logo="https://shahid.mbc.net/mediaObject/55f69983-5b4b-47c7-9c25-06ed5ad860a4?height=auto&width=512&croppingPoint=&version=1&type=jpeg" group-title="💚 شاهد",Saudi Thaqafiya TV HD (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thaqafeyyah/28c0d2a20dbf1dc049ce15d3973f494b/index.m3u8
-#EXTINF:-1 tvg-id="SBC.HD.ae" tvg-logo="https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/sbc.png" group-title="▶️ شاهد",SBC HD (1080p)
+#EXTINF:-1 tvg-id="SBC.HD.ae" tvg-logo="https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/sbc.png" group-title="💚 شاهد",SBC HD (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-sbc/90e09c0c28db26435799b4a14892a167/index.m3u8
-#EXTINF:-1 tvg-logo="https://assets.mbcmood.com/channels/1738059679TARAB_Logo.png" group-title="▶️ شاهد",Tarab HD (1080p)
+#EXTINF:-1 tvg-logo="https://assets.mbcmood.com/channels/1738059679TARAB_Logo.png" group-title="💚 شاهد",Tarab HD (1080p)
 https://shd-amg-fast.edgenextcdn.net/tx002/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/AKa1X9d.png" group-title="▶️ شاهد",Thikrayat TV HD (1080p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/AKa1X9d.png" group-title="💚 شاهد",Thikrayat TV HD (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thikrayat/8cfa8fe0c96275735745b89c683b27e3/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/BGypWYj.png" group-title="🎬 OSN",OSN Mezze HD (1080p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/BGypWYj.png" group-title="💙 OSN",OSN Mezze HD (1080p)
 http://edge01.cdn.omxx.net/live/ar/ae/osn/mezze/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/uOzyKup.png" group-title="🎬 OSN",OSN Movies Action HD (1080p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/uOzyKup.png" group-title="💙 OSN",OSN Movies Action HD (1080p)
 http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_action/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/ygywH3O.png" group-title="🎬 OSN",OSN Movies Hollywood HD (1080p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ygywH3O.png" group-title="💙 OSN",OSN Movies Hollywood HD (1080p)
 http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/5UO3QHi.png" group-title="🎬 OSN",OSN Series Prime HD (1080p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/5UO3QHi.png" group-title="💙 OSN",OSN Series Prime HD (1080p)
 http://edge01.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/o43yDem.png" group-title="🎬 OSN",OSN Showcase HD (1080p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/o43yDem.png" group-title="💙 OSN",OSN Showcase HD (1080p)
 http://edge01.cdn.omxx.net/live/ar/ae/osn/showcase/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/FHyYEDC.png" group-title="🎬 OSN",OSN Yahala HD (1080p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/FHyYEDC.png" group-title="💙 OSN",OSN Yahala HD (1080p)
 http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/963jtZb.png" group-title="🎬 OSN",OSN Yahala Bil Arabi HD (1080p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/963jtZb.png" group-title="💙 OSN",OSN Yahala Bil Arabi HD (1080p)
 http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/UHKrdBL.png" group-title="🎬 OSN",OSN Family HD (720p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/UHKrdBL.png" group-title="💙 OSN",OSN Family HD (720p)
 http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8
-#EXTINF:-1 tvg-id="Rotana.Cinema.KSA.ae" tvg-logo="https://i.imgur.com/pGgp38I.png" group-title="🎵 Rotana",Rotana Cinema KSA HD (1080p)
+#EXTINF:-1 tvg-id="Rotana.Cinema.KSA.ae" tvg-logo="https://i.imgur.com/pGgp38I.png" group-title="❤️ Rotana",Rotana Cinema KSA HD (1080p)
 https://shls-rotanacinema-ksa-prod-dub.shahid.net/out/v1/6cee1c57ea7841e697eb15cefc98e0a6/index.m3u8
-#EXTINF:-1 tvg-id="Rotana.Classic.ae" tvg-logo="https://i.imgur.com/pMMUvkt.png" group-title="🎵 Rotana",Rotana Classic HD (1080p)
+#EXTINF:-1 tvg-id="Rotana.Classic.ae" tvg-logo="https://i.imgur.com/pMMUvkt.png" group-title="❤️ Rotana",Rotana Classic HD (1080p)
 https://shls-rotanaclassic-prod-dub.shahid.net/out/v1/4eebed211c8441228321b4f67a46c5a5/index.m3u8
-#EXTINF:-1 tvg-id="Rotana.Clip.ae" tvg-logo="https://i.imgur.com/nhREk0o.png" group-title="🎵 Rotana",Rotana Clip (540p)
+#EXTINF:-1 tvg-id="Rotana.Clip.ae" tvg-logo="https://i.imgur.com/nhREk0o.png" group-title="❤️ Rotana",Rotana Clip (540p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_clip/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="Rotana.Music.ae" tvg-logo="https://i.imgur.com/2zFQbQi.png" group-title="🎵 Rotana",Rotana Music (540p)
+#EXTINF:-1 tvg-id="Rotana.Music.ae" tvg-logo="https://i.imgur.com/2zFQbQi.png" group-title="❤️ Rotana",Rotana Music (540p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/NjgOBts.png" group-title="🎵 Rotana",Rotana Tarab Jordan City View
+#EXTINF:-1 tvg-logo="https://i.imgur.com/NjgOBts.png" group-title="❤️ Rotana",Rotana Tarab Jordan City View
 http://45.63.116.205/hls3/stream1.m3u8
-#EXTINF:-1 tvg-logo="https://rotana.net/assets/themes/TriTheme-new/images/channels/hd.png" group-title="🎵 Rotana",Rotana+
+#EXTINF:-1 tvg-logo="https://rotana.net/assets/themes/TriTheme-new/images/channels/hd.png" group-title="❤️ Rotana",Rotana+
 https://shls-rotanaplus-prod-dub.shahid.net/out/v1/1fc6103458be480b96e6a574b00fe1c0/index.m3u8
-#EXTINF:-1 tvg-id="Rotana.Cinema.Egypt.ae" tvg-logo="https://i.imgur.com/dGlKoLW.png" group-title="🎵 Rotana",Rotana Cinema Egypt
+#EXTINF:-1 tvg-id="Rotana.Cinema.Egypt.ae" tvg-logo="https://i.imgur.com/dGlKoLW.png" group-title="❤️ Rotana",Rotana Cinema Egypt
 https://shls-rotanacinema-egy-prod-dub.shahid.net/out/v1/c39c0ecbcbdb46e890e91106776397a8/index.m3u8
-#EXTINF:-1 tvg-id="Rotana.Khalijia.ae" tvg-logo="https://i.imgur.com/6HMluzv.png" group-title="🎵 Rotana",Rotana Khalijia
+#EXTINF:-1 tvg-id="Rotana.Khalijia.ae" tvg-logo="https://i.imgur.com/6HMluzv.png" group-title="❤️ Rotana",Rotana Khalijia
 https://shls-rotanakhalijia-prod-dub.shahid.net/out/v1/a639fd49db684f1b8c063d398101a888/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/d6AGFro.png" group-title="🎞️ beIN",beIN Drama 1 HD (720p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/d6AGFro.png" group-title="💎 beIN",beIN Drama 1 HD (720p)
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_drama_hd/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Iqvl7GS.png" group-title="🎞️ beIN",beIN Gourmet HD (720p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Iqvl7GS.png" group-title="💎 beIN",beIN Gourmet HD (720p)
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_gourmet_hd/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/SmAq8yM.png" group-title="🎞️ beIN",beIN Movies 1 Premiere HD (720p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/SmAq8yM.png" group-title="💎 beIN",beIN Movies 1 Premiere HD (720p)
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/jMGd93V.png" group-title="🎞️ beIN",beIN Movies 2 Action HD (720p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/jMGd93V.png" group-title="💎 beIN",beIN Movies 2 Action HD (720p)
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/STmIWSa.png" group-title="🎞️ beIN",beIN Movies 3 Drama HD (720p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/STmIWSa.png" group-title="💎 beIN",beIN Movies 3 Drama HD (720p)
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/CjFA3mj.png" group-title="🎞️ beIN",beIN Movies 4 Family HD (720p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/CjFA3mj.png" group-title="💎 beIN",beIN Movies 4 Family HD (720p)
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/nCkbPOD.png" group-title="🎞️ beIN",beIN Series 1 HD (720p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/nCkbPOD.png" group-title="💎 beIN",beIN Series 1 HD (720p)
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/c0B8bmf.png" group-title="🎞️ beIN",beIN Series 2 HD (720p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/c0B8bmf.png" group-title="💎 beIN",beIN Series 2 HD (720p)
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/09/TCM_2019.svg/revision/latest?cb=20191224233600" group-title="🍿 أفلام",TCM Middle East HD (1080p)
 http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8
@@ -615,16 +615,16 @@ http://htvint.mada.ps:8889/orient/index.m3u8
 https://htvmada.mada.ps:4443/wattan/index.m3u8
 #EXTINF:-1 tvg-id="Sudan.TV.ae" tvg-logo="https://i.imgur.com/XUPAYAA.png" group-title="📡 عامة",Sudan TV (576p)
 http://edge01.cdn.omxx.net/live/ar/sd/xx/sudan/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/nrt-sport.png" group-title="⚽ رياضية كردية",1. NRT Sport
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/nrt-sport.png" group-title="🦅 رياضية كردية",1. NRT Sport
 https://andam.uk/ytlive/nrtsport/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/ava-sport.png" http-referrer="https://mytvo.com/" group-title="⚽ رياضية كردية",2. AVA Sport
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/ava-sport.png" http-referrer="https://mytvo.com/" group-title="🦅 رياضية كردية",2. AVA Sport
 #EXTVLCOPT:http-referrer=https://mytvo.com/
 https://odd-hall-14dd.mytvo1.workers.dev/live/ch2.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/gewher-sport.png" group-title="⚽ رياضية كردية",3. Gewher Sport
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/gewher-sport.png" group-title="🦅 رياضية كردية",3. Gewher Sport
 https://cdn.karwan.tv/gewher-sport/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/biner-zaxo-sport.png" group-title="⚽ رياضية كردية",4. Biner Zaxo Sport
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/biner-zaxo-sport.png" group-title="🦅 رياضية كردية",4. Biner Zaxo Sport
 https://183.giatvcdn.com/ssh101/ssh101/binertvzaxo/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/dasinya-sport.png" group-title="⚽ رياضية كردية",5. Dasinya Sport
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/dasinya-sport.png" group-title="🦅 رياضية كردية",5. Dasinya Sport
 https://lbgo.bozztv.com/ssh101/live/MyTvo/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/star-movies.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="🧪 قنوات للتجربة على التلفزيون",Star Movies
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
