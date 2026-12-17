@@ -322,6 +322,15 @@ SHAHID = {
 }
 kept = [(nm, SHAHID[nm.lower()][0], SHAHID[nm.lower()][1], logo) if nm.lower() in SHAHID else (nm, url, p, logo) for nm, url, p, logo in kept]
 kept.sort(key=lambda r: group_sort_key(r[0], r[1], r[2]))
+# beIN Sports 1-3 backup source (Hussein 2026-12-17): BDIX public list, live M3U, non-omxx server.
+try:
+    for e in parse(fetch_text("https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u")):
+        m = re.match(r"bein sports ([123])$", clean(e["name"]).lower())
+        if m and "omxx" not in e["url"]:
+            kept.append((f"beIN Sports {m.group(1)} احتياطي", e["url"], 720, e.get("logo") or ""))
+    kept.sort(key=lambda r: group_sort_key(r[0], r[1], r[2]))
+except Exception as ex:
+    print("bein backup source fail", ex)
 PIN_OVERRIDE = {
  "rotana cinema egypt": "https://shls-rotanacinema-egy-prod-dub.shahid.net/out/v1/c39c0ecbcbdb46e890e91106776397a8/index.m3u8",
  "rotana khalijia": "https://shls-rotanakhalijia-prod-dub.shahid.net/out/v1/a639fd49db684f1b8c063d398101a888/index.m3u8",
