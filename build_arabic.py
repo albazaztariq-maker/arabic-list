@@ -422,7 +422,7 @@ for e in pinned:
     _fu = PIN_OVERRIDE.get(clean(e["name"]).lower(), e["url"])
     out.append(f'#EXTINF:-1{_la} group-title="{classify_group(clean(e['name']), _fu) if ("shahid.net" in _fu or "edgenextcdn.net" in _fu) else "قنوات للتجربة على التلفزيون"}",{clean(e["name"])}')
     out.append(_fu)
-GROUP_ICON = {'beIN Sports': '⚽', 'Alkass': '🏆', 'رياضة': '🏅', 'MBC': '📺', 'شاهد': '▶️', 'OSN': '🎬', 'Rotana': '🎵', 'beIN': '🎞️', 'أفلام': '🍿', 'مسلسلات ودراما': '🎭', 'وثائقيات واكتشاف': '🦁', 'أطفال': '🧸', 'أخبار': '📰', 'الجزيرة': '🌍', 'الشرق': '🌅', 'موسيقى وطرب': '🎶', 'طبخ ومنزل': '🍳', 'سفر وسياحة': '✈️', 'ترفيه': '🎉', 'ثقافة وتعليم': '📚', 'دينية': '🕌', 'عامة': '📡', 'رياضية كردية': '⚽', 'قنوات للتجربة على التلفزيون': '🧪'}
+GROUP_ICON = {'beIN Sports': '⚽', 'Alkass': '🏆', 'رياضة': '🏅', 'MBC': '💜', 'شاهد': '💚', 'OSN': '💙', 'Rotana': '❤️', 'beIN': '💎', 'أفلام': '🍿', 'مسلسلات ودراما': '🎭', 'وثائقيات واكتشاف': '🦁', 'أطفال': '🧸', 'أخبار': '📰', 'الجزيرة': '🌍', 'الشرق': '🌅', 'موسيقى وطرب': '🎶', 'طبخ ومنزل': '🍳', 'سفر وسياحة': '✈️', 'ترفيه': '🎉', 'ثقافة وتعليم': '📚', 'دينية': '🕌', 'عامة': '📡', 'رياضية كردية': '🦅', 'قنوات للتجربة على التلفزيون': '🧪'}
 out = [re.sub(r'group-title="([^"]*)"', lambda m: f'group-title="{GROUP_ICON.get(m.group(1), "📺")} {m.group(1)}"', l) if l.startswith("#EXTINF") else l for l in out]
 open(OUT, "w").write("\n".join(out) + "\n")
 print("wrote", OUT, "total:", len(kept) + len(pinned))
