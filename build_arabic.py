@@ -213,9 +213,7 @@ def _category_of(nm, url):
 def _base(nm):
     return re.sub(r"\s*\(\d{3,4}p\)\s*$", "", nm).strip().lower()
 
-GROUP_RANK = ["beIN Sports","Alkass","رياضة","MBC","OSN","Rotana","شاهد","الشرق","الجزيرة",
- "أبوظبي","دبي","وثائقيات واكتشاف","أطفال","أفلام","مسلسلات ودراما","أخبار","موسيقى وطرب",
- "طبخ ومنزل","سفر وسياحة","دينية","ثقافة وتعليم","ترفيه","عامة"]
+GROUP_RANK = ['beIN Sports', 'Alkass', 'رياضة', 'MBC', 'شاهد', 'OSN', 'Rotana', 'beIN', 'أفلام', 'مسلسلات ودراما', 'وثائقيات واكتشاف', 'أطفال', 'أخبار', 'الجزيرة', 'الشرق', 'موسيقى وطرب', 'طبخ ومنزل', 'سفر وسياحة', 'ترفيه', 'ثقافة وتعليم', 'دينية', 'عامة', 'رياضية كردية', 'قنوات للتجربة على التلفزيون']
 def classify_group(nm, url):
     # Network/content grouping (Hussein's clarification 2026-12-17):
     # each network is its own top-level group; the rest by programme type.
@@ -424,5 +422,7 @@ for e in pinned:
     _fu = PIN_OVERRIDE.get(clean(e["name"]).lower(), e["url"])
     out.append(f'#EXTINF:-1{_la} group-title="{classify_group(clean(e['name']), _fu) if ("shahid.net" in _fu or "edgenextcdn.net" in _fu) else "قنوات للتجربة على التلفزيون"}",{clean(e["name"])}')
     out.append(_fu)
+GROUP_ICON = {'beIN Sports': '⚽', 'Alkass': '🏆', 'رياضة': '🏅', 'MBC': '📺', 'شاهد': '▶️', 'OSN': '🎬', 'Rotana': '🎵', 'beIN': '🎞️', 'أفلام': '🍿', 'مسلسلات ودراما': '🎭', 'وثائقيات واكتشاف': '🦁', 'أطفال': '🧸', 'أخبار': '📰', 'الجزيرة': '🌍', 'الشرق': '🌅', 'موسيقى وطرب': '🎶', 'طبخ ومنزل': '🍳', 'سفر وسياحة': '✈️', 'ترفيه': '🎉', 'ثقافة وتعليم': '📚', 'دينية': '🕌', 'عامة': '📡', 'رياضية كردية': '⚽', 'قنوات للتجربة على التلفزيون': '🧪'}
+out = [re.sub(r'group-title="([^"]*)"', lambda m: f'group-title="{GROUP_ICON.get(m.group(1), "📺")} {m.group(1)}"', l) if l.startswith("#EXTINF") else l for l in out]
 open(OUT, "w").write("\n".join(out) + "\n")
 print("wrote", OUT, "total:", len(kept) + len(pinned))
