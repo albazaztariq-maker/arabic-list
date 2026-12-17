@@ -424,5 +424,18 @@ for e in pinned:
     out.append(_fu)
 GROUP_ICON = {'beIN Sports': '⚽', 'Alkass': '🏆', 'رياضة': '🏅', 'MBC': '💜', 'شاهد': '💚', 'OSN': '💙', 'Rotana': '❤️', 'beIN': '💎', 'أفلام': '🍿', 'مسلسلات ودراما': '🎭', 'وثائقيات واكتشاف': '🦁', 'أطفال': '🧸', 'أخبار': '📰', 'الجزيرة': '🌍', 'الشرق': '🌅', 'موسيقى وطرب': '🎶', 'طبخ ومنزل': '🍳', 'سفر وسياحة': '✈️', 'ترفيه': '🎉', 'ثقافة وتعليم': '📚', 'دينية': '🕌', 'عامة': '📡', 'رياضية كردية': '🦅', 'قنوات للتجربة على التلفزيون': '🧪'}
 out = [re.sub(r'group-title="([^"]*)"', lambda m: f'group-title="{GROUP_ICON.get(m.group(1), "📺")} {m.group(1)}"', l) if l.startswith("#EXTINF") else l for l in out]
+_glogos = {}
+for _l in out:
+    _g = re.search(r'group-title="([^"]*)"', _l); _lg = re.search(r'tvg-logo="([^"]*)"', _l)
+    if _g and _lg and _g.group(1) not in _glogos: _glogos[_g.group(1)] = _lg.group(1)
+_fixed = []
+for _l in out:
+    if _l.startswith("#EXTINF"):
+        _g = re.search(r'group-title="([^"]*)"', _l)
+        if _g and _g.group(1) in _glogos:
+            if "group-logo=" not in _l: _l = _l.replace("group-title=", f'group-logo="{_glogos[_g.group(1)]}" group-title=')
+            if "tvg-logo=" not in _l: _l = _l.replace("#EXTINF:-1", f'#EXTINF:-1 tvg-logo="{_glogos[_g.group(1)]}"')
+    _fixed.append(_l)
+out = _fixed
 open(OUT, "w").write("\n".join(out) + "\n")
 print("wrote", OUT, "total:", len(kept) + len(pinned))
