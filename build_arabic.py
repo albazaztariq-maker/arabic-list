@@ -236,7 +236,8 @@ def classify_group(nm, url):
 def group_sort_key(nm, url, p=0):
     g = classify_group(nm, url)
     gr = GROUP_RANK.index(g) if g in GROUP_RANK else (25 if g == "beIN" else 50)
-    return (gr, g, -p, nm.lower())
+    top = 0 if _base(nm) == "bein sports 3" else 1  # Hussein 2026-12-17: beIN Sports 3 on top
+    return (gr, g, top, -p, nm.lower())
 
 _load_lookups()
 
