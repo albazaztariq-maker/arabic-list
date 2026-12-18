@@ -33,6 +33,9 @@ LOGO_BASE = "https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/ma
 
 # normalized playlist name -> EPG channel id (verified against the guides)
 ALIASES = {
+    "mbc 1 egypt": "MBC.1.ae", "mbc drama united arab emirates": "MBC.Drama.ae",
+    "mbc drama usa": "MBC.Drama.ae", "mbc masr usa": "MBC.Masr.HD.ae",
+    "al ekhbariya": "Saudi.Al.Ekhbariya.HD.ae",
     "bein sports 1 france": "beIN.SPORTS.1.fr",
     "bein sports 2 france": "beIN.SPORTS.2.fr",
     "alkass one": "Alkass_1_AR.bein", "alkass two": "Alkass_2_AR.bein",
