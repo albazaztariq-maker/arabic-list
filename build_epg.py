@@ -25,6 +25,11 @@ SOURCES = [
     "https://epg.pw/xmltv/epg_DE.xml",
     "https://epgshare01.online/epgshare01/epg_ripper_BEIN1.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
+    # 2026-12-19 expansion: kids/food/lifestyle/music/i24 guides
+    "https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz",
+    "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
+    "https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz",
+    "https://epgshare01.online/epgshare01/epg_ripper_IL1.xml.gz",
 ]
 M3U = "arabic-all.m3u"
 OUT = "epg.xml"
@@ -35,23 +40,23 @@ LOGO_BASE = "https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/ma
 ALIASES = {
     "mbc 1 egypt": "MBC.1.ae", "mbc drama united arab emirates": "MBC.Drama.ae",
     "mbc drama usa": "MBC.Drama.ae", "mbc masr usa": "MBC.Masr.HD.ae",
-    "al ekhbariya": "Saudi.Al.Ekhbariya.HD.ae",
+    "alekhbariya": "Saudi.Al.Ekhbariya.HD.ae",
     "bein sports 1 france": "beIN.SPORTS.1.fr",
     "bein sports 2 france": "beIN.SPORTS.2.fr",
     "alkass one": "Alkass_1_AR.bein", "alkass two": "Alkass_2_AR.bein",
     "alkass three": "Alkass_3_AR.bein", "alkass four": "Alkass_4_AR.bein",
     "alkass five": "Alkass_5_AR.bein", "alkass six": "Alkass_6_AR.bein",
     "alkass seven": "Alkass_7_AR.bein", "alkass eight": "Alkass_8_AR.bein",
-    "al jazeera": "AlJazeera.Arabic.net",
+    "aljazeera": "AlJazeera.Arabic.net",
     "nat geo czech 1080": "National.Geographic.HD.cz",
     "nat geo wild": "76783",
-    "national geographic abu dhabi": "Nat.Geo.Abu.Dhabi.HD.ae",
-    "mbc action 1080": "MBC.Action.ae",
+    "nat geo abu dhabi": "Nat.Geo.Abu.Dhabi.HD.ae",
+    "mbc action": "MBC.Action.ae",
     "mbc 2 1080": "MBC.2.ae",
     "mbc 4": "MBC.4.ae",
     "mbc 3": "MBC.3.ae",
     "mbc bollywood": "MBC.Bollywood.ae",
-    "mbc max": "MBC.Max.ae",
+    "mbc max": "EN:.MBC.MAX.sa",
     "asharq documentary": "Asharq.Documentary.HD.ae",
     # documentary group (2026-12-19): regional feeds matched to the same
     # network's published guide; titles/descs machine-translated to Arabic
@@ -63,7 +68,85 @@ ALIASES = {
     "viasat nature": "Viasat.Nature.cz",
     "animaux": "Animaux.fr",
     "ushuaia": "Ushuaia.TV.fr",
+    # ---- 2026-12-19: full-guide expansion (verified ids, programmes > 0) ----
+    # beIN Sports Arabic guides (BEIN1) + Turkish feeds (TR1)
+    "bein sports 1": "beIN_SPORTS1_DIGITAL_Mono_AR.bein",
+    "bein sports 2": "beIN_SPORTS2_DIGITAL_Mono_AR.bein",
+    "bein sports 3": "beIN_SPORTS3_DIGITAL_Mono_AR.bein",
+    "bein sports 4": "beIN_SPORTS4_DIGITAL_Mono_AR.bein",
+    "bein sports 5": "beIN_SPORTS5_DIGITAL_Mono_AR.bein",
+    "bein sports 6": "beIN_SPORTS6_DIGITAL_Mono-d-1_AR.bein",
+    "bein sports 7": "beIN_SPORTS7_DIGITAL_Mono_AR.bein",
+    "bein sports 8": "logos-_beINSPORTS8_AR.bein",
+    "bein sports 9": "logos-_beINSPORTS9_AR.bein",
+    "bein sports english 1": "beIN_SPORTS1_ENGLISH_Digital_Mono_AR.bein",
+    "bein sports xtra 1": "beIN_SPORTS_XTRA1_Digital_Mono_AR.bein",
+    "bein sports xtra 2": "beIN_SPORTS_XTRA2_Digital_Mono_AR.bein",
+    "bein sports xtra 3": "logos-_beINSPORTSXTRA3_AR.bein",
+    "bein sports xtra 4": "beIN_SPORTS_XTRA_04_bein.com_AR.bein",
+    "bein sports xtra 5": "beIN_SPORTS_XTRA_05_bein.com_AR.bein",
+    "bein sports xtra 6": "beIN_SPORTS_XTRA_06_bein.com_AR.bein",
+    "bein sports xtra 7": "beIN_SPORTS_XTRA_07_bein.com_AR.bein",
+    "bein sports xtra 8": "beIN_SPORTS_XTRA_08_Bein.com_AR.bein",
+    "bein sports xtra 9": "beIN_SPORTS_XTRA_Digital_09_Bein.com_AR.bein",
+    "bein 4k": "4k_DIGITAL_Mono_AR.bein",
+    "bein sports 1 turk": "Beinsports.tr",
+    "bein sports 2 turk": "Beinsports.2.tr",
+    "bein sports 3 turk": "Beinsports.3.tr",
+    # Gulf / Arab national channels (AE1)
+    "ktv sport": "Kuwait.Sport.HD.ae",
+    "ktv sport plus": "Kuwait.TV.Sport.Plus.HD.ae",
+    "ktv news": "Kuwait.Al.Akhbar.ae",
+    "ktv 1": "Kuwait.TV.1.HD.ae",
+    "oman sports": "Oman.TV.Sport.HD.ae",
+    "oman mubashir": "Oman.TV.Mubasher.HD.ae",
+    "oman cultural": "Oman.TV.Culture.HD.ae",
+    "qatar television": "Qatar.TV.HD.ae",
+    "qatar television 2": "Qatar.2.HD.ae",
+    "abu dhabi sports 1": "en:.Abu.Dhabi.Sports.1.ae",
+    "abu dhabi sports 2": "en:.Abu.Dhabi.Sports.2.ae",
+    "noor dubai": "Noor.DubaiTV.ae",
+    "alsaudiya": "Saudi.HD.ae",
+    "alsaudiya alaan": "Saudia.Alaan.TV.ae",
+    "thikrayat": "Saudi.Thikrayat.ae",
+    "palestine satellite": "Palestine.HD.ae",
+    "palestine mubasher": "Palestine.Live.HD.ae",
+    "palestine al yawm": "Palestine.Today.ae",
+    "cbc egypt": "CBC.ae",
+    "lbc international": "en:.LBC.Sat.ae",
+    "one lebanon": "One.TV.ae",
+    "alkarma middle east": "Alkarma.TV.Middle.East.1.ae",
+    "rotana tarab jordan city view": "Rotana.Tarab.Jordan.ae",
+    "dw arabic": "DW.Arabia.HD.ae",
+    "trt arabi": "TRT.Arabiya.ae",
+    "aljazeera mubasher": "Al.Jazeera.Mobasher.HD.ae",
+    "aljazeera mubasher 24": "Al.Jazeera.Mobasher.2.HD.ae",
+    "aljazeera mubasher broadcast 2": "Al.Jazeera.Mobasher.2.HD.ae",
+    "i24news arabic": "i24NEWS.ARABIC.il",
+    "medi1tv arabic": "Medi1TV.fr",
+    "medi1tv maghreb": "Medi1TV.fr",
+    "iqraa arabic": "Iqraa.TV.fr",
+    "iqraa africa europe": "Iqraa.International.fr",
+    "takbeer": "Takbeer.TV.uk",
+    # kids / food / lifestyle / movies: same-network published guides
+    # (regional schedule may differ from the MENA feed; text translated)
+    "cartoon network mena": "Cartoon.Net.HD.uk",
+    "cartoon network arabic": "Cartoon.Net.HD.uk",
+    "cartoonito mena": "Cartoonito.uk",
+    "nick jr arabia": "Nick.Jr..HD.uk",
+    "nickelodeon arabia": "NickelodeonHD.uk",
+    "nicktoons arabia": "Nicktoons.uk",
+    "babytv mena": "BabyTV.uk",
+    "food network emea": "Food.Network.uk",
+    "hgtv arabia": "HGTV.it",
+    "tlc arabia": "TLC.HD.uk",
+    "travel emea": "Travel.Channel.HD.pt",
+    "mcm top france": "MCM.Top.pt",
+    "star movies middle east": "Star.Movies.HD.pt",
+    "tcm cinema": "TCM.Anglais.fr",
+    "tcm middle east": "TCM.Anglais.fr",
 }
+
 
 
 def norm(s):
@@ -132,9 +215,22 @@ def _one(q):
     return ""
 
 
-def translate_texts(texts):
-    """Translate unique strings to Arabic; returns {src: ar}. Never raises."""
+def translate_texts(texts, checkpoint=None):
+    """Translate unique strings to Arabic; returns {src: ar}. Never raises.
+
+    checkpoint: optional dict merged+saved periodically so a rate-limit
+    stop never loses work already done this run.
+    """
     out = {}
+
+    def save():
+        if checkpoint is not None and out:
+            checkpoint.update(out)
+            try:
+                json.dump(checkpoint, open(CACHE, "w", encoding="utf-8"),
+                          ensure_ascii=False)
+            except Exception:
+                pass
     _state["deadline"] = time.time() + 20 * 60
     todo = [t for t in texts if LETTER_RE.search(t) and not AR_RE.search(t)]
     print("to translate:", len(todo))
@@ -168,6 +264,9 @@ def translate_texts(texts):
                     out[s] = a.strip()
                 time.sleep(0.15)
         i += 40
+        if i % 400 == 0:
+            save()
+    save()
     for s in long_:
         if time.time() > _state["deadline"] or (_state["google_dead"] and _state["memory_dead"]):
             break
@@ -175,6 +274,7 @@ def translate_texts(texts):
         if a.strip():
             out[s] = a.strip()
         time.sleep(0.15)
+    save()
     print("translated this run:", len(out))
     return out
 
@@ -190,6 +290,25 @@ def pick_lang(prog, tag):
     for e in els:
         if e not in chosen:
             prog.remove(e)
+
+
+def parse_xmltv_time(v):
+    """XMLTV 'YYYYMMDDHHMMSS +ZZZZ' -> epoch seconds, or None."""
+    if not v:
+        return None
+    m = re.match(r"(\d{14})\s*([+-]\d{4})?", v.strip())
+    if not m:
+        return None
+    import calendar
+    try:
+        t = time.strptime(m.group(1), "%Y%m%d%H%M%S")
+    except Exception:
+        return None
+    epoch = calendar.timegm(t)
+    if m.group(2):
+        sign = 1 if m.group(2)[0] == "+" else -1
+        epoch -= sign * (int(m.group(2)[1:3]) * 3600 + int(m.group(2)[3:5]) * 60)
+    return epoch
 
 
 def main():
@@ -256,6 +375,9 @@ def main():
             dn.text = disp
         tv.append(ch)
     total_prog = 0
+    seen_prog = set()
+    win_lo = time.time() - 12 * 3600
+    win_hi = time.time() + 8 * 86400
     for url in SOURCES:
         try:
             data = fetch_gz(url)
@@ -264,6 +386,15 @@ def main():
         root = ET.fromstring(data)
         for prog in root.findall("programme"):
             if prog.get("channel") in used:
+                st = parse_xmltv_time(prog.get("start"))
+                if st is not None and not (win_lo <= st <= win_hi):
+                    continue
+                t = prog.find("title")
+                key = (prog.get("channel"), prog.get("start"),
+                       (t.text or "").strip() if t is not None else "")
+                if key in seen_prog:
+                    continue
+                seen_prog.add(key)
                 pick_lang(prog, "title")
                 pick_lang(prog, "desc")
                 tv.append(prog)
@@ -285,13 +416,41 @@ def main():
                "Discovery.Investigation.fr", "National.Geographic.Wild.cz",
                "Viasat.Nature.cz", "Asharq.Documentary.HD.ae",
                "Asharq.Discovery.HD.ae", "Nat.Geo.Abu.Dhabi.HD.ae"}
-    prio, titles, descs = [], [], []
+    # Priority: now/next programme of EVERY channel first (title+desc),
+    # then documentary channels, then all titles by start time, then
+    # descriptions by start time. So even when translation quota runs
+    # out, the current/next information viewers see is Arabic first,
+    # and each daily run keeps translating further into the future.
+    now = time.time()
+    by_chan = {}
     for prog in tv.findall("programme"):
+        by_chan.setdefault(prog.get("channel"), []).append(prog)
+    nownext_ids = set()
+    for progs in by_chan.values():
+        progs.sort(key=lambda p: parse_xmltv_time(p.get("start")) or 0)
+        for idx, prog in enumerate(progs):
+            st = parse_xmltv_time(prog.get("start")) or 0
+            sp = parse_xmltv_time(prog.get("stop")) or st
+            if st <= now < sp:  # on air now; next is idx+1
+                nownext_ids.add(id(prog))
+                if idx + 1 < len(progs):
+                    nownext_ids.add(id(progs[idx + 1]))
+                break
+        else:
+            future = [p for p in progs
+                      if (parse_xmltv_time(p.get("start")) or 0) > now]
+            for prog in future[:2]:
+                nownext_ids.add(id(prog))
+    nn, prio, titles, descs = [], [], [], []
+    for prog in sorted(tv.findall("programme"),
+                       key=lambda p: parse_xmltv_time(p.get("start")) or 0):
         for tag in ("title", "desc"):
             for e in prog.findall(tag):
                 if e.text and e.text.strip():
                     s = e.text.strip()
-                    if prog.get("channel") in PRIO_CH:
+                    if id(prog) in nownext_ids:
+                        nn.append(s)
+                    elif prog.get("channel") in PRIO_CH:
                         prio.append(s)
                     elif tag == "title":
                         titles.append(s)
@@ -299,12 +458,12 @@ def main():
                         descs.append(s)
     seen = set()
     todo = []
-    for s in prio + titles + descs:
+    for s in nn + prio + titles + descs:
         if s not in cache and s not in seen:
             seen.add(s)
             todo.append(s)
     if todo:
-        cache.update(translate_texts(todo))
+        cache.update(translate_texts(todo, checkpoint=cache))
         json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
     applied = 0
     for prog in tv.findall("programme"):
