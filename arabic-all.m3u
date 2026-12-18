@@ -1,9 +1,9 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/epg.xml" x-tvg-url="https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/epg.xml"
 #EXTINF:-1 tvg-id="beIN.SPORTS.1.tr" tvg-logo="https://i.imgur.com/Vtk2cGI.png" group-logo="https://i.imgur.com/Vtk2cGI.png" group-title="beIN Sports",beIN Sports 1 HD (1080p)
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Vtk2cGI.png" group-logo="https://i.imgur.com/Vtk2cGI.png" group-title="beIN Sports",beIN Sports 1 France HD (1080p)
+#EXTINF:-1 tvg-id="beIN.SPORTS.1.fr" tvg-logo="https://i.imgur.com/Vtk2cGI.png" group-logo="https://i.imgur.com/Vtk2cGI.png" group-title="beIN Sports",beIN Sports 1 France HD (1080p)
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/vUJZSvs.png" group-logo="https://i.imgur.com/Vtk2cGI.png" group-title="beIN Sports",beIN Sports 2 France HD (1080p)
+#EXTINF:-1 tvg-id="beIN.SPORTS.2.fr" tvg-logo="https://i.imgur.com/vUJZSvs.png" group-logo="https://i.imgur.com/Vtk2cGI.png" group-title="beIN Sports",beIN Sports 2 France HD (1080p)
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fr_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/27/BeinSports1.svg/revision/latest?cb=20230910184457" group-logo="https://i.imgur.com/Vtk2cGI.png" group-title="beIN Sports",beIN Sports 1 Turk HD (1080p)
 http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8
@@ -51,9 +51,9 @@ http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_7_hd/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_8_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_Digital_09_Bein.com_.png" group-logo="https://i.imgur.com/Vtk2cGI.png" group-title="beIN Sports",beIN Sports Xtra 9 HD (720p)
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_9_hd/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/ADQkn9l.png" group-logo="https://i.imgur.com/ADQkn9l.png" group-title="Alkass",Alkass Eight HD (1080p)
+#EXTINF:-1 tvg-id="Alkass_8_AR.bein" tvg-logo="https://i.imgur.com/ADQkn9l.png" group-logo="https://i.imgur.com/ADQkn9l.png" group-title="Alkass",Alkass Eight HD (1080p)
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_8/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/6RGNGsM.png" group-logo="https://i.imgur.com/ADQkn9l.png" group-title="Alkass",Alkass Five HD (1080p)
+#EXTINF:-1 tvg-id="Alkass_5_AR.bein" tvg-logo="https://i.imgur.com/6RGNGsM.png" group-logo="https://i.imgur.com/ADQkn9l.png" group-title="Alkass",Alkass Five HD (1080p)
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_5/index.m3u8
 #EXTINF:-1 tvg-id="Alkass.Four.ae" tvg-logo="https://i.imgur.com/iDL65Wu.png" group-logo="https://i.imgur.com/ADQkn9l.png" group-title="Alkass",Alkass Four HD (1080p)
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_4/index.m3u8
@@ -61,13 +61,13 @@ http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_4/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_9/index.m3u8
 #EXTINF:-1 tvg-id="Alkass.One.HD.ae" tvg-logo="https://i.imgur.com/10mmlha.png" group-logo="https://i.imgur.com/ADQkn9l.png" group-title="Alkass",Alkass One HD (1080p)
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3eyHP3S.png" group-logo="https://i.imgur.com/ADQkn9l.png" group-title="Alkass",Alkass Seven HD (1080p)
+#EXTINF:-1 tvg-id="Alkass_7_AR.bein" tvg-logo="https://i.imgur.com/3eyHP3S.png" group-logo="https://i.imgur.com/ADQkn9l.png" group-title="Alkass",Alkass Seven HD (1080p)
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8
 #EXTINF:-1 tvg-logo="https://shoof.alkass.net/assets/images/shoof.png" group-logo="https://i.imgur.com/ADQkn9l.png" group-title="Alkass",Alkass SHOOF HD (1080p)
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8
 #EXTINF:-1 tvg-logo="https://shoof.alkass.net/assets/images/shoof3.png" group-logo="https://i.imgur.com/ADQkn9l.png" group-title="Alkass",Alkass SHOOF 3 HD (1080p)
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_3/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/CrPSPSC.png" group-logo="https://i.imgur.com/ADQkn9l.png" group-title="Alkass",Alkass Six HD (1080p)
+#EXTINF:-1 tvg-id="Alkass_6_AR.bein" tvg-logo="https://i.imgur.com/CrPSPSC.png" group-logo="https://i.imgur.com/ADQkn9l.png" group-title="Alkass",Alkass Six HD (1080p)
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_6/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/zbWYks3.png" group-logo="https://i.imgur.com/ADQkn9l.png" group-title="Alkass",Alkass Ten HD (1080p)
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_10/index.m3u8
@@ -571,7 +571,7 @@ http://edge01.cdn.omxx.net/live/ar/bh/xx/bahrain/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8
 #EXTINF:-1 tvg-id="Echorouk.TV.HD.ae" tvg-logo="https://i.imgur.com/33rf7KV.png" group-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/IRIB_TV2_logo.svg/960px-IRIB_TV2_logo.svg.png" group-title="عامة",Echorouk TV HD (1080p)
 http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/7c1JjCd.png" group-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/IRIB_TV2_logo.svg/960px-IRIB_TV2_logo.svg.png" group-title="عامة",El Bilad TV HD (1080p)
+#EXTINF:-1 tvg-id="El.Bilad.TV.fr" tvg-logo="https://i.imgur.com/7c1JjCd.png" group-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/IRIB_TV2_logo.svg/960px-IRIB_TV2_logo.svg.png" group-title="عامة",El Bilad TV HD (1080p)
 http://edge01.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8
 #EXTINF:-1 tvg-id="El.Hayat.TV.ae" tvg-logo="https://i.imgur.com/C0s1I8w.png" group-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/IRIB_TV2_logo.svg/960px-IRIB_TV2_logo.svg.png" group-title="عامة",El Hayat TV HD (1080p)
 http://edge01.cdn.omxx.net/live/ar/dz/xx/el_hayat_algerie/index.m3u8
@@ -689,7 +689,7 @@ http://185.9.2.18/chid_144/index.m3u8
 https://indexforce.com/newshighres/mystream/playlist.m3u8
 #EXTINF:-1 tvg-id="Rotana.Cinema.Egypt.ae" tvg-logo="https://i.imgur.com/dGlKoLW.png" group-logo="https://i.imgur.com/pGgp38I.png" group-title="Rotana",Rotana Cinema Egypt
 https://shls-rotanacinema-egy-prod-dub.shahid.net/out/v1/c39c0ecbcbdb46e890e91106776397a8/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/IlT8U6S.png" group-logo="https://i.imgur.com/n9mSHuP.png" group-title="قنوات للتجربة على التلفزيون",Rotana Comedy
+#EXTINF:-1 tvg-id="Rotana.Comedy.fr" tvg-logo="https://i.imgur.com/IlT8U6S.png" group-logo="https://i.imgur.com/n9mSHuP.png" group-title="قنوات للتجربة على التلفزيون",Rotana Comedy
 https://rotana.hibridcdn.net/rotananet/comedy_net-7Y83PP5adWixDF93/playlist.m3u8
 #EXTINF:-1 tvg-id="Rotana.Drama.ae" tvg-logo="https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/rotana-drama.png" group-logo="https://i.imgur.com/n9mSHuP.png" group-title="قنوات للتجربة على التلفزيون",Rotana Drama
 https://rotana.hibridcdn.net/rotananet/drama_net-7Y83PP5adWixDF93/playlist.m3u8
