@@ -1,6 +1,7 @@
 import re, subprocess, urllib.request
 from urllib.parse import urljoin
 from concurrent.futures import ThreadPoolExecutor
+from playlist_identity import unique_additions
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 OUT = "arabic-all.m3u"
@@ -550,7 +551,7 @@ def _fr_doc_pairs(previous):
 
 
 def add_fr_documentaries(rows, previous):
-    pairs = [line for pair in _fr_doc_pairs(previous) for line in pair]
+    pairs = [line for pair in unique_additions(rows, _fr_doc_pairs(previous)) for line in pair]
     if not pairs:
         return rows
     group = f'group-title="{FR_DOC_GROUP}"'
