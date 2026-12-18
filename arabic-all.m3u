@@ -91,6 +91,8 @@ https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
 https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8
 #EXTINF:-1 tvg-id="MBC.1.ae" tvg-logo="https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/mbc-1.png" group-logo="https://i.imgur.com/CiA3plN.png" group-title="MBC",MBC 1 HD (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8
+#EXTINF:-1 tvg-id="MBC.Action.ae" tvg-logo="https://i.imgur.com/OWZAghw.png" group-logo="https://i.imgur.com/CiA3plN.png" group-title="MBC",MBC Action HD (1080p)
+http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_action/index.m3u8
 #EXTINF:-1 tvg-id="MBC.1.ae" tvg-logo="https://i.imgur.com/CiA3plN.png" group-logo="https://i.imgur.com/CiA3plN.png" group-title="MBC",MBC 1 Egypt HD (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-na/eec141533c90dd34722c503a296dd0d8/index.m3u8
 #EXTINF:-1 tvg-id="MBC.3.ae" tvg-logo="https://i.imgur.com/PVt8OPN.png" group-logo="https://i.imgur.com/CiA3plN.png" group-title="MBC",MBC 3 HD (1080p)
@@ -670,9 +672,6 @@ https://cdn.karwan.tv/gewher-sport/index.m3u8
 https://183.giatvcdn.com/ssh101/ssh101/binertvzaxo/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/dasinya-sport.png" group-title="رياضية كردية",5. Dasinya Sport
 https://lbgo.bozztv.com/ssh101/live/MyTvo/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/star-movies.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36" group-logo="https://i.imgur.com/n9mSHuP.png" group-title="قنوات للتجربة على التلفزيون",Star Movies
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://znty.dyndns.org:5010/hls/foxm.m3u8
 #EXTINF:-1 tvg-id="MBC.3.ae" tvg-logo="https://i.imgur.com/FVNVC73.png" group-logo="https://i.imgur.com/CiA3plN.png" group-title="MBC",MBC 3
 https://shls-mbc3-prod-dub.shahid.net/out/v1/d5bbe570e1514d3d9a142657d33d85e6/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/X6EliFm.png" group-logo="https://i.imgur.com/CiA3plN.png" group-title="MBC",MBC Max
@@ -681,11 +680,9 @@ https://shls-mbcmax-prod-dub.shahid.net/out/v1/13815a7cda864c249a88c38e66a2e653/
 https://shls-rotanaplus-prod-dub.shahid.net/out/v1/1fc6103458be480b96e6a574b00fe1c0/index.m3u8
 #EXTINF:-1 tvg-id="MBC.2.ae" tvg-logo="https://i.imgur.com/n9mSHuP.png" group-logo="https://i.imgur.com/n9mSHuP.png" group-title="قنوات للتجربة على التلفزيون",MBC 2 HD 1080
 https://shls-mbc2-prod-dub.shahid.net/out/v1/b4befe19798745fe986f5a9bfba62126/index.m3u8
-#EXTINF:-1 tvg-id="MBC.Action.ae" tvg-logo="https://i.imgur.com/OWZAghw.png" group-logo="https://i.imgur.com/n9mSHuP.png" group-title="قنوات للتجربة على التلفزيون",MBC Action HD 1080
-https://shls-mbcaction-prod-dub.shahid.net/out/v1/68dd761538e5460096c42422199d050b/index.m3u8
 #EXTINF:-1 tvg-id="Al.Sharqiya.TV.HD.ae" tvg-logo="https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/al-sharqiya.png" group-logo="https://i.imgur.com/n9mSHuP.png" group-title="قنوات للتجربة على التلفزيون",Al Sharqiya
 http://185.9.2.18/chid_144/index.m3u8
-#EXTINF:-1 tvg-id="Al.sharqiya.News.HD.ae" tvg-logo="https://i.imgur.com/PeAcXB9.png" group-logo="https://i.imgur.com/n9mSHuP.png" group-title="قنوات للتجربة على التلفزيون",Al Sharqiya News
+#EXTINF:-1 tvg-id="Al.sharqiya.News.HD.ae" tvg-logo="https://i.imgur.com/PeAcXB9.png" group-logo="https://i.imgur.com/n9mSHuP.png" group-title="أخبار",Al Sharqiya News
 https://indexforce.com/newshighres/mystream/playlist.m3u8
 #EXTINF:-1 tvg-id="Rotana.Cinema.Egypt.ae" tvg-logo="https://i.imgur.com/dGlKoLW.png" group-logo="https://i.imgur.com/pGgp38I.png" group-title="Rotana",Rotana Cinema Egypt
 https://shls-rotanacinema-egy-prod-dub.shahid.net/out/v1/c39c0ecbcbdb46e890e91106776397a8/index.m3u8
