@@ -30,6 +30,10 @@ SOURCES = [
     "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_IL1.xml.gz",
+    # OSN official schedule via iptv-org osn.com grabber (rebuilt 12h)
+    "https://raw.githubusercontent.com/bknbauer/amwaj-epg/main/osn.com.xml",
+    # beIN entertainment (Drama/Movies/Series/Gourmet) via bein.com grabber
+    "https://raw.githubusercontent.com/bknbauer/amwaj-epg/main/bein.com.xml",
 ]
 M3U = "arabic-all.m3u"
 OUT = "epg.xml"
@@ -145,6 +149,26 @@ ALIASES = {
     "star movies middle east": "Star.Movies.HD.pt",
     "tcm cinema": "TCM.Anglais.fr",
     "tcm middle east": "TCM.Anglais.fr",
+    # OSN group (2026-12-19, osn.com guide; Series Prime feed is the
+    # OSN Crime stream, Family currently publishes 0 programmes)
+    "osn mezze": "OSNMezze.ae@SD",
+    "osn movies action": "OSNMoviesAction.ae@SD",
+    "osn movies hollywood": "OSNMoviesHollywood.ae@SD",
+    "osn series prime": "OSNtvCrime.ae@SD",
+    "osn showcase": "OSNShowcase.ae@SD",
+    "osn showcase classics": "OSNtvShowcaseClassicsEn.sa",
+    "osn yahala": "OSNYahala.ae@SD",
+    "osn yahala bil arabi": "OSNYahalaBilArabi.ae@SD",
+    "osn family": "OSNtvMoviesFamily.ae@SD",
+    # beIN entertainment group (2026-12-19, bein.com guide)
+    "bein drama 1": "beINDrama.qa@SD",
+    "bein gourmet": "beINGourmet.qa@SD",
+    "bein movies 1 premiere": "beINMovies1Premiere.qa@SD",
+    "bein movies 2 action": "beINMovies2Action.qa@SD",
+    "bein movies 3 drama": "beINMovies3Drama.qa@SD",
+    "bein movies 4 family": "beINMovies4Family.qa@SD",
+    "bein series 1": "beINSeries1.qa@SD",
+    "bein series 2": "beINSeries2.qa@SD",
 }
 
 
