@@ -51,6 +51,12 @@ ALIASES = {
     "alkass three": "Alkass_3_AR.bein", "alkass four": "Alkass_4_AR.bein",
     "alkass five": "Alkass_5_AR.bein", "alkass six": "Alkass_6_AR.bein",
     "alkass seven": "Alkass_7_AR.bein", "alkass eight": "Alkass_8_AR.bein",
+    # Alkass Nine/Ten + SHOOF/2/3 (checked 2026-12-19): no published
+    # guide in EPGShare BEIN1/AE1, bein.com, epg.monster .qa.alkass or
+    # alkass.net/tvguide (all publish Alkass 1-8 only). The 9/10 ids
+    # below follow the BEIN1 pattern and only activate if that guide
+    # starts publishing them; SHOOF has no known id pattern at all.
+    "alkass nine": "Alkass_9_AR.bein", "alkass ten": "Alkass_10_AR.bein",
     "aljazeera": "AlJazeera.Arabic.net",
     "nat geo czech 1080": "National.Geographic.HD.cz",
     "nat geo wild": "76783",
