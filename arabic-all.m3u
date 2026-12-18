@@ -55,11 +55,11 @@ http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_9_hd/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_8/index.m3u8
 #EXTINF:-1 tvg-id="Alkass_5_AR.bein" tvg-logo="https://i.imgur.com/6RGNGsM.png" group-logo="https://i.imgur.com/ADQkn9l.png" group-title="Alkass",Alkass Five HD (1080p)
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_5/index.m3u8
-#EXTINF:-1 tvg-id="Alkass.Four.ae" tvg-logo="https://i.imgur.com/iDL65Wu.png" group-logo="https://i.imgur.com/ADQkn9l.png" group-title="Alkass",Alkass Four HD (1080p)
+#EXTINF:-1 tvg-id="Alkass_4_AR.bein" tvg-logo="https://i.imgur.com/iDL65Wu.png" group-logo="https://i.imgur.com/ADQkn9l.png" group-title="Alkass",Alkass Four HD (1080p)
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_4/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/HZmyKrS.png" group-logo="https://i.imgur.com/ADQkn9l.png" group-title="Alkass",Alkass Nine HD (1080p)
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_9/index.m3u8
-#EXTINF:-1 tvg-id="Alkass.One.HD.ae" tvg-logo="https://i.imgur.com/10mmlha.png" group-logo="https://i.imgur.com/ADQkn9l.png" group-title="Alkass",Alkass One HD (1080p)
+#EXTINF:-1 tvg-id="Alkass_1_AR.bein" tvg-logo="https://i.imgur.com/10mmlha.png" group-logo="https://i.imgur.com/ADQkn9l.png" group-title="Alkass",Alkass One HD (1080p)
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8
 #EXTINF:-1 tvg-id="Alkass_7_AR.bein" tvg-logo="https://i.imgur.com/3eyHP3S.png" group-logo="https://i.imgur.com/ADQkn9l.png" group-title="Alkass",Alkass Seven HD (1080p)
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8
@@ -71,9 +71,9 @@ http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_3/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_6/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/zbWYks3.png" group-logo="https://i.imgur.com/ADQkn9l.png" group-title="Alkass",Alkass Ten HD (1080p)
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_10/index.m3u8
-#EXTINF:-1 tvg-id="Alkass.Three.ae" tvg-logo="https://i.imgur.com/d57BdFh.png" group-logo="https://i.imgur.com/ADQkn9l.png" group-title="Alkass",Alkass Three HD (1080p)
+#EXTINF:-1 tvg-id="Alkass_3_AR.bein" tvg-logo="https://i.imgur.com/d57BdFh.png" group-logo="https://i.imgur.com/ADQkn9l.png" group-title="Alkass",Alkass Three HD (1080p)
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_3/index.m3u8
-#EXTINF:-1 tvg-id="Alkass.Two.HD.ae" tvg-logo="https://i.imgur.com/8w61kFX.png" group-logo="https://i.imgur.com/ADQkn9l.png" group-title="Alkass",Alkass Two HD (1080p)
+#EXTINF:-1 tvg-id="Alkass_2_AR.bein" tvg-logo="https://i.imgur.com/8w61kFX.png" group-logo="https://i.imgur.com/ADQkn9l.png" group-title="Alkass",Alkass Two HD (1080p)
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_2/index.m3u8
 #EXTINF:-1 tvg-logo="https://shoof.alkass.net/assets/images/shoof2.png" group-logo="https://i.imgur.com/ADQkn9l.png" group-title="Alkass",Alkass SHOOF 2 HD (720p)
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8
@@ -229,27 +229,27 @@ http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8
 https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Drama/playlist.m3u8
 #EXTINF:-1 tvg-id="Animaux.fr" tvg-logo="https://i.imgur.com/FM9FVAG.png" group-logo="https://i.imgur.com/pHpFGeg.png" group-title="وثائقيات واكتشاف",Animaux HD (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="UshuaiaTV.fr" tvg-logo="https://i.imgur.com/WjjlqbP.png" group-logo="https://i.imgur.com/pHpFGeg.png" group-title="وثائقيات واكتشاف",Ushuaia TV HD (720p)
+#EXTINF:-1 tvg-id="Ushuaia.TV.fr" tvg-logo="https://i.imgur.com/WjjlqbP.png" group-logo="https://i.imgur.com/pHpFGeg.png" group-title="وثائقيات واكتشاف",Ushuaia TV HD (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ushuaia/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/pHpFGeg.png" group-logo="https://i.imgur.com/pHpFGeg.png" group-title="وثائقيات واكتشاف",Ch4Teen Documentary HD (1080p)
 https://ch14.tv/live/ch4teendoc/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Erol9gj.png" group-logo="https://i.imgur.com/pHpFGeg.png" group-title="وثائقيات واكتشاف",Close-Up China HD (1080p)
 https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-logo="https://i.imgur.com/pHpFGeg.png" group-title="وثائقيات واكتشاف",Animal Planet Europe HD (720p)
+#EXTINF:-1 tvg-id="Animal.Planet.cz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-logo="https://i.imgur.com/pHpFGeg.png" group-title="وثائقيات واكتشاف",Animal Planet Europe HD (720p)
 http://edge01.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg" group-logo="https://i.imgur.com/pHpFGeg.png" group-title="وثائقيات واكتشاف",BBC Earth Middle East HD (720p)
+#EXTINF:-1 tvg-id="BBC.Earth.ENG.cz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg" group-logo="https://i.imgur.com/pHpFGeg.png" group-title="وثائقيات واكتشاف",BBC Earth Middle East HD (720p)
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/43/Discovery_Family_%E2%80%93_2024_alternate.svg/revision/latest?cb=20241004210057" group-logo="https://i.imgur.com/pHpFGeg.png" group-title="وثائقيات واكتشاف",Discovery Family Middle East HD (720p)
 http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_discovery_family/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" group-logo="https://i.imgur.com/pHpFGeg.png" group-title="وثائقيات واكتشاف",Investigation Discovery Europe HD (720p)
+#EXTINF:-1 tvg-id="Discovery.Investigation.fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" group-logo="https://i.imgur.com/pHpFGeg.png" group-title="وثائقيات واكتشاف",Investigation Discovery Europe HD (720p)
 http://edge01.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-logo="https://i.imgur.com/pHpFGeg.png" group-title="وثائقيات واكتشاف",National Geographic Middle East HD (720p)
+#EXTINF:-1 tvg-id="National.Geographic.HD.cz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-logo="https://i.imgur.com/pHpFGeg.png" group-title="وثائقيات واكتشاف",National Geographic Middle East HD (720p)
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" group-logo="https://i.imgur.com/pHpFGeg.png" group-title="وثائقيات واكتشاف",National Geographic Wild Middle East HD (720p)
+#EXTINF:-1 tvg-id="National.Geographic.Wild.cz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" group-logo="https://i.imgur.com/pHpFGeg.png" group-title="وثائقيات واكتشاف",National Geographic Wild Middle East HD (720p)
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8
 #EXTINF:-1 tvg-id="76783" tvg-logo="https://i.imgur.com/pHpFGeg.png" group-logo="https://i.imgur.com/pHpFGeg.png" group-title="وثائقيات واكتشاف",Nat Geo Wild HD
 http://88.212.15.50/live/test_ngw/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/ousRqqD.png" group-title="وثائقيات واكتشاف",Viasat Nature HD (1080p)
+#EXTINF:-1 tvg-id="Viasat.Nature.cz" tvg-logo="https://i.imgur.com/ousRqqD.png" group-title="وثائقيات واكتشاف",Viasat Nature HD (1080p)
 http://88.212.15.50/live/test_viasat_nature_atk_tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/507piHp.png" group-logo="https://i.imgur.com/507piHp.png" group-title="أطفال",4Kids TV HD (1080p)
 http://edge01.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8
