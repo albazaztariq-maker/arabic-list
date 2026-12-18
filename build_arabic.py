@@ -318,6 +318,9 @@ SHAHID = {
  "rotana cinema ksa": ("https://shls-rotanacinema-ksa-prod-dub.shahid.net/out/v1/6cee1c57ea7841e697eb15cefc98e0a6/index.m3u8", 1080),
  "rotana classic": ("https://shls-rotanaclassic-prod-dub.shahid.net/out/v1/4eebed211c8441228321b4f67a46c5a5/index.m3u8", 1080),
 }
+# beIN Sports 2 France (omxx, frame-verified real 2026-12-18: Man City match, beIN SPORTS 2 logo)
+if not any("france" in n.lower() and "2" in n for n,_,_,_ in kept):
+    kept.append(("beIN Sports 2 France", "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fr_hd/index.m3u8", 1080, "https://i.imgur.com/vUJZSvs.png"))
 kept = [(nm, SHAHID[nm.lower()][0], SHAHID[nm.lower()][1], logo) if nm.lower() in SHAHID else (nm, url, p, logo) for nm, url, p, logo in kept]
 kept.sort(key=lambda r: group_sort_key(r[0], r[1], r[2]))
 PIN_OVERRIDE = {
