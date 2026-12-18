@@ -23,6 +23,8 @@ SOURCES = [
     "https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz",
     "https://epg.pw/xmltv/epg_DE.xml",
+    "https://epgshare01.online/epgshare01/epg_ripper_BEIN1.xml.gz",
+    "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
 ]
 M3U = "arabic-all.m3u"
 OUT = "epg.xml"
@@ -31,6 +33,12 @@ LOGO_BASE = "https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/ma
 
 # normalized playlist name -> EPG channel id (verified against the guides)
 ALIASES = {
+    "bein sports 1 france": "beIN.SPORTS.1.fr",
+    "bein sports 2 france": "beIN.SPORTS.2.fr",
+    "alkass one": "Alkass_1_AR.bein", "alkass two": "Alkass_2_AR.bein",
+    "alkass three": "Alkass_3_AR.bein", "alkass four": "Alkass_4_AR.bein",
+    "alkass five": "Alkass_5_AR.bein", "alkass six": "Alkass_6_AR.bein",
+    "alkass seven": "Alkass_7_AR.bein", "alkass eight": "Alkass_8_AR.bein",
     "al jazeera": "AlJazeera.Arabic.net",
     "nat geo czech 1080": "National.Geographic.HD.cz",
     "nat geo wild": "76783",
