@@ -325,7 +325,7 @@ if not any("france" in n.lower() and "2" in n for n,_,_,_ in kept):
     kept.append(("beIN Sports 2 France", "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fr_hd/index.m3u8", 1080, "https://i.imgur.com/vUJZSvs.png"))
 # Viasat Nature HD (iptv-org Czech feed, frame-verified 2026-12-18: VIASAT NATURE logo, 1920x1080)
 if not any("viasat nature" in n.lower() for n,_,_,_ in kept):
-    kept.append(("Viasat Nature HD", "http://88.212.15.50/live/test_viasat_nature_atk_tv/playlist.m3u8", 1080, "https://i.imgur.com/ousRqqD.png"))
+    kept.append(("Viasat Nature", "http://88.212.15.50/live/test_viasat_nature_atk_tv/playlist.m3u8", 1080, "https://i.imgur.com/ousRqqD.png"))
 kept = [(nm, SHAHID[nm.lower()][0], SHAHID[nm.lower()][1], logo) if nm.lower() in SHAHID else (nm, url, p, logo) for nm, url, p, logo in kept]
 kept.sort(key=lambda r: group_sort_key(r[0], r[1], r[2]))
 PIN_OVERRIDE = {
