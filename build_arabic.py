@@ -17,7 +17,7 @@ PICK = re.compile(r"abu dhabi|dubai|sharqiya|rotana|\bosn\b|star action|nat geo|
 PINNED = ["abu dhabi tv","abu dhabi sports 1","abu dhabi sports 2","dubai tv","dubai one",
           "dubai sports 1","dubai sports 2","dubai sports 3","dubai racing 1","dubai racing 2",
           "dubai racing 3","dubai zaman","sama dubai","noor dubai",
-          "al-sharqiya news","al-sharqiya","al sharqiya","al sharqiya news",
+          "al-sharqiya news","al-sharqiya","al sharqiya",
           "rotana cinema egypt","rotana comedy","rotana drama","rotana khalijia",
           "rotana cinema egypt","rotana comedy","rotana drama","rotana khalijia", "national geographic abu dhabi"]
 SPECIAL = re.compile(r"rotana|\bosn\b|star action|nrt|bbc earth|nat geo|national geographic|animal planet|travel channel|food network|hgtv|\btlc\b|cartoon network|\btcm\b|sudan|tayba|mcm top|cinema 1", re.I)  # kept from 540p up / unmeasured
@@ -312,12 +312,14 @@ else:
 # Kept in the TV-check group only, in case a working source returns.
 MBC_DEAD = [
  ("MBC 2 HD 1080", "https://shls-mbc2-prod-dub.shahid.net/out/v1/b4befe19798745fe986f5a9bfba62126/index.m3u8", "https://i.imgur.com/n9mSHuP.png"),
- ("MBC Action HD 1080", "https://shls-mbcaction-prod-dub.shahid.net/out/v1/68dd761538e5460096c42422199d050b/index.m3u8", "https://i.imgur.com/OWZAghw.png"),
 ]
 SHAHID = {
  "rotana cinema ksa": ("https://shls-rotanacinema-ksa-prod-dub.shahid.net/out/v1/6cee1c57ea7841e697eb15cefc98e0a6/index.m3u8", 1080),
  "rotana classic": ("https://shls-rotanaclassic-prod-dub.shahid.net/out/v1/4eebed211c8441228321b4f67a46c5a5/index.m3u8", 1080),
 }
+# MBC Action omxx (frame-verified real 2026-12-18, MBC ACTION logo)
+if not any("mbc action" in n.lower() for n,_,_,_ in kept):
+    kept.append(("MBC Action", "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_action/index.m3u8", 1080, "https://i.imgur.com/OWZAghw.png"))
 # beIN Sports 2 France (omxx, frame-verified real 2026-12-18: Man City match, beIN SPORTS 2 logo)
 if not any("france" in n.lower() and "2" in n for n,_,_,_ in kept):
     kept.append(("beIN Sports 2 France", "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fr_hd/index.m3u8", 1080, "https://i.imgur.com/vUJZSvs.png"))
@@ -387,7 +389,6 @@ for nm, u, ref in EXTRA_PINS:
     if ref: out.append(f'#EXTVLCOPT:http-referrer={ref}')
     out.append(u)
 EXTRA_PIN_UA = [
- ("Star Movies", "http://znty.dyndns.org:5010/hls/foxm.m3u8", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"),
 ]
 for nm, u, ua in EXTRA_PIN_UA:
     out.append(f'#EXTINF:-1 http-user-agent="{ua}" group-title="قنوات للتجربة على التلفزيون",{nm}')
