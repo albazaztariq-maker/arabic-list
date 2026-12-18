@@ -72,7 +72,7 @@
     <url>http://www.bein.com_sports_ar</url>
   </channel>
   <channel id="MBC.1.ae">
-    <display-name lang="en">MBC 1 HD (1080p)</display-name>
+    <display-name lang="en">MBC 1 Egypt HD (1080p)</display-name>
     <icon src="https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/ecl-43848.png" />
     <icon src="https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/ecl-43848.png" />
     <url>http://www.sat.tv</url>
@@ -89,6 +89,12 @@
     <icon src="https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/ecl-43674.png" />
     <url>http://www.sat.tv</url>
   </channel>
+  <channel id="MBC.Drama.ae">
+    <display-name lang="en">MBC+ Drama HD (1080p)</display-name>
+    <icon src="https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/ecl-1405026.png" />
+    <icon src="https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/ecl-1405026.png" />
+    <url>http://www.sat.tv</url>
+  </channel>
   <channel id="MBC.Iraq.HD.ae">
     <display-name lang="en">MBC Iraq HD (1080p)</display-name>
     <icon src="https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/ecl-43461.png" />
@@ -96,7 +102,7 @@
     <url>http://www.sat.tv</url>
   </channel>
   <channel id="MBC.Masr.HD.ae">
-    <display-name lang="en">MBC Masr HD (1080p)</display-name>
+    <display-name lang="en">MBC Masr USA HD (1080p)</display-name>
     <icon src="https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/ecl-43521.png" />
     <icon src="https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/ecl-43521.png" />
     <url>http://www.sat.tv</url>
@@ -111,12 +117,6 @@
     <display-name lang="en">MBC Masr Drama HD (1080p)</display-name>
     <icon src="https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/ecl-1598925.png" />
     <icon src="https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/ecl-1598925.png" />
-    <url>http://www.sat.tv</url>
-  </channel>
-  <channel id="MBC.Drama.ae">
-    <display-name lang="en">MBC+ Drama HD (1080p)</display-name>
-    <icon src="https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/ecl-1405026.png" />
-    <icon src="https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/ecl-1405026.png" />
     <url>http://www.sat.tv</url>
   </channel>
   <channel id="Al.Hadath.ae">
