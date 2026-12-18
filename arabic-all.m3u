@@ -249,6 +249,8 @@ http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8
 #EXTINF:-1 tvg-id="76783" tvg-logo="https://i.imgur.com/pHpFGeg.png" group-logo="https://i.imgur.com/pHpFGeg.png" group-title="وثائقيات واكتشاف",Nat Geo Wild HD
 http://88.212.15.50/live/test_ngw/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ousRqqD.png" group-title="وثائقيات واكتشاف",Viasat Nature HD (1080p)
+http://88.212.15.50/live/test_viasat_nature_atk_tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/507piHp.png" group-logo="https://i.imgur.com/507piHp.png" group-title="أطفال",4Kids TV HD (1080p)
 http://edge01.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6MnXD7g.png" group-logo="https://i.imgur.com/507piHp.png" group-title="أطفال",Afarin TV HD (1080p)
