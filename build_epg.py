@@ -26,8 +26,6 @@ SOURCES = [
     "https://epgshare01.online/epgshare01/epg_ripper_BEIN1.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
 ]
-FR_DOC_GUIDE = "https://free-epg.de/api/epg/fr.xml.gz"
-FR_DOC_IDS = {"Animaux.fr", "UshuaiaTV.fr"}
 M3U = "arabic-all.m3u"
 OUT = "epg.xml"
 EPG_URL = "https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/epg.xml"
@@ -35,7 +33,6 @@ LOGO_BASE = "https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/ma
 
 # normalized playlist name -> EPG channel id (verified against the guides)
 ALIASES = {
-    "animaux": "Animaux.fr", "ushuaia": "UshuaiaTV.fr",
     "mbc 1 egypt": "MBC.1.ae", "mbc drama united arab emirates": "MBC.Drama.ae",
     "mbc drama usa": "MBC.Drama.ae", "mbc masr usa": "MBC.Masr.HD.ae",
     "al ekhbariya": "Saudi.Al.Ekhbariya.HD.ae",
@@ -56,6 +53,16 @@ ALIASES = {
     "mbc bollywood": "MBC.Bollywood.ae",
     "mbc max": "MBC.Max.ae",
     "asharq documentary": "Asharq.Documentary.HD.ae",
+    # documentary group (2026-12-19): regional feeds matched to the same
+    # network's published guide; titles/descs machine-translated to Arabic
+    "animal planet europe": "Animal.Planet.cz",
+    "bbc earth middle east": "BBC.Earth.ENG.cz",
+    "investigation discovery europe": "Discovery.Investigation.fr",
+    "nat geo middle east": "National.Geographic.HD.cz",
+    "nat geo wild middle east": "National.Geographic.Wild.cz",
+    "viasat nature": "Viasat.Nature.cz",
+    "animaux": "Animaux.fr",
+    "ushuaia": "Ushuaia.TV.fr",
 }
 
 
@@ -185,27 +192,6 @@ def pick_lang(prog, tag):
             prog.remove(e)
 
 
-def french_documentary_guide():
-    """Read only the two requested channels; leave other EPG sources unchanged."""
-    try:
-        root = ET.fromstring(fetch_gz(FR_DOC_GUIDE))
-    except (OSError, ET.ParseError):
-        print("French documentary guide unavailable; retaining cached listings")
-        try:
-            root = ET.parse(OUT).getroot()
-        except (OSError, ET.ParseError):
-            return ET.Element("tv")
-    filtered = ET.Element("tv")
-    seen_channels = set()
-    for el in root:
-        if el.tag == "channel" and el.get("id") in FR_DOC_IDS and el.get("id") not in seen_channels:
-            seen_channels.add(el.get("id"))
-            filtered.append(el)
-        if el.tag == "programme" and el.get("channel") in FR_DOC_IDS:
-            filtered.append(el)
-    return filtered
-
-
 def main():
     # ---- playlist channels (in order) ----
     lines = open(M3U, encoding="utf-8").read().splitlines()
@@ -242,19 +228,13 @@ def main():
             n += 1
         print("inventory +", n, "from", url.rsplit("/", 1)[-1])
 
-    fr_doc_guide = french_documentary_guide()
-    for ch in fr_doc_guide.findall("channel"):
-        chan_els[ch.get("id")] = ch
-
     # ---- match playlist -> epg ids ----
     matched = {}  # line_index -> channel id
     used = {}
     for i, name in entries:
         base = re.sub(r"^\d+\.\s*", "", name)
-        explicit_id = re.search(r'\btvg-id="([^"]+)"', lines[i])
-        cid = (explicit_id[1] if explicit_id and explicit_id[1] in FR_DOC_IDS
-               and explicit_id[1] in chan_els else None)
-        for k in (() if cid else keys(base)):
+        cid = None
+        for k in keys(base):
             if k in ALIASES and ALIASES[k] in chan_els:
                 cid = ALIASES[k]
                 break
@@ -276,7 +256,6 @@ def main():
             dn.text = disp
         tv.append(ch)
     total_prog = 0
-    fr_doc_covered = {p.get("channel") for p in fr_doc_guide.findall("programme")}
     for url in SOURCES:
         try:
             data = fetch_gz(url)
@@ -284,17 +263,11 @@ def main():
             continue
         root = ET.fromstring(data)
         for prog in root.findall("programme"):
-            if prog.get("channel") in used and prog.get("channel") not in fr_doc_covered:
+            if prog.get("channel") in used:
                 pick_lang(prog, "title")
                 pick_lang(prog, "desc")
                 tv.append(prog)
                 total_prog += 1
-    for prog in fr_doc_guide.findall("programme"):
-        if prog.get("channel") in used:
-            pick_lang(prog, "title")
-            pick_lang(prog, "desc")
-            tv.append(prog)
-            total_prog += 1
     print("programmes:", total_prog)
 
     # ---- translate all programme text to Arabic (cached across runs) ----
@@ -304,7 +277,14 @@ def main():
             cache = json.load(open(CACHE, encoding="utf-8"))
         except Exception:
             cache = {}
-    PRIO_CH = {"National.Geographic.HD.cz", "76783"}
+    PRIO_CH = {"National.Geographic.HD.cz", "76783",
+               # documentary group first so their guide is Arabic even if
+               # translation of the rest runs out of time
+               "Animaux.fr", "Ushuaia.TV.fr", "UshuaiaTV.fr",
+               "Animal.Planet.cz", "BBC.Earth.ENG.cz",
+               "Discovery.Investigation.fr", "National.Geographic.Wild.cz",
+               "Viasat.Nature.cz", "Asharq.Documentary.HD.ae",
+               "Asharq.Discovery.HD.ae", "Nat.Geo.Abu.Dhabi.HD.ae"}
     prio, titles, descs = [], [], []
     for prog in tv.findall("programme"):
         for tag in ("title", "desc"):
@@ -343,7 +323,11 @@ def main():
         lines[0] = f'#EXTM3U url-tvg="{EPG_URL}" x-tvg-url="{EPG_URL}"'
     for i, cid in matched.items():
         ln = lines[i]
-        if "tvg-id=" not in ln:
+        if "tvg-id=" in ln:
+            # keep playlist id in sync if a guide source renames its id
+            lines[i] = re.sub(r'tvg-id="[^"]*"', f'tvg-id="{cid}"', ln, count=1)
+            ln = lines[i]
+        else:
             lines[i] = ln.replace("#EXTINF:-1", f'#EXTINF:-1 tvg-id="{cid}"', 1)
             ln = lines[i]
         if "tvg-logo=" not in ln and icons.get(cid):
