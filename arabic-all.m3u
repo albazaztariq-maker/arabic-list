@@ -227,6 +227,10 @@ http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/gvIAEsJ.png" group-logo="https://i.imgur.com/I8YdakH.png" group-title="مسلسلات ودراما",Jordan Drama HD (720p)
 https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Drama/playlist.m3u8
+#EXTINF:-1 tvg-id="Animaux.fr" tvg-logo="https://i.imgur.com/FM9FVAG.png" group-logo="https://i.imgur.com/pHpFGeg.png" group-title="وثائقيات واكتشاف",Animaux HD (720p)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="UshuaiaTV.fr" tvg-logo="https://i.imgur.com/WjjlqbP.png" group-logo="https://i.imgur.com/pHpFGeg.png" group-title="وثائقيات واكتشاف",Ushuaia TV HD (720p)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ushuaia/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/pHpFGeg.png" group-logo="https://i.imgur.com/pHpFGeg.png" group-title="وثائقيات واكتشاف",Ch4Teen Documentary HD (1080p)
 https://ch14.tv/live/ch4teendoc/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Erol9gj.png" group-logo="https://i.imgur.com/pHpFGeg.png" group-title="وثائقيات واكتشاف",Close-Up China HD (1080p)

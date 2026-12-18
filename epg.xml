@@ -664,6 +664,14 @@
     <icon src="https://dmi-vod-prod.akamaized.net/images/channels_transparent/SamaTV_1280x720.png" />
     <url>http://www.dubaiplus.net</url>
   </channel>
+  <channel id="Animaux.fr">
+    <display-name>Animaux</display-name>
+    <icon src="https://i.imgur.com/FM9FVAG.png" />
+  </channel>
+  <channel id="UshuaiaTV.fr">
+    <display-name>Ushuaia TV</display-name>
+    <icon src="https://i.imgur.com/WjjlqbP.png" />
+  </channel>
   <programme start="20261218003000 +0000" stop="20261218012900 +0000" channel="Abu.Dhabi.HD.ae">
     <title lang="ar">تبادل لاطلاق النار</title>
     <desc lang="en">On his journey from Upper Egypt to Cairo, seeking revenge, Jaber encounters Mohra, a devoted sister burdened with family responsibility, and against all odds, love begins to bloom between them. Yasmin Abd Al Aziz, Ahmed Al Awady, Sohir Al Morshdy, Eman Al Sayed, Tamer Magdy, Maged Elmasry, Entessar, Badriah Tolbah, Mustafa Fikry, Naser Abdul Rahman, Yasmin Abdel aziz, Yasmin Abdel Aziz.</desc>
@@ -75504,5 +75512,1470 @@
     <title lang="fr">Liberté, l'équité et l'objectivité</title>
     <category lang="fr">Magazine de société</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/5/9/15183958.jpg" />
+  </programme>
+  <programme start="20261217180000 +0100" stop="20261217182500 +0100" channel="Animaux.fr">
+    <title>L'Afrique sauvage de Brooke</title>
+    <desc>S1 E5 — Les abeilles ont besoin de nous
+Brooke découvre le rôle des abeilles dans l'écosystème et les moyens de préserver leurs populations.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261217182500 +0100" stop="20261217185000 +0100" channel="Animaux.fr">
+    <title>L'Afrique sauvage de Brooke</title>
+    <desc>S1 E6 — Capturer pour mieux protéger
+Brooke découvre les différentes techniques utilisées pour capturer et déplacer de petites espèces animales.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261217185000 +0100" stop="20261217194500 +0100" channel="Animaux.fr">
+    <title>Grizzly, le retour des géants</title>
+    <desc>Cinq oursons grizzlis orphelins retrouvent la liberté grâce à un programme inédit de réhabilitation.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261217194500 +0100" stop="20261217203500 +0100" channel="Animaux.fr">
+    <title>Requin Alpha, maître des océans</title>
+    <desc>Des experts en requins observent des grands requins blancs mâles pour déterminer lequel domine le groupe, en comparant vitesse, chasse et comportement.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261217203500 +0100" stop="20261217212500 +0100" channel="Animaux.fr">
+    <title>Le Refuge des Oursons</title>
+    <desc>S1 E5 — Un festin chez les oursons
+À l'approche de Thanksgiving, Judy et Roger dressent un bilan des aptitudes de survie des oursons et célèbrent leurs progrès autour d'un festin adapté.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261217212500 +0100" stop="20261217222000 +0100" channel="Animaux.fr">
+    <title>Les parcs nationaux canadiens</title>
+    <desc>S3 E4 — Saguenay-Saint-Laurent
+A la jonction de l'eau douce du fjord et de l'eau salée du fleuve, le parc national Saguenay-Saint-Laurent est l'une des plus anciennes aires marines du Canada.</desc>
+    <category>Documentaire de société</category>
+  </programme>
+  <programme start="20261217222000 +0100" stop="20261217231000 +0100" channel="Animaux.fr">
+    <title>Charlie Bee Company</title>
+    <desc>S2 E5 — Un apprentissage pour Charlie
+Charlie est un professionnel en matière d'enlèvement d'abeilles. Mais il n'arrive jamais à maîtriser est la technique de la "fuite forcée". Il part se perfectionner au Texas.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261217231000 +0100" stop="20261217234000 +0100" channel="Animaux.fr">
+    <title>Nos amis sauvages</title>
+    <desc>S2 E1 — La chouette, un oeil sur la forêt
+Dans le Jura vaudois, de mystérieuses petites chouettes souffrent du manque de vieux arbres en forêt. L'action de passionnés suffira-t-elle à renverser la tendance ?</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261217234000 +0100" stop="20261218000500 +0100" channel="Animaux.fr">
+    <title>Nos amis sauvages</title>
+    <desc>S2 E2 — Un renard dans la ville
+Le renard n'est pas toujours le bienvenu dans nos cités. Et pourtant, il y prospère. Faut-il s'en inquiéter ? Comment faire cohabiter humains et faune sauvage en ville ?</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218000500 +0100" stop="20261218005500 +0100" channel="Animaux.fr">
+    <title>Le troupeau</title>
+    <desc>A travers l'observation de la vie quotidienne d'u troupeau de vaches, on découvre qu'elles conservent des comportements proches de leurs ancêtres sauvages.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218005500 +0100" stop="20261218015000 +0100" channel="Animaux.fr">
+    <title>700 requins dans la nuit</title>
+    <desc>Le biologiste et plongeur Laurent Ballesta s'immergeait en 2017, avec toute son équipe, au sein du plus grand groupe de requins gris connu à ce jour.</desc>
+    <category>Film documentaire</category>
+  </programme>
+  <programme start="20261218015000 +0100" stop="20261218024500 +0100" channel="Animaux.fr">
+    <title>Origine native, Deidre et l'oiseau Kakapo</title>
+    <desc>En Nouvelle-Zélande, Deidre Vercoe sauve le kakapo de l'extinction. Avec la communauté maorie, une île devient sanctuaire de cet oiseau unique.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218024500 +0100" stop="20261218031500 +0100" channel="Animaux.fr">
+    <title>Nos amis sauvages</title>
+    <desc>S3 — Libellule, la surdouée des marais
+Spectaculaires et anciennes, les libellules inspirent nos technologies modernes. Au coeur du Jura neuchâtelois, une tourbière renaît grâce à des passionnés.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218031500 +0100" stop="20261218034000 +0100" channel="Animaux.fr">
+    <title>Nos amis sauvages</title>
+    <desc>S3 — Lagopède, l'oiseau des neiges
+Sur les crêtes valaisannes, rencontre avec le lagopède alpin, oiseau des neiges menacé par le dérèglement climatique et les loisirs d'altitude.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218034000 +0100" stop="20261218050000 +0100" channel="Animaux.fr">
+    <title>Heureux comme un chat</title>
+    <desc>De Paris à Tokyo en passant par Séoul ou Denver, l'écrivain Bernard Werber explore, à travers les âges, la relation privilégiée de l'homme et du chat.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218050000 +0100" stop="20261218050100 +0100" channel="Animaux.fr">
+    <title>Nos amis sauvages</title>
+    <desc>S2 E5 — La Suisse, pays de tortues ?
+Unique tortue indigène de Suisse, la cistude revient de loin. Avec trois femmes passionnées, découverte de cet animal fascinant près de Genève.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218050100 +0100" stop="20261218050200 +0100" channel="Animaux.fr">
+    <title>Anne-so what ?</title>
+    <desc>S1 E8 — Le daman, la marmotte éléphant
+Anne-so what ?</desc>
+    <category>Magazine de la nature</category>
+  </programme>
+  <programme start="20261218050200 +0100" stop="20261218050300 +0100" channel="Animaux.fr">
+    <title>Anne-so what ?</title>
+    <desc>S1 E9 — Chasse en bande organisée chez les chimpanzés
+Anne-so what ?</desc>
+    <category>Magazine de la nature</category>
+  </programme>
+  <programme start="20261218050300 +0100" stop="20261218050400 +0100" channel="Animaux.fr">
+    <title>Anne-so what ?</title>
+    <desc>E10 — A quoi servent les paupières rouges des Tétras?
+Anne-so what ?</desc>
+    <category>Magazine de la nature</category>
+  </programme>
+  <programme start="20261218050400 +0100" stop="20261218052500 +0100" channel="Animaux.fr">
+    <title>Anne-so what ?</title>
+    <desc>S1 E10 — Le blaireau, le bâtisseur du sous-sol
+Anne-so what ?</desc>
+    <category>Magazine de la nature</category>
+  </programme>
+  <programme start="20261218052500 +0100" stop="20261218055000 +0100" channel="Animaux.fr">
+    <title>Nos amis sauvages</title>
+    <desc>S2 E6 — Moineau, ce lanceur d'alerte
+Le moineau partage les mêmes problèmes que les humains, en matière de malbouffe, de réchauffement climatique et même de spermatozoïdes en berne.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218055000 +0100" stop="20261218064500 +0100" channel="Animaux.fr">
+    <title>Tuamotu sauvages</title>
+    <desc>E2 — Une oasis dans le bleu
+N'émergeant que de quelques mètres de l'eau, Rangiroa est un anneau de corail posé sur le bleu de l'océan. L'île est située au nord-ouest de l'archipel des Tuamotu.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218064500 +0100" stop="20261218074000 +0100" channel="Animaux.fr">
+    <title>700 requins dans la nuit</title>
+    <desc>Le biologiste et plongeur Laurent Ballesta s'immergeait en 2017, avec toute son équipe, au sein du plus grand groupe de requins gris connu à ce jour.</desc>
+    <category>Film documentaire</category>
+  </programme>
+  <programme start="20261218074000 +0100" stop="20261218083000 +0100" channel="Animaux.fr">
+    <title>Super vétérinaire</title>
+    <desc>S17 E1 — Raven, Fury et Trigger
+Un berger doodle a besoin d'un remplacement total des hanches, un chaton doit subir une délicate chirurgie, tandis qu'un chien policier souffre de sténose lombaire.</desc>
+    <category>Téléréalité</category>
+  </programme>
+  <programme start="20261218083000 +0100" stop="20261218092000 +0100" channel="Animaux.fr">
+    <title>Menace sur le vautour</title>
+    <desc>Majestueux et fragile, le vautour moine est le plus grand rapace d'Europe. Suivi d'un couple dévoué qui lutte pour élever son unique poussin dans une forêt impitoyable.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218092000 +0100" stop="20261218101000 +0100" channel="Animaux.fr">
+    <title>Génies de la nature</title>
+    <desc>S1 E3 — Les architectes
+Trouver un repaire sécurisé est l'un des plus grands défis pour les animaux qui, pour certains, construisent leur propre habitat, comme les castors ou les araignées.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218101000 +0100" stop="20261218110000 +0100" channel="Animaux.fr">
+    <title>Génies de la nature</title>
+    <desc>S1 E4 — Des réseaux très sociaux
+Gros plan sur les stratégies dont les animaux font preuve pour vivre ensemble paisiblement dans la nature : ils savent que bien s'entourer est crucial.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218110000 +0100" stop="20261218115000 +0100" channel="Animaux.fr">
+    <title>Tuamotu sauvages</title>
+    <desc>E2 — Une oasis dans le bleu
+N'émergeant que de quelques mètres de l'eau, Rangiroa est un anneau de corail posé sur le bleu de l'océan. L'île est située au nord-ouest de l'archipel des Tuamotu.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218115000 +0100" stop="20261218124000 +0100" channel="Animaux.fr">
+    <title>Super vétérinaire</title>
+    <desc>S16 E5 — Inca et Nala
+Un Labrador chocolat de 7 ans nécessite un remplacement total du coude et une Cavapoo anxieuse a besoin d'une prothèse de hanche après une dysplasie sévère.</desc>
+    <category>Téléréalité</category>
+  </programme>
+  <programme start="20261218124000 +0100" stop="20261218131000 +0100" channel="Animaux.fr">
+    <title>Mon chien est trop stylé</title>
+    <desc>S1 E3
+Un plongeon dans l'univers méconnu et spectaculaire des toiletteurs pour chiens en France. Ce métier passionnant mêle art, sport et thérapie pour nos animaux.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218131000 +0100" stop="20261218134500 +0100" channel="Animaux.fr">
+    <title>Mon chien est trop stylé</title>
+    <desc>S1 E4
+Un plongeon dans l'univers méconnu des toiletteurs pour chiens en France. Ce métier passionnant mêle art, sport et thérapie pour le bien-être de nos animaux.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218134500 +0100" stop="20261218143000 +0100" channel="Animaux.fr">
+    <title>A l'école des chiens guides</title>
+    <desc>S1 E3
+Les chiots d'Ela quittent le nid. La petite Lana affronte ses premières épreuves, pendant que Riley, chien compagnon, aide le jeune Isaac à se reconstruire.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218143000 +0100" stop="20261218152000 +0100" channel="Animaux.fr">
+    <title>Le Refuge des Oursons</title>
+    <desc>S1 E4 — Victor retrouve ses instincts sauvages
+Première rencontre pour les petits pensionnaires, qui découvrent de nouvelles structures d'escalade.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218152000 +0100" stop="20261218161000 +0100" channel="Animaux.fr">
+    <title>Le Refuge des Oursons</title>
+    <desc>S1 E5 — Un festin chez les oursons
+À l'approche de Thanksgiving, Judy et Roger dressent un bilan des aptitudes de survie des oursons et célèbrent leurs progrès autour d'un festin adapté.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218161000 +0100" stop="20261218170000 +0100" channel="Animaux.fr">
+    <title>Le mystère du requin géant</title>
+    <desc>En Australie-Méridionale, une équipe de scientifiques part à la recherche de requins géants pour les étudier et comprendre leur comportement lors d'une expédition à haut risque.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218170000 +0100" stop="20261218180000 +0100" channel="Animaux.fr">
+    <title>Le vétérinaire de Bondi Beach</title>
+    <desc>S13 E6
+Audrey craint que le chiot mastiff Stevie ait une fracture du fémur. Andrew se bat pour sauver un bébé kangourou secouru, fragile et vulnérable.</desc>
+    <category>Documentaire de société</category>
+  </programme>
+  <programme start="20261218180000 +0100" stop="20261218185000 +0100" channel="Animaux.fr">
+    <title>L'avenir de la grande barrière de corail</title>
+    <desc>En Australie se trouve le plus grand récif corallien du monde : la Grande Barrière. Des processus aussi magiques que menacés par le réchauffement climatique s'y déroulent.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218185000 +0100" stop="20261218194000 +0100" channel="Animaux.fr">
+    <title>Tuamotu sauvages</title>
+    <desc>E1 — Du crépuscule à l'aube
+Au sud de l'atoll de Fakarava, la passe de Tetamanu est à l'apogée de son activité . Entre le crépuscule et l'aube, de nombreuses espèces y jouent leur destin.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218194000 +0100" stop="20261218203500 +0100" channel="Animaux.fr">
+    <title>Merveilleuses créatures de l'Arctique</title>
+    <desc>Présentation de cinq animaux, vivants dans l'Arctique et le Subarctique, qui bravent les hivers les plus rudes grâce à des adaptations évolutives étonnantes.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218203500 +0100" stop="20261218212500 +0100" channel="Animaux.fr">
+    <title>Magie sauvage du nord de l'Allemagne</title>
+    <desc>Cerfs en combat, hiboux en parade amoureuse, lézards qui éclosent et vipères qui se cachent dans les sous-bois... Le nord de l'Allemagne offre des scènes animales spectaculaires.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218212500 +0100" stop="20261218222000 +0100" channel="Animaux.fr">
+    <title>L'ami pangolin</title>
+    <desc>S3 E2 — L'ami pangolin
+Afin de protéger le pangolin, Tessa Ullmann s'associe aux pygmées Bayaka dans la forêt de la réserve du Trinational de la Sangha en République Centrafricaine.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218222000 +0100" stop="20261218230500 +0100" channel="Animaux.fr">
+    <title>Le vétérinaire de Bondi Beach</title>
+    <desc>S13 E1
+Audrey s'inquiète pour Rex, un labrador dont la masse sur la patte pourrait éclater à tout moment.</desc>
+    <category>Documentaire de société</category>
+  </programme>
+  <programme start="20261218230500 +0100" stop="20261218235500 +0100" channel="Animaux.fr">
+    <title>Tuamotu sauvages</title>
+    <desc>E2 — Une oasis dans le bleu
+N'émergeant que de quelques mètres de l'eau, Rangiroa est un anneau de corail posé sur le bleu de l'océan. L'île est située au nord-ouest de l'archipel des Tuamotu.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218235500 +0100" stop="20261219002000 +0100" channel="Animaux.fr">
+    <title>Nos amis sauvages</title>
+    <desc>S2 E2 — Un renard dans la ville
+Le renard n'est pas toujours le bienvenu dans nos cités. Et pourtant, il y prospère. Faut-il s'en inquiéter ? Comment faire cohabiter humains et faune sauvage en ville ?</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261219002000 +0100" stop="20261219005000 +0100" channel="Animaux.fr">
+    <title>Nos amis sauvages</title>
+    <desc>S2 E3 — L'effet papillon
+Les papillons sont de moins en moins présents dans les campagnes de Suisse. De nombreuses initiatives humaines permettent de lutter contre leur extinction.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261219005000 +0100" stop="20261219014000 +0100" channel="Animaux.fr">
+    <title>Le chat, ce tueur si mignon</title>
+    <desc>Présent partout dans le monde, le chat a conservé, malgré ses dix millénaires de domestication, des instincts de prédateur, et fait parfois des ravages.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261219014000 +0100" stop="20261219022500 +0100" channel="Animaux.fr">
+    <title>Super vétérinaire</title>
+    <desc>S17 E3 — Milo, Moon et Ollie
+Un dalmatien souffre de la moelle épinière, un chiot Chuskie a besoin d'une double intervention pour sauver ses pattes avant et un Shih Tzu subit une chirurgie risquée.</desc>
+    <category>Téléréalité</category>
+  </programme>
+  <programme start="20261219022500 +0100" stop="20261219031500 +0100" channel="Animaux.fr">
+    <title>Super vétérinaire</title>
+    <desc>S8 E3 — Pretzel Bran and Wobble
+Cet épisode retrace les parcours de sauvetage les plus remarquables d'animaux ayant reçu des traitements vitaux de Noel, incluant les histoires de Pretzel, Bran et Wobble.</desc>
+    <category>Téléréalité</category>
+  </programme>
+  <programme start="20261219031500 +0100" stop="20261219034000 +0100" channel="Animaux.fr">
+    <title>Nos amis sauvages</title>
+    <desc>S3 E3 — Hirondelles, les oiseaux de passage
+Entre science, engagement et amour des animaux, des habitants de la Broye et des passionnés se mobilisent pour sauver les hirondelles, en pleine crise du logement.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261219034000 +0100" stop="20261219041000 +0100" channel="Animaux.fr">
+    <title>Nos amis sauvages</title>
+    <desc>S3 — Lagopède, l'oiseau des neiges
+Sur les crêtes valaisannes, rencontre avec le lagopède alpin, oiseau des neiges menacé par le dérèglement climatique et les loisirs d'altitude.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261219041000 +0100" stop="20261219050000 +0100" channel="Animaux.fr">
+    <title>Nos amis sauvages</title>
+    <desc>S4 E1 — Dans l'ombre du silure
+À Genève, rencontre avec le silure, poisson géant qui intrigue autant qu'il effraie. Plongeurs, pêcheurs et scientifiques mènent l'enquête dans nos eaux.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261219050000 +0100" stop="20261219050100 +0100" channel="Animaux.fr">
+    <title>Nos amis sauvages</title>
+    <desc>S2 E6 — Moineau, ce lanceur d'alerte
+Le moineau partage les mêmes problèmes que les humains, en matière de malbouffe, de réchauffement climatique et même de spermatozoïdes en berne.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261219050100 +0100" stop="20261219050200 +0100" channel="Animaux.fr">
+    <title>Anne-so what ?</title>
+    <desc>E3 — La formidable résistance des renards polaires
+Le renard polaire, aussi appelé renard arctique, a une fourrure qui lui permet de limiter la déperdition thermique, ce qui est très utile dans son environnement.</desc>
+    <category>Magazine de la nature</category>
+  </programme>
+  <programme start="20261219050200 +0100" stop="20261219050300 +0100" channel="Animaux.fr">
+    <title>Anne-so what ?</title>
+    <desc>E6 — Comment le chien peut si bien nous émouvoir ?
+Anne-so what ?</desc>
+    <category>Magazine de la nature</category>
+  </programme>
+  <programme start="20261219050300 +0100" stop="20261219050400 +0100" channel="Animaux.fr">
+    <title>Anne-so what ?</title>
+    <desc>S1 E4 — Le macareux moine a un bec qui luit la nuit
+Anne-so what ?</desc>
+    <category>Magazine de la nature</category>
+  </programme>
+  <programme start="20261219050400 +0100" stop="20261219053000 +0100" channel="Animaux.fr">
+    <title>Anne-so what ?</title>
+    <desc>S1 E5 — Les super pouvoirs du silure
+Le silure est un poisson d'eau douce sans écailles, à la peau recouverte de mucus, qui mesure en moyenne 1,5 mètres de long et dont le poids varie entre 50 et 150 kg.</desc>
+    <category>Magazine de la nature</category>
+  </programme>
+  <programme start="20261219053000 +0100" stop="20261219060000 +0100" channel="Animaux.fr">
+    <title>Nos amis sauvages</title>
+    <desc>S2 E2 — Un renard dans la ville
+Le renard n'est pas toujours le bienvenu dans nos cités. Et pourtant, il y prospère. Faut-il s'en inquiéter ? Comment faire cohabiter humains et faune sauvage en ville ?</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261219060000 +0100" stop="20261219063000 +0100" channel="Animaux.fr">
+    <title>Nos amis sauvages</title>
+    <desc>S3 E1 — Cerf, le retour du roi
+Le grand cerf fait son retour jusque dans les environs de Genève. Entre brumes matinales et forêts habitées, exploration d'une cohabitation fragile entre l'animal et l'homme.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261219063000 +0100" stop="20261219072500 +0100" channel="Animaux.fr">
+    <title>Super vétérinaire</title>
+    <desc>S16 E2 — Betsy et Angel le chiot
+Un Cockapoo de 9 mois subit une amputation suite à une gangrène et un chiot Dogue de Bordeaux souffre d'une déformation génétique des pattes avant.</desc>
+    <category>Téléréalité</category>
+  </programme>
+  <programme start="20261219072500 +0100" stop="20261219082000 +0100" channel="Animaux.fr">
+    <title>Destins Animal</title>
+    <desc>S1 E7 — Les trois petits phacochères
+Dans la savane, trois petits phacochères sortent pour la première fois de leur terrier. Au fil des saisons, on les voit grandir, jouer, se battre et affronter les dangers.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261219082000 +0100" stop="20261219084500 +0100" channel="Animaux.fr">
+    <title>L'Afrique sauvage de Brooke</title>
+    <desc>S1 E3 — Les girafes
+Brooke enquête sur les menaces qui pèsent sur les populations de girafes en Afrique et découvre les actions mises en place pour les protéger.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261219084500 +0100" stop="20261219091000 +0100" channel="Animaux.fr">
+    <title>L'Afrique sauvage de Brooke</title>
+    <desc>S1 E4 — Quand l'homme menace la faune
+Brooke accompagne un vétérinaire dans la capture et le déplacement d'animaux impliqués dans des conflits avec les humains.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261219091000 +0100" stop="20261219100000 +0100" channel="Animaux.fr">
+    <title>Charlie Bee Company</title>
+    <desc>S2 E6 — Ruches et technologie
+Charlie visite Maxant Industries, un des plus anciens fabricants d'équipements de traitement du miel et également fournisseur de l'équipement robuste de Charlie.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261219100000 +0100" stop="20261219105000 +0100" channel="Animaux.fr">
+    <title>Australie : urgences faune sauvage</title>
+    <desc>S3 E4 — Un ornithorynque en détresse
+Pesez les options de traitement pour un ornithorynque échoué et un koala aux yeux enflammés.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261219105000 +0100" stop="20261219114000 +0100" channel="Animaux.fr">
+    <title>Australie : urgences faune sauvage</title>
+    <desc>S3 E5 — Problèmes de tortue
+Gérez les besoins de deux bébés koalas malades et laissez-vous surprendre par la radio d'un reptile.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261219114000 +0100" stop="20261219123000 +0100" channel="Animaux.fr">
+    <title>Australie : urgences faune sauvage</title>
+    <desc>S3 E6 — La fin de l'été
+Célébrez le retour de 50 loriquets dans la nature et faites la connaissance d'une chauve-souris née avec un doigt en trop.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261219123000 +0100" stop="20261219132000 +0100" channel="Animaux.fr">
+    <title>Super vétérinaire</title>
+    <desc>S17 E2 — Kylo le Colley et Sasha le labrador
+Un colley de 10 mois souffre de graves déformations aux pattes, un chiot golden retriever revient pour un traitement de son pied déformé.</desc>
+    <category>Téléréalité</category>
+  </programme>
+  <programme start="20261219132000 +0100" stop="20261219141000 +0100" channel="Animaux.fr">
+    <title>Super vétérinaire</title>
+    <desc>S16 E4 — Rollo, Jeff et le furet
+Un Doberman de 10 ans est atteint d'un cancer agressif, tandis qu'un furet blessé et un labrador souffrant d'arthrite posent des dilemmes cruciaux.</desc>
+    <category>Téléréalité</category>
+  </programme>
+  <programme start="20261219141000 +0100" stop="20261219150000 +0100" channel="Animaux.fr">
+    <title>Le Refuge des Oursons</title>
+    <desc>S1 E4 — Victor retrouve ses instincts sauvages
+Première rencontre pour les petits pensionnaires, qui découvrent de nouvelles structures d'escalade.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261219150000 +0100" stop="20261219155000 +0100" channel="Animaux.fr">
+    <title>Charlie Bee Company</title>
+    <desc>S2 E5 — Un apprentissage pour Charlie
+Charlie est un professionnel en matière d'enlèvement d'abeilles. Mais il n'arrive jamais à maîtriser est la technique de la "fuite forcée". Il part se perfectionner au Texas.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261219155000 +0100" stop="20261219161500 +0100" channel="Animaux.fr">
+    <title>L'Afrique sauvage de Brooke</title>
+    <desc>S1 E3 — Les girafes
+Brooke enquête sur les menaces qui pèsent sur les populations de girafes en Afrique et découvre les actions mises en place pour les protéger.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261219161500 +0100" stop="20261219164000 +0100" channel="Animaux.fr">
+    <title>L'Afrique sauvage de Brooke</title>
+    <desc>S1 E4 — Quand l'homme menace la faune
+Brooke accompagne un vétérinaire dans la capture et le déplacement d'animaux impliqués dans des conflits avec les humains.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261219164000 +0100" stop="20261219173000 +0100" channel="Animaux.fr">
+    <title>Grand Teton, la reine des Grizzlys</title>
+    <desc>Grizzly 399, une maman ourse, tente d'élever une portée exceptionnelle tout en affrontant l'empiètement humain, les changements climatiques et les débats sur sa protection.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261219173000 +0100" stop="20261219180000 +0100" channel="Animaux.fr">
+    <title>Animaux stars</title>
+    <desc>S1 E3 — Pascale de la Tour du Pin
+Animaux stars.</desc>
+    <category>Magazine de la nature</category>
+  </programme>
+  <programme start="20261219180000 +0100" stop="20261219185000 +0100" channel="Animaux.fr">
+    <title>Charlie Bee Company</title>
+    <desc>S2 E7 — Des abeilles en bonne santé
+Il est temps pour Charlie de protéger ses abeilles contre les acariens varroa. C'est une tâche nécessaire mais désagréable pour maintenir la santé de ses ruches.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261219185000 +0100" stop="20261219194000 +0100" channel="Animaux.fr">
+    <title>Charlie Bee Company</title>
+    <desc>S2 E1 — Sauvetage de ruches
+Charlie et ses amis affrontent la chaleur de plus de 100 degrés Fahrenheit au Texas pour enlever des ruches d'abeilles d'une vieille voiture et d'un camping-car.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261219194000 +0100" stop="20261219203500 +0100" channel="Animaux.fr">
+    <title>La vie secrète des chats</title>
+    <desc>S3 E1 — Le tour de France des chats
+Durant deux mois, des équipes ont sillonné les routes de France, à la rencontre de chats et de leurs propriétaires : un tour de l'Hexagone, en 150 félins.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261219203500 +0100" stop="20261219210000 +0100" channel="Animaux.fr">
+    <title>L'Afrique sauvage de Brooke</title>
+    <desc>S1 E5 — Les abeilles ont besoin de nous
+Brooke découvre le rôle des abeilles dans l'écosystème et les moyens de préserver leurs populations.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261219210000 +0100" stop="20261219212500 +0100" channel="Animaux.fr">
+    <title>L'Afrique sauvage de Brooke</title>
+    <desc>S1 E6 — Capturer pour mieux protéger
+Brooke découvre les différentes techniques utilisées pour capturer et déplacer de petites espèces animales.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261219212500 +0100" stop="20261219222000 +0100" channel="Animaux.fr">
+    <title>Grizzly, le retour des géants</title>
+    <desc>Cinq oursons grizzlis orphelins retrouvent la liberté grâce à un programme inédit de réhabilitation.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261219222000 +0100" stop="20261219230500 +0100" channel="Animaux.fr">
+    <title>Le vétérinaire de Bondi Beach</title>
+    <desc>S13 E2
+Alex, un chat siamois, a de drôles de manies. De son côté, Scott fait une surprenante découverte.</desc>
+    <category>Documentaire de société</category>
+  </programme>
+  <programme start="20261219230500 +0100" stop="20261219235000 +0100" channel="Animaux.fr">
+    <title>Le vétérinaire de Bondi Beach</title>
+    <desc>S13 E3
+Alex reçoit un patient au régime surprenant. À Londres, Scott part en mission spéciale pour aider des propriétaires sans-abri et leurs fidèles compagnons à quatre pattes.</desc>
+    <category>Documentaire de société</category>
+  </programme>
+  <programme start="20261219235000 +0100" stop="20261220004000 +0100" channel="Animaux.fr">
+    <title>Super vétérinaire</title>
+    <desc>S18 — Motin Odin and Maya
+Un caniche de 2 ans s'est luxé la hanche dans un accident. Malgré la complexité de la chirurgie, son propriétaire espère que le spécialiste Noel Fitzpatrick pourra l'aider.</desc>
+    <category>Téléréalité</category>
+  </programme>
+  <programme start="20261220004000 +0100" stop="20261220013500 +0100" channel="Animaux.fr">
+    <title>Vincent Munier, éternel émerveillé</title>
+    <desc>Rencontre exceptionnelle avec Vincent Munier, pape de la photographie animalière, poursuivant sa quête de symbiose avec la nature des Vosges au Grand Nord.</desc>
+    <category>Documentaire de société</category>
+  </programme>
+  <programme start="20261220013500 +0100" stop="20261220023000 +0100" channel="Animaux.fr">
+    <title>Super vétérinaire</title>
+    <desc>S18 E2 — Marlee Jethro and Muffin
+Noel aide Muffin, un terrier Bedlington avec une jambe fracturée, et Jethro, un Labrador fox-red souffrant d'arthrite.</desc>
+    <category>Téléréalité</category>
+  </programme>
+  <programme start="20261220023000 +0100" stop="20261220025500 +0100" channel="Animaux.fr">
+    <title>Nos amis sauvages</title>
+    <desc>S4 E1 — Dans l'ombre du silure
+À Genève, rencontre avec le silure, poisson géant qui intrigue autant qu'il effraie. Plongeurs, pêcheurs et scientifiques mènent l'enquête dans nos eaux.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261220025500 +0100" stop="20261220032500 +0100" channel="Animaux.fr">
+    <title>Nos amis sauvages</title>
+    <desc>S4 E2 — Des abeilles très sauvages
+Il y a 600 sortes d'abeilles sauvages en Suisse, malheureusement menacées. Comment aider ces pollinisatrices essentielles à nos cultures ? Enquête en Gruyère.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261220032500 +0100" stop="20261220035500 +0100" channel="Animaux.fr">
+    <title>Nos amis sauvages</title>
+    <desc>S1 E2 — Hérisson, sur la piste verte
+À Lausanne, la mobilisation s'organise pour protéger le hérisson. En redonnant sa place à la nature, la ville devient un refuge partagé pour animaux et humains.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261220035500 +0100" stop="20261220050000 +0100" channel="Animaux.fr">
+    <title>Insectes, la sixième extinction massive ?</title>
+    <desc>Les insectes disparaissent à un rythme alarmant. Sommes-nous à l'aube d'une sixième extinction massive ?</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261220050000 +0100" stop="20261220050100 +0100" channel="Animaux.fr">
+    <title>Nos amis sauvages</title>
+    <desc>S3 E1 — Cerf, le retour du roi
+Le grand cerf fait son retour jusque dans les environs de Genève. Entre brumes matinales et forêts habitées, exploration d'une cohabitation fragile entre l'animal et l'homme.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261220050100 +0100" stop="20261220050200 +0100" channel="Animaux.fr">
+    <title>Anne-so what ?</title>
+    <desc>E3 — La formidable résistance des renards polaires
+Le renard polaire, aussi appelé renard arctique, a une fourrure qui lui permet de limiter la déperdition thermique, ce qui est très utile dans son environnement.</desc>
+    <category>Magazine de la nature</category>
+  </programme>
+  <programme start="20261220050200 +0100" stop="20261220050300 +0100" channel="Animaux.fr">
+    <title>Anne-so what ?</title>
+    <desc>S1 E6 — Le grèbe, oiseau pro de la pêche sous l'eau
+Anne-so what ?</desc>
+    <category>Magazine de la nature</category>
+  </programme>
+  <programme start="20261220050300 +0100" stop="20261220050400 +0100" channel="Animaux.fr">
+    <title>Anne-so what ?</title>
+    <desc>E7 — Le paresseux et l'extraordinaire pouvoir de la symbiose
+Le paresseux Le paresseux et son extraordinaire pouvoir de symbiose.</desc>
+    <category>Magazine de la nature</category>
+  </programme>
+  <programme start="20261220050400 +0100" stop="20261220052500 +0100" channel="Animaux.fr">
+    <title>Anne-so what ?</title>
+    <desc>S1 E8 — Le daman, la marmotte éléphant
+Anne-so what ?</desc>
+    <category>Magazine de la nature</category>
+  </programme>
+  <programme start="20261220052500 +0100" stop="20261220055500 +0100" channel="Animaux.fr">
+    <title>Nos amis sauvages</title>
+    <desc>S2 E1 — La chouette, un oeil sur la forêt
+Dans le Jura vaudois, de mystérieuses petites chouettes souffrent du manque de vieux arbres en forêt. L'action de passionnés suffira-t-elle à renverser la tendance ?</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261220055500 +0100" stop="20261220062500 +0100" channel="Animaux.fr">
+    <title>Nos amis sauvages</title>
+    <desc>S1 E2 — Hérisson, sur la piste verte
+À Lausanne, la mobilisation s'organise pour protéger le hérisson. En redonnant sa place à la nature, la ville devient un refuge partagé pour animaux et humains.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261220062500 +0100" stop="20261220075500 +0100" channel="Animaux.fr">
+    <title>Mystérieux insectes, sur la piste des origines</title>
+    <desc>De nouvelles méthodes en paléo-entomologie, en exploration et en analyse des fossiles et du vivant révèlent à quel point les insectes ont contribué à façonner le monde.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261220075500 +0100" stop="20261220084500 +0100" channel="Animaux.fr">
+    <title>Super vétérinaire</title>
+    <desc>S16 E5 — Inca et Nala
+Un Labrador chocolat de 7 ans nécessite un remplacement total du coude et une Cavapoo anxieuse a besoin d'une prothèse de hanche après une dysplasie sévère.</desc>
+    <category>Téléréalité</category>
+  </programme>
+  <programme start="20261220084500 +0100" stop="20261220094000 +0100" channel="Animaux.fr">
+    <title>Géant des mers : Le requin</title>
+    <desc>S1 E4 — Géants des mers : Le requin
+Dan O'Neill est en mission pour trouver, filmer et mesurer les plus grands requins prédateurs de la planète, les grands blancs géants. Il se rend aux îles Neptune.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261220094000 +0100" stop="20261220103000 +0100" channel="Animaux.fr">
+    <title>Charlie Bee Company</title>
+    <desc>S2 E5 — Un apprentissage pour Charlie
+Charlie est un professionnel en matière d'enlèvement d'abeilles. Mais il n'arrive jamais à maîtriser est la technique de la "fuite forcée". Il part se perfectionner au Texas.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261220103000 +0100" stop="20261220110000 +0100" channel="Animaux.fr">
+    <title>Animaux stars</title>
+    <desc>S1 E3 — Pascale de la Tour du Pin
+Animaux stars.</desc>
+    <category>Magazine de la nature</category>
+  </programme>
+  <programme start="20261220110000 +0100" stop="20261220112500 +0100" channel="Animaux.fr">
+    <title>L'Afrique sauvage de Brooke</title>
+    <desc>S1 E1 — Les créatures des océans
+Brooke découvre les océans et leur rôle essentiel dans l'équilibre de la planète.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261220112500 +0100" stop="20261220115000 +0100" channel="Animaux.fr">
+    <title>L'Afrique sauvage de Brooke</title>
+    <desc>S1 E2 — Les pangolins d'Afrique
+Brooke découvre les menaces qui pèsent sur les pangolins et rencontre ceux qui se mobilisent pour les protéger.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261220115000 +0100" stop="20261220123500 +0100" channel="Animaux.fr">
+    <title>Sophie, la grizzly du Yukon</title>
+    <desc>Sur plusieurs mois, le destin d'une jeune ourse et ses petits, avec pour toile de fond les spectaculaires montagnes du Yukon, dans le Nord-Ouest canadien.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261220123500 +0100" stop="20261220132000 +0100" channel="Animaux.fr">
+    <title>Merveilleuses créatures de l'Arctique</title>
+    <desc>Présentation de cinq animaux, vivants dans l'Arctique et le Subarctique, qui bravent les hivers les plus rudes grâce à des adaptations évolutives étonnantes.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261220132000 +0100" stop="20261220141500 +0100" channel="Animaux.fr">
+    <title>Le retour fragile du lynx</title>
+    <desc>Le lynx est un animal qui fascine mais qui a aussi ses détracteurs. Quel bilan dresser cinquante ans après la réintroduction de ce félin en Suisse ?</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261220141500 +0100" stop="20261220150000 +0100" channel="Animaux.fr">
+    <title>Le vétérinaire de Bondi Beach</title>
+    <desc>S13 E2
+Alex, un chat siamois, a de drôles de manies. De son côté, Scott fait une surprenante découverte.</desc>
+    <category>Documentaire de société</category>
+  </programme>
+  <programme start="20261220150000 +0100" stop="20261220154500 +0100" channel="Animaux.fr">
+    <title>Le vétérinaire de Bondi Beach</title>
+    <desc>S13 E3
+Alex reçoit un patient au régime surprenant. À Londres, Scott part en mission spéciale pour aider des propriétaires sans-abri et leurs fidèles compagnons à quatre pattes.</desc>
+    <category>Documentaire de société</category>
+  </programme>
+  <programme start="20261220154500 +0100" stop="20261220163000 +0100" channel="Animaux.fr">
+    <title>Le vétérinaire de Bondi Beach</title>
+    <desc>S13 E4
+Elle, une berger suisse, souffre d'une malformation mettant sa vie en danger. Andrew examine une masse suspecte sur le poitrail de Koda, un cheval de compagnie.</desc>
+    <category>Documentaire de société</category>
+  </programme>
+  <programme start="20261220163000 +0100" stop="20261220171500 +0100" channel="Animaux.fr">
+    <title>Le vétérinaire de Bondi Beach</title>
+    <desc>S13 E5
+Scott doit tenter une chirurgie délicate pour retirer l'excès de peau sur le visage de Wiberforce, un chien secouru.</desc>
+    <category>Documentaire de société</category>
+  </programme>
+  <programme start="20261220171500 +0100" stop="20261220180000 +0100" channel="Animaux.fr">
+    <title>Le vétérinaire de Bondi Beach</title>
+    <desc>S13 E6
+Audrey craint que le chiot mastiff Stevie ait une fracture du fémur. Andrew se bat pour sauver un bébé kangourou secouru, fragile et vulnérable.</desc>
+    <category>Documentaire de société</category>
+  </programme>
+  <programme start="20261220180000 +0100" stop="20261220185000 +0100" channel="Animaux.fr">
+    <title>Les monstres des profondeurs avec Steve Backshall</title>
+    <desc>S1 E1 — Les tueurs
+Steve Backshall explore les créatures des grandes profondeurs marines et révèle des comportements jamais filmés. Cet épisode présente des prédateurs mystérieux.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261220185000 +0100" stop="20261220194000 +0100" channel="Animaux.fr">
+    <title>Géant des mers : Le requin</title>
+    <desc>S1 E4 — Géants des mers : Le requin
+Dan O'Neill est en mission pour trouver, filmer et mesurer les plus grands requins prédateurs de la planète, les grands blancs géants. Il se rend aux îles Neptune.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261220194000 +0100" stop="20261220203500 +0100" channel="Animaux.fr">
+    <title>A la rencontre des manchots d'Australie</title>
+    <desc>Sur la côte sud de l'Australie, entre Phillip Island à St Kilda, la docteure Ann Jones explore la vie des plus petits manchots du monde.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261220203500 +0100" stop="20261220213000 +0100" channel="Animaux.fr">
+    <title>L'avenir de la grande barrière de corail</title>
+    <desc>En Australie se trouve le plus grand récif corallien du monde : la Grande Barrière. Des processus aussi magiques que menacés par le réchauffement climatique s'y déroulent.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261220213000 +0100" stop="20261220222000 +0100" channel="Animaux.fr">
+    <title>Tuamotu sauvages</title>
+    <desc>E1 — Du crépuscule à l'aube
+Au sud de l'atoll de Fakarava, la passe de Tetamanu est à l'apogée de son activité . Entre le crépuscule et l'aube, de nombreuses espèces y jouent leur destin.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261220222000 +0100" stop="20261220224500 +0100" channel="Animaux.fr">
+    <title>L'Afrique sauvage de Brooke</title>
+    <desc>S1 E3 — Les girafes
+Brooke enquête sur les menaces qui pèsent sur les populations de girafes en Afrique et découvre les actions mises en place pour les protéger.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261220224500 +0100" stop="20261220231000 +0100" channel="Animaux.fr">
+    <title>L'Afrique sauvage de Brooke</title>
+    <desc>S1 E4 — Quand l'homme menace la faune
+Brooke accompagne un vétérinaire dans la capture et le déplacement d'animaux impliqués dans des conflits avec les humains.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261220231000 +0100" stop="20261221000000 +0100" channel="Animaux.fr">
+    <title>Grand Teton, la reine des Grizzlys</title>
+    <desc>Grizzly 399, une maman ourse, tente d'élever une portée exceptionnelle tout en affrontant l'empiètement humain, les changements climatiques et les débats sur sa protection.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261221000000 +0100" stop="20261221004500 +0100" channel="Animaux.fr">
+    <title>Les monstres des profondeurs avec Steve Backshall</title>
+    <desc>S1 E1 — Les tueurs
+Steve Backshall explore les créatures des grandes profondeurs marines et révèle des comportements jamais filmés. Cet épisode présente des prédateurs mystérieux.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261221004500 +0100" stop="20261221013500 +0100" channel="Animaux.fr">
+    <title>Super vétérinaire</title>
+    <desc>S17 E1 — Raven, Fury et Trigger
+Un berger doodle a besoin d'un remplacement total des hanches, un chaton doit subir une délicate chirurgie, tandis qu'un chien policier souffre de sténose lombaire.</desc>
+    <category>Téléréalité</category>
+  </programme>
+  <programme start="20261221013500 +0100" stop="20261221022500 +0100" channel="Animaux.fr">
+    <title>Super vétérinaire</title>
+    <desc>S18 E3 — Lexie Charlie and Muffin
+Noel opère Lexie, un chat Maine coon, pour une double prothèse de hanche, tandis que Charlie, un terrier, et Locky, un lapin, luttent avec des blessures.</desc>
+    <category>Téléréalité</category>
+  </programme>
+  <programme start="20261221022500 +0100" stop="20261221032000 +0100" channel="Animaux.fr">
+    <title>Origine native, Deidre et l'oiseau Kakapo</title>
+    <desc>En Nouvelle-Zélande, Deidre Vercoe sauve le kakapo de l'extinction. Avec la communauté maorie, une île devient sanctuaire de cet oiseau unique.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261221032000 +0100" stop="20261221035000 +0100" channel="Animaux.fr">
+    <title>Nos amis sauvages</title>
+    <desc>S4 E3 — Les HLM du pic noir
+Un grand oiseau tout noir avec un béret rouge : c'est le spectaculaire pic noir qui creuse des trous dans les troncs. Mais les vieux arbres se font rares.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261221035000 +0100" stop="20261221050000 +0100" channel="Animaux.fr">
+    <title>Alaïs, tortue sauvage de Provence</title>
+    <desc>Le massif des Maures est le dernier refuge d'un étonnant reptile : la tortue des Maures, ou tortue d'Hermann, la seule tortue terrestre sauvage de France.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261221050000 +0100" stop="20261221050100 +0100" channel="Animaux.fr">
+    <title>Nos amis sauvages</title>
+    <desc>S1 E2 — Hérisson, sur la piste verte
+À Lausanne, la mobilisation s'organise pour protéger le hérisson. En redonnant sa place à la nature, la ville devient un refuge partagé pour animaux et humains.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261221050100 +0100" stop="20261221050200 +0100" channel="Animaux.fr">
+    <title>Anne-so what ?</title>
+    <desc>S1 E9 — Chasse en bande organisée chez les chimpanzés
+Anne-so what ?</desc>
+    <category>Magazine de la nature</category>
+  </programme>
+  <programme start="20261221050200 +0100" stop="20261221050300 +0100" channel="Animaux.fr">
+    <title>Anne-so what ?</title>
+    <desc>E10 — A quoi servent les paupières rouges des Tétras?
+Anne-so what ?</desc>
+    <category>Magazine de la nature</category>
+  </programme>
+  <programme start="20261221050300 +0100" stop="20261221050400 +0100" channel="Animaux.fr">
+    <title>Anne-so what ?</title>
+    <desc>S1 E10 — Le blaireau, le bâtisseur du sous-sol
+Anne-so what ?</desc>
+    <category>Magazine de la nature</category>
+  </programme>
+  <programme start="20261221050400 +0100" stop="20261221053000 +0100" channel="Animaux.fr">
+    <title>Anne-so what ?</title>
+    <desc>E3 — La formidable résistance des renards polaires
+Le renard polaire, aussi appelé renard arctique, a une fourrure qui lui permet de limiter la déperdition thermique, ce qui est très utile dans son environnement.</desc>
+    <category>Magazine de la nature</category>
+  </programme>
+  <programme start="20261221053000 +0100" stop="20261221060000 +0100" channel="Animaux.fr">
+    <title>Nos amis sauvages</title>
+    <desc>S3 E3 — Hirondelles, les oiseaux de passage
+Entre science, engagement et amour des animaux, des habitants de la Broye et des passionnés se mobilisent pour sauver les hirondelles, en pleine crise du logement.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261221060000 +0100" stop="20261221063000 +0100" channel="Animaux.fr">
+    <title>Nos amis sauvages</title>
+    <desc>S2 E1 — La chouette, un oeil sur la forêt
+Dans le Jura vaudois, de mystérieuses petites chouettes souffrent du manque de vieux arbres en forêt. L'action de passionnés suffira-t-elle à renverser la tendance ?</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261221063000 +0100" stop="20261221070000 +0100" channel="Animaux.fr">
+    <title>Nos amis sauvages</title>
+    <desc>S2 E2 — Un renard dans la ville
+Le renard n'est pas toujours le bienvenu dans nos cités. Et pourtant, il y prospère. Faut-il s'en inquiéter ? Comment faire cohabiter humains et faune sauvage en ville ?</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261221070000 +0100" stop="20261221075500 +0100" channel="Animaux.fr">
+    <title>700 requins dans la nuit</title>
+    <desc>Le biologiste et plongeur Laurent Ballesta s'immergeait en 2017, avec toute son équipe, au sein du plus grand groupe de requins gris connu à ce jour.</desc>
+    <category>Film documentaire</category>
+  </programme>
+  <programme start="20261221075500 +0100" stop="20261221083000 +0100" channel="Animaux.fr">
+    <title>Mon chien est trop stylé</title>
+    <desc>S1 E1
+Aurélie, Nathalie et Amélie relèvent trois défis de toilettage : un saint-bernard de 85 kilos, un caniche royal préparé pour un concours et un chien de refuge souffrant de problèmes de peau.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261221083000 +0100" stop="20261221090000 +0100" channel="Animaux.fr">
+    <title>Mon chien est trop stylé</title>
+    <desc>S1 E2
+Nathalie toilette Pulco, un shih tzu, tandis qu'Amélie s'occupe de Betty, un jeune spitz énergique. Aurélie prend soin de Memphis, malinois à adopter.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261221090000 +0100" stop="20261221095500 +0100" channel="Animaux.fr">
+    <title>Magie sauvage du nord de l'Allemagne</title>
+    <desc>Cerfs en combat, hiboux en parade amoureuse, lézards qui éclosent et vipères qui se cachent dans les sous-bois... Le nord de l'Allemagne offre des scènes animales spectaculaires.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261221095500 +0100" stop="20261221102000 +0100" channel="Animaux.fr">
+    <title>L'Afrique sauvage de Brooke</title>
+    <desc>S1 E1 — Les créatures des océans
+Brooke découvre les océans et leur rôle essentiel dans l'équilibre de la planète.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261221102000 +0100" stop="20261221104500 +0100" channel="Animaux.fr">
+    <title>L'Afrique sauvage de Brooke</title>
+    <desc>S1 E2 — Les pangolins d'Afrique
+Brooke découvre les menaces qui pèsent sur les pangolins et rencontre ceux qui se mobilisent pour les protéger.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261221104500 +0100" stop="20261221113000 +0100" channel="Animaux.fr">
+    <title>Sophie, la grizzly du Yukon</title>
+    <desc>Sur plusieurs mois, le destin d'une jeune ourse et ses petits, avec pour toile de fond les spectaculaires montagnes du Yukon, dans le Nord-Ouest canadien.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261221113000 +0100" stop="20261221123000 +0100" channel="Animaux.fr">
+    <title>La vie secrète des chats</title>
+    <desc>S3 E1 — Le tour de France des chats
+Durant deux mois, des équipes ont sillonné les routes de France, à la rencontre de chats et de leurs propriétaires : un tour de l'Hexagone, en 150 félins.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261221123000 +0100" stop="20261221132000 +0100" channel="Animaux.fr">
+    <title>Super vétérinaire</title>
+    <desc>S16 E6 — Tout pour sauver Angus
+Un Goldendoodle de 5 ans a subi une chute de vingt mètres, laissant ses pattes gravement endommagées. Noel doit choisir entre l'euthanasie ou une solution complexe.</desc>
+    <category>Téléréalité</category>
+  </programme>
+  <programme start="20261221132000 +0100" stop="20261221141500 +0100" channel="Animaux.fr">
+    <title>L'avenir de la grande barrière de corail</title>
+    <desc>En Australie se trouve le plus grand récif corallien du monde : la Grande Barrière. Des processus aussi magiques que menacés par le réchauffement climatique s'y déroulent.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261221141500 +0100" stop="20261221151500 +0100" channel="Animaux.fr">
+    <title>A la rencontre des manchots d'Australie</title>
+    <desc>Sur la côte sud de l'Australie, entre Phillip Island à St Kilda, la docteure Ann Jones explore la vie des plus petits manchots du monde.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261221151500 +0100" stop="20261221161000 +0100" channel="Animaux.fr">
+    <title>L'ami pangolin</title>
+    <desc>S3 E2 — L'ami pangolin
+Afin de protéger le pangolin, Tessa Ullmann s'associe aux pygmées Bayaka dans la forêt de la réserve du Trinational de la Sangha en République Centrafricaine.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261221161000 +0100" stop="20261221170000 +0100" channel="Animaux.fr">
+    <title>Charlie Bee Company</title>
+    <desc>S2 E7 — Des abeilles en bonne santé
+Il est temps pour Charlie de protéger ses abeilles contre les acariens varroa. C'est une tâche nécessaire mais désagréable pour maintenir la santé de ses ruches.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261221170000 +0100" stop="20261221180000 +0100" channel="Animaux.fr">
+    <title>Le vétérinaire de Bondi Beach</title>
+    <desc>S13 E7
+La petite Lulu est couverte de masses inquiétantes et son avenir est incertain.</desc>
+    <category>Documentaire de société</category>
+  </programme>
+  <programme start="20261221180000 +0100" stop="20261221185500 +0100" channel="Animaux.fr">
+    <title>La vie secrète des chats</title>
+    <desc>S3 E2 — Le chat et l'homme : l'union sacrée ?
+De Lens à Paris, en passant par Saint-Tropez, les caméras se penchent sur la personnalité et le comportement de quelques chats : Marcus, Mimi et Duchesse.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261221185500 +0100" stop="20261221193000 +0100" channel="Animaux.fr">
+    <title>Mon chien est trop stylé</title>
+    <desc>S1 E3
+Un plongeon dans l'univers méconnu et spectaculaire des toiletteurs pour chiens en France. Ce métier passionnant mêle art, sport et thérapie pour nos animaux.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261221193000 +0100" stop="20261221200500 +0100" channel="Animaux.fr">
+    <title>Mon chien est trop stylé</title>
+    <desc>S1 E4
+Un plongeon dans l'univers méconnu des toiletteurs pour chiens en France. Ce métier passionnant mêle art, sport et thérapie pour le bien-être de nos animaux.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261221200500 +0100" stop="20261221203500 +0100" channel="Animaux.fr">
+    <title>L'Afrique sauvage de Brooke</title>
+    <desc>S1 E3 — Les girafes
+Brooke enquête sur les menaces qui pèsent sur les populations de girafes en Afrique et découvre les actions mises en place pour les protéger.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261221203500 +0100" stop="20261221212500 +0100" channel="Animaux.fr">
+    <title>Charlie Bee Company</title>
+    <desc>S2 E7 — Des abeilles en bonne santé
+Il est temps pour Charlie de protéger ses abeilles contre les acariens varroa. C'est une tâche nécessaire mais désagréable pour maintenir la santé de ses ruches.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261221212500 +0100" stop="20261221221500 +0100" channel="Animaux.fr">
+    <title>Charlie Bee Company</title>
+    <desc>S2 E5 — Un apprentissage pour Charlie
+Charlie est un professionnel en matière d'enlèvement d'abeilles. Mais il n'arrive jamais à maîtriser est la technique de la "fuite forcée". Il part se perfectionner au Texas.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261221221500 +0100" stop="20261221230000 +0100" channel="Animaux.fr">
+    <title>Le vétérinaire de Bondi Beach</title>
+    <desc>S13 E2
+Alex, un chat siamois, a de drôles de manies. De son côté, Scott fait une surprenante découverte.</desc>
+    <category>Documentaire de société</category>
+  </programme>
+  <programme start="20261221230000 +0100" stop="20261221232500 +0100" channel="Animaux.fr">
+    <title>L'Afrique sauvage de Brooke</title>
+    <desc>S1 E5 — Les abeilles ont besoin de nous
+Brooke découvre le rôle des abeilles dans l'écosystème et les moyens de préserver leurs populations.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261221232500 +0100" stop="20261221235000 +0100" channel="Animaux.fr">
+    <title>L'Afrique sauvage de Brooke</title>
+    <desc>S1 E6 — Capturer pour mieux protéger
+Brooke découvre les différentes techniques utilisées pour capturer et déplacer de petites espèces animales.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261221235000 +0100" stop="20261222004500 +0100" channel="Animaux.fr">
+    <title>Origine native, Deidre et l'oiseau Kakapo</title>
+    <desc>En Nouvelle-Zélande, Deidre Vercoe sauve le kakapo de l'extinction. Avec la communauté maorie, une île devient sanctuaire de cet oiseau unique.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261222004500 +0100" stop="20261222014000 +0100" channel="Animaux.fr">
+    <title>700 requins dans la nuit</title>
+    <desc>Le biologiste et plongeur Laurent Ballesta s'immergeait en 2017, avec toute son équipe, au sein du plus grand groupe de requins gris connu à ce jour.</desc>
+    <category>Film documentaire</category>
+  </programme>
+  <programme start="20261217170500 +0100" stop="20261217180000 +0100" channel="UshuaiaTV.fr">
+    <title>Kenya : les gardiens de la savane</title>
+    <desc>Kenya and the Big Animals
+Au Kenya, Cathryn Combes, surnommée "Mama Simba", déplace les lions loin des villages tandis que Craig Miller lutte contre le braconnage des éléphants.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261217180000 +0100" stop="20261217185500 +0100" channel="UshuaiaTV.fr">
+    <title>Des trains pas comme les autres</title>
+    <desc>S7 E7 — Russie : de Moscou au lac Baïkal
+Philippe Gougler emmène le téléspectateur en voyage à travers la Russie, depuis Moscou au Lac Baïkal en passant par les lignes du Transsibérien.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261217185500 +0100" stop="20261217195000 +0100" channel="UshuaiaTV.fr">
+    <title>Des trains pas comme les autres</title>
+    <desc>S5 E3 — Australie
+En Australie, Philippe Gougler monte à bord d'un train de légende, le GHAN, qui traverse l'île-continent, et voyage dans un fameux Road Train, en plein désert.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261217195000 +0100" stop="20261217205000 +0100" channel="UshuaiaTV.fr">
+    <title>Des trains pas comme les autres</title>
+    <desc>S7 E2 — Finlandia
+Philippe Gougler se rend en Finlande en plein hiver et débute son voyage à Helsinki, la capitale, puis direction la Laponie, à bord d'un train de nuit.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261217205000 +0100" stop="20261217214500 +0100" channel="UshuaiaTV.fr">
+    <title>Des trains pas comme les autres</title>
+    <desc>S4 E5 — Nouvelle-Zélande
+Philippe Gougler poursuit ses voyages sur les rails du monde et part à la rencontre des habitants des pays traversés ; cette fois, il va en Nouvelle-Zélande.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261217214500 +0100" stop="20261217223500 +0100" channel="UshuaiaTV.fr">
+    <title>Des trains pas comme les autres</title>
+    <desc>S7 E3 — Chili
+Le chemin de fer chilien offre des surprises inattendues aux voyageurs qui, à l'instar de Philippe Gougler, prennent le temps de sortir des sentiers battus.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261217223500 +0100" stop="20261217233500 +0100" channel="UshuaiaTV.fr">
+    <title>Des trains pas comme les autres</title>
+    <desc>S4 E3 — Japon
+Un voyage sur le réseau ferré japonais, à la découverte de ce pays bien plus petit que la France, mais dont la population est deux fois plus nombreuse.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261217233500 +0100" stop="20261218003000 +0100" channel="UshuaiaTV.fr">
+    <title>Des trains pas comme les autres</title>
+    <desc>S3 E2 — Afrique du Sud
+Des chutes Victoria à la réserve naturelle du Parc Krüger, cette visite guidée en train de l'Afrique du Sud fait escale à Johannesburg et Soweto.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218003000 +0100" stop="20261218022500 +0100" channel="UshuaiaTV.fr">
+    <title>Okavango, les meilleurs moments</title>
+    <desc>S1 E1 — Une année en Afrique, Best of
+Lors de ses explorations du continent africain, Nicolas Hulot a survolé la Rift Valley, avant de voler en ULM en compagnie des flamants roses.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218022500 +0100" stop="20261218031500 +0100" channel="UshuaiaTV.fr">
+    <title>Les résistant.e.s</title>
+    <desc>S1 E1 — En lutte contre l'invasion du plastique
+La production mondiale du plastique augmente à un rythme effréné. 9% du plastique est recyclé, le reste ne disparaîtra jamais. De jeunes activistes se mobilisent.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218031500 +0100" stop="20261218060000 +0100" channel="UshuaiaTV.fr">
+    <title>Plastique: le suicide collectif</title>
+    <desc>Les scientifiques alertent sur les dangers du plastique pour notre santé. Des milliers de produits chimiques non testés contaminent notre alimentation et provoquent des cancers.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218060000 +0100" stop="20261218062000 +0100" channel="UshuaiaTV.fr">
+    <title>Bougez vert</title>
+    <desc>S15 E39 — Best of été
+Chaque semaine, partez avec Gérald Ariano à la découverte du patrimoine naturel de nos régions !</desc>
+    <category>Magazine de la nature</category>
+  </programme>
+  <programme start="20261218062000 +0100" stop="20261218072000 +0100" channel="UshuaiaTV.fr">
+    <title>La fleur et le glacier</title>
+    <desc>Dans les Ecrins, sur le glacier de la Girose, la découverte d'une fleur rare bloque le chantier d'un téléphérique, créant un dilemme entre économie et écologie locale.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218072000 +0100" stop="20261218082000 +0100" channel="UshuaiaTV.fr">
+    <title>Glaciers : Jusqu'à la source du Rhône</title>
+    <desc>A VTT, Cédric Tassan remonte le Rhône jusqu'aux glaciers des Alpes pour étudier l'impact du changement climatique sur le fleuve et sa biodiversité.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218082000 +0100" stop="20261218091000 +0100" channel="UshuaiaTV.fr">
+    <title>Snowman race : une course pour le climat</title>
+    <desc>Des coureurs d'élite affrontent un ultra-marathon en haute altitude pour alerter sur la fonte des glaciers himalayens, une menace directe pour les populations.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218091000 +0100" stop="20261218104500 +0100" channel="UshuaiaTV.fr">
+    <title>Ushuaïa nature</title>
+    <desc>S1 E16 — Un jardin pour la planète
+Entouré de passionnés, Nicolas Hulot visite les lieux magiques du Brésil, des chutes d'Iguaçu à la découverte d'une faune qui cherche à préserver sa tranquillité - et plus particulièrement le paresseux -, en passant par un périple dans la Varzéa, une forêt noyée une partie de l'année par l'Amazone.</desc>
+    <category>Magazine de la nature</category>
+  </programme>
+  <programme start="20261218104500 +0100" stop="20261218114500 +0100" channel="UshuaiaTV.fr">
+    <title>Des trains pas comme les autres</title>
+    <desc>S8 E6 — Taiwan
+A Taïwan, Philippe Gougler parcourt Taipei en métro, avant de prendre le train à grande vitesse et le petit train d'Alishan, un des derniers à haut-plateau.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218114500 +0100" stop="20261218124000 +0100" channel="UshuaiaTV.fr">
+    <title>Des trains pas comme les autres</title>
+    <desc>S8 E5 — Irlande
+A bord du mythique train Belmond et du train de banlieue électrique de Dublin, l'Irlande dévoile ses secrets de Howth, fief du fish'n'chips, à Belfast.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218124000 +0100" stop="20261218133500 +0100" channel="UshuaiaTV.fr">
+    <title>Secrets de roches</title>
+    <desc>S1 E1 — L'argile
+Partout sur la planète, les roches dessinent les paysages, façonnent les civilisations et entretiennent des relations insoupçonnées avec le vivant.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218133500 +0100" stop="20261218151500 +0100" channel="UshuaiaTV.fr">
+    <title>Ushuaïa nature</title>
+    <desc>S1 E37 — Les derniers hommes libres
+Nicolas Hulot met le cap sur l'Amazonie. Il plonge en compagnie de Laurent Ballesta dans les eaux troubles du Rio Negro, s'immerge dans la forêt amazonienne, puis survole la canopée avant de prendre un bain avec des dauphins joueurs. Son périple s'achève par une rencontre avec les Indiens Zo'és.</desc>
+    <category>Magazine de la nature</category>
+  </programme>
+  <programme start="20261218151500 +0100" stop="20261218161500 +0100" channel="UshuaiaTV.fr">
+    <title>Au bout c'est la mer</title>
+    <desc>S3 E2 — La Garonne
+Des Pyrénées à l'Atlantique et du gouffre de Saoule au phare de Cordouan, François Pécheux découvre la Garonne et ceux qui sont liés à ce fleuve.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218161500 +0100" stop="20261218170500 +0100" channel="UshuaiaTV.fr">
+    <title>Au bout c'est la mer</title>
+    <desc>S3 E4 — Birmanie : l'Irrawaddy
+François Pécheux découvre le Myanmar et ses richesses en descendant l'Irrawaddy, un fleuve qui traverse le pays du Nord au Sud sur plus de 2000 kilomètres.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218170500 +0100" stop="20261218175500 +0100" channel="UshuaiaTV.fr">
+    <title>Au bout c'est la mer</title>
+    <desc>S1 E4 — Le Mékong
+Sur sa route, François Pécheux fait la connaissance du dernier homme à pêcher sur un filin tendu au-dessus des rapides et croise des éleveurs de crocodiles.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218175500 +0100" stop="20261218185500 +0100" channel="UshuaiaTV.fr">
+    <title>Des trains pas comme les autres</title>
+    <desc>S8 E3 — Canada
+Philippe Gougler s'offre un périple hivernal de plus de 4000 kilomètres à travers le Canada, de Montréal à Vancouver, à bord d'un train de légende, "le Canadien".</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218185500 +0100" stop="20261218195000 +0100" channel="UshuaiaTV.fr">
+    <title>Des trains pas comme les autres</title>
+    <desc>S3 E1 — Birmanie
+Philippe Gougler poursuit ses voyages sur les rails du monde : cette fois, le globe-trotter parcourt la Birmanie, pays qui s'est depuis peu ouvert au monde.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218195000 +0100" stop="20261218205000 +0100" channel="UshuaiaTV.fr">
+    <title>Des trains pas comme les autres</title>
+    <desc>S8 E2 — Colombie
+Dans la région montagneuse et agricole de l'Antioquia, les "motomesas" permettent d'utiliser certaines portions du réseau ferroviaire désaffecté.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218205000 +0100" stop="20261218214500 +0100" channel="UshuaiaTV.fr">
+    <title>Merveilles de la nature *2021</title>
+    <desc>S1 E4 — Le sanctuaire d'Umphang en Thaïlande
+Classé au patrimoine mondial de L'UNESCO, le sanctuaire d'Umphang en Thaïlande, est un refuge de biodiversité exceptionnel. Pourtant, les menaces ne manquent pas.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218214500 +0100" stop="20261218224000 +0100" channel="UshuaiaTV.fr">
+    <title>Merveilles de la nature *2021</title>
+    <desc>S1 E1 — Cano Cristales, la rivière arc-en-ciel
+Le parc national La Macarena, en Colombie, abrite la rivière Caño Cristales. On y trouve une flore et une faute uniques mais menacées de disparition.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218224000 +0100" stop="20261218233500 +0100" channel="UshuaiaTV.fr">
+    <title>Merveilles de la nature *2021</title>
+    <desc>S1 E6 — L'archipel sauvage des Bijagos
+Paradis naturel situé au large de la Guinée-Bissau, l'archipel des Bijagos est un endroit stratégique pour la conservation de la biodiversité de la planète.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261218233500 +0100" stop="20261219004000 +0100" channel="UshuaiaTV.fr">
+    <title>Mission Lavia : le mystère des chauves-souris d'Afrique</title>
+    <desc>Le documentaire suit six jeunes naturalistes en expédition en Afrique de l'Ouest pour percer les secrets et protéger l'emblématique chauve-souris aux ailes dorées : la Lavia frons.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261219004000 +0100" stop="20261219022000 +0100" channel="UshuaiaTV.fr">
+    <title>Au nom des jaguars</title>
+    <desc>Depuis une décennie, la biologiste Abigail Martin étudie le comportement des jaguars dans le Pantanal, une immense zone marécageuse au Brésil.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261219022000 +0100" stop="20261219031000 +0100" channel="UshuaiaTV.fr">
+    <title>A la rencontre des baleines avec Steve Backshall</title>
+    <desc>S1 E1 — Des baleines et des hommes
+Le naturaliste et défenseur de l'environnement Steve Backshall explore l'évolution de la compréhension des baleines et explique comment les protéger.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261219031000 +0100" stop="20261219060000 +0100" channel="UshuaiaTV.fr">
+    <title>A la rencontre des baleines avec Steve Backshall</title>
+    <desc>S1 E2 — Les chasseresses des océans
+Steve Backshall rencontre les plus grandes chasseuses de la planète, révélant comment leurs ingénieuses stratégies de chasse peuvent poser problème.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261219060000 +0100" stop="20261219062500 +0100" channel="UshuaiaTV.fr">
+    <title>Bougez vert</title>
+    <desc>S16 E39 — Best of été 2
+Chaque semaine, partez avec Gérald Ariano à la découverte du patrimoine naturel de nos régions !</desc>
+    <category>Magazine de la nature</category>
+  </programme>
+  <programme start="20261219062500 +0100" stop="20261219065500 +0100" channel="UshuaiaTV.fr">
+    <title>Une vie de bêtes</title>
+    <desc>S7 E2 — La médiation animale
+Gérald Ariano part sur les terres aveyronnaises pour rencontrer Mathilde et Romain dans un monde dans lequel le cheval et l'homme se rencontrent dans le respect.</desc>
+    <category>Magazine de la nature</category>
+  </programme>
+  <programme start="20261219065500 +0100" stop="20261219075500 +0100" channel="UshuaiaTV.fr">
+    <title>Au fil de l'eau *2020</title>
+    <desc>S1 E6 — Ile de la Réunion, une goutte d'eau douce dans l'océan Indien
+Anne-Cécile Monnier part à la découverte des eaux douces de l'île de la Réunion. Au rythme de ses rencontres, elle parcourt cette île située au coeur de l'océan Indien.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261219075500 +0100" stop="20261219085000 +0100" channel="UshuaiaTV.fr">
+    <title>Le retour des grands prédateurs en Bretagne</title>
+    <desc>Les grands prédateurs marins font leur retour en Bretagne. Scientifiques et défenseurs étudient cette renaissance pour protéger l'équilibre de l'océan.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261219085000 +0100" stop="20261219104000 +0100" channel="UshuaiaTV.fr">
+    <title>7000 mètres : l'ascension impossible</title>
+    <desc>Portrait de l'aventurier David Liaño, financier et père de famille, qui se lance un nouveau défi : gravir 7000 mètres dans l'hémisphère sud.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261219104000 +0100" stop="20261219113500 +0100" channel="UshuaiaTV.fr">
+    <title>Des trains pas comme les autres</title>
+    <desc>S3 E3 — Brésil
+Philippe Gougler, globe-trotteur ferroviaire, traverse le Brésil au cours d'un périple qui le conduit de Salvador de Bahia jusqu'à la forêt amazonienne.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261219113500 +0100" stop="20261219123500 +0100" channel="UshuaiaTV.fr">
+    <title>Des trains pas comme les autres</title>
+    <desc>S4 E1 — Sri Lanka
+Une visite ferroviaire du Sri Lanka qui débute à Galle, au bord de la mer, et passe par la région de Ratnapura avant de rejoindre Colombo, la capitale.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261219123500 +0100" stop="20261219133500 +0100" channel="UshuaiaTV.fr">
+    <title>Des trains pas comme les autres</title>
+    <desc>S13 E3 — Australie du Sud
+Philippe Gougler voyage en Tasmanie. Il emprunte le seul train de l'île, un petit train à vapeur qui chemine à travers une végétation unique au monde.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261219133500 +0100" stop="20261219150500 +0100" channel="UshuaiaTV.fr">
+    <title>Trafic d'éléphants, enquête sous haute tension</title>
+    <desc>Des éléphants d'Afrique sont capturés et vendus illégalement à des zoos en Chine et aux Emirats. L'argent permet de contourner toute protection légale.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261219150500 +0100" stop="20261219170000 +0100" channel="UshuaiaTV.fr">
+    <title>Les mondes d'Ushuaïa</title>
+    <desc>S2 E2 — Les superpouvoirs de la nature
+Dans la sierra mexicaine, le parcours improbable de papillons sur des milliers de kilomètres ; au Gabon, les gorilles et les éléphants se soignent avec des plantes.</desc>
+    <category>Magazine de société</category>
+  </programme>
+  <programme start="20261219170000 +0100" stop="20261219180000 +0100" channel="UshuaiaTV.fr">
+    <title>Supervolcan Yellowstone : menace sur la planète</title>
+    <desc>L'un des supervolcans les plus puissants sur Terre se situe dans le nord-ouest des Etats-Unis, la caldeira la plus vaste au monde : Yellowstone.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261219180000 +0100" stop="20261219185500 +0100" channel="UshuaiaTV.fr">
+    <title>Planète Terre : l'aventure de la vie</title>
+    <desc>S1 E5 — Le règne des humains
+Le documentaire explore l'évolution de la Terre, depuis sa formation, jusqu'au développement de l'humanité et met en lumière comment la vie a survécu et évolué.</desc>
+    <category>Documentaire scientifique</category>
+  </programme>
+  <programme start="20261219185500 +0100" stop="20261219195500 +0100" channel="UshuaiaTV.fr">
+    <title>Planète Terre : l'aventure de la vie</title>
+    <desc>S1 E3 — La grande extinction
+Il y a 250 millions d'années, des éruptions volcaniques ont entraîné une extinction massive de certaines espèces, modifiant l'écosystème de la Terre. Ces événements ont conduit à l'ascension des mammifères, succédant aux dinosaures. Des reconstitutions permettent de décrire et comprendre comment ces cataclysmes ont façonné l'histoire de la Terre et l'évolution, mettant en évidence la résilience de la vie.</desc>
+    <category>Documentaire scientifique</category>
+  </programme>
+  <programme start="20261219195500 +0100" stop="20261219205000 +0100" channel="UshuaiaTV.fr">
+    <title>Planète Terre : l'aventure de la vie</title>
+    <desc>S1 E2 — La planète glace
+Tout au long de l'histoire de son évolution, la planète Terre a continuellement oscillé entre l'effet de serre et l'effet de serre glaciaire.</desc>
+    <category>Documentaire scientifique</category>
+  </programme>
+  <programme start="20261219205000 +0100" stop="20261219214500 +0100" channel="UshuaiaTV.fr">
+    <title>La fleur et le glacier</title>
+    <desc>Dans les Ecrins, sur le glacier de la Girose, la découverte d'une fleur rare bloque le chantier d'un téléphérique, créant un dilemme entre économie et écologie locale.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261219214500 +0100" stop="20261219224000 +0100" channel="UshuaiaTV.fr">
+    <title>La Vie d'en-haut</title>
+    <desc>Dans les Pyrénées, une bergère veille sur sa fille et ses brebis pendant qu'une ourse élève ses oursons, partageant le même territoire sans se rencontrer.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261219224000 +0100" stop="20261219233500 +0100" channel="UshuaiaTV.fr">
+    <title>Hors-piste, sensible et sauvage</title>
+    <desc>La montagne abrite des animaux qui se sont adaptés à ce milieu extrême. Mais l'homme y pratique des sports outdoor. Comment limiter leur impact sur la faune sauvage ?</desc>
+    <category>Film documentaire</category>
+  </programme>
+  <programme start="20261219233500 +0100" stop="20261220005000 +0100" channel="UshuaiaTV.fr">
+    <title>Ojos de Agua, libérer les eaux du Chili</title>
+    <desc>Au Chili, où l'eau est privatisée, une constituante et un paysan luttent contre la sécheresse pour inscrire le droit à l'eau dans une nouvelle Constitution.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261220005000 +0100" stop="20261220023000 +0100" channel="UshuaiaTV.fr">
+    <title>Ushuaïa nature</title>
+    <desc>S1 E46 — Les géants du Far East
+Au-delà de la Sibérie, face à l'Alaska, se trouve le Kamtchatka, une péninsule peuplée de volcans. Dans ce monde explosif, seuls des géants peuvent survivre.</desc>
+    <category>Magazine de la nature</category>
+  </programme>
+  <programme start="20261220023000 +0100" stop="20261220032000 +0100" channel="UshuaiaTV.fr">
+    <title>La course au climat</title>
+    <desc>A la suite d'un incendie hivernal en Corse, cette émission explore les initiatives locales alliant traditions et innovations pour faire face aux défis du réchauffement climatique.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261220032000 +0100" stop="20261220060000 +0100" channel="UshuaiaTV.fr">
+    <title>Au fil de l'eau *2020</title>
+    <desc>S1 E6 — Guadeloupe, l'archipel des ouassous
+Une hydrobiologiste parcourt les rivières de Guadeloupe, étudiant les ouassous, crevettes d'eau douce, et rencontre les protecteurs de ce patrimoine aquatique.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261220060000 +0100" stop="20261220061000 +0100" channel="UshuaiaTV.fr">
+    <title>Bougez vert</title>
+    <desc>A cheval en Oisans
+Bougez vert.</desc>
+    <category>Magazine de la nature</category>
+  </programme>
+  <programme start="20261220061000 +0100" stop="20261220071000 +0100" channel="UshuaiaTV.fr">
+    <title>Héritages</title>
+    <desc>S3 E1 — Tunisie
+La Tunisie présente des sites exceptionnels pour l'inscription au patrimoine mondial de l'Unesco comme la médina de Sfax, la forêt d'El Feija ou l'oasis de Gabès.</desc>
+    <category>Documentaire de société</category>
+  </programme>
+  <programme start="20261220071000 +0100" stop="20261220081000 +0100" channel="UshuaiaTV.fr">
+    <title>Héritages</title>
+    <desc>S3 E3 — Croatie
+Chaque année, les Etats parties de l'Unesco présentent une liste de 1500 sites que les pays considèrent de valeur universelle exceptionnelle et qu'ils ont l'intention de proposer pour inscription.</desc>
+    <category>Documentaire de société</category>
+  </programme>
+  <programme start="20261220081000 +0100" stop="20261220090500 +0100" channel="UshuaiaTV.fr">
+    <title>Héritages</title>
+    <desc>S3 E2 — Mexique
+Découverte de sites naturels et culturels exceptionnels candidats à l'UNESCO et rencontre avec ceux qui luttent pour la sauvegarde de ces trésors.</desc>
+    <category>Documentaire de société</category>
+  </programme>
+  <programme start="20261220090500 +0100" stop="20261220104000 +0100" channel="UshuaiaTV.fr">
+    <title>Ushuaïa nature</title>
+    <desc>S1 E46 — Les géants du Far East
+Au-delà de la Sibérie, face à l'Alaska, se trouve le Kamtchatka, une péninsule peuplée de volcans. Dans ce monde explosif, seuls des géants peuvent survivre.</desc>
+    <category>Magazine de la nature</category>
+  </programme>
+  <programme start="20261220104000 +0100" stop="20261220113500 +0100" channel="UshuaiaTV.fr">
+    <title>Des trains pas comme les autres</title>
+    <desc>S4 E4 — Tanzanie
+Philippe Gougler prend le train et traverse les grandes étendues de Tanzanie, à la découverte des grandes réserves animalières du sud-est africain.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261220113500 +0100" stop="20261220123500 +0100" channel="UshuaiaTV.fr">
+    <title>Des trains pas comme les autres</title>
+    <desc>S13 E4 — Pays-Bas
+Philippe Gougler embarque pour un périple original à travers les Pays-Bas. Ce voyage est l'occasion de rencontres étonnantes et chaleureuses.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261220123500 +0100" stop="20261220133500 +0100" channel="UshuaiaTV.fr">
+    <title>Des trains pas comme les autres</title>
+    <desc>S7 — Russie : De Saint Pétersbourg à Moscou
+Le voyage de Philippe Gougler débute à Saint-Pétersbourg, avec son tramway historique et ses palais somptueux et se poursuit à bord du Sapsan direction Moscou.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261220133500 +0100" stop="20261220150500 +0100" channel="UshuaiaTV.fr">
+    <title>Okavango</title>
+    <desc>S1 E1 — On a marché sur la Terre
+L'expédition Okavango parcourt le continent africain pour une aventure sans précédent, nous faisant découvrir des endroits fantastiques en compagnie de Nicolas Hulot.Nicolas Hulot part à la recherche des origines de l'humanité, avec une équipe de paléontologues. Il remonte la Rift Valley depuis le lac Turkana, jusqu'au volcan Erta Ale, où l'on retrouva les traces des premiers êtres humains sur terre !</desc>
+    <category>Magazine de découvertes</category>
+  </programme>
+  <programme start="20261220150500 +0100" stop="20261220160000 +0100" channel="UshuaiaTV.fr">
+    <title>A la rencontre des baleines avec Steve Backshall</title>
+    <desc>S1 E1 — Des baleines et des hommes
+Le naturaliste et défenseur de l'environnement Steve Backshall explore l'évolution de la compréhension des baleines et explique comment les protéger.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261220160000 +0100" stop="20261220165500 +0100" channel="UshuaiaTV.fr">
+    <title>A la rencontre des baleines avec Steve Backshall</title>
+    <desc>S1 E2 — Les chasseresses des océans
+Steve Backshall rencontre les plus grandes chasseuses de la planète, révélant comment leurs ingénieuses stratégies de chasse peuvent poser problème.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261220165500 +0100" stop="20261220180000 +0100" channel="UshuaiaTV.fr">
+    <title>A la rencontre des baleines avec Steve Backshall</title>
+    <desc>S1 E3 — Les nomades des océans
+Steve Backshall se lance dans un voyage autour du globe à la rencontre des baleines les plus emblématiques, mystérieuses et menacées, ainsi que de leurs cousins les dauphins.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261220180000 +0100" stop="20261220185500 +0100" channel="UshuaiaTV.fr">
+    <title>Des trains pas comme les autres</title>
+    <desc>S4 E6 — Grèce
+Un voyage d'agrément qui multiplie les découvertes et emprunte les chemins de la Grèce, de Thessalonique à Olympie, en passant par la capitale, Athènes.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261220185500 +0100" stop="20261220195500 +0100" channel="UshuaiaTV.fr">
+    <title>Des trains pas comme les autres</title>
+    <desc>S5 E2 — Norvège
+Philippe Gougler parcourt la Norvège en plein hiver. Entre autres curiosités typiques du pays, il visite un train chasse-neige et contemple une aurore boréale.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261220195500 +0100" stop="20261220205000 +0100" channel="UshuaiaTV.fr">
+    <title>Des trains pas comme les autres</title>
+    <desc>S13 E5 — Serbie
+Philippe part à la découverte de la Serbie, au carrefour des Balkans et de l'Europe, une terre de caractère, aux atours encore peu explorés.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261220205000 +0100" stop="20261220222500 +0100" channel="UshuaiaTV.fr">
+    <title>Aux origines des mammifères, le monde avant les dinosaures</title>
+    <desc>Grâce à un incroyable gisement de fossiles en Afrique du Sud, la connaissance des thérapsides, une lignée animale qui a donné naissance aux mammifères, progresse.</desc>
+    <category>Documentaire scientifique</category>
+  </programme>
+  <programme start="20261220222500 +0100" stop="20261221000000 +0100" channel="UshuaiaTV.fr">
+    <title>Tautavel : vivre en Europe avant Néandertal</title>
+    <desc>Bien avant l'arrivée d'Homo sapiens ou même de Néandertal, les Homo heidelbergensis ont habité le territoire français pendant d'intenses périodes de glaciation.</desc>
+    <category>Documentaire scientifique</category>
+  </programme>
+  <programme start="20261221000000 +0100" stop="20261221010500 +0100" channel="UshuaiaTV.fr">
+    <title>Planète Terre : l'aventure de la vie</title>
+    <desc>S1 E4 — La fin des dinosaures
+Ce quatrième volet se penche sur la dernière extinction de masse, il y a 66 millions d'années, avec les dinosaures qui disparaissent et en même temps 75% de toutes les espèces.</desc>
+    <category>Documentaire scientifique</category>
+  </programme>
+  <programme start="20261221010500 +0100" stop="20261221024500 +0100" channel="UshuaiaTV.fr">
+    <title>Ushuaïa nature</title>
+    <desc>S1 E43 — Aventures sur le Canal du Mozambique
+S'ouvrant sur les eaux du canal qui sépare le Mozambique de l'île de Madagascar, ce volet invite à partir à la découverte des richesses de la faune de la région, dont le coelacanthe, un poisson préhistorique, depuis l'archipel de Bazaruto, en Afrique du Sud, jusqu'au Nord du Mozambique, en pays makua.</desc>
+    <category>Magazine de la nature</category>
+  </programme>
+  <programme start="20261221024500 +0100" stop="20261221033500 +0100" channel="UshuaiaTV.fr">
+    <title>Nature, notre alliée insoupconnée</title>
+    <desc>Les scientifiques étudient avec des technologies de pointe les mécanismes de capture du CO2. Les forêts, océans et tourbières constituent un réseau d'écosystèmes intéressants.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261221033500 +0100" stop="20261221060000 +0100" channel="UshuaiaTV.fr">
+    <title>La science des forces de la nature</title>
+    <desc>S2 E5 — Tsunamis
+Pour comprendre l'origine de ces vagues monstrueuses et anticiper leur puissance, cet épisode explique comment les scientifiques étudient leur processus de formation.</desc>
+    <category>Documentaire de société</category>
+  </programme>
+  <programme start="20261221060000 +0100" stop="20261221063000 +0100" channel="UshuaiaTV.fr">
+    <title>Une vie de bêtes</title>
+    <desc>S5 E1 — Je veux devenir soigneur animalier
+A Buquoy, dans le Nord de la France, le lycée Saint-Joseph propose une formation d'un an pour devenir soigneur animalier. En collaboration avec le zoo d'Amiens, les apprenants alternent cours théoriques en classe et cours pratiques au zoo. Gérald Ariano va passer trois jours aux côtés des étudiants pour découvrir cette nouvelle formation.</desc>
+    <category>Magazine de la nature</category>
+  </programme>
+  <programme start="20261221063000 +0100" stop="20261221073000 +0100" channel="UshuaiaTV.fr">
+    <title>Planète Terre : l'aventure de la vie</title>
+    <desc>S1 E1 — Une naissance tumultueuse
+La possibilité de vie commence lorsque la Terre entre en collision avec une autre protoplanète, de la taille de Mars, peu après la formation de notre système solaire.</desc>
+    <category>Documentaire scientifique</category>
+  </programme>
+  <programme start="20261221073000 +0100" stop="20261221083000 +0100" channel="UshuaiaTV.fr">
+    <title>Planète Terre : l'aventure de la vie</title>
+    <desc>S1 E2 — La planète glace
+Tout au long de l'histoire de son évolution, la planète Terre a continuellement oscillé entre l'effet de serre et l'effet de serre glaciaire.</desc>
+    <category>Documentaire scientifique</category>
+  </programme>
+  <programme start="20261221083000 +0100" stop="20261221092500 +0100" channel="UshuaiaTV.fr">
+    <title>Planète Terre : l'aventure de la vie</title>
+    <desc>S1 E3 — La grande extinction
+Il y a 250 millions d'années, des éruptions volcaniques ont entraîné une extinction massive de certaines espèces, modifiant l'écosystème de la Terre. Ces événements ont conduit à l'ascension des mammifères, succédant aux dinosaures. Des reconstitutions permettent de décrire et comprendre comment ces cataclysmes ont façonné l'histoire de la Terre et l'évolution, mettant en évidence la résilience de la vie.</desc>
+    <category>Documentaire scientifique</category>
+  </programme>
+  <programme start="20261221092500 +0100" stop="20261221104500 +0100" channel="UshuaiaTV.fr">
+    <title>France, il était une fois demain</title>
+    <desc>La France affronte le réchauffement climatique, la montée des eaux et un épuisement des ressources naturelles. Ce voyage imaginaire mais documenté imagine la France de 2100.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261221104500 +0100" stop="20261221114500 +0100" channel="UshuaiaTV.fr">
+    <title>Des trains pas comme les autres</title>
+    <desc>S8 E2 — Colombie
+Dans la région montagneuse et agricole de l'Antioquia, les "motomesas" permettent d'utiliser certaines portions du réseau ferroviaire désaffecté.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261221114500 +0100" stop="20261221124000 +0100" channel="UshuaiaTV.fr">
+    <title>Des trains pas comme les autres</title>
+    <desc>S1 E18 — Indonésie
+Philippe Gougler parcourt l'Indonésie, des rizières du Minangkabau à Sumatra avec ses courses de buffles, jusqu'à Java où se dresse le temple ancestral de Borobudur.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261221124000 +0100" stop="20261221133500 +0100" channel="UshuaiaTV.fr">
+    <title>Yukon</title>
+    <desc>Un rêve blanc
+Le photographe animalier Jérémie Villet explore le Yukon, territoire du Nord-Ouest canadien, pour immortaliser l'emblématique chèvre des montagnes.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261221133500 +0100" stop="20261221151000 +0100" channel="UshuaiaTV.fr">
+    <title>Ushuaïa nature</title>
+    <desc>S1 E35
+L'équipe d'"Ushuaïa nature" part au coeur du Costa Rica et du Belize, deux réservoirs biologiques exceptionnels, bordés par les océans Atlantique et Pacifique. En compagnie de scientifiques, Nicolas Hulot découvre les multiples richesses de ces deux pays d'Amérique du Sud.</desc>
+    <category>Magazine de la nature</category>
+  </programme>
+  <programme start="20261221151000 +0100" stop="20261221161000 +0100" channel="UshuaiaTV.fr">
+    <title>Kenya : les gardiens de la savane</title>
+    <desc>Kenya and the Big Animals
+Au Kenya, Cathryn Combes, surnommée "Mama Simba", déplace les lions loin des villages tandis que Craig Miller lutte contre le braconnage des éléphants.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261221161000 +0100" stop="20261221174000 +0100" channel="UshuaiaTV.fr">
+    <title>Au nom des jaguars</title>
+    <desc>Depuis une décennie, la biologiste Abigail Martin étudie le comportement des jaguars dans le Pantanal, une immense zone marécageuse au Brésil.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261221174000 +0100" stop="20261221180500 +0100" channel="UshuaiaTV.fr">
+    <title>Une vie de bêtes</title>
+    <desc>S7 E2 — La médiation animale
+Gérald Ariano part sur les terres aveyronnaises pour rencontrer Mathilde et Romain dans un monde dans lequel le cheval et l'homme se rencontrent dans le respect.</desc>
+    <category>Magazine de la nature</category>
+  </programme>
+  <programme start="20261221180500 +0100" stop="20261221190500 +0100" channel="UshuaiaTV.fr">
+    <title>Des trains pas comme les autres</title>
+    <desc>S3 E5 — USA
+Depuis Chicago et son curieux métro aérien jusqu'au légendaire train à vapeur du Colorado, Philippe Gougler part à la conquête de l'Ouest américain.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261221190500 +0100" stop="20261221200000 +0100" channel="UshuaiaTV.fr">
+    <title>Des trains pas comme les autres</title>
+    <desc>S6 E1 — Zimbabwe - Zambie
+Des réserves animalières de la savane aux célèbres chutes Victoria, un voyage africain entre le Zimbabwe et la Zambie au gré de leurs lignes de chemin de fer.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261221200000 +0100" stop="20261221205000 +0100" channel="UshuaiaTV.fr">
+    <title>Des trains pas comme les autres</title>
+    <desc>S3 E6 — Madagascar
+A Madagascar, Philippe Gougler emprunte le Trans Lemurie Express et tombe nez à nez au coeur de l'île avec la dernière Micheline en marche dans le monde.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261221205000 +0100" stop="20261221214500 +0100" channel="UshuaiaTV.fr">
+    <title>Des trains pas comme les autres</title>
+    <desc>S3 E4 — Philippines
+De Manille à Legazpi en passant par le mont Mayon et l'île de Coron, Philippe Gougler découvre dans l'archipel des Philippines un étonnant mélange de cultures.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261221214500 +0100" stop="20261221224000 +0100" channel="UshuaiaTV.fr">
+    <title>Des trains pas comme les autres</title>
+    <desc>S6 E4 — Suède
+Philippe Gougler part en Laponie, une vaste région située essentiellement au-delà du cercle polaire, et qui s'étend sur plusieurs pays dont la Suède.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261221224000 +0100" stop="20261221234000 +0100" channel="UshuaiaTV.fr">
+    <title>Des trains pas comme les autres</title>
+    <desc>S13 E2 — Japon : Hokkaido, le grand blanc
+Traverser l'île d'Hokkaido en train dans des conditions hivernales extrêmes, est une source inépuisable de surprises pour le globe-trotteur Philippe Gougler.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261221234000 +0100" stop="20261222004000 +0100" channel="UshuaiaTV.fr">
+    <title>Des trains pas comme les autres</title>
+    <desc>S3 E3 — Brésil
+Philippe Gougler, globe-trotteur ferroviaire, traverse le Brésil au cours d'un périple qui le conduit de Salvador de Bahia jusqu'à la forêt amazonienne.</desc>
+    <category>Documentaire</category>
+  </programme>
+  <programme start="20261222004000 +0100" stop="20261222022000 +0100" channel="UshuaiaTV.fr">
+    <title>Ushuaïa nature</title>
+    <desc>S1 E10 — La vie malgré tout
+Nicolas Hulot part explorer la cordillère des Andes en compagnie de plusieurs scientifiques, à la recherche des formes de vie adaptées aux conditions extrêmes de ces régions. A plus de 6 000 mètres d'altitude, la vie est pourtant présente partout, bien que de plus en plus menacée par les excès de l'homme.</desc>
+    <category>Magazine de la nature</category>
   </programme>
   </tv>
