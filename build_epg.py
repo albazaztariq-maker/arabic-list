@@ -85,6 +85,17 @@ ALIASES = {
     "viasat nature": "Viasat.Nature.cz",
     "animaux": "Animaux.fr",
     "ushuaia": "Ushuaia.TV.fr",
+    # Bulgarian documentary feeds (2026-12-19, names carry |1080P|HD /
+    # |576P| per Hussein's naming rule, no "Bulgaria"): no BG guide in
+    # EPGShare, matched to the same network's published CZ guide and
+    # translated to Arabic; schedule timing may differ from the BG feed.
+    "nat geo 1080p": "National.Geographic.HD.cz",
+    "discovery 1080p": "Discovery.Channel.cz",
+    "animal planet 1080p": "Animal.Planet.cz",
+    "history 1080p": "History.Channel.cz",
+    "h2 1080p": "History2.cz",
+    "nat geo wild 576p": "National.Geographic.Wild.cz",
+    "id 576p": "ID.cz",
     # ---- 2026-12-19: full-guide expansion (verified ids, programmes > 0) ----
     # beIN Sports Arabic guides (BEIN1) + Turkish feeds (TR1)
     "bein sports 1": "beIN_SPORTS1_DIGITAL_Mono_AR.bein",
@@ -479,6 +490,8 @@ def main():
                "Animaux.fr", "Ushuaia.TV.fr", "UshuaiaTV.fr",
                "Animal.Planet.cz", "BBC.Earth.ENG.cz",
                "Discovery.Investigation.fr", "National.Geographic.Wild.cz",
+               "Discovery.Channel.cz", "History.Channel.cz", "History2.cz",
+               "ID.cz",
                "Viasat.Nature.cz", "Asharq.Documentary.HD.ae",
                # SKY Italie: Arabic now/next/upcoming priority
                "Sky.Sport.Uno.it", "Sky.Sport.Calcio.it", "Sky.Sport.Max.it",
