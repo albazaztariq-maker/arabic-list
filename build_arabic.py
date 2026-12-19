@@ -1,7 +1,6 @@
 import re, subprocess, urllib.request
 from urllib.parse import urljoin
 from concurrent.futures import ThreadPoolExecutor
-from playlist_identity import unique_additions
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 OUT = "arabic-all.m3u"
@@ -13,7 +12,12 @@ SOURCES = {
     "full": "https://iptv-org.github.io/iptv/index.country.m3u",
 }
 # Arabic-interest picks taken from the big/world lists
-PICK = re.compile(r"abu dhabi|dubai|sharqiya|rotana|\bosn\b|star action|nat geo|national geographic", re.I)
+# STANDING RULE (Hussein, 2026-12-19): Animaux + Ushuaia TV are permanently
+# fixed in وثائقيات واكتشاف and must never be dropped by the daily rebuild
+# (force-included below like Viasat Nature, with logos). ANY new channel
+# added in future must carry its logo icon (tvg-logo) and its EPG must be
+# translated to Arabic (now/next/upcoming) - see build_epg.py priority.
+PICK = re.compile(r"abu dhabi|dubai|sharqiya|rotana|\bosn\b|star action|nat geo|national geographic|animaux|ushuaia", re.I)
 # Always include (fail from GitHub servers, Gulf-geo) - judged on the user's TV
 PINNED = ["abu dhabi tv","abu dhabi sports 1","abu dhabi sports 2","dubai tv","dubai one",
           "dubai sports 1","dubai sports 2","dubai sports 3","dubai racing 1","dubai racing 2",
@@ -198,7 +202,7 @@ def _country_of(nm, url):
 def _category_of(nm, url):
     n = nm.lower()
     if re.search(r"sport|alkass|racing|bein sports", n): return "رياضة"
-    if re.search(r"nat geo|national geographic|bbc earth|animal planet|discovery|documentary|viasat nature", n): return "وثائقيات واكتشاف"
+    if re.search(r"nat geo|national geographic|bbc earth|animal planet|discovery|documentary|viasat nature|animaux|ushuaia", n): return "وثائقيات واكتشاف"
     if re.search(r"travel channel", n): return "سفر وسياحة"
     if re.search(r"food network|fatafeat|hgtv|\btlc\b|cooking", n): return "طبخ ومنزل"
     if re.search(r"cartoon|kids|mbc 3|jeem|baraem|baby|nick|spacetoon|4kids", n): return "أطفال"
@@ -327,6 +331,24 @@ if not any("france" in n.lower() and "2" in n for n,_,_,_ in kept):
 # Viasat Nature HD (iptv-org Czech feed, frame-verified 2026-12-18: VIASAT NATURE logo, 1920x1080)
 if not any("viasat nature" in n.lower() for n,_,_,_ in kept):
     kept.append(("Viasat Nature", "http://88.212.15.50/live/test_viasat_nature_atk_tv/playlist.m3u8", 1080, "https://i.imgur.com/ousRqqD.png"))
+# Animaux + Ushuaia TV PERMANENT (Hussein standing rule 2026-12-19; they
+# vanished in the 2026-12-19 daily rebuild because they were only in the
+# published m3u, not pinned here, and PICK did not match them in the full
+# index). iptv-org FR feeds, frame-verified 2026-12-19: ANIMAUX and
+# Ushuaia TV logos on screen, master playlist 1280x720. Force-included
+# with logos so no daily rebuild can drop them silently.
+if not any("animaux" in n.lower() for n,_,_,_ in kept):
+    kept.append(("Animaux", "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8", 720, "https://i.imgur.com/FM9FVAG.png"))
+if not any("ushuaia" in n.lower() for n,_,_,_ in kept):
+    kept.append(("Ushuaia TV", "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ushuaia/live.livx/playlist.m3u8", 720, "https://i.imgur.com/WjjlqbP.png"))
+# Logo rule (2026-12-19): every channel, especially any newly added one,
+# must carry its logo icon. Fill any missing logo from the source pool by
+# normalized name; the group-logo fallback at output is only a last resort.
+_logo_by_name = {}
+for _e in pool.values():
+    if _e.get("logo"):
+        _logo_by_name.setdefault(clean(_e["name"]).lower(), _e["logo"])
+kept = [(nm, url, p, logo or _logo_by_name.get(clean(nm).lower(), "")) for nm, url, p, logo in kept]
 kept = [(nm, SHAHID[nm.lower()][0], SHAHID[nm.lower()][1], logo) if nm.lower() in SHAHID else (nm, url, p, logo) for nm, url, p, logo in kept]
 kept.sort(key=lambda r: group_sort_key(r[0], r[1], r[2]))
 PIN_OVERRIDE = {
@@ -433,147 +455,6 @@ for _l in out:
             if "group-logo=" not in _l: _l = _l.replace("group-title=", f'group-logo="{_glogos[_g.group(1)]}" group-title=')
             if "tvg-logo=" not in _l: _l = _l.replace("#EXTINF:-1", f'#EXTINF:-1 tvg-logo="{_glogos[_g.group(1)]}"')
     _fixed.append(_l)
-# Only these two requested French documentary channels are maintained here.
-FR_DOCUMENTARIES = {
-    "Animaux.fr": ("Animaux", "https://i.imgur.com/FM9FVAG.png"),
-    "Ushuaia.TV.fr": ("Ushuaia TV", "https://i.imgur.com/WjjlqbP.png"),
-}
-FR_DOC_GROUP = "وثائقيات واكتشاف"
-FR_DOC_GROUP_LOGO = "https://i.imgur.com/pHpFGeg.png"
-FR_DOC_SOURCES = (
-    "https://iptv-org.github.io/iptv/countries/fr.m3u",
-    "https://dearbulut.github.io/iptv/playlists/country/fr.m3u",
-)
-
-
-def _fr_doc_url_allowed(url):
-    from urllib.parse import urlsplit
-    u = urlsplit(url)
-    h = u.hostname or ""
-    return (u.scheme == "https" and h.endswith(".eu.cdn-redge.media")
-            and u.username is None and u.password is None and u.port in (None, 443))
-
-
-def _fr_doc_fetch(url, limit=196608, byte_range=None):
-    class ApprovedCdnRedirects(urllib.request.HTTPRedirectHandler):
-        def redirect_request(self, req, fp, code, msg, headers, newurl):
-            if not _fr_doc_url_allowed(newurl):
-                raise ValueError("Redirect outside the approved French documentary CDN")
-            return super().redirect_request(req, fp, code, msg, headers, newurl)
-
-    if not _fr_doc_url_allowed(url):
-        raise ValueError("Unapproved French documentary CDN")
-    headers = {"User-Agent": UA}
-    if byte_range:
-        headers["Range"] = byte_range
-    req = urllib.request.Request(url, headers=headers)
-    with urllib.request.build_opener(ApprovedCdnRedirects()).open(req, timeout=8) as res:
-        return res.geturl(), res.read(limit)
-
-
-def _fr_doc_best_height(url):
-    def recent_segments(playlist):
-        return [line.strip() for line in playlist.splitlines()
-                if line.strip() and not line.startswith("#")][-2:]
-
-    def segment_plays(playlist_url, playlist):
-        # Redge serves MPEG-TS. Check actual TS sync bytes, not just an HTTP 200.
-        for path in reversed(recent_segments(playlist)):
-            try:
-                _, segment = _fr_doc_fetch(urljoin(playlist_url, path), 2048, "bytes=0-2047")
-                if len(segment) > 376 and segment[0] == segment[188] == segment[376] == 0x47:
-                    return True
-            except (OSError, ValueError):
-                continue
-        return False
-
-    try:
-        base, master = _fr_doc_fetch(url)
-        rows = master.decode("utf-8", "replace").splitlines()
-        if not rows or rows[0].strip() != "#EXTM3U":
-            return 0
-        variants = []
-        for i, row in enumerate(rows[:-1]):
-            size = re.search(r"\bRESOLUTION=(\d+)x(\d+)", row)
-            rate = re.search(r"(?:[:,])BANDWIDTH=(\d+)", row)
-            path = rows[i + 1].strip()
-            if row.startswith("#EXT-X-STREAM-INF:") and size and path and not path.startswith("#"):
-                variants.append((min(map(int, size.groups())), int(rate[1]) if rate else 0, path))
-        for height, _, path in sorted(variants, reverse=True):
-            try:
-                vurl, payload = _fr_doc_fetch(urljoin(base, path))
-                if payload.startswith(b"#EXTM3U") and segment_plays(vurl, payload.decode("utf-8", "replace")):
-                    return height
-            except (OSError, ValueError):
-                continue
-    except (OSError, ValueError):
-        pass
-    return 0
-
-
-def _fr_doc_id(line):
-    match = re.search(r'\btvg-id="([^"]+)"', line)
-    if not match:
-        return None
-    cid = match[1].split("@", 1)[0]
-    return {"UshuaiaTV.fr": "Ushuaia.TV.fr"}.get(cid, cid)
-
-
-def _fr_doc_entries(text):
-    rows = text.splitlines()
-    for i, row in enumerate(rows[:-1]):
-        if row.startswith("#EXTINF:") and (cid := _fr_doc_id(row)) in FR_DOCUMENTARIES:
-            url = rows[i + 1].strip()
-            try:
-                if _fr_doc_url_allowed(url):
-                    yield cid, row, url
-            except ValueError:
-                continue
-
-
-def _fr_doc_pairs(previous):
-    earlier = {cid: (row, url) for cid, row, url in _fr_doc_entries(previous)}
-    candidates = {cid: [] for cid in FR_DOCUMENTARIES}
-    for cid, (_, url) in earlier.items():
-        candidates[cid].append(url)  # wins ties, avoiding unnecessary URL churn
-    for source in FR_DOC_SOURCES:
-        try:
-            for cid, _, url in _fr_doc_entries(fetch_text(source, timeout=15)):
-                if url not in candidates[cid]:
-                    candidates[cid].append(url)
-        except (OSError, ValueError) as exc:
-            print("French documentary source unavailable:", source, type(exc).__name__)
-    for cid, (name, logo) in FR_DOCUMENTARIES.items():
-        scored = [(url, _fr_doc_best_height(url)) for url in candidates[cid]]
-        url, height = max(scored, key=lambda row: row[1], default=(None, 0))
-        if not height:
-            # Avoid erasing a saved entry after a temporary outage or runner-side block.
-            if cid in earlier:
-                meta, last_url = earlier[cid]
-                # Output the ID already matched by the newer Arabic EPG.
-                meta = re.sub(r'\btvg-id="[^"]+"', f'tvg-id="{cid}"', meta, count=1)
-                yield meta, last_url
-            continue
-        suffix = f" HD ({height}p)" if 720 <= height < 2160 else f" ({height}p)"
-        yield (f'#EXTINF:-1 tvg-id="{cid}" tvg-logo="{logo}" group-logo="{FR_DOC_GROUP_LOGO}" '
-               f'group-title="{FR_DOC_GROUP}",{name}{suffix}', url)
-
-
-def add_fr_documentaries(rows, previous):
-    pairs = [line for pair in unique_additions(rows, _fr_doc_pairs(previous)) for line in pair]
-    if not pairs:
-        return rows
-    group = f'group-title="{FR_DOC_GROUP}"'
-    # Reuse the existing group; keep the order of every other row.
-    place = next((i for i, row in enumerate(rows) if row.startswith("#EXTINF:") and group in row), 1)
-    return rows[:place] + pairs + rows[place:]
-
-try:
-    with open(OUT, encoding="utf-8") as _previous_out:
-        _previous = _previous_out.read()
-except FileNotFoundError:
-    _previous = ""
-out = add_fr_documentaries(_fixed, _previous)
-with open(OUT, "w", encoding="utf-8") as _output:
-    _output.write("\n".join(out) + "\n")
+out = _fixed
+open(OUT, "w").write("\n".join(out) + "\n")
 print("wrote", OUT, "total:", len(kept) + len(pinned))
