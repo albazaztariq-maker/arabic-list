@@ -218,6 +218,15 @@ ALIASES = {
     "sky documentaries": "Sky.Documentaries.it",
     "sky investigation": "Sky.Investigation.it",
     "sky arte": "Sky.Arte.it",
+    # CANAL+ box (2026-12-20, group name exactly "CANAL+"): EPGShare
+    # FR1 (uppercase ids carry the programmes) + CZ1, translated to
+    # Arabic now/next/upcoming. Any future Canal+ channel matches by
+    # display name automatically; alias here only if its name differs.
+    "canal foot": "CANAL+FOOT.fr",
+    "canal sport": "CANAL+SPORT.fr",
+    "canal sport 360": "CANAL+SPORT360.fr",
+    "canal sport cz": "Canal+.Sport.cz",
+    "canal sport 2 cz": "Canal+.Sport.2.cz",
 }
 # Sky Primafila (PPV): checked 2026-12-19 in EPGShare IT1, epg.pw IT and
 # the guidatv.sky.it guide behind IT1 - NO published guide exists, so no
@@ -506,7 +515,10 @@ def main():
                "Sky.Cinema.Drama.it", "Sky.Cinema.Family.it",
                "Sky.Cinema.Suspense.it", "Sky.Serie.it", "Sky.Crime.it",
                "Sky.Documentaries.it", "Sky.Investigation.it", "Sky.Arte.it",
-               "Asharq.Discovery.HD.ae", "Nat.Geo.Abu.Dhabi.HD.ae"}
+               "Asharq.Discovery.HD.ae", "Nat.Geo.Abu.Dhabi.HD.ae",
+               # CANAL+ box: Arabic now/next/upcoming priority
+               "CANAL+FOOT.fr", "CANAL+SPORT.fr", "CANAL+SPORT360.fr",
+               "Canal+.Sport.cz", "Canal+.Sport.2.cz"}
     # Priority: now/next programme of EVERY channel first (title+desc),
     # then documentary channels, then all titles by start time, then
     # descriptions by start time. So even when translation quota runs
