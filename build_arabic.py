@@ -312,13 +312,15 @@ def _sky_section(nm):
 # EPGShare FR1/CZ1 translated to Arabic in build_epg.py. STANDING RULE:
 # any future new Canal+ sport channel automatically joins this box
 # (classify_group + PICK) with its logo and Arabic-translated EPG.
-_CANAL_LOGO_SPORT = "https://static.wikia.nocookie.net/logopedia/images/2/25/Canal%2B_Sport_2023.svg/revision/latest?cb=20230901182304"
+# PNG logos only (2026-12-20): SVG tvg-logos may not render in TiviMate,
+# same fix as beIN Sports Turk. All verified 200 image/png.
+_CANAL_LOGO_SPORT = "https://static.wikia.nocookie.net/logopedia/images/2/25/Canal%2B_Sport_2023.svg/revision/latest/scale-to-width-down/512?cb=20230901182304&format=png"
 CANAL_PLUS = [
- ("Canal+ Foot", "http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_foot/index.m3u8", 1080, "https://commons.wikimedia.org/wiki/Special:FilePath/Canal%2BFoot.png?width=960"),
- ("Canal+ Sport", "http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_sport/index.m3u8", 1080, _CANAL_LOGO_SPORT),
- ("Canal+ Sport 360", "http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_sport_360/index.m3u8", 540, _CANAL_LOGO_SPORT),
+ ("Canal+ Foot", "http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_foot/index.m3u8", 1080, "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/canal-plus-foot-fr.png"),
+ ("Canal+ Sport", "http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_sport/index.m3u8", 1080, "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/canal-plus-sport-fr.png"),
+ ("Canal+ Sport 360", "http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_sport_360/index.m3u8", 540, "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/canal-plus-sport-360-fr.png"),
  ("Canal+ Sport CZ", "http://edge01.cdn.omxx.net/live/cz/cz/unit/canal_plus_sport_1/index.m3u8", 1080, _CANAL_LOGO_SPORT),
- ("Canal+ Sport 2 CZ", "http://edge01.cdn.omxx.net/live/cz/cz/unit/canal_plus_sport_2/index.m3u8", 1080, "https://static.wikia.nocookie.net/logopedia/images/a/ab/CANAL%2B_SPORT_2.svg/revision/latest?cb=20241028202739"),
+ ("Canal+ Sport 2 CZ", "http://edge01.cdn.omxx.net/live/cz/cz/unit/canal_plus_sport_2/index.m3u8", 1080, "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/canal-plus-sport-2-cz.png"),
 ]
 CANAL_ORDER = {nm.lower(): i for i, (nm, _u, _p, _l) in enumerate(CANAL_PLUS)}
 def _is_canal_plus(nm):
