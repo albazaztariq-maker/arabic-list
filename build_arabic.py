@@ -445,6 +445,8 @@ for e in pinned:
     _fu = PIN_OVERRIDE.get(clean(e["name"]).lower(), e["url"])
     out.append(f'#EXTINF:-1{_la} group-title="{classify_group(clean(e['name']), _fu) if ("shahid.net" in _fu or "edgenextcdn.net" in _fu) else "قنوات للتجربة على التلفزيون"}",{clean(e["name"])}')
     out.append(_fu)
+# group-logo must be the channel's OWN logo, never the first logo of its
+# group (that copied Ch4Teen Documentary's logo onto Nat Geo Wild).
 _glogos = {}
 for _l in out:
     _g = re.search(r'group-title="([^"]*)"', _l); _lg = re.search(r'tvg-logo="([^"]*)"', _l)
@@ -453,9 +455,13 @@ _fixed = []
 for _l in out:
     if _l.startswith("#EXTINF"):
         _g = re.search(r'group-title="([^"]*)"', _l)
+        _lg = re.search(r'tvg-logo="([^"]*)"', _l)
         if _g and _g.group(1) in _glogos:
-            if "group-logo=" not in _l: _l = _l.replace("group-title=", f'group-logo="{_glogos[_g.group(1)]}" group-title=')
-            if "tvg-logo=" not in _l: _l = _l.replace("#EXTINF:-1", f'#EXTINF:-1 tvg-logo="{_glogos[_g.group(1)]}"')
+            if not _lg:
+                _l = _l.replace("#EXTINF:-1", f'#EXTINF:-1 tvg-logo="{_glogos[_g.group(1)]}"')
+                _lg = re.search(r'tvg-logo="([^"]*)"', _l)
+            if "group-logo=" not in _l:
+                _l = _l.replace("group-title=", f'group-logo="{_lg.group(1)}" group-title=')
     _fixed.append(_l)
 out = _fixed
 open(OUT, "w").write("\n".join(out) + "\n")
