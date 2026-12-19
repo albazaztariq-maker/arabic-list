@@ -501,7 +501,14 @@ kept.extend(_CZ_DOCS)
 # their section automatically.
 kept = [r for r in kept if _base(r[0]) not in SKY_ORDER and _base(r[0]) not in SKY_EXCLUDE]
 for _nm, _slug, _p, _lg in SKY_ITALIE:
-    kept.append((_nm, f"http://edge01.cdn.omxx.net/live/it/it/unit/{_slug}/index.m3u8", _p, _lg))
+    # Sky Sport Uno (2026-12-20): Hussein reported intermittent/repeated
+    # broadcast. No better public live source exists (iptv-org/Free-TV
+    # carry only this omxx feed; Vavoo alternative returns 502). Use the
+    # edge02 CDN host for Uno as the alternate route; same 720p feed,
+    # frame-verified sky sport uno logo. Content may still repeat from
+    # the source itself until omxx restores the true live schedule.
+    _host = "edge02" if _slug == "sky-sport-uno" else "edge01"
+    kept.append((_nm, f"http://{_host}.cdn.omxx.net/live/it/it/unit/{_slug}/index.m3u8", _p, _lg))
 # CANAL+ pinned set: exact ordered box; future new Canal+ channels from
 # the pool stay and sort after the pinned five automatically.
 kept = [r for r in kept if _base(r[0]) not in CANAL_ORDER]
