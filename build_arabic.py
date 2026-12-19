@@ -306,7 +306,9 @@ kept = [r for r in kept.values() if r[0].lower() not in EXTRA_NAMES]
 print("kept tested:", len(kept))
 
 kept.sort(key=lambda r: group_sort_key(r[0], r[1], r[2]))
-WILD = ("Nat Geo Wild HD", "http://88.212.15.50/live/test_ngw/playlist.m3u8", 0, "")
+# Logo pinned 2026-12-19: empty logo made the group-logo fallback copy
+# Ch4Teen Documentary's logo (pHpFGeg) onto Nat Geo Wild - duplicated/wrong.
+WILD = ("Nat Geo Wild HD", "http://88.212.15.50/live/test_ngw/playlist.m3u8", 0, "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/500px-National_Geographic_Wild_logo.svg.png")
 for _i, _r in enumerate(kept):
     if _r[0] == "Nat Geo Czech HD 1080":
         kept.insert(_i + 1, WILD); break
