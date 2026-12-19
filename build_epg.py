@@ -226,6 +226,7 @@ PENDING_IDS = {f"sky primafila {n}": f"Sky.Primafila.{n}.it"
 
 
 def norm(s):
+    s = re.sub(r"\s*\|\d{3,4}P\|(HD)?\s*$", "", s)  # |1080P|HD naming suffix
     s = s.lower()
     s = re.sub(r"\[[^\]]*\]", " ", s)
     s = re.sub(r"\((\d{3,4}p|\d{3,4}i|4k|uhd|hd|sd)\)", " ", s)
