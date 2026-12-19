@@ -1,6 +1,13 @@
 # -*- coding: utf-8 -*-
 """Build a unified XMLTV EPG for arabic-all.m3u from public EPGShare guides.
 
+STANDING RULE (Hussein, 2026-12-19): Animaux + Ushuaia TV are permanently
+in وثائقيات واكتشاف; their EPG (now, next, upcoming; titles + descriptions)
+is always translated to Arabic with priority. ANY new channel added to the
+list automatically gets the same treatment: matched to a published guide
+(alias added here when needed), now/next translated first, then upcoming,
+and it must carry its logo icon in the playlist (build_arabic.py).
+
 - Matches playlist channels to EPG channels by normalized name (+ aliases).
 - Keeps Arabic programme titles/descriptions when available, else English.
 - Writes epg.xml and stamps tvg-id + url-tvg into arabic-all.m3u.
@@ -341,79 +348,6 @@ def parse_xmltv_time(v):
     return epoch
 
 
-DOCUMENTARY_IDS = {"Animaux.fr", "Ushuaia.TV.fr"}
-DOC_AR = re.compile(r"[\u0621-\u064a]")
-DOC_LATIN = re.compile(r"[A-Za-zÀ-ÿ]")
-
-
-def doc_arabic(text):
-    arabic = len(DOC_AR.findall(text))
-    return arabic >= 2 and arabic * 2 >= len(DOC_LATIN.findall(text))
-
-
-def translate_documentary_guide(programmes, nownext_ids, cache):
-    """Translate the two pinned guides first. Preserve source text on failure."""
-    selected = sorted(
-        (p for p in programmes if p.get("channel") in DOCUMENTARY_IDS),
-        key=lambda p: (id(p) not in nownext_ids, parse_xmltv_time(p.get("start")) or 0),
-    )
-    fields = {}
-    for prog in selected:
-        for tag in ("title", "desc"):
-            for el in prog.findall(tag):
-                source = (el.text or "").strip()
-                if not source or doc_arabic(source):
-                    continue
-                cached = cache.get(source, "")
-                if isinstance(cached, str) and doc_arabic(cached):
-                    el.text, el.attrib["lang"] = cached, "ar"
-                    continue
-                clean = " ".join(source.split())
-                if LETTER_RE.search(clean) and len(clean.encode("utf-8")) <= 3500:
-                    fields.setdefault(clean, []).append((source, el))
-    pending = list(fields)
-    deadline = time.monotonic() + 90
-
-    def batch_translate(items):
-        if time.monotonic() >= deadline:
-            return {}
-        try:
-            translated = _google("\n".join(items)).splitlines()
-        except Exception as error:
-            print("French documentary translation unavailable:", type(error).__name__)
-            return None
-        if len(translated) == len(items):
-            return {a: b.strip() for a, b in zip(items, translated) if doc_arabic(b)}
-        if len(items) < 2:
-            return {}
-        mid = len(items) // 2
-        left = batch_translate(items[:mid])
-        if left is None:
-            return None
-        right = batch_translate(items[mid:])
-        return left | (right or {})
-
-    while pending and time.monotonic() < deadline:
-        group = [pending.pop(0)]
-        width = len(group[0].encode("utf-8"))
-        while pending and len(group) < 10 and width + len(pending[0].encode("utf-8")) <= 1850:
-            candidate = pending.pop(0)
-            group.append(candidate)
-            width += len(candidate.encode("utf-8"))
-        result = batch_translate(group)
-        if result is None:
-            break
-        for cleaned, translated in result.items():
-            for key, field in fields[cleaned]:
-                cache[key] = translated
-                field.text, field.attrib["lang"] = translated, "ar"
-    count = len(selected)
-    for tag in ("title", "desc"):
-        values = [(el.text or "").strip() for p in selected for el in p.findall(tag) if (el.text or "").strip()]
-        print("French documentary guide:", count, "programmes;", tag,
-              sum(doc_arabic(t) for t in values), "Arabic of", len(values), "provided")
-
-
 def main():
     # ---- playlist channels (in order) ----
     lines = open(M3U, encoding="utf-8").read().splitlines()
@@ -449,14 +383,6 @@ def main():
                         inv.setdefault(k, cid)
             n += 1
         print("inventory +", n, "from", url.rsplit("/", 1)[-1])
-
-    try:
-        last_doc_guide = ET.parse(OUT).getroot()
-    except (OSError, ET.ParseError):
-        last_doc_guide = ET.Element("tv")
-    for ch in last_doc_guide.findall("channel"):
-        if ch.get("id") in DOCUMENTARY_IDS:
-            chan_els.setdefault(ch.get("id"), ch)
 
     # ---- match playlist -> epg ids ----
     matched = {}  # line_index -> channel id
@@ -510,23 +436,6 @@ def main():
                 pick_lang(prog, "desc")
                 tv.append(prog)
                 total_prog += 1
-    existing_doc_slots = {(p.get("channel"), parse_xmltv_time(p.get("start")))
-                          for p in tv.findall("programme") if p.get("channel") in DOCUMENTARY_IDS}
-    doc_tail = {cid: max((parse_xmltv_time(p.get("stop")) or 0 for p in tv.findall("programme")
-                         if p.get("channel") == cid), default=0)
-                for cid in DOCUMENTARY_IDS}
-    for prog in last_doc_guide.findall("programme"):
-        cid = prog.get("channel")
-        if cid not in DOCUMENTARY_IDS or cid not in used:
-            continue
-        start = parse_xmltv_time(prog.get("start"))
-        stop = parse_xmltv_time(prog.get("stop"))
-        if (start is None or stop is None or stop <= time.time() or start > win_hi
-                or (cid, start) in existing_doc_slots or (doc_tail[cid] and start < doc_tail[cid])):
-            continue
-        tv.append(prog)
-        existing_doc_slots.add((cid, start))
-        total_prog += 1
     print("programmes:", total_prog)
 
     # ---- translate all programme text to Arabic (cached across runs) ----
@@ -569,12 +478,9 @@ def main():
                       if (parse_xmltv_time(p.get("start")) or 0) > now]
             for prog in future[:2]:
                 nownext_ids.add(id(prog))
-    translate_documentary_guide(tv.findall("programme"), nownext_ids, cache)
     nn, prio, titles, descs = [], [], [], []
     for prog in sorted(tv.findall("programme"),
                        key=lambda p: parse_xmltv_time(p.get("start")) or 0):
-        if prog.get("channel") in DOCUMENTARY_IDS:
-            continue
         for tag in ("title", "desc"):
             for e in prog.findall(tag):
                 if e.text and e.text.strip():
@@ -596,13 +502,8 @@ def main():
     if todo:
         cache.update(translate_texts(todo, checkpoint=cache))
         json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
-    # Save the targeted guide translations even when there is no other work.
-    with open(CACHE, "w", encoding="utf-8") as f:
-        json.dump(cache, f, ensure_ascii=False)
     applied = 0
     for prog in tv.findall("programme"):
-        if prog.get("channel") in DOCUMENTARY_IDS:
-            continue
         for tag in ("title", "desc"):
             for e in prog.findall(tag):
                 if e.text and e.text.strip() in cache:
