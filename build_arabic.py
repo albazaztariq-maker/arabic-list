@@ -202,7 +202,7 @@ def _country_of(nm, url):
 def _category_of(nm, url):
     n = nm.lower()
     if re.search(r"sport|alkass|racing|bein sports", n): return "رياضة"
-    if re.search(r"nat geo|national geographic|bbc earth|animal planet|discovery|documentary|viasat nature|animaux|ushuaia", n): return "وثائقيات واكتشاف"
+    if re.search(r"nat geo|national geographic|bbc earth|animal planet|discovery|documentary|viasat nature|animaux|ushuaia|history|\bh2\b|\bid \|", n): return "وثائقيات واكتشاف"
     if re.search(r"travel channel", n): return "سفر وسياحة"
     if re.search(r"food network|fatafeat|hgtv|\btlc\b|cooking", n): return "طبخ ومنزل"
     if re.search(r"cartoon|kids|mbc 3|jeem|baraem|baby|nick|spacetoon|4kids", n): return "أطفال"
@@ -406,6 +406,26 @@ if not any("animaux" in n.lower() for n,_,_,_ in kept):
     kept.append(("Animaux", "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8", 720, "https://i.imgur.com/FM9FVAG.png"))
 if not any("ushuaia" in n.lower() for n,_,_,_ in kept):
     kept.append(("Ushuaia TV", "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ushuaia/live.livx/playlist.m3u8", 720, "https://i.imgur.com/WjjlqbP.png"))
+# Bulgarian documentary feeds (Hussein approved 2026-12-19, naming rule:
+# no "Bulgaria" in the name, only |1080P|HD / |576P| suffix, capital P).
+# iptv-org Bulgaria feeds, frame-verified with logos, re-measured
+# 2026-12-19: five at 1920x1080, Nat Geo Wild + ID at 720x576.
+# Force-included in وثائقيات واكتشاف with logos; EPG via same-network
+# published guides in build_epg.py (no BG guide; timing may differ).
+_BG_DOCS = [
+ ("National Geographic |1080P|HD", "http://213.91.179.28:8000/play/a0ct", 1080, "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png"),
+ ("Discovery Channel |1080P|HD", "http://213.91.179.28:8000/play/a044", 1080, "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png"),
+ ("Animal Planet |1080P|HD", "http://213.91.179.28:8000/play/a05r", 1080, "https://i.postimg.cc/pd0kmDgK/Animal-Planet-Logo-PNG12.png"),
+ ("History |1080P|HD", "http://213.91.179.28:8000/play/a0c1", 1080, "https://static.wikia.nocookie.net/logopedia/images/9/9f/History_2021_%28Flat%29.svg/revision/latest?cb=20220530070539"),
+ ("H2 |1080P|HD", "http://213.91.179.28:8000/play/a03r", 1080, "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/500px-History2_logo_%282022%29.svg.png"),
+ ("Nat Geo Wild |576P|", "http://213.91.179.28:8000/play/a0cu", 576, "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png"),
+ ("ID |576P|", "http://213.91.179.28:8000/play/a0c0", 576, "https://static.wikia.nocookie.net/logopedia/images/2/21/Investigation_Discovery_%28No_Excuse_For_Abuse%29.svg/revision/latest?cb=20261123012003"),
+]
+_bg_urls = {u for _n, u, _p, _l in _BG_DOCS}
+_bg_names = {n.lower() for n, _u, _p, _l in _BG_DOCS}
+kept = [r for r in kept if r[1] not in _bg_urls and r[0].lower() not in _bg_names
+        and not ("bulgaria" in r[0].lower() and re.search(r"nat geo|national geographic|discovery|animal planet|history", r[0], re.I))]
+kept.extend(_BG_DOCS)
 # SKY Italie pinned set: replace any scattered Sky copies with the exact
 # ordered box; future new Sky channels from the pool stay and sort into
 # their section automatically.
@@ -452,7 +472,7 @@ def shahid_group(nm, url):
 out = ["#EXTM3U"]
 for nm, url, p, logo in kept:
     tag = f" HD ({p}p)" if p and p >= 720 else (f" ({p}p)" if p else "")
-    if nm.rstrip().endswith(str(p)): tag = ""  # name already carries the resolution
+    if nm.rstrip().endswith(str(p)) or f"|{p}P|" in nm: tag = ""  # name already carries the resolution
     la = f' tvg-logo="{logo}"' if logo else ''
     out.append(f'#EXTINF:-1{la} group-title="{classify_group(nm, url)}",{nm}{tag}')
     out.append(url)
