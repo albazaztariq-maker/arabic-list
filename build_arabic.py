@@ -17,7 +17,7 @@ SOURCES = {
 # (force-included below like Viasat Nature, with logos). ANY new channel
 # added in future must carry its logo icon (tvg-logo) and its EPG must be
 # translated to Arabic (now/next/upcoming) - see build_epg.py priority.
-PICK = re.compile(r"abu dhabi|dubai|sharqiya|rotana|\bosn\b|star action|nat geo|national geographic|animaux|ushuaia", re.I)
+PICK = re.compile(r"abu dhabi|dubai|sharqiya|rotana|\bosn\b|star action|nat geo|national geographic|animaux|ushuaia|sky (sport|cinema|primafila|serie|crime|documentaries|investigation|arte|atlantic|nature|adventure|voices|uno\b)", re.I)
 # Always include (fail from GitHub servers, Gulf-geo) - judged on the user's TV
 PINNED = ["abu dhabi tv","abu dhabi sports 1","abu dhabi sports 2","dubai tv","dubai one",
           "dubai sports 1","dubai sports 2","dubai sports 3","dubai racing 1","dubai racing 2",
@@ -25,7 +25,7 @@ PINNED = ["abu dhabi tv","abu dhabi sports 1","abu dhabi sports 2","dubai tv","d
           "al-sharqiya news","al-sharqiya","al sharqiya",
           "rotana cinema egypt","rotana comedy","rotana drama","rotana khalijia",
           "rotana cinema egypt","rotana comedy","rotana drama","rotana khalijia", "national geographic abu dhabi"]
-SPECIAL = re.compile(r"rotana|\bosn\b|star action|nrt|bbc earth|nat geo|national geographic|animal planet|travel channel|food network|hgtv|\btlc\b|cartoon network|\btcm\b|sudan|tayba|mcm top|cinema 1", re.I)  # kept from 540p up / unmeasured
+SPECIAL = re.compile(r"sky (sport|cinema|primafila|serie|crime|documentaries|investigation|arte)|rotana|\bosn\b|star action|nrt|bbc earth|nat geo|national geographic|animal planet|travel channel|food network|hgtv|\btlc\b|cartoon network|\btcm\b|sudan|tayba|mcm top|cinema 1", re.I)  # kept from 540p up / unmeasured
 
 _country_by_url = {}
 _country_by_name = {}
@@ -218,11 +218,69 @@ def _category_of(nm, url):
 def _base(nm):
     return re.sub(r"\s*\(\d{3,4}p\)\s*$", "", nm).strip().lower()
 
-GROUP_RANK = ['beIN Sports', 'Alkass', 'رياضة', 'MBC', 'شاهد', 'OSN', 'Rotana', 'beIN', 'أفلام', 'مسلسلات ودراما', 'وثائقيات واكتشاف', 'أطفال', 'أخبار', 'الجزيرة', 'الشرق', 'موسيقى وطرب', 'طبخ ومنزل', 'سفر وسياحة', 'ترفيه', 'ثقافة وتعليم', 'دينية', 'عامة', 'رياضية كردية', 'قنوات للتجربة على التلفزيون']
+GROUP_RANK = ['beIN Sports', 'Alkass', 'SKY Italie', 'رياضة', 'MBC', 'شاهد', 'OSN', 'Rotana', 'beIN', 'أفلام', 'مسلسلات ودراما', 'وثائقيات واكتشاف', 'أطفال', 'أخبار', 'الجزيرة', 'الشرق', 'موسيقى وطرب', 'طبخ ومنزل', 'سفر وسياحة', 'ترفيه', 'ثقافة وتعليم', 'دينية', 'عامة', 'رياضية كردية', 'قنوات للتجربة على التلفزيون']
+
+# SKY Italie (Hussein, 2026-12-19): one box, exact internal order
+# sports > movies/series (incl. Primafila) > documentaries, one after
+# another, no sub-group names. Frame-verified omxx feeds, logos for all.
+# STANDING RULE: any future new Sky Italia channel automatically joins
+# this box in its section (see classify_group/group_sort_key + PICK),
+# with its logo and Arabic-translated EPG (build_epg.py aliases/IT1).
+# Excluded: Sky Cinema Uno (feed shows La7 logo - fake identity),
+# Primafila 3 (fake, R101) and 8/15/16 (duplicates of 4/1/5).
+_SKY_LOGO = {
+ "uno": "https://guidatv.sky.it/logo/23skysportuno_Light_Fit.png",
+ "calcio": "https://guidatv.sky.it/logo/209skysportcalcio_Light_Fit.png",
+ "tennis": "https://guidatv.sky.it/logo/559skysporttennis_Light_Fit.png",
+ "nba": "https://guidatv.sky.it/logo/764skysportbasket_Light_Fit.png",
+ "primafila": "https://i.imgur.com/tSH7Jo8.png",
+}
+SKY_ITALIE = [
+ ("Sky Sport Uno", "sky-sport-uno", 720, _SKY_LOGO["uno"]),
+ ("Sky Sport Calcio", "sky-sport-calcio", 1080, _SKY_LOGO["calcio"]),
+ ("Sky Sport Max", "sky-sport-max", 1080, "https://i.imgur.com/WS3JZ4F.png"),
+ ("Sky Sport Moto GP", "sky-sport-moto-gp", 1080, "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Sky_Sport_MotoGP_-_Logo_2020.svg/960px-Sky_Sport_MotoGP_-_Logo_2020.svg.png"),
+ ("Sky Sport Tennis", "sky-sport-tennis", 1080, _SKY_LOGO["tennis"]),
+ ("Sky Sport NBA", "sky-sport-nba", 720, _SKY_LOGO["nba"]),
+ ("Sky Cinema Due", "sky-cinema-due", 1080, "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Sky_Cinema_Due_-_Logo_2021.svg/960px-Sky_Cinema_Due_-_Logo_2021.svg.png"),
+ ("Sky Cinema Action", "sky-cinema-action", 1080, "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Sky_Cinema_Action_-_Logo_2021.svg/960px-Sky_Cinema_Action_-_Logo_2021.svg.png"),
+ ("Sky Cinema Collection", "sky-cinema-collection", 720, "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Sky_Cinema_Collection_-_Logo_2021.svg/960px-Sky_Cinema_Collection_-_Logo_2021.svg.png"),
+ ("Sky Cinema Comedy", "sky-cinema-comedy", 720, "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Sky_Cinema_Comedy_-_Logo_2021.svg/960px-Sky_Cinema_Comedy_-_Logo_2021.svg.png"),
+ ("Sky Cinema Drama", "sky-cinema-drama", 1080, "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Sky_Cinema_Drama_-_Logo_2021.svg/960px-Sky_Cinema_Drama_-_Logo_2021.svg.png"),
+ ("Sky Cinema Family", "sky-cinema-family", 720, "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Sky_Cinema_Family_-_Logo_2021.svg/960px-Sky_Cinema_Family_-_Logo_2021.svg.png"),
+ ("Sky Cinema Suspense", "sky-cinema-suspense", 720, "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Sky_Cinema_Suspense_-_Logo_2021.svg/960px-Sky_Cinema_Suspense_-_Logo_2021.svg.png"),
+ ("Sky Primafila 1", "sky-primafila-1", 534, _SKY_LOGO["primafila"]),
+ ("Sky Primafila 2", "sky-primafila-2", 544, _SKY_LOGO["primafila"]),
+ ("Sky Primafila 4", "sky-primafila-4", 544, _SKY_LOGO["primafila"]),
+ ("Sky Primafila 5", "sky-primafila-5", 800, _SKY_LOGO["primafila"]),
+ ("Sky Primafila 10", "sky-primafila-10", 534, _SKY_LOGO["primafila"]),
+ ("Sky Primafila 11", "sky-primafila-11", 720, _SKY_LOGO["primafila"]),
+ ("Sky Primafila 12", "sky-primafila-12", 1080, _SKY_LOGO["primafila"]),
+ ("Sky Primafila 14", "sky-primafila-14", 720, _SKY_LOGO["primafila"]),
+ ("Sky Serie", "sky-serie", 1080, "https://i.imgur.com/ofaaIKf.png"),
+ ("Sky Crime", "sky-crime", 720, "https://i.imgur.com/GtzBChY.png"),
+ ("Sky Documentaries", "sky-documentaries", 720, "https://i.imgur.com/bCJZZo6.png"),
+ ("Sky Investigation", "sky-investigation", 1080, "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Sky_Investigation.svg/960px-Sky_Investigation.svg.png"),
+ ("Sky Arte", "sky-arte", 1080, "https://i.imgur.com/IK4Hlwt.png"),
+]
+SKY_ORDER = {nm.lower(): i for i, (nm, _s, _p, _l) in enumerate(SKY_ITALIE)}
+SKY_EXCLUDE = {"sky cinema uno", "sky primafila 3", "sky primafila 8",
+               "sky primafila 15", "sky primafila 16"}
+def _is_sky_italie(nm):
+    n = _base(nm)
+    return n.startswith("sky ") and "sky news" not in n and n not in SKY_EXCLUDE
+def _sky_section(nm):
+    n = nm.lower()
+    if "sport" in n: return 0
+    if re.search(r"cinema|primafila|serie|crime|atlantic|uno", n): return 1
+    if re.search(r"documentaries|investigation|arte|nature|adventure|voices", n): return 2
+    return 3
+
 def classify_group(nm, url):
     # Network/content grouping (Hussein's clarification 2026-12-17):
     # each network is its own top-level group; the rest by programme type.
     n = nm.lower()
+    if _is_sky_italie(nm): return "SKY Italie"
     if re.search(r"bein sports", n): return "beIN Sports"
     if re.search(r"\bbein\b", n): return "beIN"
     if "alkass" in n: return "Alkass"
@@ -240,6 +298,10 @@ def group_sort_key(nm, url, p=0):
     g = classify_group(nm, url)
     gr = GROUP_RANK.index(g) if g in GROUP_RANK else (25 if g == "beIN" else 50)
     # Hussein 2026-12-17: beIN Sports ordered by channel number (1,2,3,...), variants after
+    if g == "SKY Italie":
+        idx = SKY_ORDER.get(_base(nm))
+        if idx is not None: return (gr, g, 0, idx, 0, 0, nm.lower())
+        return (gr, g, 1, _sky_section(nm), 0, -p, nm.lower())
     if g == "beIN Sports":
         m = re.match(r"bein sports (\d+)(.*)", _base(nm))
         if m: return (gr, g, 0, int(m.group(1)), 0 if not m.group(2).strip(" hd") else 1, -p, nm.lower())
@@ -279,6 +341,7 @@ for k, e in pool.items():
             and not ("omxx" in e["url"] and "middle east" in e["name"].lower()):
         continue  # foreign NatGeo feeds do not belong; omxx Middle East feeds do (2026-12-17)
     if is_radio(e["name"]): continue
+    if clean(e["name"]).lower() in {"sky cinema uno","sky primafila 3","sky primafila 8","sky primafila 15","sky primafila 16"}: continue  # fake/duplicate Sky feeds, frame-checked 2026-12-19
     if clean(e["name"]).lower() == "osn": continue  # OSN removed at his request 2026-12-08
     if "[geo-blocked]" in e["name"].lower(): continue
     cands.append(e)
@@ -343,6 +406,12 @@ if not any("animaux" in n.lower() for n,_,_,_ in kept):
     kept.append(("Animaux", "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8", 720, "https://i.imgur.com/FM9FVAG.png"))
 if not any("ushuaia" in n.lower() for n,_,_,_ in kept):
     kept.append(("Ushuaia TV", "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ushuaia/live.livx/playlist.m3u8", 720, "https://i.imgur.com/WjjlqbP.png"))
+# SKY Italie pinned set: replace any scattered Sky copies with the exact
+# ordered box; future new Sky channels from the pool stay and sort into
+# their section automatically.
+kept = [r for r in kept if _base(r[0]) not in SKY_ORDER and _base(r[0]) not in SKY_EXCLUDE]
+for _nm, _slug, _p, _lg in SKY_ITALIE:
+    kept.append((_nm, f"http://edge01.cdn.omxx.net/live/it/it/unit/{_slug}/index.m3u8", _p, _lg))
 # Logo rule (2026-12-19): every channel, especially any newly added one,
 # must carry its logo icon. Fill any missing logo from the source pool by
 # normalized name; the group-logo fallback at output is only a last resort.
