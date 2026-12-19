@@ -232,7 +232,7 @@ def _country_of(nm, url):
 def _category_of(nm, url):
     n = nm.lower()
     if re.search(r"sport|alkass|racing|bein sports", n): return "رياضة"
-    if re.search(r"nat geo|national geographic|bbc earth|animal planet|discovery|documentary|viasat nature|animaux|ushuaia|history|\bh2\b|\bid \|", n): return "وثائقيات واكتشاف"
+    if re.search(r"nat geo|national geographic|bbc earth|animal planet|discovery|documentary|viasat (nature|explore|history)|spektrum|love nature|animaux|ushuaia|history|\bh2\b|\bid \|", n): return "وثائقيات واكتشاف"
     if re.search(r"travel channel", n): return "سفر وسياحة"
     if re.search(r"food network|fatafeat|hgtv|\btlc\b|cooking", n): return "طبخ ومنزل"
     if re.search(r"cartoon|kids|mbc 3|jeem|baraem|baby|nick|spacetoon|4kids", n): return "أطفال"
@@ -274,12 +274,12 @@ SKY_ITALIE = [
  ("Sky Sport Tennis", "sky-sport-tennis", 1080, _SKY_LOGO["tennis"]),
  ("Sky Sport NBA", "sky-sport-nba", 720, _SKY_LOGO["nba"]),
  ("Sky Cinema Due", "sky-cinema-due", 1080, "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Sky_Cinema_Due_-_Logo_2021.svg/960px-Sky_Cinema_Due_-_Logo_2021.svg.png"),
- ("Sky Cinema Action", "sky-cinema-action", 1080, "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Sky_Cinema_Action_-_Logo_2021.svg/960px-Sky_Cinema_Action_-_Logo_2021.svg.png"),
- ("Sky Cinema Collection", "sky-cinema-collection", 720, "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Sky_Cinema_Collection_-_Logo_2021.svg/960px-Sky_Cinema_Collection_-_Logo_2021.svg.png"),
- ("Sky Cinema Comedy", "sky-cinema-comedy", 720, "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Sky_Cinema_Comedy_-_Logo_2021.svg/960px-Sky_Cinema_Comedy_-_Logo_2021.svg.png"),
- ("Sky Cinema Drama", "sky-cinema-drama", 1080, "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Sky_Cinema_Drama_-_Logo_2021.svg/960px-Sky_Cinema_Drama_-_Logo_2021.svg.png"),
- ("Sky Cinema Family", "sky-cinema-family", 720, "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Sky_Cinema_Family_-_Logo_2021.svg/960px-Sky_Cinema_Family_-_Logo_2021.svg.png"),
- ("Sky Cinema Suspense", "sky-cinema-suspense", 720, "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Sky_Cinema_Suspense_-_Logo_2021.svg/960px-Sky_Cinema_Suspense_-_Logo_2021.svg.png"),
+ ("Sky Cinema Action", "sky-cinema-action", 1080, "https://thumb.wikimedia.org/wikipedia/en/thumb/5/50/Sky_Cinema_Action_-_2021_logo.svg/960px-Sky_Cinema_Action_-_2021_logo.svg.png"),
+ ("Sky Cinema Collection", "sky-cinema-collection", 720, "https://thumb.wikimedia.org/wikipedia/en/thumb/d/dc/Sky_Cinema_Collection_-_2021_logo.svg/960px-Sky_Cinema_Collection_-_2021_logo.svg.png"),
+ ("Sky Cinema Comedy", "sky-cinema-comedy", 720, "https://thumb.wikimedia.org/wikipedia/en/thumb/c/cc/Sky_Cinema_Comedy_-_2021_logo.svg/960px-Sky_Cinema_Comedy_-_2021_logo.svg.png"),
+ ("Sky Cinema Drama", "sky-cinema-drama", 1080, "https://thumb.wikimedia.org/wikipedia/en/thumb/1/14/Sky_Cinema_Drama_-_2021_logo.svg/960px-Sky_Cinema_Drama_-_2021_logo.svg.png"),
+ ("Sky Cinema Family", "sky-cinema-family", 720, "https://thumb.wikimedia.org/wikipedia/en/thumb/9/9c/Sky_Cinema_Family_-_2021_logo.svg/960px-Sky_Cinema_Family_-_2021_logo.svg.png"),
+ ("Sky Cinema Suspense", "sky-cinema-suspense", 720, "https://thumb.wikimedia.org/wikipedia/en/thumb/2/25/Sky_Cinema_Suspense_-_2021_logo.svg/960px-Sky_Cinema_Suspense_-_2021_logo.svg.png"),
  ("Sky Primafila 1", "sky-primafila-1", 534, _SKY_LOGO["primafila"]),
  ("Sky Primafila 2", "sky-primafila-2", 544, _SKY_LOGO["primafila"]),
  ("Sky Primafila 4", "sky-primafila-4", 544, _SKY_LOGO["primafila"]),
@@ -291,7 +291,7 @@ SKY_ITALIE = [
  ("Sky Serie", "sky-serie", 1080, "https://i.imgur.com/ofaaIKf.png"),
  ("Sky Crime", "sky-crime", 720, "https://i.imgur.com/GtzBChY.png"),
  ("Sky Documentaries", "sky-documentaries", 720, "https://i.imgur.com/bCJZZo6.png"),
- ("Sky Investigation", "sky-investigation", 1080, "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Sky_Investigation.svg/960px-Sky_Investigation.svg.png"),
+ ("Sky Investigation", "sky-investigation", 1080, "https://thumb.wikimedia.org/wikipedia/en/thumb/7/78/Sky_Investigation_%28television_channel%29.svg/960px-Sky_Investigation_%28television_channel%29.svg.png"),
  ("Sky Arte", "sky-arte", 1080, "https://i.imgur.com/IK4Hlwt.png"),
 ]
 SKY_ORDER = {nm.lower(): i for i, (nm, _s, _p, _l) in enumerate(SKY_ITALIE)}
@@ -437,26 +437,43 @@ if not any("animaux" in n.lower() for n,_,_,_ in kept):
     kept.append(("Animaux", "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8", 720, "https://i.imgur.com/FM9FVAG.png"))
 if not any("ushuaia" in n.lower() for n,_,_,_ in kept):
     kept.append(("Ushuaia TV", "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ushuaia/live.livx/playlist.m3u8", 720, "https://i.imgur.com/WjjlqbP.png"))
-# Bulgarian documentary feeds (Hussein approved 2026-12-19, naming rule:
-# no "Bulgaria" in the name, only |1080P|HD / |576P| suffix, capital P).
-# iptv-org Bulgaria feeds, frame-verified with logos, re-measured
-# 2026-12-19: five at 1920x1080, Nat Geo Wild + ID at 720x576.
-# Force-included in وثائقيات واكتشاف with logos; EPG via same-network
-# published guides in build_epg.py (no BG guide; timing may differ).
-_BG_DOCS = [
- ("National Geographic |1080P|HD", "http://213.91.179.28:8000/play/a0ct", 1080, "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png"),
- ("Discovery Channel |1080P|HD", "http://213.91.179.28:8000/play/a044", 1080, "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png"),
- ("Animal Planet |1080P|HD", "http://213.91.179.28:8000/play/a05r", 1080, "https://i.postimg.cc/pd0kmDgK/Animal-Planet-Logo-PNG12.png"),
- ("History |1080P|HD", "http://213.91.179.28:8000/play/a0c1", 1080, "https://static.wikia.nocookie.net/logopedia/images/9/9f/History_2021_%28Flat%29.svg/revision/latest?cb=20220530070539"),
- ("H2 |1080P|HD", "http://213.91.179.28:8000/play/a03r", 1080, "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/500px-History2_logo_%282022%29.svg.png"),
- ("Nat Geo Wild |576P|", "http://213.91.179.28:8000/play/a0cu", 576, "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png"),
- ("ID |576P|", "http://213.91.179.28:8000/play/a0c0", 576, "https://static.wikia.nocookie.net/logopedia/images/2/21/Investigation_Discovery_%28No_Excuse_For_Abuse%29.svg/revision/latest?cb=20261123012003"),
+# Czech documentary feeds (Hussein, 2026-12-20: Czech instead of the
+# Bulgarian documentary channels, keeping any Bulgarian channel not
+# duplicated - all seven Bulgarian ones have a Czech equivalent below,
+# so none are kept). iptv-org Czech (Antik) feeds, frame-verified
+# 2026-12-20 with channel logos on screen, all measured 1920x1080
+# (Nat Geo Wild + ID were only 576P as Bulgarian feeds). Czech-only
+# additions: Viasat Explore, Viasat History, Spektrum, Love Nature
+# (Viasat Nature above is already the Czech feed; Travel Channel CZ
+# skipped, Travel Channel EMEA already in the list). Naming rule: no
+# country name, only |1080P|HD suffix, capital P. Force-included in
+# وثائقيات واكتشاف with logos; Arabic EPG from the published CZ guide
+# in build_epg.py. The old WILD pin (same Czech Nat Geo Wild stream,
+# untagged duplicate) is filtered out by URL/name below.
+_CZ_DOCS = [
+ ("National Geographic |1080P|HD", "http://88.212.15.50/live/test_ngc/playlist.m3u8", 1080, "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png"),
+ ("Discovery Channel |1080P|HD", "http://88.212.15.50/live/test_discovery_hd_hevc/playlist.m3u8", 1080, "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png"),
+ ("Animal Planet |1080P|HD", "http://88.212.15.50/live/test_animal_planet_hd_hevc/playlist.m3u8", 1080, "https://i.postimg.cc/pd0kmDgK/Animal-Planet-Logo-PNG12.png"),
+ ("History |1080P|HD", "http://88.212.15.50/live/test_history/playlist.m3u8", 1080, "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png"),
+ ("H2 |1080P|HD", "http://88.212.15.50/live/test_h2/playlist.m3u8", 1080, "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/960px-History2_logo_%282022%29.svg.png"),
+ ("Nat Geo Wild |1080P|HD", "http://88.212.15.50/live/test_ngw/playlist.m3u8", 1080, "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png"),
+ ("ID |1080P|HD", "http://88.212.15.50/live/test_id_hevc_atktv/playlist.m3u8", 1080, "https://static.wikia.nocookie.net/logopedia/images/2/21/Investigation_Discovery_%28No_Excuse_For_Abuse%29.svg/revision/latest?cb=20261123012003"),
+ ("Viasat Explore |1080P|HD", "http://88.212.15.50/live/test_viasat_explore_atk_tv/playlist.m3u8", 1080, "https://i.imgur.com/DyT5pKB.png"),
+ ("Viasat History |1080P|HD", "http://88.212.15.50/live/test_viasat_history_atk_tv/playlist.m3u8", 1080, "https://i.imgur.com/wRP9XA7.png"),
+ ("Spektrum |1080P|HD", "http://88.212.15.50/live/test_spektrum/playlist.m3u8", 1080, "https://i.imgur.com/F5Uosum.png"),
+ ("Love Nature |1080P|HD", "http://88.212.15.50/live/test_lovenature/playlist.m3u8", 1080, "https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png"),
 ]
-_bg_urls = {u for _n, u, _p, _l in _BG_DOCS}
-_bg_names = {n.lower() for n, _u, _p, _l in _BG_DOCS}
-kept = [r for r in kept if r[1] not in _bg_urls and r[0].lower() not in _bg_names
+_BG_DOC_URLS = {"http://213.91.179.28:8000/play/a0ct", "http://213.91.179.28:8000/play/a044",
+ "http://213.91.179.28:8000/play/a05r", "http://213.91.179.28:8000/play/a0c1",
+ "http://213.91.179.28:8000/play/a03r", "http://213.91.179.28:8000/play/a0cu",
+ "http://213.91.179.28:8000/play/a0c0"}
+_cz_urls = {u for _n, u, _p, _l in _CZ_DOCS}
+_cz_names = {n.lower() for n, _u, _p, _l in _CZ_DOCS}
+kept = [r for r in kept if r[1] not in _cz_urls and r[1] not in _BG_DOC_URLS
+        and r[0].lower() not in _cz_names
+        and not (re.match(r"nat geo wild( hd)?$", r[0].lower()))
         and not ("bulgaria" in r[0].lower() and re.search(r"nat geo|national geographic|discovery|animal planet|history", r[0], re.I))]
-kept.extend(_BG_DOCS)
+kept.extend(_CZ_DOCS)
 # SKY Italie pinned set: replace any scattered Sky copies with the exact
 # ordered box; future new Sky channels from the pool stay and sort into
 # their section automatically.
