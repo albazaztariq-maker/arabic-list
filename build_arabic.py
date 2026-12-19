@@ -17,7 +17,7 @@ SOURCES = {
 # (force-included below like Viasat Nature, with logos). ANY new channel
 # added in future must carry its logo icon (tvg-logo) and its EPG must be
 # translated to Arabic (now/next/upcoming) - see build_epg.py priority.
-PICK = re.compile(r"abu dhabi|dubai|sharqiya|rotana|\bosn\b|star action|nat geo|national geographic|animaux|ushuaia|sky (sport|cinema|primafila|serie|crime|documentaries|investigation|arte|atlantic|nature|adventure|voices|uno\b)", re.I)
+PICK = re.compile(r"abu dhabi|dubai|sharqiya|rotana|\bosn\b|star action|nat geo|national geographic|animaux|ushuaia|sky (sport|cinema|primafila|serie|crime|documentaries|investigation|arte|atlantic|nature|adventure|voices|uno\b)|canal\+ (sport|foot)", re.I)
 # Always include (fail from GitHub servers, Gulf-geo) - judged on the user's TV
 PINNED = ["abu dhabi tv","abu dhabi sports 1","abu dhabi sports 2","dubai tv","dubai one",
           "dubai sports 1","dubai sports 2","dubai sports 3","dubai racing 1","dubai racing 2",
@@ -25,7 +25,7 @@ PINNED = ["abu dhabi tv","abu dhabi sports 1","abu dhabi sports 2","dubai tv","d
           "al-sharqiya news","al-sharqiya","al sharqiya",
           "rotana cinema egypt","rotana comedy","rotana drama","rotana khalijia",
           "rotana cinema egypt","rotana comedy","rotana drama","rotana khalijia", "national geographic abu dhabi"]
-SPECIAL = re.compile(r"sky (sport|cinema|primafila|serie|crime|documentaries|investigation|arte)|rotana|\bosn\b|star action|nrt|bbc earth|nat geo|national geographic|animal planet|travel channel|food network|hgtv|\btlc\b|cartoon network|\btcm\b|sudan|tayba|mcm top|cinema 1", re.I)  # kept from 540p up / unmeasured
+SPECIAL = re.compile(r"canal\+ (sport|foot)|sky (sport|cinema|primafila|serie|crime|documentaries|investigation|arte)|rotana|\bosn\b|star action|nrt|bbc earth|nat geo|national geographic|animal planet|travel channel|food network|hgtv|\btlc\b|cartoon network|\btcm\b|sudan|tayba|mcm top|cinema 1", re.I)  # kept from 540p up / unmeasured
 
 _country_by_url = {}
 _country_by_name = {}
@@ -249,7 +249,7 @@ def _base(nm):
     nm = re.sub(r"\s*\|\d{3,4}P\|(HD)?\s*$", "", nm)
     return re.sub(r"\s*\(\d{3,4}p\)\s*$", "", nm).strip().lower()
 
-GROUP_RANK = ['beIN Sports', 'Alkass', 'SKY Italie', 'رياضة', 'MBC', 'شاهد', 'OSN', 'Rotana', 'beIN', 'أفلام', 'مسلسلات ودراما', 'وثائقيات واكتشاف', 'أطفال', 'أخبار', 'الجزيرة', 'الشرق', 'موسيقى وطرب', 'طبخ ومنزل', 'سفر وسياحة', 'ترفيه', 'ثقافة وتعليم', 'دينية', 'عامة', 'رياضية كردية', 'قنوات للتجربة على التلفزيون']
+GROUP_RANK = ['beIN Sports', 'Alkass', 'SKY Italie', 'CANAL+', 'رياضة', 'MBC', 'شاهد', 'OSN', 'Rotana', 'beIN', 'أفلام', 'مسلسلات ودراما', 'وثائقيات واكتشاف', 'أطفال', 'أخبار', 'الجزيرة', 'الشرق', 'موسيقى وطرب', 'طبخ ومنزل', 'سفر وسياحة', 'ترفيه', 'ثقافة وتعليم', 'دينية', 'عامة', 'رياضية كردية', 'قنوات للتجربة على التلفزيون']
 
 # SKY Italie (Hussein, 2026-12-19): one box, exact internal order
 # sports > movies/series (incl. Primafila) > documentaries, one after
@@ -307,11 +307,29 @@ def _sky_section(nm):
     if re.search(r"documentaries|investigation|arte|nature|adventure|voices", n): return 2
     return 3
 
+# CANAL+ (Hussein, 2026-12-20): group name exactly "CANAL+", one flat
+# box like SKY Italie. Frame-verified omxx feeds with logos; EPG from
+# EPGShare FR1/CZ1 translated to Arabic in build_epg.py. STANDING RULE:
+# any future new Canal+ sport channel automatically joins this box
+# (classify_group + PICK) with its logo and Arabic-translated EPG.
+_CANAL_LOGO_SPORT = "https://static.wikia.nocookie.net/logopedia/images/2/25/Canal%2B_Sport_2023.svg/revision/latest?cb=20230901182304"
+CANAL_PLUS = [
+ ("Canal+ Foot", "http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_foot/index.m3u8", 1080, "https://commons.wikimedia.org/wiki/Special:FilePath/Canal%2BFoot.png?width=960"),
+ ("Canal+ Sport", "http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_sport/index.m3u8", 1080, _CANAL_LOGO_SPORT),
+ ("Canal+ Sport 360", "http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_sport_360/index.m3u8", 540, _CANAL_LOGO_SPORT),
+ ("Canal+ Sport CZ", "http://edge01.cdn.omxx.net/live/cz/cz/unit/canal_plus_sport_1/index.m3u8", 1080, _CANAL_LOGO_SPORT),
+ ("Canal+ Sport 2 CZ", "http://edge01.cdn.omxx.net/live/cz/cz/unit/canal_plus_sport_2/index.m3u8", 1080, "https://static.wikia.nocookie.net/logopedia/images/a/ab/CANAL%2B_SPORT_2.svg/revision/latest?cb=20241028202739"),
+]
+CANAL_ORDER = {nm.lower(): i for i, (nm, _u, _p, _l) in enumerate(CANAL_PLUS)}
+def _is_canal_plus(nm):
+    return _base(nm).startswith("canal+")
+
 def classify_group(nm, url):
     # Network/content grouping (Hussein's clarification 2026-12-17):
     # each network is its own top-level group; the rest by programme type.
     n = nm.lower()
     if _is_sky_italie(nm): return "SKY Italie"
+    if _is_canal_plus(nm): return "CANAL+"
     if re.search(r"bein sports", n): return "beIN Sports"
     if re.search(r"\bbein\b", n): return "beIN"
     if "alkass" in n: return "Alkass"
@@ -333,6 +351,10 @@ def group_sort_key(nm, url, p=0):
         idx = SKY_ORDER.get(_base(nm))
         if idx is not None: return (gr, g, 0, idx, 0, 0, nm.lower())
         return (gr, g, 1, _sky_section(nm), 0, -p, nm.lower())
+    if g == "CANAL+":
+        idx = CANAL_ORDER.get(_base(nm))
+        if idx is not None: return (gr, g, 0, idx, 0, 0, nm.lower())
+        return (gr, g, 1, 0, 0, -p, nm.lower())
     if g == "beIN Sports":
         m = re.match(r"bein sports (\d+)(.*)", _base(nm))
         if m: return (gr, g, 0, int(m.group(1)), 0 if not m.group(2).strip(" hd") else 1, -p, nm.lower())
@@ -480,6 +502,10 @@ kept.extend(_CZ_DOCS)
 kept = [r for r in kept if _base(r[0]) not in SKY_ORDER and _base(r[0]) not in SKY_EXCLUDE]
 for _nm, _slug, _p, _lg in SKY_ITALIE:
     kept.append((_nm, f"http://edge01.cdn.omxx.net/live/it/it/unit/{_slug}/index.m3u8", _p, _lg))
+# CANAL+ pinned set: exact ordered box; future new Canal+ channels from
+# the pool stay and sort after the pinned five automatically.
+kept = [r for r in kept if _base(r[0]) not in CANAL_ORDER]
+kept.extend(CANAL_PLUS)
 # Logo rule (2026-12-19): every channel, especially any newly added one,
 # must carry its logo icon. Fill any missing logo from the source pool by
 # normalized name; the group-logo fallback at output is only a last resort.
@@ -489,6 +515,15 @@ for _e in pool.values():
         _logo_by_name.setdefault(clean(_e["name"]).lower(), _e["logo"])
 kept = [(nm, url, p, logo or _logo_by_name.get(clean(nm).lower(), "")) for nm, url, p, logo in kept]
 kept = [(nm, SHAHID[nm.lower()][0], SHAHID[nm.lower()][1], logo) if nm.lower() in SHAHID else (nm, url, p, logo) for nm, url, p, logo in kept]
+# beIN Sports Turkey icons pinned 2026-12-20 at Hussein's order: source
+# logos for Turk 1/2 are SVG, which TiviMate may not render; use the same
+# official logos as PNG renders so the icons actually display.
+BEIN_TURK_LOGOS = {
+ "bein sports 1 turk": "https://static.wikia.nocookie.net/logopedia/images/2/27/BeinSports1.svg/revision/latest/scale-to-width-down/512?cb=20230910184457&format=png",
+ "bein sports 2 turk": "https://static.wikia.nocookie.net/logopedia/images/4/40/BeinSports2.svg/revision/latest/scale-to-width-down/512?cb=20230910185720&format=png",
+ "bein sports 3 turk": "https://static.wikia.nocookie.net/logopedia/images/5/53/BeIN_Sports_3_2017_Rectangle.png/revision/latest/scale-to-width-down/512?cb=20251213114000&format=png",
+}
+kept = [(nm, url, p, BEIN_TURK_LOGOS.get(clean(nm).lower(), logo)) for nm, url, p, logo in kept]
 kept.sort(key=lambda r: group_sort_key(r[0], r[1], r[2]))
 PIN_OVERRIDE = {
  "rotana cinema egypt": "https://shls-rotanacinema-egy-prod-dub.shahid.net/out/v1/c39c0ecbcbdb46e890e91106776397a8/index.m3u8",
