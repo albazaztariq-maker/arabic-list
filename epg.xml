@@ -1150,6 +1150,16 @@
     <icon src="https://dmi-vod-prod.akamaized.net/images/channels_transparent/Noor_Dubai_TV_1280x720.png" />
     <url>http://www.dubaiplus.net</url>
   </channel>
+  <channel id="Animaux.fr">
+    <icon src="https://television.telerama.frhttps://focus.telerama.fr/0000/00/01/clear-192.png" />
+    <icon src="https://television.telerama.frhttps://focus.telerama.fr/0000/00/01/clear-192.png" />
+    <url>http://www.telerama.fr</url>
+    <display-name lang="fr">Animaux</display-name>
+  </channel>
+  <channel id="Ushuaia.TV.fr">
+    <url>http://www.tv.sfr.fr</url>
+    <display-name lang="fr">Ushuaia TV</display-name>
+  </channel>
   <programme start="20261218210000 +0000" stop="20261218220000 +0000" channel="Abu.Dhabi.HD.ae">
     <title lang="ar">أبوظبي مساء</title>
     <desc lang="en">Debate It discusses the most important topics on the local scene, provides news on trends, fashion, art, sports, and technology, and showcases unique youth talents. Rehab abdullah, Mohamed Al Ajmani, Ziad Al Ayoubi, Rehab Abdullah.</desc>
@@ -118498,4 +118508,1841 @@
 <programme start="20261220200000 +0000" stop="20261220204500 +0000" channel="Fatafeat.ae@SD"><title lang="en">Tahqeqat Al Kawareth Al Jawyia - Atlantic Ditching</title><category lang="en">Factual</category></programme>
 <programme start="20261220201500 +0000" stop="20261220201500 +0000" channel="Fatafeat.ae@SD"><title lang="en">Konooz Misr Al Mafqoda - Tomb Robbers: New Secrets</title><category lang="en">Factual</category></programme>
 <programme start="20261220204500 +0000" stop="20261220204500 +0000" channel="Fatafeat.ae@SD"><title lang="en">Tahqeqat Al Kawareth Al Jawyia - Impossible Pitch</title><category lang="en">Factual</category></programme>
-</tv>
+<programme channel="Animaux.fr" start="20261219004000 +0000" stop="20261219012500 +0000">
+    <title lang="ar">طبيب بيطري عظيم</title>
+    <sub-title lang="fr">Milo, Moon et Ollie</sub-title>
+    <desc lang="ar">يعاني كلب دلماسي من إصابة في الحبل الشوكي، ويحتاج جرو تشوسكي إلى إجراء مزدوج لإنقاذ ساقيه الأماميتين، ويخضع كلب شيه تزو لعملية جراحية محفوفة بالمخاطر.</desc>
+    <category lang="fr">Téléréalité</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/2/0/15525020.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/1/0/15525017.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/1/0/15525018.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/2/0/15525025.jpg" />
+    <episode-num system="onscreen">S17 E3</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261219012500 +0000" stop="20261219021500 +0000">
+    <title lang="ar">طبيب بيطري عظيم</title>
+    <sub-title lang="fr">Pretzel Bran and Wobble</sub-title>
+    <desc lang="ar">تؤرخ هذه الحلقة أبرز رحلات الإنقاذ للحيوانات التي تلقت علاجًا منقذًا للحياة منذ عيد الميلاد، بما في ذلك قصص البريتزل وبران ووبل.</desc>
+    <category lang="fr">Téléréalité</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/2/0/15525024.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/2/0/15525022.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/2/3/15634326.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/2/0/15525023.jpg" />
+    <episode-num system="onscreen">S8 E3</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261219021500 +0000" stop="20261219024000 +0000">
+    <title lang="ar">أصدقائنا البرية</title>
+    <sub-title lang="fr">Hirondelles, les oiseaux de passage</sub-title>
+    <desc lang="ar">بين العلم والالتزام وحب الحيوانات، يحشد سكان بروي والمتحمسون لإنقاذ طيور السنونو، في خضم أزمة السكن.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/9/2/15201297.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/1/2/15201211.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/4/2/15201241.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/1/3/15201318.jpg" />
+    <episode-num system="onscreen">S3 E3</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261219024000 +0000" stop="20261219031000 +0000">
+    <title lang="ar">أصدقائنا البرية</title>
+    <sub-title lang="fr">Lagopède, l'oiseau des neiges</sub-title>
+    <desc lang="ar">على تلال فاليه، ستواجه طائر الترمجان الصخري، وهو طائر ثلجي مهدد بالتغير المناخي والأنشطة الترفيهية على ارتفاعات عالية.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/9/2/15201297.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/1/2/15201211.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/4/2/15201241.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/1/3/15201318.jpg" />
+    <episode-num system="onscreen">S3</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261219031000 +0000" stop="20261219040000 +0000">
+    <title lang="ar">أصدقائنا البرية</title>
+    <sub-title lang="fr">Dans l'ombre du silure</sub-title>
+    <desc lang="ar">في جنيف، واجه سمكة السلور، وهي سمكة عملاقة تثير الفضول بقدر ما تخيف. يقوم الغواصون والصيادون والعلماء بفحص مياهنا.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/9/2/15201290.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/1/2/15201214.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/4/2/15201248.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/1/3/15201318.jpg" />
+    <episode-num system="onscreen">S4 E1</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261219040000 +0000" stop="20261219040100 +0000">
+    <title lang="ar">أصدقائنا البرية</title>
+    <sub-title lang="fr">Moineau, ce lanceur d'alerte</sub-title>
+    <desc lang="ar">يواجه العصفور نفس المشاكل التي يواجهها البشر، عندما يتعلق الأمر بالوجبات السريعة والاحتباس الحراري وحتى انخفاض الحيوانات المنوية.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/8/2/15201286.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/3/2/15201232.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/1/3/15201318.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/5/2/15201258.jpg" />
+    <episode-num system="onscreen">S2 E6</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261219040100 +0000" stop="20261219040200 +0000">
+    <title lang="ar">آن-وماذا في ذلك؟</title>
+    <sub-title lang="fr">La formidable résistance des renards polaires</sub-title>
+    <desc lang="ar">الثعلب القطبي، ويسمى أيضًا الثعلب القطبي الشمالي، له فرو يسمح له بالحد من فقدان الحرارة، وهو مفيد جدًا في بيئته.</desc>
+    <category lang="fr">Magazine de la nature</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/4/4/15202443.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/3/4/15202433.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/3/4/15202432.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/3/4/15202436.jpg" />
+    <episode-num system="onscreen">E3</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261219040200 +0000" stop="20261219040300 +0000">
+    <title lang="ar">آن-وماذا في ذلك؟</title>
+    <sub-title lang="fr">Comment le chien peut si bien nous émouvoir ?</sub-title>
+    <category lang="fr">Magazine de la nature</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/4/4/15202443.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/3/4/15202433.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/3/4/15202432.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/3/4/15202436.jpg" />
+    <episode-num system="onscreen">E6</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261219040300 +0000" stop="20261219040400 +0000">
+    <title lang="ar">آن-وماذا في ذلك؟</title>
+    <sub-title lang="fr">Le macareux moine a un bec qui luit la nuit</sub-title>
+    <category lang="fr">Magazine de la nature</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/4/4/15202443.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/3/4/15202433.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/3/4/15202432.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/3/4/15202436.jpg" />
+    <episode-num system="onscreen">S1 E4</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261219040400 +0000" stop="20261219043000 +0000">
+    <title lang="ar">آن-وماذا في ذلك؟</title>
+    <sub-title lang="fr">Les super pouvoirs du silure</sub-title>
+    <desc lang="ar">سمك السلور هو سمك من أسماك المياه العذبة بدون قشور، وجلده مغطى بالمخاط، ويبلغ طوله في المتوسط ​​1.5 متر ويتراوح وزنه بين 50 و150 كجم.</desc>
+    <category lang="fr">Magazine de la nature</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/4/4/15202443.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/3/4/15202433.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/3/4/15202432.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/3/4/15202436.jpg" />
+    <episode-num system="onscreen">S1 E5</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261219043000 +0000" stop="20261219050000 +0000">
+    <title lang="ar">أصدقائنا البرية</title>
+    <sub-title lang="fr">Un renard dans la ville</sub-title>
+    <desc lang="ar">الثعلب ليس دائماً موضع ترحيب في مدننا. ومع ذلك، فهو يزدهر فيها. هل ينبغي أن نقلق من ذلك؟ كيف نجعل البشر والحياة البرية يتعايشون في المدينة؟</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/8/2/15201286.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/3/2/15201232.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/0/3/16468305.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/5/2/15201258.jpg" />
+    <episode-num system="onscreen">S2 E2</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261219050000 +0000" stop="20261219053000 +0000">
+    <title lang="ar">أصدقائنا البرية</title>
+    <sub-title lang="fr">Cerf, le retour du roi</sub-title>
+    <desc lang="ar">يعود الغزال الكبير إلى المناطق المحيطة بجنيف. بين ضباب الصباح والغابات المأهولة، استكشاف لتعايش هش بين الحيوانات والبشر.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/9/2/15201297.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/1/2/15201211.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/4/2/15201241.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/1/3/15201318.jpg" />
+    <episode-num system="onscreen">S3 E1</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261219053000 +0000" stop="20261219062500 +0000">
+    <title lang="ar">طبيب بيطري عظيم</title>
+    <sub-title lang="fr">Betsy et Angel le chiot</sub-title>
+    <desc lang="ar">يعاني Cockapoo البالغ من العمر 9 أشهر من بتر أحد الأطراف بعد الغرغرينا ويعاني جرو Dogue de Bordeaux من تشوه وراثي في ​​ساقيه الأماميتين.</desc>
+    <category lang="fr">Téléréalité</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/2/0/15525024.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/2/0/15525022.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/2/0/15525025.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/2/0/15525023.jpg" />
+    <episode-num system="onscreen">S16 E2</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261219062500 +0000" stop="20261219072000 +0000">
+    <title lang="ar">مصائر الحيوانات</title>
+    <sub-title lang="fr">Les trois petits phacochères</sub-title>
+    <desc lang="ar">في السافانا، خرجت ثلاثة خنازير صغيرة من جحرها لأول مرة. ومع مرور المواسم، نراهم ينمون ويلعبون ويقاتلون ويواجهون المخاطر.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/6/6/15201663.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/5/6/15201653.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/6/15201669.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/6/15897650.jpg" />
+    <episode-num system="onscreen">S1 E7</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261219072000 +0000" stop="20261219074500 +0000">
+    <title lang="ar">بروك وايلد أفريقيا</title>
+    <sub-title lang="fr">Les girafes</sub-title>
+    <desc lang="ar">يحقق بروك في التهديدات التي تواجه مجموعات الزرافات في أفريقيا ويكتشف الإجراءات المتخذة لحمايتهم.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/7/6/16476679.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/7/6/16476675.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/7/1/16737177.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/7/6/16476677.jpg" />
+    <episode-num system="onscreen">S1 E3</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261219074500 +0000" stop="20261219081000 +0000">
+    <title lang="ar">بروك وايلد أفريقيا</title>
+    <sub-title lang="fr">Quand l'homme menace la faune</sub-title>
+    <desc lang="ar">يرافق بروك طبيبًا بيطريًا في القبض على الحيوانات المتورطة في صراعات مع البشر ونقلها.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/7/6/16476679.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/7/6/16476675.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/7/1/16737176.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/7/6/16476677.jpg" />
+    <episode-num system="onscreen">S1 E4</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261219081000 +0000" stop="20261219090000 +0000">
+    <title lang="ar">شركة تشارلي بي</title>
+    <sub-title lang="fr">Ruches et technologie</sub-title>
+    <desc lang="ar">يزور تشارلي شركة Maxant Industries، إحدى أقدم الشركات المصنعة لمعدات معالجة العسل وهي أيضًا موردة لمعدات تشارلي الثقيلة.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/7/4/16225473.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/7/4/16225471.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/6/7/16426761.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/7/4/16225472.jpg" />
+    <episode-num system="onscreen">S2 E6</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261219090000 +0000" stop="20261219095000 +0000">
+    <title lang="ar">أستراليا: حالات طوارئ الحياة البرية</title>
+    <sub-title lang="fr">Un ornithorynque en détresse</sub-title>
+    <desc lang="ar">وزن خيارات العلاج لخلد الماء الذين تقطعت بهم السبل والكوالا مع عيون ملتهبة.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/8/8/16194886.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/8/8/16194883.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/9/7/16434794.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/8/8/16194885.jpg" />
+    <episode-num system="onscreen">S3 E4</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261219095000 +0000" stop="20261219104000 +0000">
+    <title lang="ar">أستراليا: حالات طوارئ الحياة البرية</title>
+    <sub-title lang="fr">Problèmes de tortue</sub-title>
+    <desc lang="ar">قم بإدارة احتياجات اثنين من صغار الكوالا المرضى وتفاجأ بجهاز راديو الزواحف.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/8/8/16194886.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/8/8/16194883.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/0/9/16438909.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/8/8/16194885.jpg" />
+    <episode-num system="onscreen">S3 E5</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261219104000 +0000" stop="20261219113000 +0000">
+    <title lang="ar">أستراليا: حالات طوارئ الحياة البرية</title>
+    <sub-title lang="fr">La fin de l'été</sub-title>
+    <desc lang="ar">احتفل بعودة 50 لوريكيت إلى البرية وتعرف على خفاش ولد بإصبع إضافي.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/8/8/16194886.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/8/8/16194883.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/7/1/16200178.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/8/8/16194885.jpg" />
+    <episode-num system="onscreen">S3 E6</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261219113000 +0000" stop="20261219122000 +0000">
+    <title lang="ar">طبيب بيطري عظيم</title>
+    <sub-title lang="fr">Kylo le Colley et Sasha le labrador</sub-title>
+    <desc lang="ar">يعاني كلب الكولي البالغ من العمر 10 أشهر من تشوهات شديدة في مخالبه، ويعود جرو جولدن ريتريفر لعلاج قدمه المشوهة.</desc>
+    <category lang="fr">Téléréalité</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/2/0/15525020.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/1/0/15525017.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/1/0/15525018.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/2/0/15525025.jpg" />
+    <episode-num system="onscreen">S17 E2</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261219122000 +0000" stop="20261219131000 +0000">
+    <title lang="ar">طبيب بيطري عظيم</title>
+    <sub-title lang="fr">Rollo, Jeff et le furet</sub-title>
+    <desc lang="ar">يعاني كلب "دوبيرمان" البالغ من العمر 10 سنوات من سرطان شرس، بينما يشكل نمس مصاب وكلب لابرادور المصاب بالتهاب المفاصل معضلة حاسمة.</desc>
+    <category lang="fr">Téléréalité</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/2/0/15525024.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/2/0/15525022.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/2/0/15525025.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/2/0/15525023.jpg" />
+    <episode-num system="onscreen">S16 E4</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261219131000 +0000" stop="20261219140000 +0000">
+    <title lang="ar">مأوى الدب</title>
+    <sub-title lang="fr">Victor retrouve ses instincts sauvages</sub-title>
+    <desc lang="ar">الاجتماع الأول للسكان الصغار، الذين يكتشفون هياكل تسلق جديدة.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/3/2/16468237.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/3/2/16468238.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/4/3/16731343.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/5/6/16476658.jpg" />
+    <episode-num system="onscreen">S1 E4</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261219140000 +0000" stop="20261219145000 +0000">
+    <title lang="ar">شركة تشارلي بي</title>
+    <sub-title lang="fr">Un apprentissage pour Charlie</sub-title>
+    <desc lang="ar">تشارلي محترف عندما يتعلق الأمر بإزالة النحل. لكنه لم يتمكن أبدًا من إتقان أسلوب "الهروب القسري". غادر لتحسين مهاراته في تكساس.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/7/4/16225473.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/7/4/16225471.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/6/7/16426761.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/7/4/16225472.jpg" />
+    <episode-num system="onscreen">S2 E5</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261219145000 +0000" stop="20261219151500 +0000">
+    <title lang="ar">بروك وايلد أفريقيا</title>
+    <sub-title lang="fr">Les girafes</sub-title>
+    <desc lang="ar">يحقق بروك في التهديدات التي تواجه مجموعات الزرافات في أفريقيا ويكتشف الإجراءات المتخذة لحمايتهم.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/7/6/16476679.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/7/6/16476675.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/7/1/16737177.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/7/6/16476677.jpg" />
+    <episode-num system="onscreen">S1 E3</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261219151500 +0000" stop="20261219154000 +0000">
+    <title lang="ar">بروك وايلد أفريقيا</title>
+    <sub-title lang="fr">Quand l'homme menace la faune</sub-title>
+    <desc lang="ar">يرافق بروك طبيبًا بيطريًا في القبض على الحيوانات المتورطة في صراعات مع البشر ونقلها.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/7/6/16476679.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/7/6/16476675.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/7/1/16737176.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/7/6/16476677.jpg" />
+    <episode-num system="onscreen">S1 E4</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261219154000 +0000" stop="20261219163000 +0000">
+    <title lang="ar">جراند تيتون، ملكة جريزليز</title>
+    <desc lang="ar">تحاول الدبة الأم Grizzly 399 تربية فضلات استثنائية أثناء مواجهة الزحف البشري وتغير المناخ والمناقشات حول حمايتها.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/7/0/16766071.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/7/0/16766070.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/7/0/16766072.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/7/1/16737175.jpg" />
+  </programme>
+  <programme channel="Animaux.fr" start="20261219163000 +0000" stop="20261219170000 +0000">
+    <title lang="ar">حيوانات النجوم</title>
+    <sub-title lang="fr">Pascale de la Tour du Pin</sub-title>
+    <category lang="fr">Magazine de la nature</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/7/5/15201576.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/7/5/15201570.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/9/3/15617392.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/7/5/15201574.jpg" />
+    <episode-num system="onscreen">S1 E3</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261219170000 +0000" stop="20261219175000 +0000">
+    <title lang="ar">شركة تشارلي بي</title>
+    <sub-title lang="fr">Des abeilles en bonne santé</sub-title>
+    <desc lang="ar">لقد حان الوقت لتشارلي لحماية نحله من عث الفاروا. إنها مهمة ضرورية ولكنها غير سارة للحفاظ على صحة خلايا النحل.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/7/4/16225473.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/7/4/16225471.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/1/0/16501015.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/7/4/16225472.jpg" />
+    <episode-num system="onscreen">S2 E7</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261219175000 +0000" stop="20261219184000 +0000">
+    <title lang="ar">شركة تشارلي بي</title>
+    <sub-title lang="fr">Sauvetage de ruches</sub-title>
+    <desc lang="ar">يواجه "تشارلي" وأصدقاؤه حرارة تكساس التي تزيد عن 100 درجة فهرنهايت لإزالة خلايا النحل من سيارة قديمة وعربة.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/7/4/16225473.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/7/4/16225471.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/9/2/16455294.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/7/4/16225472.jpg" />
+    <episode-num system="onscreen">S2 E1</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261219184000 +0000" stop="20261219193500 +0000">
+    <title lang="ar">الحياة السرية للقطط</title>
+    <sub-title lang="fr">Le tour de France des chats</sub-title>
+    <desc lang="ar">لمدة شهرين، سافرت الفرق في طرقات فرنسا، حيث التقت بالقطط وأصحابها: جولة في فرنسا، مع 150 قطة.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/0/3/15201308.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/6/2/15201265.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15853050.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/8/2/15201288.jpg" />
+    <episode-num system="onscreen">S3 E1</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261219193500 +0000" stop="20261219200000 +0000">
+    <title lang="ar">بروك وايلد أفريقيا</title>
+    <sub-title lang="fr">Les abeilles ont besoin de nous</sub-title>
+    <desc lang="ar">تكتشف بروك دور النحل في النظام البيئي وطرق الحفاظ على أعداده.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/7/6/16476679.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/7/6/16476675.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/1/16761112.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/7/6/16476677.jpg" />
+    <episode-num system="onscreen">S1 E5</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261219200000 +0000" stop="20261219202500 +0000">
+    <title lang="ar">بروك وايلد أفريقيا</title>
+    <sub-title lang="fr">Capturer pour mieux protéger</sub-title>
+    <desc lang="ar">يتعرف بروك على التقنيات المختلفة المستخدمة لالتقاط ونقل أنواع الحيوانات الصغيرة.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/7/6/16476679.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/7/6/16476675.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/1/1/16761113.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/7/6/16476677.jpg" />
+    <episode-num system="onscreen">S1 E6</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261219202500 +0000" stop="20261219212000 +0000">
+    <title lang="ar">غريزلي، عودة العمالقة</title>
+    <desc lang="ar">يجد خمسة أشبال دب أشيب أيتام الحرية بفضل برنامج إعادة تأهيل فريد من نوعه.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/0/1/15202106.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/0/1/15202101.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/0/1/15202108.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/1/1/16761114.jpg" />
+  </programme>
+  <programme channel="Animaux.fr" start="20261219212000 +0000" stop="20261219220500 +0000">
+    <title lang="ar">طبيب شاطئ بوندي البيطري</title>
+    <desc lang="ar">أليكس، قط سيامي، لديه عادات مضحكة. ومن جانبه، يقوم "سكوت" باكتشاف مفاجئ.</desc>
+    <category lang="fr">Documentaire de société</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/1/9/15202916.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/1/9/15202910.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/1/9/15202911.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/1/9/15202913.jpg" />
+    <episode-num system="onscreen">S13 E2</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261219220500 +0000" stop="20261219225000 +0000">
+    <title lang="ar">طبيب شاطئ بوندي البيطري</title>
+    <desc lang="ar">يرى "أليكس" مريضًا يتبع نظامًا غذائيًا مفاجئًا. في لندن، يذهب سكوت في مهمة خاصة لمساعدة أصحاب المشردين وأصدقائهم المخلصين ذوي الأرجل الأربعة.</desc>
+    <category lang="fr">Documentaire de société</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/1/9/15202916.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/1/9/15202910.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/1/9/15202911.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/1/9/15202913.jpg" />
+    <episode-num system="onscreen">S13 E3</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261219225000 +0000" stop="20261219234000 +0000">
+    <title lang="ar">طبيب بيطري عظيم</title>
+    <sub-title lang="fr">Motin Odin and Maya</sub-title>
+    <desc lang="ar">أصيب كلب بودل يبلغ من العمر عامين بخلع في وركه في حادث. وعلى الرغم من تعقيد الجراحة، يأمل صاحبها أن يتمكن الأخصائي نويل فيتزباتريك من المساعدة.</desc>
+    <category lang="fr">Téléréalité</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/2/0/15525024.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/2/0/15525022.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/2/3/15634326.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/2/0/15525023.jpg" />
+    <episode-num system="onscreen">S18</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261219234000 +0000" stop="20261220003500 +0000">
+    <title lang="ar">فنسنت منير، مندهش إلى الأبد</title>
+    <desc lang="ar">لقاء استثنائي مع فنسنت مونييه، ملك تصوير الحياة البرية، الذي يواصل سعيه للتعايش مع الطبيعة من جبال الفوج إلى أقصى الشمال.</desc>
+    <category lang="fr">Documentaire de société</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/0/8/15201809.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/0/8/15201803.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/1/8/15201814.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/1/8/15201818.jpg" />
+  </programme>
+  <programme channel="Animaux.fr" start="20261220003500 +0000" stop="20261220013000 +0000">
+    <title lang="ar">طبيب بيطري عظيم</title>
+    <sub-title lang="fr">Marlee Jethro and Muffin</sub-title>
+    <desc lang="ar">يساعد نويل مافن، وهو كلب من نوع بيدلينغتون يعاني من كسر في ساقه، وجيثرو، وهو كلب لابرادور ثعلبي أحمر مصاب بالتهاب المفاصل.</desc>
+    <category lang="fr">Téléréalité</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/2/0/15525024.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/2/0/15525022.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/2/3/15634326.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/2/0/15525023.jpg" />
+    <episode-num system="onscreen">S18 E2</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261220013000 +0000" stop="20261220015500 +0000">
+    <title lang="ar">أصدقائنا البرية</title>
+    <sub-title lang="fr">Dans l'ombre du silure</sub-title>
+    <desc lang="ar">في جنيف، واجه سمكة السلور، وهي سمكة عملاقة تثير الفضول بقدر ما تخيف. يقوم الغواصون والصيادون والعلماء بفحص مياهنا.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/9/2/15201290.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/1/2/15201214.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/4/2/15201248.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/1/3/15201318.jpg" />
+    <episode-num system="onscreen">S4 E1</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261220015500 +0000" stop="20261220022500 +0000">
+    <title lang="ar">أصدقائنا البرية</title>
+    <sub-title lang="fr">Des abeilles très sauvages</sub-title>
+    <desc lang="ar">هناك 600 نوع من النحل البري في سويسرا، وهي مهددة بالانقراض للأسف. كيف يمكننا مساعدة هذه الملقحات الضرورية لمحاصيلنا؟ التحقيق في جروير.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/9/2/15201290.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/1/2/15201214.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/4/2/15201248.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/1/3/15201318.jpg" />
+    <episode-num system="onscreen">S4 E2</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261220022500 +0000" stop="20261220025500 +0000">
+    <title lang="ar">أصدقائنا البرية</title>
+    <sub-title lang="fr">Hérisson, sur la piste verte</sub-title>
+    <desc lang="ar">في لوزان، يتم تنظيم التعبئة لحماية القنفذ. ومن خلال إعادة الطبيعة إلى مكانها، تصبح المدينة ملجأ مشتركًا للحيوانات والبشر.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/8/2/15201286.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/3/2/15201232.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/1/3/15201318.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/5/2/15201258.jpg" />
+    <episode-num system="onscreen">S1 E2</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261220025500 +0000" stop="20261220040000 +0000">
+    <title lang="ar">الحشرات، الانقراض الجماعي السادس؟</title>
+    <desc lang="ar">الحشرات تختفي بمعدل ينذر بالخطر. هل نحن على حافة الانقراض الجماعي السادس؟</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/2/3/15573326.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/2/3/15573324.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/2/3/15573328.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/3/3/15573330.jpg" />
+  </programme>
+  <programme channel="Animaux.fr" start="20261220040000 +0000" stop="20261220040100 +0000">
+    <title lang="ar">أصدقائنا البرية</title>
+    <sub-title lang="fr">Cerf, le retour du roi</sub-title>
+    <desc lang="ar">يعود الغزال الكبير إلى المناطق المحيطة بجنيف. بين ضباب الصباح والغابات المأهولة، استكشاف لتعايش هش بين الحيوانات والبشر.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/9/2/15201297.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/1/2/15201211.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/4/2/15201241.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/1/3/15201318.jpg" />
+    <episode-num system="onscreen">S3 E1</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261220040100 +0000" stop="20261220040200 +0000">
+    <title lang="ar">آن-وماذا في ذلك؟</title>
+    <sub-title lang="fr">La formidable résistance des renards polaires</sub-title>
+    <desc lang="ar">الثعلب القطبي، ويسمى أيضًا الثعلب القطبي الشمالي، له فرو يسمح له بالحد من فقدان الحرارة، وهو مفيد جدًا في بيئته.</desc>
+    <category lang="fr">Magazine de la nature</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/4/4/15202443.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/3/4/15202433.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/3/4/15202432.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/3/4/15202436.jpg" />
+    <episode-num system="onscreen">E3</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261220040200 +0000" stop="20261220040300 +0000">
+    <title lang="ar">آن-وماذا في ذلك؟</title>
+    <sub-title lang="fr">Le grèbe, oiseau pro de la pêche sous l'eau</sub-title>
+    <category lang="fr">Magazine de la nature</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/4/4/15202443.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/3/4/15202433.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/3/4/15202432.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/3/4/15202436.jpg" />
+    <episode-num system="onscreen">S1 E6</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261220040300 +0000" stop="20261220040400 +0000">
+    <title lang="ar">آن-وماذا في ذلك؟</title>
+    <sub-title lang="fr">Le paresseux et l'extraordinaire pouvoir de la symbiose</sub-title>
+    <category lang="fr">Magazine de la nature</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/4/4/15202443.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/3/4/15202433.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/3/4/15202432.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/3/4/15202436.jpg" />
+    <episode-num system="onscreen">S1 E7</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261220040400 +0000" stop="20261220042500 +0000">
+    <title lang="ar">آن-وماذا في ذلك؟</title>
+    <sub-title lang="fr">Le daman, la marmotte éléphant</sub-title>
+    <category lang="fr">Magazine de la nature</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/4/4/15202443.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/3/4/15202433.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/3/4/15202432.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/3/4/15202436.jpg" />
+    <episode-num system="onscreen">S1 E8</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261220042500 +0000" stop="20261220045500 +0000">
+    <title lang="ar">أصدقائنا البرية</title>
+    <sub-title lang="fr">La chouette, un oeil sur la forêt</sub-title>
+    <desc lang="ar">في منطقة جورا فودوا، تعاني البوم الصغيرة الغامضة من قلة الأشجار القديمة في الغابة. هل سيكون عمل الأشخاص المتحمسين كافياً لعكس هذا الاتجاه؟</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/8/2/15201286.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/3/2/15201232.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/0/3/15201306.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/5/2/15201258.jpg" />
+    <episode-num system="onscreen">S2 E1</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261220045500 +0000" stop="20261220052500 +0000">
+    <title lang="ar">أصدقائنا البرية</title>
+    <sub-title lang="fr">Hérisson, sur la piste verte</sub-title>
+    <desc lang="ar">في لوزان، يتم تنظيم التعبئة لحماية القنفذ. ومن خلال إعادة الطبيعة إلى مكانها، تصبح المدينة ملجأ مشتركًا للحيوانات والبشر.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/8/2/15201286.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/3/2/15201232.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/1/3/15201318.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/5/2/15201258.jpg" />
+    <episode-num system="onscreen">S1 E2</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261220052500 +0000" stop="20261220065500 +0000">
+    <title lang="ar">حشرات غامضة، على درب الأصول</title>
+    <desc lang="ar">تكشف الأساليب الجديدة في علم الحشرات القديمة واستكشاف وتحليل الحفريات والكائنات الحية مدى مساهمة الحشرات في تشكيل العالم.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/7/0/15534070.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/6/0/15534068.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/7/0/15534072.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/7/0/15534074.jpg" />
+  </programme>
+  <programme channel="Animaux.fr" start="20261220065500 +0000" stop="20261220074500 +0000">
+    <title lang="ar">طبيب بيطري عظيم</title>
+    <sub-title lang="fr">Inca et Nala</sub-title>
+    <desc lang="ar">يحتاج لابرادور الشوكولاتة البالغ من العمر 7 سنوات إلى استبدال كامل لمرفقه، ويحتاج كافابو القلق إلى استبدال مفصل الورك بعد خلل التنسج الشديد.</desc>
+    <category lang="fr">Téléréalité</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/2/0/15525024.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/2/0/15525022.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/5/9/16163951.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/2/0/15525023.jpg" />
+    <episode-num system="onscreen">S16 E5</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261220074500 +0000" stop="20261220084000 +0000">
+    <title lang="ar">عملاق البحار: القرش</title>
+    <sub-title lang="fr">Géants des mers : Le requin</sub-title>
+    <desc lang="ar">يقوم دان أونيل بمهمة العثور على أكبر أسماك القرش المفترسة على الكوكب، وتصويرها وقياسها، وهي أسماك القرش البيضاء العملاقة. يذهب إلى جزر نبتون.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/6/2/15201260.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/2/2/15201223.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/8/2/15201289.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/2/3/15201320.jpg" />
+    <episode-num system="onscreen">S1 E4</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261220084000 +0000" stop="20261220093000 +0000">
+    <title lang="ar">شركة تشارلي بي</title>
+    <sub-title lang="fr">Un apprentissage pour Charlie</sub-title>
+    <desc lang="ar">تشارلي محترف عندما يتعلق الأمر بإزالة النحل. لكنه لم يتمكن أبدًا من إتقان أسلوب "الهروب القسري". غادر لتحسين مهاراته في تكساس.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/7/4/16225473.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/7/4/16225471.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/6/7/16426761.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/7/4/16225472.jpg" />
+    <episode-num system="onscreen">S2 E5</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261220093000 +0000" stop="20261220100000 +0000">
+    <title lang="ar">حيوانات النجوم</title>
+    <sub-title lang="fr">Pascale de la Tour du Pin</sub-title>
+    <category lang="fr">Magazine de la nature</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/7/5/15201576.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/7/5/15201570.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/9/3/15617392.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/7/5/15201574.jpg" />
+    <episode-num system="onscreen">S1 E3</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261220100000 +0000" stop="20261220102500 +0000">
+    <title lang="ar">بروك وايلد أفريقيا</title>
+    <sub-title lang="fr">Les créatures des océans</sub-title>
+    <desc lang="ar">يكتشف بروك المحيطات ودورها الأساسي في توازن الكوكب.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/7/6/16476679.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/7/6/16476675.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/8/6/16476682.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/7/6/16476677.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261220102500 +0000" stop="20261220105000 +0000">
+    <title lang="ar">بروك وايلد أفريقيا</title>
+    <sub-title lang="fr">Les pangolins d'Afrique</sub-title>
+    <desc lang="ar">تكتشف بروك التهديدات التي تواجه حيوانات البنغولين وتلتقي بأولئك الذين يحشدون لحمايتها.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/7/6/16476679.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/7/6/16476675.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/8/6/16476681.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/7/6/16476677.jpg" />
+    <episode-num system="onscreen">S1 E2</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261220105000 +0000" stop="20261220113500 +0000">
+    <title lang="ar">صوفي، يوكون جريزلي</title>
+    <desc lang="ar">على مدى عدة أشهر، كان مصير الدبة الصغيرة وأشبالها، مع جبال يوكون المذهلة، في شمال غرب كندا، كخلفية.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/2/2/15201226.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/0/2/15201200.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/2/15201239.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/7/6/16476674.jpg" />
+  </programme>
+  <programme channel="Animaux.fr" start="20261220113500 +0000" stop="20261220122000 +0000">
+    <title lang="ar">مخلوقات القطب الشمالي الرائعة</title>
+    <desc lang="ar">عرض تقديمي لخمسة حيوانات تعيش في القطب الشمالي وشبه القطب الشمالي، وتواجه أقسى فصول الشتاء بفضل تكيفاتها التطورية المذهلة.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/7/7/16157773.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/7/7/16157772.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/7/7/16157774.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/7/7/16157775.jpg" />
+  </programme>
+  <programme channel="Animaux.fr" start="20261220122000 +0000" stop="20261220131500 +0000">
+    <title lang="ar">العودة الهشة للوشق</title>
+    <desc lang="ar">الوشق حيوان يفتن، لكن له منتقديه أيضًا. ما هو التقييم الذي يمكننا استخلاصه بعد مرور خمسين عامًا على إعادة توطين هذا النوع من القطط في سويسرا؟</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/5/6/15666657.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/5/6/15666656.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/5/6/15666658.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/5/6/15666659.jpg" />
+  </programme>
+  <programme channel="Animaux.fr" start="20261220131500 +0000" stop="20261220140000 +0000">
+    <title lang="ar">طبيب شاطئ بوندي البيطري</title>
+    <desc lang="ar">أليكس، قط سيامي، لديه عادات مضحكة. ومن جانبه، يقوم "سكوت" باكتشاف مفاجئ.</desc>
+    <category lang="fr">Documentaire de société</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/1/9/15202916.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/1/9/15202910.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/1/9/15202911.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/1/9/15202913.jpg" />
+    <episode-num system="onscreen">S13 E2</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261220140000 +0000" stop="20261220144500 +0000">
+    <title lang="ar">طبيب شاطئ بوندي البيطري</title>
+    <desc lang="ar">يرى "أليكس" مريضًا يتبع نظامًا غذائيًا مفاجئًا. في لندن، يذهب سكوت في مهمة خاصة لمساعدة أصحاب المشردين وأصدقائهم المخلصين ذوي الأرجل الأربعة.</desc>
+    <category lang="fr">Documentaire de société</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/1/9/15202916.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/1/9/15202910.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/1/9/15202911.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/1/9/15202913.jpg" />
+    <episode-num system="onscreen">S13 E3</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261220144500 +0000" stop="20261220153000 +0000">
+    <title lang="ar">طبيب شاطئ بوندي البيطري</title>
+    <desc lang="ar">هي، راعية سويسرية، تعاني من تشوه يهدد حياتها. أندرو يفحص كتلة مشبوهة على صدر كودا، وهو حصان أليف.</desc>
+    <category lang="fr">Documentaire de société</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/1/9/15202916.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/1/9/15202910.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/1/9/15202911.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/2/9/15202924.jpg" />
+    <episode-num system="onscreen">S13 E4</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261220153000 +0000" stop="20261220161500 +0000">
+    <title lang="ar">طبيب شاطئ بوندي البيطري</title>
+    <desc lang="ar">يجب على "سكوت" إجراء عملية جراحية دقيقة لإزالة الجلد الزائد من وجه "ويبرفورس"، الكلب الذي تم إنقاذه.</desc>
+    <category lang="fr">Documentaire de société</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/1/9/15202916.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/1/9/15202910.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/1/9/15202911.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/0/3/15725303.jpg" />
+    <episode-num system="onscreen">S13 E5</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261220161500 +0000" stop="20261220170000 +0000">
+    <title lang="ar">طبيب شاطئ بوندي البيطري</title>
+    <desc lang="ar">تخشى أودري أن جرو الدرواس ستيفي يعاني من كسر في عظم الفخذ. يكافح أندرو لإنقاذ صغير الكنغر الهش والضعيف الذي تم إنقاذه.</desc>
+    <category lang="fr">Documentaire de société</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/1/9/15202916.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/1/9/15202910.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/1/9/15202911.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/1/9/15202913.jpg" />
+    <episode-num system="onscreen">S13 E6</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261220170000 +0000" stop="20261220175000 +0000">
+    <title lang="ar">وحوش الأعماق مع ستيف باكشال</title>
+    <sub-title lang="fr">Les tueurs</sub-title>
+    <desc lang="ar">يستكشف ستيف باكشال مخلوقات أعماق البحار ويكشف عن سلوكيات لم يتم تصويرها من قبل. تتميز هذه الحلقة بوجود حيوانات مفترسة غامضة.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/9/7/15201796.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/7/15201793.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/0/8/15201800.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/0/8/15201802.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261220175000 +0000" stop="20261220184000 +0000">
+    <title lang="ar">عملاق البحار: القرش</title>
+    <sub-title lang="fr">Géants des mers : Le requin</sub-title>
+    <desc lang="ar">يقوم دان أونيل بمهمة العثور على أكبر أسماك القرش المفترسة على الكوكب، وتصويرها وقياسها، وهي أسماك القرش البيضاء العملاقة. يذهب إلى جزر نبتون.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/6/2/15201260.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/2/2/15201223.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/8/2/15201289.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/2/3/15201320.jpg" />
+    <episode-num system="onscreen">S1 E4</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261220184000 +0000" stop="20261220193500 +0000">
+    <title lang="ar">تعرف على طيور البطريق في أستراليا</title>
+    <desc lang="ar">على الساحل الجنوبي لأستراليا، بين جزيرة فيليب وسانت كيلدا، تستكشف الدكتورة آن جونز حياة أصغر طيور البطريق في العالم.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/2/2/15201220.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/9/1/15201198.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/4/2/15201242.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/6/2/15201261.jpg" />
+  </programme>
+  <programme channel="Animaux.fr" start="20261220193500 +0000" stop="20261220203000 +0000">
+    <title lang="ar">مستقبل الحاجز المرجاني العظيم</title>
+    <desc lang="ar">أستراليا هي موطن لأكبر الشعاب المرجانية في العالم: الحاجز المرجاني العظيم. هناك عمليات سحرية تهددها ظاهرة الاحتباس الحراري.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/8/6/15202686.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/8/6/15202684.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/8/6/15202688.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/9/6/15202690.jpg" />
+  </programme>
+  <programme channel="Animaux.fr" start="20261220203000 +0000" stop="20261220212000 +0000">
+    <title lang="ar">تواموتس البرية</title>
+    <sub-title lang="fr">Du crépuscule à l'aube</sub-title>
+    <desc lang="ar">وإلى الجنوب من جزيرة فاكارافا المرجانية، يبلغ ممر تيتامانو ذروة نشاطه. بين الغسق والفجر، العديد من الأنواع تلعب مصيرها هناك.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/1/9/15481914.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/9/15481912.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/7/7/15423774.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/8/9/15533982.jpg" />
+    <episode-num system="onscreen">E1</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261220212000 +0000" stop="20261220214500 +0000">
+    <title lang="ar">بروك وايلد أفريقيا</title>
+    <sub-title lang="fr">Les girafes</sub-title>
+    <desc lang="ar">يحقق بروك في التهديدات التي تواجه مجموعات الزرافات في أفريقيا ويكتشف الإجراءات المتخذة لحمايتهم.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/7/6/16476679.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/7/6/16476675.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/7/1/16737177.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/7/6/16476677.jpg" />
+    <episode-num system="onscreen">S1 E3</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261220214500 +0000" stop="20261220221000 +0000">
+    <title lang="ar">بروك وايلد أفريقيا</title>
+    <sub-title lang="fr">Quand l'homme menace la faune</sub-title>
+    <desc lang="ar">يرافق بروك طبيبًا بيطريًا في القبض على الحيوانات المتورطة في صراعات مع البشر ونقلها.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/7/6/16476679.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/7/6/16476675.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/7/1/16737176.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/7/6/16476677.jpg" />
+    <episode-num system="onscreen">S1 E4</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261220221000 +0000" stop="20261220230000 +0000">
+    <title lang="ar">جراند تيتون، ملكة جريزليز</title>
+    <desc lang="ar">تحاول الدبة الأم Grizzly 399 تربية فضلات استثنائية أثناء مواجهة الزحف البشري وتغير المناخ والمناقشات حول حمايتها.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/7/0/16766071.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/7/0/16766070.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/7/0/16766072.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/7/1/16737175.jpg" />
+  </programme>
+  <programme channel="Animaux.fr" start="20261220230000 +0000" stop="20261220234500 +0000">
+    <title lang="ar">وحوش الأعماق مع ستيف باكشال</title>
+    <sub-title lang="fr">Les tueurs</sub-title>
+    <desc lang="ar">يستكشف ستيف باكشال مخلوقات أعماق البحار ويكشف عن سلوكيات لم يتم تصويرها من قبل. تتميز هذه الحلقة بوجود حيوانات مفترسة غامضة.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/9/7/15201796.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/7/15201793.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/0/8/15201800.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/0/8/15201802.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261220234500 +0000" stop="20261221003500 +0000">
+    <title lang="ar">طبيب بيطري عظيم</title>
+    <sub-title lang="fr">Raven, Fury et Trigger</sub-title>
+    <desc lang="ar">تحتاج رسومات الراعي إلى استبدال مفصل الورك بالكامل، وتحتاج القطة إلى عملية جراحية دقيقة، بينما يعاني كلب الشرطة من تضيق أسفل الظهر.</desc>
+    <category lang="fr">Téléréalité</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/2/0/15525020.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/1/0/15525017.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/1/0/15525018.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/2/0/15525025.jpg" />
+    <episode-num system="onscreen">S17 E1</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261221003500 +0000" stop="20261221012500 +0000">
+    <title lang="ar">طبيب بيطري عظيم</title>
+    <sub-title lang="fr">Lexie Charlie and Muffin</sub-title>
+    <desc lang="ar">نويل يجري عملية جراحية لقطط مين الراكون ليكسي لاستبدال مفصل الورك المزدوج، بينما يعاني تشارلي، الكلب الترير، والأرنب لوكي، من الإصابات.</desc>
+    <category lang="fr">Téléréalité</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/2/0/15525024.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/2/0/15525022.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/2/3/15634326.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/2/0/15525023.jpg" />
+    <episode-num system="onscreen">S18 E3</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261221012500 +0000" stop="20261221022000 +0000">
+    <title lang="ar">الأصل الأصلي، ديدري وطائر الكاكابو</title>
+    <desc lang="ar">في نيوزيلندا، تنقذ ديدري فيركو الكاكابو من الانقراض. ومع مجتمع الماوري، تصبح الجزيرة ملاذًا لهذا الطائر الفريد.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/7/1/15357171.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/1/15357169.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/7/1/15357172.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/7/1/15357175.jpg" />
+  </programme>
+  <programme channel="Animaux.fr" start="20261221022000 +0000" stop="20261221025000 +0000">
+    <title lang="ar">أصدقائنا البرية</title>
+    <sub-title lang="fr">Les HLM du pic noir</sub-title>
+    <desc lang="ar">طائر أسود كبير ذو قبعة حمراء: إنه نقار الخشب الأسود المذهل الذي يحفر ثقوبًا في جذوعه. لكن الأشجار القديمة نادرة.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/9/2/15201290.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/1/2/15201214.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/4/2/15201248.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/1/3/15201318.jpg" />
+    <episode-num system="onscreen">S4 E3</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261221025000 +0000" stop="20261221040000 +0000">
+    <title lang="ar">أليس، السلحفاة البرية من بروفانس</title>
+    <desc lang="ar">تعد سلسلة جبال موريس الملاذ الأخير للزواحف المذهلة: سلحفاة موريس، أو سلحفاة هيرمان، وهي السلحفاة البرية الوحيدة في فرنسا.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/9/5/15368590.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/8/5/15368589.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/9/5/15368591.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/2/1/15202120.jpg" />
+  </programme>
+  <programme channel="Animaux.fr" start="20261221040000 +0000" stop="20261221040100 +0000">
+    <title lang="ar">أصدقائنا البرية</title>
+    <sub-title lang="fr">Hérisson, sur la piste verte</sub-title>
+    <desc lang="ar">في لوزان، يتم تنظيم التعبئة لحماية القنفذ. ومن خلال إعادة الطبيعة إلى مكانها، تصبح المدينة ملجأ مشتركًا للحيوانات والبشر.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/8/2/15201286.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/3/2/15201232.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/1/3/15201318.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/5/2/15201258.jpg" />
+    <episode-num system="onscreen">S1 E2</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261221040100 +0000" stop="20261221040200 +0000">
+    <title lang="ar">آن-وماذا في ذلك؟</title>
+    <sub-title lang="fr">Chasse en bande organisée chez les chimpanzés</sub-title>
+    <category lang="fr">Magazine de la nature</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/4/4/15202443.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/3/4/15202433.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/3/4/15202432.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/3/4/15202436.jpg" />
+    <episode-num system="onscreen">S1 E9</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261221040200 +0000" stop="20261221040300 +0000">
+    <title lang="ar">آن-وماذا في ذلك؟</title>
+    <sub-title lang="fr">A quoi servent les paupières rouges des Tétras?</sub-title>
+    <category lang="fr">Magazine de la nature</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/4/4/15202443.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/3/4/15202433.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/3/4/15202432.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/3/4/15202436.jpg" />
+    <episode-num system="onscreen">E10</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261221040300 +0000" stop="20261221040400 +0000">
+    <title lang="ar">آن-وماذا في ذلك؟</title>
+    <sub-title lang="fr">Le blaireau, le bâtisseur du sous-sol</sub-title>
+    <category lang="fr">Magazine de la nature</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/4/4/15202443.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/3/4/15202433.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/3/4/15202432.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/3/4/15202436.jpg" />
+    <episode-num system="onscreen">S1 E10</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261221040400 +0000" stop="20261221043000 +0000">
+    <title lang="ar">آن-وماذا في ذلك؟</title>
+    <sub-title lang="fr">La formidable résistance des renards polaires</sub-title>
+    <desc lang="ar">الثعلب القطبي، ويسمى أيضًا الثعلب القطبي الشمالي، له فرو يسمح له بالحد من فقدان الحرارة، وهو مفيد جدًا في بيئته.</desc>
+    <category lang="fr">Magazine de la nature</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/4/4/15202443.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/3/4/15202433.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/3/4/15202432.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/3/4/15202436.jpg" />
+    <episode-num system="onscreen">E3</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261221043000 +0000" stop="20261221050000 +0000">
+    <title lang="ar">أصدقائنا البرية</title>
+    <sub-title lang="fr">Hirondelles, les oiseaux de passage</sub-title>
+    <desc lang="ar">بين العلم والالتزام وحب الحيوانات، يحشد سكان بروي والمتحمسون لإنقاذ طيور السنونو، في خضم أزمة السكن.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/9/2/15201297.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/1/2/15201211.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/4/2/15201241.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/1/3/15201318.jpg" />
+    <episode-num system="onscreen">S3 E3</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261221050000 +0000" stop="20261221053000 +0000">
+    <title lang="ar">أصدقائنا البرية</title>
+    <sub-title lang="fr">La chouette, un oeil sur la forêt</sub-title>
+    <desc lang="ar">في منطقة جورا فودوا، تعاني البوم الصغيرة الغامضة من قلة الأشجار القديمة في الغابة. هل سيكون عمل الأشخاص المتحمسين كافياً لعكس هذا الاتجاه؟</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/8/2/15201286.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/3/2/15201232.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/0/3/15201306.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/5/2/15201258.jpg" />
+    <episode-num system="onscreen">S2 E1</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261221053000 +0000" stop="20261221060000 +0000">
+    <title lang="ar">أصدقائنا البرية</title>
+    <sub-title lang="fr">Un renard dans la ville</sub-title>
+    <desc lang="ar">الثعلب ليس موضع ترحيب دائمًا في مدننا. ومع ذلك فهو يزدهر هناك. هل يجب أن نقلق؟ كيف يمكن أن يتعايش البشر والحياة البرية في المدينة؟</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/8/2/15201286.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/3/2/15201232.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/0/3/16468305.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/5/2/15201258.jpg" />
+    <episode-num system="onscreen">S2 E2</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261221060000 +0000" stop="20261221065500 +0000">
+    <title lang="ar">700 قرش في الليل</title>
+    <desc lang="ar">انغمس عالم الأحياء والغواص لوران باليستا في عام 2017، مع فريقه بأكمله، في أكبر مجموعة من أسماك القرش الرمادية المعروفة حتى الآن.</desc>
+    <category lang="fr">Film documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/7/0/15534077.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/7/0/15534076.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/7/0/15534078.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/7/0/15534079.jpg" />
+  </programme>
+  <programme channel="Animaux.fr" start="20261221065500 +0000" stop="20261221073000 +0000">
+    <title lang="ar">كلبي أنيق جدا</title>
+    <desc lang="ar">تواجه "أوريلي" و"ناتالي" و"أميلي" ثلاثة تحديات للعناية: كلب "سانت برنارد" الذي يبلغ وزنه 85 كيلوجرامًا، وكلب بودل عادي مُجهز للمنافسة، وكلب مأوى يعاني من مشاكل جلدية.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/9/7/16434795.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/9/7/16434792.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261221073000 +0000" stop="20261221080000 +0000">
+    <title lang="ar">كلبي أنيق جدا</title>
+    <desc lang="ar">ناتالي تعتني ببولكو، كلب شيه تزو، بينما تعتني أميلي ببيتي، كلبة سبيتز الشابة النشيطة. أوريلي تعتني بممفيس، مالينوي للتبني.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/4/7/16735741.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/9/7/16434792.jpg" />
+    <episode-num system="onscreen">S1 E2</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261221080000 +0000" stop="20261221085500 +0000">
+    <title lang="ar">السحر البري في شمال ألمانيا</title>
+    <desc lang="ar">الغزلان في القتال، والبوم في عرض غرامي، والسحالي التي تفقس، والأفاعي تختبئ في الشجيرات... يقدم شمال ألمانيا مشاهد حيوانات مذهلة.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/8/7/16494783.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/7/7/16494777.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/8/7/16494786.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/6/3/16816367.jpg" />
+  </programme>
+  <programme channel="Animaux.fr" start="20261221085500 +0000" stop="20261221092000 +0000">
+    <title lang="ar">بروك وايلد أفريقيا</title>
+    <sub-title lang="fr">Les créatures des océans</sub-title>
+    <desc lang="ar">يكتشف بروك المحيطات ودورها الأساسي في توازن الكوكب.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/7/6/16476679.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/7/6/16476675.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/8/6/16476682.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/7/6/16476677.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261221092000 +0000" stop="20261221094500 +0000">
+    <title lang="ar">بروك وايلد أفريقيا</title>
+    <sub-title lang="fr">Les pangolins d'Afrique</sub-title>
+    <desc lang="ar">تكتشف بروك التهديدات التي تواجه حيوانات البنغولين وتلتقي بأولئك الذين يحشدون لحمايتها.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/7/6/16476679.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/7/6/16476675.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/8/6/16476681.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/7/6/16476677.jpg" />
+    <episode-num system="onscreen">S1 E2</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261221094500 +0000" stop="20261221103000 +0000">
+    <title lang="ar">صوفي، يوكون جريزلي</title>
+    <desc lang="ar">على مدى عدة أشهر، كان مصير الدبة الصغيرة وأشبالها، مع جبال يوكون المذهلة، في شمال غرب كندا، كخلفية.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/2/2/15201226.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/0/2/15201200.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/2/15201239.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/7/6/16476674.jpg" />
+  </programme>
+  <programme channel="Animaux.fr" start="20261221103000 +0000" stop="20261221113000 +0000">
+    <title lang="ar">الحياة السرية للقطط</title>
+    <sub-title lang="fr">Le tour de France des chats</sub-title>
+    <desc lang="ar">لمدة شهرين، سافرت الفرق في طرقات فرنسا، حيث التقت بالقطط وأصحابها: جولة في فرنسا، مع 150 قطة.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/0/3/15201308.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/6/2/15201265.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15853050.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/8/2/15201288.jpg" />
+    <episode-num system="onscreen">S3 E1</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261221113000 +0000" stop="20261221122000 +0000">
+    <title lang="ar">طبيب بيطري عظيم</title>
+    <sub-title lang="fr">Tout pour sauver Angus</sub-title>
+    <desc lang="ar">تعرض طفل Goldendoodle البالغ من العمر 5 سنوات لسقوط من ارتفاع عشرين مترًا، مما أدى إلى إصابة قدميه بأضرار بالغة. يجب على نويل الاختيار بين القتل الرحيم أو الحل المعقد.</desc>
+    <category lang="fr">Téléréalité</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/2/0/15525024.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/2/0/15525022.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/9/5/16741598.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/2/0/15525023.jpg" />
+    <episode-num system="onscreen">S16 E6</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261221122000 +0000" stop="20261221131500 +0000">
+    <title lang="ar">مستقبل الحاجز المرجاني العظيم</title>
+    <desc lang="ar">أستراليا هي موطن لأكبر الشعاب المرجانية في العالم: الحاجز المرجاني العظيم. هناك عمليات سحرية تهددها ظاهرة الاحتباس الحراري.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/8/6/15202686.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/8/6/15202684.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/8/6/15202688.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/9/6/15202690.jpg" />
+  </programme>
+  <programme channel="Animaux.fr" start="20261221131500 +0000" stop="20261221141500 +0000">
+    <title lang="ar">تعرف على طيور البطريق في أستراليا</title>
+    <desc lang="ar">على الساحل الجنوبي لأستراليا، بين جزيرة فيليب وسانت كيلدا، تستكشف الدكتورة آن جونز حياة أصغر طيور البطريق في العالم.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/2/2/15201220.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/9/1/15201198.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/4/2/15201242.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/6/2/15201261.jpg" />
+  </programme>
+  <programme channel="Animaux.fr" start="20261221141500 +0000" stop="20261221151000 +0000">
+    <title lang="ar">الصديق البنغولين</title>
+    <sub-title lang="fr">L'ami pangolin</sub-title>
+    <desc lang="ar">من أجل حماية حيوان آكل النمل الحرشفي، تنضم تيسا أولمان إلى أقزام باياكا في غابة محمية تريناشيونال دي لا سانغا في جمهورية أفريقيا الوسطى.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/9/7/15202795.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/7/15202793.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/9/7/15202797.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/6/7/15423764.jpg" />
+    <episode-num system="onscreen">S3 E2</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261221151000 +0000" stop="20261221160000 +0000">
+    <title lang="ar">شركة تشارلي بي</title>
+    <sub-title lang="fr">Des abeilles en bonne santé</sub-title>
+    <desc lang="ar">لقد حان الوقت لتشارلي لحماية نحله من عث الفاروا. إنها مهمة ضرورية ولكنها غير سارة للحفاظ على صحة خلايا النحل.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/7/4/16225473.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/7/4/16225471.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/1/0/16501015.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/7/4/16225472.jpg" />
+    <episode-num system="onscreen">S2 E7</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261221160000 +0000" stop="20261221170000 +0000">
+    <title lang="ar">طبيب شاطئ بوندي البيطري</title>
+    <desc lang="ar">لولو الصغيرة مغطاة بجماهير مثيرة للقلق ومستقبلها غير مؤكد.</desc>
+    <category lang="fr">Documentaire de société</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/1/9/15202916.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/1/9/15202910.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/1/9/15202911.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/1/9/15202913.jpg" />
+    <episode-num system="onscreen">S13 E7</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261221170000 +0000" stop="20261221175500 +0000">
+    <title lang="ar">الحياة السرية للقطط</title>
+    <sub-title lang="fr">Le chat et l'homme : l'union sacrée ?</sub-title>
+    <desc lang="ar">من لينس إلى باريس، عبر سان تروبيه، تركز الكاميرات على شخصية وسلوك بعض القطط: ماركوس وميمي والدوقة.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/0/3/15201308.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/6/2/15201265.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/7/4/15857470.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/8/2/15201288.jpg" />
+    <episode-num system="onscreen">S3 E2</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261221175500 +0000" stop="20261221183000 +0000">
+    <title lang="ar">كلبي أنيق جدا</title>
+    <desc lang="ar">انغمس في عالم مربي الكلاب المذهل وغير المعروف في فرنسا. تجمع هذه المهنة المثيرة بين الفن والرياضة والعلاج لحيواناتنا.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/9/7/16434792.jpg" />
+    <episode-num system="onscreen">S1 E3</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261221183000 +0000" stop="20261221190500 +0000">
+    <title lang="ar">كلبي أنيق جدا</title>
+    <desc lang="ar">الغوص في عالم مربي الكلاب غير المعروف في فرنسا. تجمع هذه المهنة المثيرة بين الفن والرياضة والعلاج من أجل رفاهية حيواناتنا.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/9/7/16434792.jpg" />
+    <episode-num system="onscreen">S1 E4</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261221190500 +0000" stop="20261221193500 +0000">
+    <title lang="ar">بروك وايلد أفريقيا</title>
+    <sub-title lang="fr">Les girafes</sub-title>
+    <desc lang="ar">يحقق بروك في التهديدات التي تواجه مجموعات الزرافات في أفريقيا ويكتشف الإجراءات المتخذة لحمايتهم.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/7/6/16476679.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/7/6/16476675.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/7/1/16737177.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/7/6/16476677.jpg" />
+    <episode-num system="onscreen">S1 E3</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261221193500 +0000" stop="20261221202500 +0000">
+    <title lang="ar">شركة تشارلي بي</title>
+    <sub-title lang="fr">Des abeilles en bonne santé</sub-title>
+    <desc lang="ar">لقد حان الوقت لتشارلي لحماية نحله من عث الفاروا. إنها مهمة ضرورية ولكنها غير سارة للحفاظ على صحة خلايا النحل.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/7/4/16225473.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/7/4/16225471.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/1/0/16501015.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/7/4/16225472.jpg" />
+    <episode-num system="onscreen">S2 E7</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261221202500 +0000" stop="20261221211500 +0000">
+    <title lang="ar">شركة تشارلي بي</title>
+    <sub-title lang="fr">Un apprentissage pour Charlie</sub-title>
+    <desc lang="ar">تشارلي محترف عندما يتعلق الأمر بإزالة النحل. لكنه لم يتمكن أبدًا من إتقان أسلوب "الهروب القسري". غادر لتحسين مهاراته في تكساس.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/7/4/16225473.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/7/4/16225471.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/6/7/16426761.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/7/4/16225472.jpg" />
+    <episode-num system="onscreen">S2 E5</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261221211500 +0000" stop="20261221220000 +0000">
+    <title lang="ar">طبيب شاطئ بوندي البيطري</title>
+    <desc lang="ar">أليكس، قط سيامي، لديه عادات مضحكة. ومن جانبه، يقوم "سكوت" باكتشاف مفاجئ.</desc>
+    <category lang="fr">Documentaire de société</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/1/9/15202916.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/1/9/15202910.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/1/9/15202911.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/1/9/15202913.jpg" />
+    <episode-num system="onscreen">S13 E2</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261221220000 +0000" stop="20261221222500 +0000">
+    <title lang="ar">بروك وايلد أفريقيا</title>
+    <sub-title lang="fr">Les abeilles ont besoin de nous</sub-title>
+    <desc lang="ar">تكتشف بروك دور النحل في النظام البيئي وطرق الحفاظ على أعداده.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/7/6/16476679.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/7/6/16476675.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/1/16761112.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/7/6/16476677.jpg" />
+    <episode-num system="onscreen">S1 E5</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261221222500 +0000" stop="20261221225000 +0000">
+    <title lang="ar">بروك وايلد أفريقيا</title>
+    <sub-title lang="fr">Capturer pour mieux protéger</sub-title>
+    <desc lang="ar">يتعرف بروك على التقنيات المختلفة المستخدمة لالتقاط ونقل أنواع الحيوانات الصغيرة.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/7/6/16476679.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/7/6/16476675.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/1/1/16761113.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/7/6/16476677.jpg" />
+    <episode-num system="onscreen">S1 E6</episode-num>
+  </programme>
+  <programme channel="Animaux.fr" start="20261221225000 +0000" stop="20261221234500 +0000">
+    <title lang="ar">الأصل الأصلي، ديدري وطائر الكاكابو</title>
+    <desc lang="ar">في نيوزيلندا، تنقذ ديدري فيركو الكاكابو من الانقراض. ومع مجتمع الماوري، تصبح الجزيرة ملاذًا لهذا الطائر الفريد.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/7/1/15357171.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/1/15357169.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/7/1/15357172.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/7/1/15357175.jpg" />
+  </programme>
+  <programme channel="Animaux.fr" start="20261221234500 +0000" stop="20261222004000 +0000">
+    <title lang="ar">700 قرش في الليل</title>
+    <desc lang="ar">انغمس عالم الأحياء والغواص لوران باليستا في عام 2017، مع فريقه بأكمله، في أكبر مجموعة من أسماك القرش الرمادية المعروفة حتى الآن.</desc>
+    <category lang="fr">Film documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/7/0/15534077.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/7/0/15534076.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/7/0/15534078.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/7/0/15534079.jpg" />
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261218234000 +0000" stop="20261219012000 +0000">
+    <title lang="ar">باسم الجاغوار</title>
+    <desc lang="ar">منذ عقد من الزمن، تدرس عالمة الأحياء أبيغيل مارتن سلوك الجاغوار في بانتانال، وهي منطقة مستنقعات شاسعة في البرازيل.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/8/2/15869287.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/8/2/15869285.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/8/2/15869288.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/8/2/15869289.jpg" />
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261219012000 +0000" stop="20261219021000 +0000">
+    <title lang="ar">تعرف على الحيتان مع ستيف باكشال</title>
+    <sub-title lang="fr">Des baleines et des hommes</sub-title>
+    <desc lang="ar">يستكشف عالم الطبيعة والمحافظ على البيئة ستيف باكشال الفهم المتطور للحيتان وكيفية حمايتها.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/7/2/15231276.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/7/2/15231274.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/6/2/15231268.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/7/2/15231279.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261219021000 +0000" stop="20261219050000 +0000">
+    <title lang="ar">تعرف على الحيتان مع ستيف باكشال</title>
+    <sub-title lang="fr">Les chasseresses des océans</sub-title>
+    <desc lang="ar">يلتقي "ستيف باكشال" بأعظم الصيادين على كوكب الأرض، ويكشف لهم كيف يمكن أن تسبب استراتيجيات الصيد البارعة مشاكل.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/0/0/16452004.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/7/2/15231274.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/6/2/15231268.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/0/7/15257704.jpg" />
+    <episode-num system="onscreen">S1 E2</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261219050000 +0000" stop="20261219052500 +0000">
+    <title lang="ar">التحرك باللون الأخضر</title>
+    <sub-title lang="fr">Best of été 2</sub-title>
+    <desc lang="ar">كل أسبوع، اذهب مع جيرالد أريانو لاكتشاف التراث الطبيعي لمناطقنا!</desc>
+    <category lang="fr">Magazine de la nature</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/2/6/15257628.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/9/5/15257592.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/7/5/15257574.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/1/6/15257613.jpg" />
+    <episode-num system="onscreen">S16 E39</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261219052500 +0000" stop="20261219055500 +0000">
+    <title lang="ar">حياة الوحوش</title>
+    <sub-title lang="fr">La médiation animale</sub-title>
+    <desc lang="ar">يغادر جيرالد أريانو إلى أراضي أفيرون للقاء ماتيلد ورومان في عالم تلتقي فيه الخيول والرجال باحترام.</desc>
+    <category lang="fr">Magazine de la nature</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/2/6/15257620.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/9/5/15257594.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/7/5/15257573.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/0/6/15257606.jpg" />
+    <episode-num system="onscreen">S7 E2</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261219055500 +0000" stop="20261219065500 +0000">
+    <title lang="ar">على طول المياه *2020</title>
+    <sub-title lang="fr">Ile de la Réunion, une goutte d'eau douce dans l'océan Indien</sub-title>
+    <desc lang="ar">تنطلق Anne-Cécile Monnier لاكتشاف المياه العذبة في جزيرة ريونيون. وعلى إيقاع لقاءاتها، تسافر عبر هذه الجزيرة الواقعة في قلب المحيط الهندي.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/3/6/15305636.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/4/6/15305644.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/6/15305639.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/3/6/15305638.jpg" />
+    <episode-num system="onscreen">S1 E6</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261219065500 +0000" stop="20261219075000 +0000">
+    <title lang="ar">عودة الحيوانات المفترسة الكبيرة إلى بريتاني</title>
+    <desc lang="ar">تعود الحيوانات المفترسة البحرية الكبيرة إلى بريتاني. ويدرس العلماء والدعاة هذه النهضة لحماية توازن المحيط.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/1/5/16477511.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/6/5/16473565.jpg" />
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261219075000 +0000" stop="20261219094000 +0000">
+    <title lang="ar">7000 متر: التسلق المستحيل</title>
+    <desc lang="ar">صورة للمغامر ديفيد ليانو، رجل المال والأب، الذي يطلق تحديًا جديدًا: تسلق 7000 متر في نصف الكرة الجنوبي.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/9/16776993.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/9/9/16776991.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/9/9/16776995.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/9/9/16776997.jpg" />
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261219094000 +0000" stop="20261219103500 +0000">
+    <title lang="ar">القطارات لا مثيل لها</title>
+    <sub-title lang="fr">Brésil</sub-title>
+    <desc lang="ar">يعبر فيليب غولير، رحالة السكك الحديدية، البرازيل خلال رحلة تأخذه من سلفادور دي باهيا إلى غابات الأمازون.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/6/6/15895660.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/5/6/15895657.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/5/6/15895658.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/5/3/15703356.jpg" />
+    <episode-num system="onscreen">S3 E3</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261219103500 +0000" stop="20261219113500 +0000">
+    <title lang="ar">القطارات لا مثيل لها</title>
+    <sub-title lang="fr">Sri Lanka</sub-title>
+    <desc lang="ar">جولة بالسكك الحديدية في سريلانكا تبدأ في جالي عن طريق البحر، وتمر بمنطقة راتنابورا قبل الوصول إلى العاصمة كولومبو.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/5/2/15815255.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/5/2/15815251.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/9/3/15858390.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/5/2/15815254.jpg" />
+    <episode-num system="onscreen">S4 E1</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261219113500 +0000" stop="20261219123500 +0000">
+    <title lang="ar">القطارات لا مثيل لها</title>
+    <sub-title lang="fr">Australie du Sud</sub-title>
+    <desc lang="ar">يسافر فيليب غولير إلى تسمانيا. يستقل القطار الوحيد في الجزيرة، وهو قطار بخاري صغير يسافر عبر نباتات فريدة من نوعها في العالم.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/7/5/15390572.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/7/5/15390571.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/7/5/15390573.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/8/7/15183783.jpg" />
+    <episode-num system="onscreen">S13 E3</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261219123500 +0000" stop="20261219140500 +0000">
+    <title lang="ar">الاتجار بالأفيال، تحقيق عالي الجهد</title>
+    <desc lang="ar">يتم أسر الأفيال الأفريقية وبيعها بشكل غير قانوني إلى حدائق الحيوان في الصين والإمارات العربية المتحدة. يسمح لك المال بالتحايل على أي حماية قانونية.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/3/8/16737837.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/3/8/16737835.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/3/8/16737838.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/8/16737839.jpg" />
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261219140500 +0000" stop="20261219160000 +0000">
+    <title lang="ar">عوالم أوشوايا</title>
+    <sub-title lang="fr">Les superpouvoirs de la nature</sub-title>
+    <desc lang="ar">في جبال السييرا المكسيكية، رحلة الفراشات غير المحتملة على مدى آلاف الكيلومترات؛ وفي الجابون، تعالج الغوريلا والفيلة نفسها بالنباتات.</desc>
+    <category lang="fr">Magazine de société</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/0/6/15257603.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/8/5/15257585.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/6/6/15257661.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/7/5/15257571.jpg" />
+    <episode-num system="onscreen">S2 E2</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261219160000 +0000" stop="20261219170000 +0000">
+    <title lang="ar">بركان يلوستون العملاق: تهديد لكوكب الأرض</title>
+    <desc lang="ar">يقع أحد أقوى البراكين العملاقة على وجه الأرض في شمال غرب الولايات المتحدة، وهو أكبر كالديرا في العالم: يلوستون.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/0/15194093.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/0/15194069.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/1/1/15194111.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/6/9/16816966.jpg" />
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261219170000 +0000" stop="20261219175500 +0000">
+    <title lang="ar">كوكب الأرض: مغامرة الحياة</title>
+    <sub-title lang="fr">Le règne des humains</sub-title>
+    <desc lang="ar">يستكشف الفيلم الوثائقي تطور الأرض منذ تكوينها وحتى تطور البشرية، ويلقي الضوء على كيفية بقاء الحياة وتطورها.</desc>
+    <category lang="fr">Documentaire scientifique</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/1/1/16191115.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/1/1/16191113.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/2/7/16459721.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/1/1/16191114.jpg" />
+    <episode-num system="onscreen">S1 E5</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261219175500 +0000" stop="20261219185500 +0000">
+    <title lang="ar">كوكب الأرض: مغامرة الحياة</title>
+    <sub-title lang="fr">La grande extinction</sub-title>
+    <desc lang="ar">قبل 250 مليون سنة، أدت الانفجارات البركانية إلى انقراض جماعي لبعض الأنواع، مما أدى إلى تغيير النظام البيئي للأرض. وأدت هذه الأحداث إلى ظهور الثدييات خلفا للديناصورات. تتيح عمليات إعادة البناء وصف وفهم كيف شكلت هذه الكوارث تاريخ الأرض والتطور، وتسليط الضوء على مرونة الحياة.</desc>
+    <category lang="fr">Documentaire scientifique</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/1/1/16191115.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/1/1/16191113.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/3/8/15557833.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/1/1/16191114.jpg" />
+    <episode-num system="onscreen">S1 E3</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261219185500 +0000" stop="20261219195000 +0000">
+    <title lang="ar">كوكب الأرض: مغامرة الحياة</title>
+    <sub-title lang="fr">La planète glace</sub-title>
+    <desc lang="ar">طوال تاريخ تطوره، تأرجح كوكب الأرض باستمرار بين ظاهرة الاحتباس الحراري وتأثير الاحتباس الحراري الجليدي.</desc>
+    <category lang="fr">Documentaire scientifique</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/1/1/16191115.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/1/1/16191113.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/3/8/15557835.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/1/1/16191114.jpg" />
+    <episode-num system="onscreen">S1 E2</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261219195000 +0000" stop="20261219204500 +0000">
+    <title lang="ar">الزهرة والنهر الجليدي</title>
+    <desc lang="ar">في منطقة إكرينز، على نهر جيروس الجليدي، يؤدي اكتشاف زهرة نادرة إلى عرقلة بناء التلفريك، مما يخلق معضلة بين الاقتصاد والبيئة المحلية.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/7/5/16786579.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/7/5/16786578.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/8/5/16786580.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/8/5/16786581.jpg" />
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261219204500 +0000" stop="20261219214000 +0000">
+    <title lang="ar">الحياة من فوق</title>
+    <desc lang="ar">في جبال البيرينيه، تراقب راعية الغنم ابنتها وأغنامها بينما يقوم الدب بتربية صغارها، ويتقاسمان نفس المنطقة دون أن يلتقيا.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/7/1/15258173.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/1/15258169.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/8/1/15258180.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/8/1/15258188.jpg" />
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261219214000 +0000" stop="20261219223500 +0000">
+    <title lang="ar">خارج الزحلقة وحساسة وبرية</title>
+    <desc lang="ar">يعد الجبل موطنًا للحيوانات التي تكيفت مع هذه البيئة القاسية. لكن الرجل يمارس الرياضة في الهواء الطلق هناك. كيف يمكننا الحد من تأثيرها على الحياة البرية؟</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/4/8/16832845.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/4/8/16832844.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/4/8/16832846.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/7/9/16829973.jpg" />
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261219223500 +0000" stop="20261219235000 +0000">
+    <title lang="ar">أوخوس دي أغوا، تحرر مياه تشيلي</title>
+    <desc lang="ar">وفي شيلي، حيث تمت خصخصة المياه، يناضل أحد الناخبين ومزارع ضد الجفاف من أجل إدراج الحق في المياه في دستور جديد.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/4/3/16258342.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/4/3/16258341.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/4/3/16258343.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/4/3/16258344.jpg" />
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261219235000 +0000" stop="20261220013000 +0000">
+    <title lang="ar">طبيعة أوشوايا</title>
+    <sub-title lang="fr">Les géants du Far East</sub-title>
+    <desc lang="ar">وراء سيبيريا، في مواجهة ألاسكا، تقع كامتشاتكا، وهي شبه جزيرة تسكنها البراكين. في هذا العالم المتفجر، العمالقة فقط هم من يمكنهم البقاء على قيد الحياة.</desc>
+    <category lang="fr">Magazine de la nature</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/2/5/15257528.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/7/4/15257476.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/0/5/15257508.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/6/5/15257568.jpg" />
+    <episode-num system="onscreen">S1 E46</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261220013000 +0000" stop="20261220022000 +0000">
+    <title lang="ar">سباق المناخ</title>
+    <desc lang="ar">بعد حريق الشتاء في كورسيكا، يستكشف هذا البرنامج المبادرات المحلية التي تجمع بين التقاليد والابتكارات لمواجهة تحديات الاحتباس الحراري.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/0/4/16715400.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/9/3/16715399.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/0/4/16715401.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/0/4/16715402.jpg" />
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261220022000 +0000" stop="20261220050000 +0000">
+    <title lang="ar">على طول المياه *2020</title>
+    <sub-title lang="fr">Guadeloupe, l'archipel des ouassous</sub-title>
+    <desc lang="ar">يسافر عالم الأحياء المائية في أنهار جوادلوب، ويدرس جمبري المياه العذبة، ويلتقي بحماة هذا التراث المائي.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/4/6/15305644.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/6/15305639.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/4/6/15305646.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/4/6/15305642.jpg" />
+    <episode-num system="onscreen">S1 E6</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261220050000 +0000" stop="20261220051000 +0000">
+    <title lang="ar">التحرك باللون الأخضر</title>
+    <sub-title lang="fr">A cheval en Oisans</sub-title>
+    <category lang="fr">Magazine de la nature</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/2/6/15257628.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/9/5/15257592.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/7/5/15257574.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/1/6/15257613.jpg" />
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261220051000 +0000" stop="20261220061000 +0000">
+    <title lang="ar">الموروثات</title>
+    <sub-title lang="fr">Tunisie</sub-title>
+    <desc lang="ar">تمتلك تونس مواقع استثنائية مدرجة على لائحة التراث العالمي لليونسكو مثل مدينة صفاقس، غابة الفيجة أو واحة قابس.</desc>
+    <category lang="fr">Documentaire de société</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/9/0/15258097.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/8/0/15258087.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/9/0/15258099.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/0/15258093.jpg" />
+    <episode-num system="onscreen">S3 E1</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261220061000 +0000" stop="20261220071000 +0000">
+    <title lang="ar">الموروثات</title>
+    <sub-title lang="fr">Croatie</sub-title>
+    <desc lang="ar">في كل عام، تقدم الدول الأطراف في اليونسكو قائمة تضم 1500 موقع تعتبرها البلدان ذات قيمة عالمية استثنائية والتي تنوي ترشيحها للتسجيل.</desc>
+    <category lang="fr">Documentaire de société</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/9/0/15258097.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/8/0/15258087.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/4/7/16159742.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/0/15258093.jpg" />
+    <episode-num system="onscreen">S3 E3</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261220071000 +0000" stop="20261220080500 +0000">
+    <title lang="ar">الموروثات</title>
+    <sub-title lang="fr">Mexique</sub-title>
+    <desc lang="ar">اكتشاف المواقع الطبيعية والثقافية الاستثنائية المرشحة لليونسكو والاجتماع مع أولئك الذين يكافحون من أجل حماية هذه الكنوز.</desc>
+    <category lang="fr">Documentaire de société</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/9/0/15258097.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/8/0/15258087.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/4/7/16159747.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/0/15258093.jpg" />
+    <episode-num system="onscreen">S3 E2</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261220080500 +0000" stop="20261220094000 +0000">
+    <title lang="ar">طبيعة أوشوايا</title>
+    <sub-title lang="fr">Les géants du Far East</sub-title>
+    <desc lang="ar">وراء سيبيريا، في مواجهة ألاسكا، تقع كامتشاتكا، وهي شبه جزيرة تسكنها البراكين. في هذا العالم المتفجر، العمالقة فقط هم من يمكنهم البقاء على قيد الحياة.</desc>
+    <category lang="fr">Magazine de la nature</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/2/5/15257528.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/7/4/15257476.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/0/5/15257508.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/6/5/15257568.jpg" />
+    <episode-num system="onscreen">S1 E46</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261220094000 +0000" stop="20261220103500 +0000">
+    <title lang="ar">القطارات لا مثيل لها</title>
+    <sub-title lang="fr">Tanzanie</sub-title>
+    <desc lang="ar">يستقل فيليب غولير القطار ويعبر مساحات شاسعة من تنزانيا، ليكتشف المحميات الحيوانية الكبيرة في جنوب شرق أفريقيا.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/5/2/15815255.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/5/2/15815251.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/9/3/15858391.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/5/2/15815254.jpg" />
+    <episode-num system="onscreen">S4 E4</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261220103500 +0000" stop="20261220113500 +0000">
+    <title lang="ar">القطارات لا مثيل لها</title>
+    <sub-title lang="fr">Pays-Bas</sub-title>
+    <desc lang="ar">ينطلق فيليب غولير في رحلة أصلية عبر هولندا. هذه الرحلة هي فرصة للقاءات مفاجئة ودافئة.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/6/5/16473567.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/6/5/16473566.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/6/5/16473568.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/5/16473569.jpg" />
+    <episode-num system="onscreen">S13 E4</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261220113500 +0000" stop="20261220123500 +0000">
+    <title lang="ar">القطارات لا مثيل لها</title>
+    <sub-title lang="fr">Russie : De Saint Pétersbourg à Moscou</sub-title>
+    <desc lang="ar">تبدأ رحلة فيليب غوغلر من مدينة سانت بطرسبورغ بترامها التاريخي وقصورها الفخمة، وتستمر على متن قطار سابسان باتجاه موسكو.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/6/0/15229065.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/6/0/15229060.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/0/15229062.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/2/3/15709328.jpg" />
+    <episode-num system="onscreen">S7</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261220123500 +0000" stop="20261220140500 +0000">
+    <title lang="ar">أوكافانغو</title>
+    <sub-title lang="fr">On a marché sur la Terre</sub-title>
+    <desc lang="ar">تسافر بعثة أوكافانغو إلى القارة الأفريقية في مغامرة غير مسبوقة، وتعرّفنا على أماكن رائعة بصحبة نيكولا هولوت. ينطلق نيكولا هولوت في البحث عن أصول البشرية مع فريق من علماء الحفريات. ويصعد عبر الوادي المتصدع من بحيرة توركانا إلى بركان إرتا ألي، حيث تم العثور على آثار للإنسان الأول على وجه الأرض!</desc>
+    <category lang="fr">Magazine de découvertes</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/1/7/15257711.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/9/6/15257699.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/7/6/15257678.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/3/7/16159732.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261220140500 +0000" stop="20261220150000 +0000">
+    <title lang="ar">تعرف على الحيتان مع ستيف باكشال</title>
+    <sub-title lang="fr">Des baleines et des hommes</sub-title>
+    <desc lang="ar">يستكشف عالم الطبيعة والمحافظ على البيئة ستيف باكشال الفهم المتطور للحيتان وكيفية حمايتها.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/7/2/15231276.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/7/2/15231274.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/6/2/15231268.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/7/2/15231279.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261220150000 +0000" stop="20261220155500 +0000">
+    <title lang="ar">تعرف على الحيتان مع ستيف باكشال</title>
+    <sub-title lang="fr">Les chasseresses des océans</sub-title>
+    <desc lang="ar">يلتقي "ستيف باكشال" بأعظم الصيادين على كوكب الأرض، ويكشف لهم كيف يمكن أن تسبب استراتيجيات الصيد البارعة مشاكل.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/0/0/16452004.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/7/2/15231274.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/6/2/15231268.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/0/7/15257704.jpg" />
+    <episode-num system="onscreen">S1 E2</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261220155500 +0000" stop="20261220170000 +0000">
+    <title lang="ar">تعرف على الحيتان مع ستيف باكشال</title>
+    <sub-title lang="fr">Les nomades des océans</sub-title>
+    <desc lang="ar">ينطلق ستيف باكشال في رحلة حول العالم لمقابلة الحيتان الأكثر رمزية وغموضًا والمهددة بالانقراض، بالإضافة إلى أبناء عمومتهم الدلافين.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/0/0/16452005.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/7/2/15231274.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/6/2/15231268.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/7/6/15257677.jpg" />
+    <episode-num system="onscreen">S1 E3</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261220170000 +0000" stop="20261220175500 +0000">
+    <title lang="ar">القطارات لا مثيل لها</title>
+    <sub-title lang="fr">Grèce</sub-title>
+    <desc lang="ar">رحلة ممتعة تضاعف الاكتشافات وتسلك دروب اليونان، من تسالونيكي إلى أولمبيا، مروراً بالعاصمة أثينا.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/5/2/15815255.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/5/2/15815251.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/2/0/15854028.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/5/2/15815254.jpg" />
+    <episode-num system="onscreen">S4 E6</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261220175500 +0000" stop="20261220185500 +0000">
+    <title lang="ar">القطارات لا مثيل لها</title>
+    <sub-title lang="fr">Norvège</sub-title>
+    <desc lang="ar">يسافر فيليب غولير عبر النرويج في منتصف الشتاء. ومن بين الأشياء الغريبة الأخرى في البلاد، قيامه بزيارة قطار كاسحة الثلوج والتأمل في أضواء الشفق القطبي الشمالي.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/5/3/15703358.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/5/3/15703357.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/5/3/15703359.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/6/3/15703360.jpg" />
+    <episode-num system="onscreen">S5 E2</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261220185500 +0000" stop="20261220195000 +0000">
+    <title lang="ar">القطارات لا مثيل لها</title>
+    <sub-title lang="fr">Serbie</sub-title>
+    <desc lang="ar">ينطلق فيليب لاكتشاف صربيا، التي تقع على مفترق طرق البلقان وأوروبا، وهي أرض ذات طابع خاص، مع مناطق جذب لم يتم استكشافها بعد.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/3/5/16477530.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/8/7/15465786.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/8/7/15465787.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/7/9/15227977.jpg" />
+    <episode-num system="onscreen">S13 E5</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261220195000 +0000" stop="20261220212500 +0000">
+    <title lang="ar">أصول الثدييات، عالم ما قبل الديناصورات</title>
+    <desc lang="ar">بفضل رواسب أحفورية مذهلة في جنوب أفريقيا، تتقدم معرفة الثيرابسيدات، وهي سلالة حيوانية أدت إلى ظهور الثدييات.</desc>
+    <category lang="fr">Documentaire scientifique</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/0/8/15257806.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/9/7/15257792.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/1/8/15257818.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/8/16779893.jpg" />
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261220212500 +0000" stop="20261220230000 +0000">
+    <title lang="ar">توتافيل: عاش في أوروبا قبل الإنسان البدائي</title>
+    <desc lang="ar">قبل وقت طويل من وصول الإنسان العاقل أو حتى إنسان نياندرتال، سكن إنسان هايدلبرغ الأراضي الفرنسية خلال فترات شديدة من التجلد.</desc>
+    <category lang="fr">Documentaire scientifique</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/0/6/16748604.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/0/6/16748603.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/0/6/16748605.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/0/6/16748606.jpg" />
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261220230000 +0000" stop="20261221000500 +0000">
+    <title lang="ar">كوكب الأرض: مغامرة الحياة</title>
+    <sub-title lang="fr">La fin des dinosaures</sub-title>
+    <desc lang="ar">ويتناول هذا الجزء الرابع الانقراض الجماعي الأخير، منذ 66 مليون سنة، مع اختفاء الديناصورات وفي نفس الوقت 75% من جميع الأنواع.</desc>
+    <category lang="fr">Documentaire scientifique</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/1/1/16191115.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/1/1/16191113.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/2/5/16431522.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/1/1/16191114.jpg" />
+    <episode-num system="onscreen">S1 E4</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261221000500 +0000" stop="20261221014500 +0000">
+    <title lang="ar">طبيعة أوشوايا</title>
+    <sub-title lang="fr">Aventures sur le Canal du Mozambique</sub-title>
+    <desc lang="ar">ينفتح هذا القسم على مياه القناة التي تفصل موزمبيق عن جزيرة مدغشقر، ويدعوك لاكتشاف ثروات الحيوانات في المنطقة، بما في ذلك أسماك السيلكانث، وهي أسماك ما قبل التاريخ، من أرخبيل بازاروتو، في جنوب أفريقيا، إلى شمال موزمبيق، في بلاد ماكوا.</desc>
+    <category lang="fr">Magazine de la nature</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/2/5/15257528.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/7/4/15257476.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/0/5/15257508.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/7/0/15258079.jpg" />
+    <episode-num system="onscreen">S1 E43</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261221014500 +0000" stop="20261221023500 +0000">
+    <title lang="ar">الطبيعة، حليفتنا غير المتوقعة</title>
+    <desc lang="ar">يدرس العلماء آليات احتجاز ثاني أكسيد الكربون باستخدام التقنيات المتطورة. تشكل الغابات والمحيطات والأراضي الخثية شبكة من النظم البيئية المثيرة للاهتمام.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/7/1/16003178.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/5/1/16214158.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/5/1/16214159.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/1/5/16151515.jpg" />
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261221023500 +0000" stop="20261221050000 +0000">
+    <title lang="ar">علم قوى الطبيعة</title>
+    <sub-title lang="fr">Tsunamis</sub-title>
+    <desc lang="ar">لفهم أصل هذه الموجات الهائلة وتوقع قوتها، تشرح هذه الحلقة كيف يدرس العلماء عملية تكوينها.</desc>
+    <category lang="fr">Documentaire de société</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/2/9/15282926.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/2/9/15282920.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/9/0/15722091.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/2/9/15282922.jpg" />
+    <episode-num system="onscreen">S2 E5</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261221050000 +0000" stop="20261221053000 +0000">
+    <title lang="ar">حياة الوحوش</title>
+    <sub-title lang="fr">Je veux devenir soigneur animalier</sub-title>
+    <desc lang="ar">في بوكوي، شمال فرنسا، تقدم مدرسة سانت جوزيف الثانوية تدريبًا لمدة عام ليصبح مدربًا للحيوانات. بالتعاون مع حديقة حيوان أميان، يتناوب المتعلمون بين الدروس النظرية في الفصل والدروس العملية في حديقة الحيوان. سيقضي جيرالد أريانو ثلاثة أيام مع الطلاب لاكتشاف هذا التدريب الجديد.</desc>
+    <category lang="fr">Magazine de la nature</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/2/6/15257620.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/9/5/15257594.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/1/7/16159718.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/0/6/15257606.jpg" />
+    <episode-num system="onscreen">S5 E1</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261221053000 +0000" stop="20261221063000 +0000">
+    <title lang="ar">كوكب الأرض: مغامرة الحياة</title>
+    <sub-title lang="fr">Une naissance tumultueuse</sub-title>
+    <desc lang="ar">بدأت إمكانية الحياة عندما اصطدمت الأرض بكوكب أولي آخر بحجم المريخ، بعد وقت قصير من تكوين نظامنا الشمسي.</desc>
+    <category lang="fr">Documentaire scientifique</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/0/1/16191109.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/0/1/16191105.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/1/1/16191110.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/1/1/16191111.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261221063000 +0000" stop="20261221073000 +0000">
+    <title lang="ar">كوكب الأرض: مغامرة الحياة</title>
+    <sub-title lang="fr">La planète glace</sub-title>
+    <desc lang="ar">طوال تاريخ تطوره، تأرجح كوكب الأرض باستمرار بين ظاهرة الاحتباس الحراري وتأثير الاحتباس الحراري الجليدي.</desc>
+    <category lang="fr">Documentaire scientifique</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/1/1/16191115.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/1/1/16191113.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/3/8/15557835.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/1/1/16191114.jpg" />
+    <episode-num system="onscreen">S1 E2</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261221073000 +0000" stop="20261221082500 +0000">
+    <title lang="ar">كوكب الأرض: مغامرة الحياة</title>
+    <sub-title lang="fr">La grande extinction</sub-title>
+    <desc lang="ar">قبل 250 مليون سنة، أدت الانفجارات البركانية إلى انقراض جماعي لبعض الأنواع، مما أدى إلى تغيير النظام البيئي للأرض. وأدت هذه الأحداث إلى ظهور الثدييات خلفا للديناصورات. تتيح عمليات إعادة البناء وصف وفهم كيف شكلت هذه الكوارث تاريخ الأرض والتطور، وتسليط الضوء على مرونة الحياة.</desc>
+    <category lang="fr">Documentaire scientifique</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/1/1/16191115.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/1/1/16191113.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/3/8/15557833.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/1/1/16191114.jpg" />
+    <episode-num system="onscreen">S1 E3</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261221082500 +0000" stop="20261221094500 +0000">
+    <title lang="ar">فرنسا، ذات مرة غدا</title>
+    <desc lang="ar">وتواجه فرنسا ظاهرة الاحتباس الحراري وارتفاع منسوب المياه واستنزاف الموارد الطبيعية. هذه الرحلة الخيالية ولكن الموثقة تتخيل فرنسا عام 2100.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/0/3/16435301.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/9/2/16435299.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/0/3/16435302.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/0/3/16435304.jpg" />
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261221094500 +0000" stop="20261221104500 +0000">
+    <title lang="ar">القطارات لا مثيل لها</title>
+    <sub-title lang="fr">Colombie</sub-title>
+    <desc lang="ar">في منطقة أنتيوكيا الجبلية والزراعية، تتيح "الموتوميسا" استخدام أجزاء معينة من شبكة السكك الحديدية المهجورة.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/6/0/15305067.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/5/0/15305058.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/0/15305062.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/6/9/16816967.jpg" />
+    <episode-num system="onscreen">S8 E2</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261221104500 +0000" stop="20261221114000 +0000">
+    <title lang="ar">القطارات لا مثيل لها</title>
+    <sub-title lang="fr">Indonésie</sub-title>
+    <desc lang="ar">يسافر فيليب غولير عبر إندونيسيا، من حقول الأرز في مينانجكاباو إلى سومطرة مع سلالات الجاموس الخاصة به، إلى جاوة حيث يقع معبد أسلاف بوروبودور.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/5/2/15815255.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/5/2/15815251.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/1/7/15730717.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/5/2/15815254.jpg" />
+    <episode-num system="onscreen">S1 E18</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261221114000 +0000" stop="20261221123500 +0000">
+    <title lang="ar">يوكون: حلم أبيض</title>
+    <sub-title lang="fr">Un rêve blanc</sub-title>
+    <desc lang="ar">يستكشف مصور الحياة البرية جيريمي فيليه يوكون، المنطقة الشمالية الغربية لكندا، لتخليد الماعز الجبلي الشهير.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/1/5/16469518.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/1/5/16469517.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/2/5/16469520.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/2/5/16469522.jpg" />
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261221123500 +0000" stop="20261221141000 +0000">
+    <title lang="ar">طبيعة أوشوايا</title>
+    <desc lang="ar">يذهب فريق "طبيعة أوشوايا" إلى قلب كوستاريكا وبليز، وهما خزانان بيولوجيان استثنائيان، يحدهما المحيطين الأطلسي والهادئ. يكتشف نيكولا هولو، بصحبة العلماء، الثروات المتعددة لهذين البلدين في أمريكا الجنوبية.</desc>
+    <category lang="fr">Magazine de la nature</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/2/5/15257528.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/7/4/15257476.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/0/5/15257508.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/2/3/16208326.jpg" />
+    <episode-num system="onscreen">S1 E35</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261221141000 +0000" stop="20261221151000 +0000">
+    <title lang="ar">كينيا: حراس السافانا</title>
+    <sub-title lang="fr">Kenya and the Big Animals</sub-title>
+    <desc lang="ar">في كينيا، تقوم كاثرين كومبس، الملقبة بـ "ماما سيمبا"، بنقل الأسود بعيدًا عن القرى بينما يكافح كريج ميلر ضد الصيد الجائر للأفيال.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/5/2/15726255.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/2/15726250.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/5/2/15726258.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/6/2/15726260.jpg" />
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261221151000 +0000" stop="20261221164000 +0000">
+    <title lang="ar">باسم الجاغوار</title>
+    <desc lang="ar">على مدى عقد من الزمن، كانت عالمة الأحياء أبيجيل مارتن تدرس سلوك النمور في منطقة بانتانال، وهي منطقة مستنقعات ضخمة في البرازيل.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/8/2/15869287.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/8/2/15869285.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/8/2/15869288.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/8/2/15869289.jpg" />
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261221164000 +0000" stop="20261221170500 +0000">
+    <title lang="ar">حياة الوحوش</title>
+    <sub-title lang="fr">La médiation animale</sub-title>
+    <desc lang="ar">يغادر جيرالد أريانو إلى أراضي أفيرون للقاء ماتيلد ورومان في عالم تلتقي فيه الخيول والرجال باحترام.</desc>
+    <category lang="fr">Magazine de la nature</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/2/6/15257620.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/9/5/15257594.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/7/5/15257573.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/0/6/15257606.jpg" />
+    <episode-num system="onscreen">S7 E2</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261221170500 +0000" stop="20261221180500 +0000">
+    <title lang="ar">القطارات لا مثيل لها</title>
+    <sub-title lang="fr">USA</sub-title>
+    <desc lang="ar">من شيكاغو ومتروها المرتفع الغريب إلى قطار كولورادو البخاري الأسطوري، ينطلق فيليب غوغلر لغزو الغرب الأمريكي.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/6/6/15895660.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/5/6/15895657.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/5/6/15895658.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/1/7/16159715.jpg" />
+    <episode-num system="onscreen">S3 E5</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261221180500 +0000" stop="20261221190000 +0000">
+    <title lang="ar">القطارات لا مثيل لها</title>
+    <sub-title lang="fr">Zimbabwe - Zambie</sub-title>
+    <desc lang="ar">من محميات السافانا الحيوانية إلى شلالات فيكتوريا الشهيرة، رحلة أفريقية بين زيمبابوي وزامبيا على طول خطوط السكك الحديدية الخاصة بهما.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/6/8/15543866.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/4/8/15543849.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/5/8/15543856.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/6/8/15543863.jpg" />
+    <episode-num system="onscreen">S6 E1</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261221190000 +0000" stop="20261221195000 +0000">
+    <title lang="ar">القطارات لا مثيل لها</title>
+    <sub-title lang="fr">Madagascar</sub-title>
+    <desc lang="ar">في مدغشقر، يستقل فيليب غوغلر قطار ترانس ليموري السريع ويواجه وجهًا لوجه في قلب الجزيرة مع تشغيل آخر ميشلين في العالم.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/6/6/15895660.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/5/6/15895657.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/5/6/15895658.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/9/1/15898196.jpg" />
+    <episode-num system="onscreen">S3 E6</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261221195000 +0000" stop="20261221204500 +0000">
+    <title lang="ar">القطارات لا مثيل لها</title>
+    <sub-title lang="fr">Philippines</sub-title>
+    <desc lang="ar">من مانيلا إلى ليجازبي عبر جبل مايون وجزيرة كورون، يكتشف فيليب غولير مزيجًا مذهلاً من الثقافات في الأرخبيل الفلبيني.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/6/6/15895660.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/5/6/15895657.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/5/6/15895658.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/6/6/15895661.jpg" />
+    <episode-num system="onscreen">S3 E4</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261221204500 +0000" stop="20261221214000 +0000">
+    <title lang="ar">القطارات لا مثيل لها</title>
+    <sub-title lang="fr">Suède</sub-title>
+    <desc lang="ar">يغادر فيليب غولير إلى لابلاند، وهي منطقة شاسعة تقع بشكل أساسي خارج الدائرة القطبية الشمالية، وتمتد على عدة دول بما في ذلك السويد.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/6/8/15543866.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/4/8/15543849.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/5/8/15543856.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/2/9/16828926.jpg" />
+    <episode-num system="onscreen">S6 E4</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261221214000 +0000" stop="20261221224000 +0000">
+    <title lang="ar">القطارات لا مثيل لها</title>
+    <sub-title lang="fr">Japon : Hokkaido, le grand blanc</sub-title>
+    <desc lang="ar">يعد عبور جزيرة هوكايدو بالقطار في ظروف الشتاء القاسية مصدرًا لا ينضب من المفاجآت للرحالة فيليب غولير.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/2/5/16477529.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/7/15183762.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/7/7/15183772.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/0/8/16835804.jpg" />
+    <episode-num system="onscreen">S13 E2</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261221224000 +0000" stop="20261221234000 +0000">
+    <title lang="ar">القطارات لا مثيل لها</title>
+    <sub-title lang="fr">Brésil</sub-title>
+    <desc lang="ar">يعبر فيليب غولير، رحالة السكك الحديدية، البرازيل خلال رحلة تأخذه من سلفادور دي باهيا إلى غابات الأمازون.</desc>
+    <category lang="fr">Documentaire</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/6/6/15895660.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/5/6/15895657.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/5/6/15895658.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/5/3/15703356.jpg" />
+    <episode-num system="onscreen">S3 E3</episode-num>
+  </programme>
+  <programme channel="Ushuaia.TV.fr" start="20261221234000 +0000" stop="20261222012000 +0000">
+    <title lang="ar">طبيعة أوشوايا</title>
+    <sub-title lang="fr">La vie malgré tout</sub-title>
+    <desc lang="ar">ينطلق نيكولاس هولوت لاستكشاف سلسلة جبال الأنديز مع العديد من العلماء، بحثًا عن أشكال الحياة التي تتكيف مع الظروف القاسية لهذه المناطق. على ارتفاع أكثر من 6000 متر فوق مستوى سطح البحر، تتواجد الحياة في كل مكان، على الرغم من أنها مهددة بشكل متزايد بسبب التجاوزات البشرية.</desc>
+    <category lang="fr">Magazine de la nature</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/2/5/15257528.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/7/4/15257476.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/0/5/15257508.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/0/6/15257600.jpg" />
+    <episode-num system="onscreen">S1 E10</episode-num>
+  </programme>
+  </tv>
