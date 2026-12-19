@@ -81,7 +81,33 @@ def parse(text):
         else: i += 1
     return out
 
+
+# Naming format (Hussein, 2026-12-19): "Name |1080P|HD" for 720p+,
+# "Name |576P|" below, applied to ALL lists. Resolution is measured by
+# test()/seg_probe or taken from a source-declared (NNNp) tag in the
+# name; unknown resolution stays untagged, never invented.
+def fmt_name(name, p=0):
+    m = re.search(r'\|(\d{3,4})P\|', name) or re.search(r'\((\d{3,4})p\)', name) \
+        or re.search(r'\bHD (\d{3,4})\s*$', name)
+    if not p and m: p = int(m.group(1))
+    base = re.sub(r'\s*\|\d{3,4}P\|(HD)?\s*$', '', name)
+    base = re.sub(r'\s*\((\d{3,4}p|4K|UHD|HD|SD)\)\s*$', '', base, flags=re.I)
+    base = re.sub(r'\s+HD \d{3,4}\s*$', '', base)
+    base = re.sub(r'\s+HD\s*$', '', base)
+    base = re.sub(r'\s+', ' ', base).strip()
+    if p >= 720: return f"{base} |{p}P|HD"
+    if p: return f"{base} |{p}P|"
+    return base
+
+def probe_p(url, ua=None, ref=None):
+    try:
+        _ch, p, ok = test({"name": "", "url": url, "ua": ua, "ref": ref})
+        return p if ok else 0
+    except Exception:
+        return 0
+
 def clean(n):
+    n = re.sub(r'\s*\|\d{3,4}P\|(HD)?\s*$', '', n)
     n = re.sub(r'\s*\[[^\]]*\]\s*', '', n)
     n = re.sub(r'\s*\((\d{3,4}p|4K|UHD|HD|SD)\)\s*$', '', n, flags=re.I)
     n = re.sub(r'\s*[ⓈⒼ]\s*$', '', n)
@@ -103,10 +129,14 @@ def seg_probe(seg_url, ua, ref):
     try:
         req = urllib.request.Request(seg_url, headers={"User-Agent": ua or UA, "Range": "bytes=0-400000"})
         data = urllib.request.urlopen(req, timeout=12).read()
-        open("/tmp/seg.ts", "wb").write(data)
-        r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0",
-                            "-show_entries", "stream=width,height", "-of", "csv=p=0", "/tmp/seg.ts"],
-                           capture_output=True, text=True, timeout=20)
+        import tempfile, os
+        fd, _path = tempfile.mkstemp(suffix=".ts"); os.write(fd, data); os.close(fd)
+        try:
+            r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0",
+                                "-show_entries", "stream=width,height", "-of", "csv=p=0", _path],
+                               capture_output=True, text=True, timeout=20)
+        finally:
+            os.unlink(_path)
         m = re.search(r'(\d{3,5}),(\d{3,5})', r.stdout)
         if m:
             w, h = int(m.group(1)), int(m.group(2))
@@ -216,6 +246,7 @@ def _category_of(nm, url):
     return CAT_INDEX_AR.get(raw.strip().lower(), "عامة")
 
 def _base(nm):
+    nm = re.sub(r"\s*\|\d{3,4}P\|(HD)?\s*$", "", nm)
     return re.sub(r"\s*\(\d{3,4}p\)\s*$", "", nm).strip().lower()
 
 GROUP_RANK = ['beIN Sports', 'Alkass', 'SKY Italie', 'رياضة', 'MBC', 'شاهد', 'OSN', 'Rotana', 'beIN', 'أفلام', 'مسلسلات ودراما', 'وثائقيات واكتشاف', 'أطفال', 'أخبار', 'الجزيرة', 'الشرق', 'موسيقى وطرب', 'طبخ ومنزل', 'سفر وسياحة', 'ترفيه', 'ثقافة وتعليم', 'دينية', 'عامة', 'رياضية كردية', 'قنوات للتجربة على التلفزيون']
@@ -448,6 +479,7 @@ PIN_OVERRIDE = {
 }
 
 def _base(nm):
+    nm = re.sub(r"\s*\|\d{3,4}P\|(HD)?\s*$", "", nm)
     return re.sub(r"\s*\(\d{3,4}p\)\s*$", "", nm).strip().lower()
 SHAHID_CATS = {
  "أفلام": {"aflam", "movies action", "movies thriller", "mbc bollywood", "mbc max", "rotana cinema ksa", "rotana cinema egypt", "rotana classic", "rotana+"},
@@ -470,11 +502,15 @@ def shahid_group(nm, url):
             return "شاهد | " + g
     return "شاهد | عامة وأخبار"
 out = ["#EXTM3U"]
+_unmeasured = [r for r in kept if not r[2]]
+if _unmeasured:
+    with ThreadPoolExecutor(max_workers=15) as _ex:
+        _probed = list(_ex.map(lambda r: probe_p(r[1]), _unmeasured))
+    _pmap = {r[1]: pp for r, pp in zip(_unmeasured, _probed)}
+    kept = [(nm, url, p or _pmap.get(url, 0), logo) for nm, url, p, logo in kept]
 for nm, url, p, logo in kept:
-    tag = f" HD ({p}p)" if p and p >= 720 else (f" ({p}p)" if p else "")
-    if nm.rstrip().endswith(str(p)) or f"|{p}P|" in nm: tag = ""  # name already carries the resolution
     la = f' tvg-logo="{logo}"' if logo else ''
-    out.append(f'#EXTINF:-1{la} group-title="{classify_group(nm, url)}",{nm}{tag}')
+    out.append(f'#EXTINF:-1{la} group-title="{classify_group(nm, url)}",{fmt_name(nm, p)}')
     out.append(url)
 SHAHID_EXTRA = [
  ("MBC 4 (1080p)", "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8", "https://i.imgur.com/BcXASJp.png"),
@@ -488,7 +524,7 @@ _kept_names = {re.sub(r"\s*\(\d{3,4}p\)\s*$", "", n).lower() for n, _, _, _ in k
 for nm, u, lg in SHAHID_EXTRA:
     if re.sub(r"\s*\(\d{3,4}p\)\s*$", "", nm).lower() in _kept_names: continue
     la = f' tvg-logo="{lg}"' if lg else ''
-    disp = re.sub(r"\s*\((\d{3,4})p\)$", lambda m: f" HD ({m.group(1)}p)" if int(m.group(1)) >= 720 else m.group(0), nm)
+    disp = fmt_name(nm)
     out.append(f'#EXTINF:-1{la} group-title="{classify_group(nm, u)}",{disp}')
     out.append(u)
 FAMILY_EXTRA = [
@@ -497,12 +533,12 @@ FAMILY_EXTRA = [
 for nm, u, lg in FAMILY_EXTRA:
     if re.sub(r"\s*\(\d{3,4}p\)\s*$", "", nm).lower() in _kept_names: continue
     la = f' tvg-logo="{lg}"' if lg else ''
-    disp = re.sub(r"\s*\((\d{3,4})p\)$", lambda m: f" HD ({m.group(1)}p)" if int(m.group(1)) >= 720 else m.group(0), nm)
+    disp = fmt_name(nm)
     out.append(f'#EXTINF:-1{la} group-title="{classify_group(nm, u)}",{disp}')
     out.append(u)
 for nm, u, ref in EXTRA_PINS:
     attr = f' http-referrer="{ref}"' if ref else ''
-    out.append(f'#EXTINF:-1{attr} group-title="رياضية كردية",{nm}')
+    out.append(f'#EXTINF:-1{attr} group-title="رياضية كردية",{fmt_name(nm, probe_p(u, ref=ref or None))}')
     if ref: out.append(f'#EXTVLCOPT:http-referrer={ref}')
     out.append(u)
 EXTRA_PIN_UA = [
@@ -520,19 +556,19 @@ _pin_names = {clean(e["name"]).lower() for e in pinned}
 for nm, u, lg in SHAHID_TVCHECK:
     if nm.lower() in _pin_names: continue
     la = f' tvg-logo="{lg}"' if lg else ''
-    out.append(f'#EXTINF:-1{la} group-title="{classify_group(nm, u)}",{nm}')
+    out.append(f'#EXTINF:-1{la} group-title="{classify_group(nm, u)}",{fmt_name(nm, probe_p(u))}')
     out.append(u)
 for nm, u, lg in MBC_DEAD:
     _k = re.sub(r"\s*(hd\s*)?\d{3,4}\s*$", "", nm.lower())
     if _k in _kept_names: continue
     la = f' tvg-logo="{lg}"' if lg else ''
-    out.append(f'#EXTINF:-1{la} group-title="قنوات للتجربة على التلفزيون",{nm}')
+    out.append(f'#EXTINF:-1{la} group-title="قنوات للتجربة على التلفزيون",{fmt_name(nm)}')
     out.append(u)
 for e in pinned:
     _lg = e.get("logo")
     _la = f' tvg-logo="{_lg}"' if _lg else ''
     _fu = PIN_OVERRIDE.get(clean(e["name"]).lower(), e["url"])
-    out.append(f'#EXTINF:-1{_la} group-title="{classify_group(clean(e['name']), _fu) if ("shahid.net" in _fu or "edgenextcdn.net" in _fu) else "قنوات للتجربة على التلفزيون"}",{clean(e["name"])}')
+    out.append(f'#EXTINF:-1{_la} group-title="{classify_group(clean(e['name']), _fu) if ("shahid.net" in _fu or "edgenextcdn.net" in _fu) else "قنوات للتجربة على التلفزيون"}",{fmt_name(clean(e["name"]), probe_p(_fu, e.get("ua"), e.get("ref")))}')
     out.append(_fu)
 # group-logo must be the channel's OWN logo, never the first logo of its
 # group (that copied Ch4Teen Documentary's logo onto Nat Geo Wild).
