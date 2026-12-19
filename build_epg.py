@@ -182,7 +182,35 @@ ALIASES = {
     "bein movies 4 family": "beINMovies4Family.qa@SD",
     "bein series 1": "beINSeries1.qa@SD",
     "bein series 2": "beINSeries2.qa@SD",
+    # SKY Italie (2026-12-19, EPGShare IT1 = guidatv.sky.it guide).
+    # Hussein: EPG for ALL Sky channels, Arabic now/next/upcoming.
+    # Any future Sky channel matches IT1 by display name automatically;
+    # add an alias here only if its name differs.
+    "sky sport uno": "Sky.Sport.Uno.it",
+    "sky sport calcio": "Sky.Sport.Calcio.it",
+    "sky sport max": "Sky.Sport.Max.it",
+    "sky sport moto gp": "Sky.Sport.MotoGP.it",
+    "sky sport tennis": "Sky.Sport.Tennis.it",
+    "sky sport nba": "Sky.Sport.NBA.it",
+    "sky cinema due": "Sky.Cinema.Due.it",
+    "sky cinema action": "Sky.Cinema.Action.it",
+    "sky cinema collection": "Sky.Cinema.Collection.it",
+    "sky cinema comedy": "Sky.Cinema.Comedy.it",
+    "sky cinema drama": "Sky.Cinema.Drama.it",
+    "sky cinema family": "Sky.Cinema.Family.it",
+    "sky cinema suspense": "Sky.Cinema.Suspense.it",
+    "sky serie": "Sky.Serie.it",
+    "sky crime": "Sky.Crime.it",
+    "sky documentaries": "Sky.Documentaries.it",
+    "sky investigation": "Sky.Investigation.it",
+    "sky arte": "Sky.Arte.it",
 }
+# Sky Primafila (PPV): checked 2026-12-19 in EPGShare IT1, epg.pw IT and
+# the guidatv.sky.it guide behind IT1 - NO published guide exists, so no
+# schedule is fabricated. Ids are stamped anyway so they auto-fill the
+# day a guide starts publishing them (same pattern as Alkass 9/10).
+PENDING_IDS = {f"sky primafila {n}": f"Sky.Primafila.{n}.it"
+               for n in (1, 2, 4, 5, 10, 11, 12, 14)}
 
 
 
@@ -452,6 +480,14 @@ def main():
                "Animal.Planet.cz", "BBC.Earth.ENG.cz",
                "Discovery.Investigation.fr", "National.Geographic.Wild.cz",
                "Viasat.Nature.cz", "Asharq.Documentary.HD.ae",
+               # SKY Italie: Arabic now/next/upcoming priority
+               "Sky.Sport.Uno.it", "Sky.Sport.Calcio.it", "Sky.Sport.Max.it",
+               "Sky.Sport.MotoGP.it", "Sky.Sport.Tennis.it", "Sky.Sport.NBA.it",
+               "Sky.Cinema.Due.it", "Sky.Cinema.Action.it",
+               "Sky.Cinema.Collection.it", "Sky.Cinema.Comedy.it",
+               "Sky.Cinema.Drama.it", "Sky.Cinema.Family.it",
+               "Sky.Cinema.Suspense.it", "Sky.Serie.it", "Sky.Crime.it",
+               "Sky.Documentaries.it", "Sky.Investigation.it", "Sky.Arte.it",
                "Asharq.Discovery.HD.ae", "Nat.Geo.Abu.Dhabi.HD.ae"}
     # Priority: now/next programme of EVERY channel first (title+desc),
     # then documentary channels, then all titles by start time, then
@@ -528,6 +564,13 @@ def main():
             ln = lines[i]
         if "tvg-logo=" not in ln and icons.get(cid):
             lines[i] = ln.replace("#EXTINF:-1", f'#EXTINF:-1 tvg-logo="{icons[cid]}"', 1)
+    # stamp pending ids (Primafila) so a future guide auto-fills them
+    for i, name in entries:
+        if i in matched:
+            continue
+        pid = PENDING_IDS.get(norm(re.sub(r"^\d+\.\s*", "", name)))
+        if pid and "tvg-id=" not in lines[i]:
+            lines[i] = lines[i].replace("#EXTINF:-1", f'#EXTINF:-1 tvg-id="{pid}"', 1)
     # ---- high-res logo overrides (self-hosted in this repo) ----
     try:
         lmap = {norm(k): v for k, v in json.load(open("logos_map.json", encoding="utf-8")).items()}
