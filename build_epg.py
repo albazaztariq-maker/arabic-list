@@ -66,7 +66,7 @@ ALIASES = {
     "alkass nine": "Alkass_9_AR.bein", "alkass ten": "Alkass_10_AR.bein",
     "aljazeera": "AlJazeera.Arabic.net",
     "nat geo czech 1080": "National.Geographic.HD.cz",
-    "nat geo wild": "76783",
+    "nat geo wild": "National.Geographic.Wild.cz",
     "nat geo abu dhabi": "Nat.Geo.Abu.Dhabi.HD.ae",
     "mbc action": "MBC.Action.ae",
     "mbc 2 1080": "MBC.2.ae",
@@ -85,17 +85,20 @@ ALIASES = {
     "viasat nature": "Viasat.Nature.cz",
     "animaux": "Animaux.fr",
     "ushuaia": "Ushuaia.TV.fr",
-    # Bulgarian documentary feeds (2026-12-19, names carry |1080P|HD /
-    # |576P| per Hussein's naming rule, no "Bulgaria"): no BG guide in
-    # EPGShare, matched to the same network's published CZ guide and
-    # translated to Arabic; schedule timing may differ from the BG feed.
-    "nat geo 1080p": "National.Geographic.HD.cz",
-    "discovery 1080p": "Discovery.Channel.cz",
-    "animal planet 1080p": "Animal.Planet.cz",
-    "history 1080p": "History.Channel.cz",
-    "h2 1080p": "History2.cz",
-    "nat geo wild 576p": "National.Geographic.Wild.cz",
-    "id 576p": "ID.cz",
+    # Czech documentary feeds (2026-12-20, replacing the Bulgarian
+    # ones; names carry |1080P|HD per Hussein's naming rule, norm()
+    # strips the suffix): matched to the published CZ guide (CZ1),
+    # translated to Arabic now/next/upcoming.
+    "nat geo": "National.Geographic.HD.cz",
+    "discovery": "Discovery.Channel.cz",
+    "animal planet": "Animal.Planet.cz",
+    "history": "History.Channel.cz",
+    "h2": "History2.cz",
+    "id": "ID.cz",
+    "viasat explore": "Viasat.Explore.cz",
+    "viasat history": "Viasat.History.cz",
+    "spektrum": "Spektrum.cz",
+    "love nature": "Love.Nature.cz",
     # ---- 2026-12-19: full-guide expansion (verified ids, programmes > 0) ----
     # beIN Sports Arabic guides (BEIN1) + Turkish feeds (TR1)
     "bein sports 1": "beIN_SPORTS1_DIGITAL_Mono_AR.bein",
@@ -492,7 +495,8 @@ def main():
                "Animal.Planet.cz", "BBC.Earth.ENG.cz",
                "Discovery.Investigation.fr", "National.Geographic.Wild.cz",
                "Discovery.Channel.cz", "History.Channel.cz", "History2.cz",
-               "ID.cz",
+               "ID.cz", "Viasat.Explore.cz", "Viasat.History.cz",
+               "Spektrum.cz", "Love.Nature.cz",
                "Viasat.Nature.cz", "Asharq.Documentary.HD.ae",
                # SKY Italie: Arabic now/next/upcoming priority
                "Sky.Sport.Uno.it", "Sky.Sport.Calcio.it", "Sky.Sport.Max.it",
