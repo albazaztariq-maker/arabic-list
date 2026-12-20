@@ -446,8 +446,10 @@ def group_sort_key(nm, url, p=0):
         return (gr, g, 1, 99, 0, -p, nm.lower())
     if g == "وثائقيات واكتشاف":
         # Hussein, 2026-12-20: Animaux is always the first channel in
-        # وثائقيات واكتشاف, ahead of higher-resolution documentary feeds.
-        return (gr, g, 0 if _base(nm) == "animaux" else 1, 0, 0, -p, nm.lower())
+        # وثائقيات واكتشاف and Ushuaia TV directly under it (2nd),
+        # ahead of higher-resolution documentary feeds.
+        _doc_rank = {"animaux": 0, "ushuaia tv": 1}.get(_base(nm), 2)
+        return (gr, g, _doc_rank, 0, 0, -p, nm.lower())
     return (gr, g, 0, 0, 0, -p, nm.lower())
 
 _load_lookups()
@@ -661,6 +663,11 @@ kept = [(nm, url, p, BEIN_TURK_LOGOS.get(clean(nm).lower(), logo)) for nm, url, 
 # background. Use the white/blue BBC Earth logo as PNG so it displays.
 BBC_EARTH_LOGO = "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/BBC_Earth.svg/500px-BBC_Earth.svg.png"
 kept = [(nm, url, p, BBC_EARTH_LOGO if clean(nm).lower().startswith("bbc earth") else logo) for nm, url, p, logo in kept]
+# Discovery Channel icon pinned 2026-12-20 at Hussein's report: source
+# logo is solid black on transparent, invisible on TiviMate's dark
+# background. Use the white Discovery logo PNG so it displays.
+DISCOVERY_LOGO = "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/discovery-channel-us.png"
+kept = [(nm, url, p, DISCOVERY_LOGO if clean(nm).lower().startswith("discovery channel") else logo) for nm, url, p, logo in kept]
 kept.sort(key=lambda r: group_sort_key(r[0], r[1], r[2]))
 PIN_OVERRIDE = {
  "rotana cinema egypt": "https://shls-rotanacinema-egy-prod-dub.shahid.net/out/v1/c39c0ecbcbdb46e890e91106776397a8/index.m3u8",
