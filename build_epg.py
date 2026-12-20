@@ -39,6 +39,7 @@ SOURCES = [
     "https://epgshare01.online/epgshare01/epg_ripper_IL1.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_SE1.xml.gz",  # Kanal 5/9 Sweden
     "https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz",  # Polsat Viasat PL docs
+    "https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz",  # Swiss Carac/SRF/blue Zoom
     # OSN official schedule via iptv-org osn.com grabber (rebuilt 12h)
     "https://raw.githubusercontent.com/bknbauer/amwaj-epg/main/osn.com.xml",
     # beIN entertainment (Drama/Movies/Series/Gourmet) via bein.com grabber
@@ -244,6 +245,11 @@ ALIASES = {
     "v sport golf": "[VGOLFHD].V.Sport.Golf.HD.se",
     "kanal 5 sweden": "[KANL5HD].KANAL.5.HD.se",
     "kanal 9": "[KANAL9H].Kanal.9.HD.se",
+    # Swiss additions (2026-12-20, EPGShare CH1 ids verified with
+    # programmes: CARAC.1 111, SRF.zwei 93, blue.Zoom.D 99)
+    "carac 1": "CARAC.1.ch",
+    "srf zwei": "SRF.zwei.ch",
+    "blue zoom d": "blue.Zoom.D.ch",
 }
 # Sky Primafila (PPV): checked 2026-12-19 in EPGShare IT1, epg.pw IT and
 # the guidatv.sky.it guide behind IT1 - NO published guide exists, so no
@@ -559,7 +565,9 @@ def main():
                "Asharq.Discovery.HD.ae", "Nat.Geo.Abu.Dhabi.HD.ae",
                # CANAL+ box: Arabic now/next/upcoming priority
                "CANAL+FOOT.fr", "CANAL+SPORT.fr", "CANAL+SPORT360.fr",
-               "Canal+.Sport.cz", "Canal+.Sport.2.cz", "CANAL+DOCS.fr"}
+               "Canal+.Sport.cz", "Canal+.Sport.2.cz", "CANAL+DOCS.fr",
+               # Swiss additions: Arabic now/next/upcoming priority
+               "CARAC.1.ch", "SRF.zwei.ch", "blue.Zoom.D.ch"}
     # Priority: now/next programme of EVERY channel first (title+desc),
     # then documentary channels, then all titles by start time, then
     # descriptions by start time. So even when translation quota runs
