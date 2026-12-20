@@ -337,7 +337,9 @@ def _sky_section(nm):
 # (classify_group + PICK) with its logo and Arabic-translated EPG.
 # PNG logos only (2026-12-20): SVG tvg-logos may not render in TiviMate,
 # same fix as beIN Sports Turk. All verified 200 image/png.
-_CANAL_LOGO_SPORT = "https://static.wikia.nocookie.net/logopedia/images/2/25/Canal%2B_Sport_2023.svg/revision/latest/scale-to-width-down/512?cb=20230901182304&format=png"
+# Wikia logo URL returned 403 on 2026-12-20 (icon not showing), so the
+# CZ channel uses the same CANAL+ SPORT brand PNG from tv-logos.
+_CANAL_LOGO_SPORT = "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/canal-plus-sport-fr.png"
 # 2026-12-20 fix: Hussein reported Canal+ Foot stopped and its icon
 # not showing. The old unit/canal_foot feed had degraded to a broken
 # audio-only / tiny-segment playlist; replaced with the iptv-org France
