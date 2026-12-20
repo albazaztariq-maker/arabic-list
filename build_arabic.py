@@ -362,9 +362,9 @@ CANAL_PLUS = [
  ("Canal+ Sport 2 CZ", "http://edge01.cdn.omxx.net/live/cz/cz/unit/canal_plus_sport_2/index.m3u8", 1080, "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/canal-plus-sport-2-cz.png"),
  # 2026-12-20: Hussein approved adding Canal+ Docs (France,
  # documentary) to the CANAL+ box. Frame-verified logo/content
- # matching its guide; measured 1280x720 so |720P|HD (not 1080P).
+ # matching its guide; stream declares 1920x1080, |1080P|HD.
  # PNG logo from iptv-org France entry, verified loading.
- ("Canal+ Docs", "http://edge01.cdn.omxx.net/live/fr/fr/unit/canala_docs_hd/index.m3u8", 720, "https://i.imgur.com/WFXhE8f.png"),
+ ("Canal+ Docs", "http://edge01.cdn.omxx.net/live/fr/fr/unit/canala_docs_hd/index.m3u8", 1080, "https://i.imgur.com/WFXhE8f.png"),
 ]
 CANAL_ORDER = {nm.lower(): i for i, (nm, _u, _p, _l) in enumerate(CANAL_PLUS)}
 CANAL_EXCLUDE = {"canal+ sport 360",
