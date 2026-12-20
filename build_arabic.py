@@ -630,6 +630,11 @@ BEIN_TURK_LOGOS = {
  "bein sports 3 turk": "https://static.wikia.nocookie.net/logopedia/images/5/53/BeIN_Sports_3_2017_Rectangle.png/revision/latest/scale-to-width-down/512?cb=20251213114000&format=png",
 }
 kept = [(nm, url, p, BEIN_TURK_LOGOS.get(clean(nm).lower(), logo)) for nm, url, p, logo in kept]
+# BBC Earth icon pinned 2026-12-20 at Hussein's report: source logo
+# (BBC_Earth_2023) is near-black dark green, invisible on TiviMate's dark
+# background. Use the white/blue BBC Earth logo as PNG so it displays.
+BBC_EARTH_LOGO = "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/BBC_Earth.svg/500px-BBC_Earth.svg.png"
+kept = [(nm, url, p, BBC_EARTH_LOGO if clean(nm).lower().startswith("bbc earth") else logo) for nm, url, p, logo in kept]
 kept.sort(key=lambda r: group_sort_key(r[0], r[1], r[2]))
 PIN_OVERRIDE = {
  "rotana cinema egypt": "https://shls-rotanacinema-egy-prod-dub.shahid.net/out/v1/c39c0ecbcbdb46e890e91106776397a8/index.m3u8",
