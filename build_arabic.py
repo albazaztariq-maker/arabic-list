@@ -100,7 +100,18 @@ def parse(text):
                     i += 1
                 elif l2.strip() == "" or l2.startswith("#"): i += 1
                 else: url = l2.strip(); i += 1; break
-            if url: out.append({"name": name, "url": url, "ua": ua, "ref": ref, "logo": logo, "group": group})
+            if url:
+                # 2026-12-20 peak outage: edge01.cdn.omxx.net returns 403
+                # (Mozilla/player UA) for every omxx channel incl. beIN
+                # Sports/SKY Italie/CANAL+/V Sport during matches, while
+                # edge02 serves all 215/215 (63/63 in those four groups,
+                # 3 rounds + advancing segments). Hussein approved the
+                # switch if stable at peak. Rewrite at ingestion so the
+                # daily rebuild tests/publishes edge02, not dead edge01.
+                # Risk: edge02 previously stopped on his TV for Sky Sport
+                # Uno; his on-TV verdict decides, revert = remove this.
+                url = url.replace("edge01.cdn.omxx.net", "edge02.cdn.omxx.net")
+                out.append({"name": name, "url": url, "ua": ua, "ref": ref, "logo": logo, "group": group})
         else: i += 1
     return out
 
@@ -356,15 +367,15 @@ _CANAL_LOGO_SPORT = "https://raw.githubusercontent.com/tv-logo/tv-logos/main/cou
 # returns. The other three were frame-verified the same night
 # (CANAL+ SPORT, CANAL+ SPORT CZ promo, CANAL+ SPORT 2), all 1080P.
 CANAL_PLUS = [
- ("Canal+ Foot", "http://edge01.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8", 1080, "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/canal-plus-foot-fr.png"),
- ("Canal+ Sport", "http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_sport/index.m3u8", 1080, "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/canal-plus-sport-fr.png"),
- ("Canal+ Sport CZ", "http://edge01.cdn.omxx.net/live/cz/cz/unit/canal_plus_sport_1/index.m3u8", 1080, _CANAL_LOGO_SPORT),
- ("Canal+ Sport 2 CZ", "http://edge01.cdn.omxx.net/live/cz/cz/unit/canal_plus_sport_2/index.m3u8", 1080, "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/canal-plus-sport-2-cz.png"),
+ ("Canal+ Foot", "http://edge02.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8", 1080, "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/canal-plus-foot-fr.png"),
+ ("Canal+ Sport", "http://edge02.cdn.omxx.net/live/fr/fr/unit/canal_sport/index.m3u8", 1080, "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/canal-plus-sport-fr.png"),
+ ("Canal+ Sport CZ", "http://edge02.cdn.omxx.net/live/cz/cz/unit/canal_plus_sport_1/index.m3u8", 1080, _CANAL_LOGO_SPORT),
+ ("Canal+ Sport 2 CZ", "http://edge02.cdn.omxx.net/live/cz/cz/unit/canal_plus_sport_2/index.m3u8", 1080, "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/canal-plus-sport-2-cz.png"),
  # 2026-12-20: Hussein approved adding Canal+ Docs (France,
  # documentary) to the CANAL+ box. Frame-verified logo/content
  # matching its guide; stream declares 1920x1080, |1080P|HD.
  # PNG logo from iptv-org France entry, verified loading.
- ("Canal+ Docs", "http://edge01.cdn.omxx.net/live/fr/fr/unit/canala_docs_hd/index.m3u8", 1080, "https://i.imgur.com/WFXhE8f.png"),
+ ("Canal+ Docs", "http://edge02.cdn.omxx.net/live/fr/fr/unit/canala_docs_hd/index.m3u8", 1080, "https://i.imgur.com/WFXhE8f.png"),
 ]
 CANAL_ORDER = {nm.lower(): i for i, (nm, _u, _p, _l) in enumerate(CANAL_PLUS)}
 CANAL_EXCLUDE = {"canal+ sport 360",
@@ -389,11 +400,11 @@ def _is_canal_plus(nm):
 # logo and Arabic-translated EPG. Ultra HD excluded: feed is a looping
 # test card with no channel identity (frame-checked 2026-12-20).
 V_SPORT = [
- ("V Sport Football", "http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_football/index.m3u8", 720, "http://dtil.tmsimg.com/assets/s77730_ll_h15_aa.png?w=360&h=270"),
- ("V Sport Extra", "http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_extra/index.m3u8", 1080, "http://dtil.tmsimg.com/assets/s98543_ll_h15_ac.png?w=360&h=270"),
- ("V Sport Motor", "http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_motor/index.m3u8", 540, "https://i.imgur.com/zspl8AY.png"),
- ("V Sport Vinter", "http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_vinter/index.m3u8", 1080, "https://i.imgur.com/1vtjktv.png"),
- ("V Sport Golf", "http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_golf/index.m3u8", 540, "https://i.imgur.com/wCw8Pmz.png"),
+ ("V Sport Football", "http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_football/index.m3u8", 720, "http://dtil.tmsimg.com/assets/s77730_ll_h15_aa.png?w=360&h=270"),
+ ("V Sport Extra", "http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_extra/index.m3u8", 1080, "http://dtil.tmsimg.com/assets/s98543_ll_h15_ac.png?w=360&h=270"),
+ ("V Sport Motor", "http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_motor/index.m3u8", 540, "https://i.imgur.com/zspl8AY.png"),
+ ("V Sport Vinter", "http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_vinter/index.m3u8", 1080, "https://i.imgur.com/1vtjktv.png"),
+ ("V Sport Golf", "http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_golf/index.m3u8", 540, "https://i.imgur.com/wCw8Pmz.png"),
 ]
 V_SPORT_ORDER = {nm.lower(): i for i, (nm, _u, _p, _l) in enumerate(V_SPORT)}
 V_SPORT_EXCLUDE = {"v sport ultra hd", "v sport ultra"}
@@ -535,10 +546,10 @@ SHAHID = {
 }
 # MBC Action omxx (frame-verified real 2026-12-18, MBC ACTION logo)
 if not any("mbc action" in n.lower() for n,_,_,_ in kept):
-    kept.append(("MBC Action", "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_action/index.m3u8", 1080, "https://i.imgur.com/OWZAghw.png"))
+    kept.append(("MBC Action", "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_action/index.m3u8", 1080, "https://i.imgur.com/OWZAghw.png"))
 # beIN Sports 2 France (omxx, frame-verified real 2026-12-18: Man City match, beIN SPORTS 2 logo)
 if not any("france" in n.lower() and "2" in n for n,_,_,_ in kept):
-    kept.append(("beIN Sports 2 France", "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fr_hd/index.m3u8", 1080, "https://i.imgur.com/vUJZSvs.png"))
+    kept.append(("beIN Sports 2 France", "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fr_hd/index.m3u8", 1080, "https://i.imgur.com/vUJZSvs.png"))
 # Viasat Nature HD (iptv-org Czech feed, frame-verified 2026-12-18: VIASAT NATURE logo, 1920x1080)
 if not any("viasat nature" in n.lower() for n,_,_,_ in kept):
     kept.append(("Viasat Nature", "http://88.212.15.50/live/test_viasat_nature_atk_tv/playlist.m3u8", 1080, "https://i.imgur.com/ousRqqD.png"))
@@ -611,8 +622,8 @@ kept.extend(_PL_DOCS)
 # than the documentary channels he already has.
 _CH_CHANNELS = [
  ("Carac 1 |1080P|HD", "https://edge13.vedge.infomaniak.com/livecast/ik:event/manifest.m3u8", 1080, "https://i.imgur.com/TSc35U6.png"),
- ("SRF zwei |1080P|HD", "http://edge01.cdn.omxx.net/live/ch/ch/unit/srf_zwei/index.m3u8", 1080, "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/switzerland/srf-zwei-ch.png"),
- ("blue Zoom D |1080P|HD", "http://edge01.cdn.omxx.net/live/ch/ch/unit/blue_zoom/index.m3u8", 1080, "https://services.sg101.prd.sctv.ch/content/images/tv/channel/c1a69c87-3920-3200-7048-4ea5d91389cc_W90.png"),
+ ("SRF zwei |1080P|HD", "http://edge02.cdn.omxx.net/live/ch/ch/unit/srf_zwei/index.m3u8", 1080, "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/switzerland/srf-zwei-ch.png"),
+ ("blue Zoom D |1080P|HD", "http://edge02.cdn.omxx.net/live/ch/ch/unit/blue_zoom/index.m3u8", 1080, "https://services.sg101.prd.sctv.ch/content/images/tv/channel/c1a69c87-3920-3200-7048-4ea5d91389cc_W90.png"),
 ]
 _ch_urls = {u for _n, u, _p, _l in _CH_CHANNELS}
 _ch_names = {n.lower() for n, _u, _p, _l in _CH_CHANNELS}
@@ -629,8 +640,9 @@ for _nm, _slug, _p, _lg in SKY_ITALIE:
     # public live source exists (iptv-org carries only this omxx feed).
     # Both edge01/edge02 playlists advance and frame-verify the real
     # sky sport uno logo from here, but edge02 does not play on his TV
-    # in Basra, so keep the canonical edge01 route for Uno.
-    _host = "edge01"
+    # in Basra; BUT 2026-12-20 edge01 went 403 for all omxx at peak
+    # and Hussein approved edge02 if stable, so Uno moves too (risk noted).
+    _host = "edge02"
     kept.append((_nm, f"http://{_host}.cdn.omxx.net/live/it/it/unit/{_slug}/index.m3u8", _p, _lg))
 # CANAL+ pinned set: exact ordered box; future new Canal+ channels from
 # the pool stay and sort after the pinned channels automatically,
