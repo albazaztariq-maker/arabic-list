@@ -577,6 +577,18 @@ kept = [r for r in kept if r[1] not in _cz_urls and r[1] not in _BG_DOC_URLS
         and not (re.match(r"nat geo wild( hd)?$", r[0].lower()))
         and not ("bulgaria" in r[0].lower() and re.search(r"nat geo|national geographic|discovery|animal planet|history", r[0], re.I))]
 kept.extend(_CZ_DOCS)
+# Polish Viasat documentary additions (Hussein approved 2026-12-20,
+# frame-verified: viasat polsat HISTORY / viasat CLASSIC EXPLORE logos,
+# 1920x1080 / 1280x720). Force-included in وثائقيات واكتشاف with logos;
+# Arabic EPG from published PL1 guide in build_epg.py.
+_PL_DOCS = [
+ ("Polsat Viasat History |1080P|HD", "http://185.227.34.179:8080/polsat-viasat-history-hd/index.m3u8", 1080, "https://i.imgur.com/X16UGUf.png"),
+ ("Viasat Explore Classic |720P|HD", "https://da9c49fa.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLXBsX1ZpYXNhdEV4cGxvcmVfSExT/playlist.m3u8", 720, "https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/1f51bd5f-5c9a-486d-8720-800de7f73129-width200-quality90.jpeg"),
+]
+_pl_urls = {u for _n, u, _p, _l in _PL_DOCS}
+_pl_names = {n.lower() for n, _u, _p, _l in _PL_DOCS}
+kept = [r for r in kept if r[1] not in _pl_urls and r[0].lower() not in _pl_names]
+kept.extend(_PL_DOCS)
 # SKY Italie pinned set: replace any scattered Sky copies with the exact
 # ordered box; future new Sky channels from the pool stay and sort into
 # their section automatically.
