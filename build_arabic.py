@@ -17,7 +17,7 @@ SOURCES = {
 # (force-included below like Viasat Nature, with logos). ANY new channel
 # added in future must carry its logo icon (tvg-logo) and its EPG must be
 # translated to Arabic (now/next/upcoming) - see build_epg.py priority.
-PICK = re.compile(r"abu dhabi|dubai|sharqiya|rotana|\bosn\b|star action|nat geo|national geographic|animaux|ushuaia|sky (sport|cinema|primafila|serie|crime|documentaries|investigation|arte|atlantic|nature|adventure|voices|uno\b)|canal\+ (sport|foot|docs)|v sport", re.I)
+PICK = re.compile(r"abu dhabi|dubai|sharqiya|rotana|\bosn\b|star action|nat geo|national geographic|animaux|ushuaia|sky (sport|cinema|primafila|serie|crime|documentaries|investigation|arte|atlantic|nature|adventure|voices|uno\b)|canal\+ (sport|foot|docs)|v sport|carac 1|srf zwei|blue zoom", re.I)
 # Always include (fail from GitHub servers, Gulf-geo) - judged on the user's TV
 PINNED = ["abu dhabi tv","abu dhabi sports 1","abu dhabi sports 2","dubai tv","dubai one",
           "dubai sports 1","dubai sports 2","dubai sports 3","dubai racing 1","dubai racing 2",
@@ -25,7 +25,7 @@ PINNED = ["abu dhabi tv","abu dhabi sports 1","abu dhabi sports 2","dubai tv","d
           "al-sharqiya news","al-sharqiya","al sharqiya",
           "rotana cinema egypt","rotana comedy","rotana drama","rotana khalijia",
           "rotana cinema egypt","rotana comedy","rotana drama","rotana khalijia", "national geographic abu dhabi"]
-SPECIAL = re.compile(r"v sport|canal\+ (sport|foot)|sky (sport|cinema|primafila|serie|crime|documentaries|investigation|arte)|rotana|\bosn\b|star action|nrt|bbc earth|nat geo|national geographic|animal planet|travel channel|food network|hgtv|\btlc\b|cartoon network|\btcm\b|sudan|tayba|mcm top|cinema 1", re.I)  # kept from 540p up / unmeasured
+SPECIAL = re.compile(r"v sport|canal\+ (sport|foot)|sky (sport|cinema|primafila|serie|crime|documentaries|investigation|arte)|rotana|\bosn\b|star action|nrt|bbc earth|nat geo|national geographic|animal planet|travel channel|food network|hgtv|\btlc\b|cartoon network|\btcm\b|sudan|tayba|mcm top|cinema 1|carac 1|srf zwei|blue zoom", re.I)  # kept from 540p up / unmeasured
 
 _country_by_url = {}
 _country_by_name = {}
@@ -407,6 +407,10 @@ def classify_group(nm, url):
     if _is_sky_italie(nm): return "SKY Italie"
     if _is_canal_plus(nm): return "CANAL+"
     if _is_v_sport(nm): return "V Sport"
+    # Swiss additions (Hussein, 2026-12-20): Carac 1 films -> أفلام,
+    # SRF zwei + blue Zoom D sport -> رياضة (names carry no category word)
+    if _base(nm) == "carac 1": return "أفلام"
+    if _base(nm) in {"srf zwei", "blue zoom d"}: return "رياضة"
     if re.search(r"bein sports", n): return "beIN Sports"
     if re.search(r"\bbein\b", n): return "beIN"
     if "alkass" in n: return "Alkass"
@@ -593,6 +597,24 @@ _pl_urls = {u for _n, u, _p, _l in _PL_DOCS}
 _pl_names = {n.lower() for n, _u, _p, _l in _PL_DOCS}
 kept = [r for r in kept if r[1] not in _pl_urls and r[0].lower() not in _pl_names]
 kept.extend(_PL_DOCS)
+# Swiss additions (Hussein, 2026-12-20): Carac 1 (French films,
+# iptv-org CH Infomaniak feed) -> أفلام; SRF zwei (live sport) and
+# blue Zoom D (football), omxx CH feeds -> رياضة. All frame-verified
+# 2026-12-20 with channel logos on screen, playlists measured
+# 1920x1080. Force-included with PNG logos (verified 200 image/png);
+# Arabic EPG from the published CH1 guide in build_epg.py.
+# SRF info NOT added: German news/documentaries, lower value for him
+# than the documentary channels he already has.
+_CH_CHANNELS = [
+ ("Carac 1 |1080P|HD", "https://edge13.vedge.infomaniak.com/livecast/ik:event/manifest.m3u8", 1080, "https://i.imgur.com/TSc35U6.png"),
+ ("SRF zwei |1080P|HD", "http://edge01.cdn.omxx.net/live/ch/ch/unit/srf_zwei/index.m3u8", 1080, "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/switzerland/srf-zwei-ch.png"),
+ ("blue Zoom D |1080P|HD", "http://edge01.cdn.omxx.net/live/ch/ch/unit/blue_zoom/index.m3u8", 1080, "https://services.sg101.prd.sctv.ch/content/images/tv/channel/c1a69c87-3920-3200-7048-4ea5d91389cc_W90.png"),
+]
+_ch_urls = {u for _n, u, _p, _l in _CH_CHANNELS}
+_ch_names = {n.lower() for n, _u, _p, _l in _CH_CHANNELS}
+kept = [r for r in kept if r[1] not in _ch_urls and r[0].lower() not in _ch_names
+        and _base(r[0]) not in {"carac 1", "srf zwei", "blue zoom d", "blue zoom"}]
+kept.extend(_CH_CHANNELS)
 # SKY Italie pinned set: replace any scattered Sky copies with the exact
 # ordered box; future new Sky channels from the pool stay and sort into
 # their section automatically.
