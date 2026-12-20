@@ -182669,4 +182669,1674 @@
 <programme start="20261222191500 +0000" stop="20261222200000 +0000" channel="Fatafeat.ae@SD"><title lang="ar">كنوز مصر المفقودة - لصوص المقابر: أسرار جديدة</title><category lang="en">Factual</category></programme>
 <programme start="20261222200000 +0000" stop="20261222204500 +0000" channel="Fatafeat.ae@SD"><title lang="ar">تحقيقات الكوارت الجوية - بدون تحذير</title><category lang="en">Factual</category></programme>
 <programme start="20261222204500 +0000" stop="20261222204500 +0000" channel="Fatafeat.ae@SD"><title lang="ar">تحقيقات الكوارت الجوية - قاتل قمرة القيادة</title><category lang="en">Factual</category></programme>
+<channel id="CANAL+DOCS.fr"><display-name>Canal+ Docs |720P|HD</display-name><icon src="https://i.imgur.com/WFXhE8f.png"/></channel>
+<programme channel="CANAL+DOCS.fr" start="20261220001900 +0000" stop="20261220010500 +0000">
+    <title lang="ar">إليزابيث تايلور: المتمردين والنجم</title>
+    <sub-title lang="fr">Passion</sub-title>
+    <desc lang="fr">La carrière de l&apos;actrice américaine Elizabeth Taylor qui a envoûté et fasciné le public, tout en changeant la relation entre les cinéphiles et les stars. Ce portrait met également en lumière la femme d&apos;affaires, l&apos;activiste et la militante.</desc>
+    <credits>
+      <actor>Joan Collins</actor>
+      <actor>Anthony Fauci</actor>
+      <actor>George Hamilton</actor>
+      <actor>Paris Jackson</actor>
+      <actor>Kim Kardashian</actor>
+      <actor>Margaret O&apos;Brien</actor>
+      <actor>Sharon Stone</actor>
+      <actor>Elizabeth Taylor</actor>
+      <director>James House</director>
+      <director>Caroline Sciama</director>
+    </credits>
+    <date>2024</date>
+    <category lang="fr">Cinema</category>
+    <category lang="fr">Doc Cinema</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/639b/639bad5af7af4abe94d566211e21cbb8" />
+    <country lang="fr">Royaume-Uni</country>
+    <episode-num system="onscreen">S1 E2</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261220010500 +0000" stop="20261220015300 +0000">
+    <title lang="ar">إليزابيث تايلور: المتمردين والنجم</title>
+    <sub-title lang="fr">Liberté</sub-title>
+    <desc lang="fr">La carrière de l&apos;actrice américaine Elizabeth Taylor qui a envoûté et fasciné le public, tout en changeant la relation entre les cinéphiles et les stars. Ce portrait met également en lumière la femme d&apos;affaires, l&apos;activiste et la militante.</desc>
+    <credits>
+      <actor>Joan Collins</actor>
+      <actor>Anthony Fauci</actor>
+      <actor>George Hamilton</actor>
+      <actor>Paris Jackson</actor>
+      <actor>Kim Kardashian</actor>
+      <actor>Margaret O&apos;Brien</actor>
+      <actor>Sharon Stone</actor>
+      <actor>Elizabeth Taylor</actor>
+      <director>James House</director>
+      <director>Caroline Sciama</director>
+    </credits>
+    <date>2024</date>
+    <category lang="fr">Cinema</category>
+    <category lang="fr">Doc Cinema</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/639b/639bad5af7af4abe94d566211e21cbb8" />
+    <country lang="fr">Royaume-Uni</country>
+    <episode-num system="onscreen">S1 E3</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261220015300 +0000" stop="20261220024200 +0000">
+    <title lang="ar">تتحدث عنها</title>
+    <sub-title lang="fr">Aure Atika Raconte Annie Girardot</sub-title>
+    <desc lang="fr">L&apos;actrice et réalisatrice Aure Atika évoque Annie Girardot et sa carrière inspirante. Les deux femmes n&apos;ont pas connu leur père, ont eu une vocation pour le cinéma tôt et ont connu des passions et des excès. Aure est partie à la rencontre des proches d&apos;Annie Girardot, consacrée star internationale avec le film &quot;Rocco et ses frères&quot; de Luchino Visconti.</desc>
+    <credits>
+      <director>Katia Chapoutier</director>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Culture</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/unit/24539976/canal-ouah_50001/STD169/Atika_16x9_MEA_1920x10802-Jd5d" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261220024200 +0000" stop="20261220060000 +0000">
+    <title lang="ar">نهاية البرامج</title>
+    <sub-title lang="fr">Divers</sub-title>
+    <desc lang="fr">Fermeture de l&apos;antenne à la fin des diffusions de la journée.</desc>
+    <category lang="fr">Divertissement</category>
+    <category lang="fr">Divers</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/6585/658573a2e946467c866f8acaa4cbfeae" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261220060000 +0000" stop="20261220065200 +0000">
+    <title lang="ar">طفل الغابة</title>
+    <desc lang="fr">Habitué des exploits sportifs, Léo répond à l&apos;appel au secours de scientifiques, de militants écologistes ou de simples citoyens qui se battent pour l&apos;environnement. Il sillonne le globe pour mettre ses capacités physiques, son savoir et l&apos;ensemble des gens qui le suivent sur les réseaux sociaux au service d&apos;actions concrètes pour préserver la nature.</desc>
+    <credits>
+      <director>Tom Dumoulin</director>
+      <writer>Tom Dumoulin</writer>
+      <writer>Jean-Laurent Bodinier</writer>
+    </credits>
+    <date>2024</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Decouvertes</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/33ca/33ca9e6b7f7245abb34191872c5bebe3" />
+    <country lang="fr">France</country>
+    <episode-num system="onscreen">S2 E1</episode-num>
+    <video>
+      <quality>UHD&quot;,&quot;HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261220065200 +0000" stop="20261220074400 +0000">
+    <title lang="ar">الرواد</title>
+    <sub-title lang="fr">Pionnières Au Japon</sub-title>
+    <desc lang="fr">Laure Boulleau part à la rencontre de femmes incroyables aux parcours inspirants qui ont réussi à trouver leur place dans des milieux très masculins.</desc>
+    <credits>
+      <director>Mathieu Despiau</director>
+    </credits>
+    <date>2024</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Societe</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/5734/5734bd12d14b4c90b5797643f29d2d9f" />
+    <country lang="fr">France</country>
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <video>
+      <quality>UHD&quot;,&quot;HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261220074400 +0000" stop="20261220090700 +0000">
+    <title lang="ar">فتاة متسلقة: لا حدود لها</title>
+    <sub-title lang="fr">Doc. Sport</sub-title>
+    <desc lang="fr">L&apos;alpiniste Emily Harrington s&apos;attaque au plus grand défi de sa carrière : gravir El Capitan, mythique paroi du parc national de Yosemite, en moins de 24 heures. Déjà passée par l&apos;Everest et les sommets de plus de 8 000 mètres, l&apos;Américaine veut marquer l&apos;histoire d&apos;un sport encore largement masculin. Mais une chute quasi fatale vient bouleverser sa trajectoire et l&apos;oblige à interroger le prix de son ambition.</desc>
+    <credits>
+      <actor>Emily Harrington</actor>
+      <actor>Conrad Anker</actor>
+      <actor>Adrian Ballinger</actor>
+      <actor>Tommy Caldwell</actor>
+      <actor>Julie Harrington</actor>
+      <actor>Tim Harrington</actor>
+      <actor>Lynn Hill</actor>
+      <actor>Alex Honnold</actor>
+      <director>Jon Glassberg</director>
+      <producer>Philipp Manderla</producer>
+      <producer>Galen Knowles</producer>
+    </credits>
+    <date>2025</date>
+    <category lang="fr">Sport</category>
+    <category lang="fr">Doc Sport</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/a8e3/a8e3e6c4e10c4acc898d67f56d5950de" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261220090700 +0000" stop="20261220095000 +0000">
+    <title lang="ar">رمسيس العظيم</title>
+    <sub-title lang="fr">Naissance D&apos;une Dynastie</sub-title>
+    <desc lang="fr">Pendant ses soixante-sept ans de règne, Ramsès II a consolidé les frontières de l&apos;empire égyptien, instauré la paix avec les royaumes qui l&apos;entourent et bâti des temples à la splendeur inégalée. Béni par les dieux, il a gouverné si longtemps que son peuple le croyait immortel. Cette série relate la naissance de la XIXe dynastie, qui a marqué notablement l&apos;Egypte antique.</desc>
+    <credits>
+      <director>Sigrid Clément</director>
+      <director>Samuel Collardey</director>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Civilisations</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/13b6/13b697deea1047c8a5ef91c1bb370cd2" />
+    <country lang="fr">France</country>
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261220095000 +0000" stop="20261220104000 +0000">
+    <title lang="ar">رمسيس العظيم</title>
+    <sub-title lang="fr">Enfance Pharaonique</sub-title>
+    <desc lang="fr">Pendant ses soixante-sept ans de règne, Ramsès II a consolidé les frontières de l&apos;empire égyptien, instauré la paix avec les royaumes qui l&apos;entourent et bâti des temples à la splendeur inégalée. Béni par les dieux, il a gouverné si longtemps que son peuple le croyait immortel. Cette série relate la naissance de la XIXe dynastie, qui a marqué notablement l&apos;Egypte antique.</desc>
+    <credits>
+      <director>Sigrid Clément</director>
+      <director>Samuel Collardey</director>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Civilisations</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/13b6/13b697deea1047c8a5ef91c1bb370cd2" />
+    <country lang="fr">France</country>
+    <episode-num system="onscreen">S1 E2</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261220104000 +0000" stop="20261220113100 +0000">
+    <title lang="ar">غدا سأتوقف!</title>
+    <sub-title lang="fr">L&apos;alcool</sub-title>
+    <desc lang="fr">Alcool, jeu, sucre, tabac : bien que légaux, ces produits peuvent provoquer une véritable addictions. &quot;Demain j&apos;arrête !&quot; relate le témoignage de personnalités qui ont vécu une de ces addictions et qui s&apos;en sont sorties. Quelles conséquences sentimentales, familiales, professionnelles et autres ont eu ces addictions ? Quel a été le déclic et le parcours pour en sortir ?</desc>
+    <credits>
+      <director>Alexandre Amiel</director>
+      <director>Christophe Tison</director>
+    </credits>
+    <date>2024</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Societe</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/88d4/88d4acbe3b3d4d669f51e84e79f7c17a" />
+    <country lang="fr">France</country>
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261220113100 +0000" stop="20261220122500 +0000">
+    <title lang="ar">غدا سأتوقف!</title>
+    <sub-title lang="fr">Le Tabac</sub-title>
+    <desc lang="fr">Alcool, jeu, sucre, tabac : bien que légaux, ces produits peuvent provoquer une véritable addictions. &quot;Demain j&apos;arrête !&quot; relate le témoignage de personnalités qui ont vécu une de ces addictions et qui s&apos;en sont sorties. Quelles conséquences sentimentales, familiales, professionnelles et autres ont eu ces addictions ? Quel a été le déclic et le parcours pour en sortir ?</desc>
+    <credits>
+      <director>Alexandre Amiel</director>
+      <director>Christophe Tison</director>
+    </credits>
+    <date>2024</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Societe</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/88d4/88d4acbe3b3d4d669f51e84e79f7c17a" />
+    <country lang="fr">France</country>
+    <episode-num system="onscreen">S1 E2</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261220122500 +0000" stop="20261220140000 +0000">
+    <title lang="ar">مرتزق</title>
+    <sub-title lang="fr">Doc. Judiciaire</sub-title>
+    <desc lang="fr">Ancien délinquant britannique, Dave Tomkins débute comme perceur de coffres avant de devenir mercenaire en Angola. Après une blessure, il s&apos;oriente vers l&apos;espionnage et les opérations clandestines. Ses activités d&apos;assassinat et de trafic d&apos;armes le mènent à travers le Moyen-Orient et l&apos;Afrique. Son empire criminel s&apos;effondre au début des années 2000 suite à une opération ratée à Miami.</desc>
+    <credits>
+      <actor>Shadi Byrouthy</actor>
+      <actor>Kabutey Ocansey</actor>
+      <actor>Christian Jenner</actor>
+      <director>David Whitney</director>
+      <producer>Alan Clements</producer>
+      <producer>Lucie Kon</producer>
+    </credits>
+    <date>2024</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Judiciaire</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/unit/27415976/canal-ouah_50001/STD169/Mercenaire16x9-HuRM" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>+10</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261220140000 +0000" stop="20261220143000 +0000">
+    <title lang="ar">الفيلق - المهام القتالية</title>
+    <sub-title lang="fr">Les \&quot;clébars\&quot; De Tagab</sub-title>
+    <desc lang="fr">Des légionnaires qui ont participé aux opérations extérieures menées par la Légion depuis les années 1990 se livrent sur leur métier. Des paroles rares et inédites.</desc>
+    <credits>
+      <director>Pierre-François Glaymann</director>
+      <director>Philippe Bodet</director>
+    </credits>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Histoire</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/9765/9765829f17704368b11dbcc9d98aefa8" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>+10</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261220143000 +0000" stop="20261220150100 +0000">
+    <title lang="ar">الفيلق - المهام القتالية</title>
+    <sub-title lang="fr">Baptême Du Feu</sub-title>
+    <desc lang="fr">Des légionnaires qui ont participé aux opérations extérieures menées par la Légion depuis les années 1990 se livrent sur leur métier. Des paroles rares et inédites.</desc>
+    <credits>
+      <director>Pierre-François Glaymann</director>
+      <director>Philippe Bodet</director>
+    </credits>
+    <date>2025</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Histoire</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/9765/9765829f17704368b11dbcc9d98aefa8" />
+    <country lang="fr">France</country>
+    <episode-num system="onscreen">S1 E2</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>+10</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261220150100 +0000" stop="20261220153600 +0000">
+    <title lang="ar">الفيلق - المهام القتالية</title>
+    <sub-title lang="fr">Par Le Sang Versé</sub-title>
+    <desc lang="fr">Des légionnaires qui ont participé aux opérations extérieures menées par la Légion depuis les années 1990 se livrent sur leur métier. Des paroles rares et inédites.</desc>
+    <credits>
+      <director>Pierre-François Glaymann</director>
+      <director>Philippe Bodet</director>
+    </credits>
+    <date>2025</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Histoire</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/9765/9765829f17704368b11dbcc9d98aefa8" />
+    <country lang="fr">France</country>
+    <episode-num system="onscreen">S1 E3</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>+10</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261220153600 +0000" stop="20261220171500 +0000">
+    <title lang="ar">هيربي: طيار بطبيعته</title>
+    <sub-title lang="fr">Doc. Sport</sub-title>
+    <desc lang="fr">Herby Drescher a découvert tout jeune l&apos;univers de la course automobile. Malgré un talent indéniable, le milieu duquel il est issu ne lui ouvre pas les portes nécessaires pour gravir les échelons. Porté par son rêve d&apos;enfant, il devient mécanicien pour des pilotes plus fortunés et c&apos;est ainsi qu&apos;il tente, tant bien que mal, de continuer de faire sa place sur le circuit, jusqu&apos;à peut-être atteindre son but ultime, piloter sur le circuit Nascar.</desc>
+    <credits>
+      <actor>Herby Drescher</actor>
+      <actor>Virginia Polyzos</actor>
+      <director>Sandrine Bechade</director>
+      <director>Antoine Bergevin-Richer</director>
+      <producer>Serge Desrosiers</producer>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">Sport</category>
+    <category lang="fr">Doc Sport</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/unit/30586174/canal-ouah_50001/STD169/Herby16x9-R0nZ" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261220171500 +0000" stop="20261220175700 +0000">
+    <title lang="ar">البروج : الهوس</title>
+    <desc lang="fr">Fayçal Ziraoui, un jeune polytechnicien, a découvert l&apos;affaire du Zodiac par hasard. A la fin des années 1960, ce tueur en série, qui n&apos;a jamais été identifié, a semé la terreur en Californie. Il mettait ses meurtres en scène et narguait la police en lui envoyant des lettres énigmatiques contenant des cryptogrammes à la presse et à la police. Cinq décennies plus tard, Fayçal relève le défi de déchiffrer les deux derniers codes envoyés par le tueur, ce qui lui permet d&apos;identifier un suspect.</desc>
+    <credits>
+      <director>Nicolas Brénéol</director>
+      <director>Raphaël Rouyer</director>
+    </credits>
+    <date>2025</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Judiciaire</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/f39d/f39d48b654fe41249a4299c9dfdf4a9b" />
+    <country lang="fr">France</country>
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261220175700 +0000" stop="20261220183900 +0000">
+    <title lang="ar">البروج : الهوس</title>
+    <desc lang="fr">Fayçal Ziraoui, un jeune polytechnicien, a découvert l&apos;affaire du Zodiac par hasard. A la fin des années 1960, ce tueur en série, qui n&apos;a jamais été identifié, a semé la terreur en Californie. Il mettait ses meurtres en scène et narguait la police en lui envoyant des lettres énigmatiques contenant des cryptogrammes à la presse et à la police. Cinq décennies plus tard, Fayçal relève le défi de déchiffrer les deux derniers codes envoyés par le tueur, ce qui lui permet d&apos;identifier un suspect.</desc>
+    <credits>
+      <director>Nicolas Brénéol</director>
+      <director>Raphaël Rouyer</director>
+    </credits>
+    <date>2025</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Judiciaire</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/f39d/f39d48b654fe41249a4299c9dfdf4a9b" />
+    <country lang="fr">France</country>
+    <episode-num system="onscreen">S1 E2</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261220183900 +0000" stop="20261220200000 +0000">
+    <title lang="ar">رجلي العجوز</title>
+    <sub-title lang="fr">Film Documentaire</sub-title>
+    <desc lang="fr">Élie Semoun offre une émouvante plongée dans l&apos;intimité d&apos;un quotidien bouleversé par le mal dont souffre Paul, son père. Ce dernier, atteint de la maladie d&apos;Alzheimer, voit sa mémoire inexorablement s&apos;étioler. Élie tente de garder le cap, utilisant l&apos;humour comme une arme pour combattre sa peine.</desc>
+    <credits>
+      <actor>Elie Semoun</actor>
+      <director>Marjory Déjardin</director>
+      <producer>Alexandre Amiel</producer>
+      <producer>Jérôme Schwab</producer>
+    </credits>
+    <date>2020</date>
+    <category lang="fr">Cinema</category>
+    <category lang="fr">Film Documentaire</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/unit/26459713/canal-ouah_50001/STD169/Monvieuxnor_16x9_Logotype_MEA_1920x10805-Sq3q" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261220200000 +0000" stop="20261220204000 +0000">
+    <title lang="ar">البروج : الهوس</title>
+    <desc lang="fr">Fayçal Ziraoui, un jeune polytechnicien, a découvert l&apos;affaire du Zodiac par hasard. A la fin des années 1960, ce tueur en série, qui n&apos;a jamais été identifié, a semé la terreur en Californie. Il mettait ses meurtres en scène et narguait la police en lui envoyant des lettres énigmatiques contenant des cryptogrammes à la presse et à la police. Cinq décennies plus tard, Fayçal relève le défi de déchiffrer les deux derniers codes envoyés par le tueur, ce qui lui permet d&apos;identifier un suspect.</desc>
+    <credits>
+      <director>Nicolas Brénéol</director>
+      <director>Raphaël Rouyer</director>
+    </credits>
+    <date>2025</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Judiciaire</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/f39d/f39d48b654fe41249a4299c9dfdf4a9b" />
+    <country lang="fr">France</country>
+    <episode-num system="onscreen">S1 E3</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261220204000 +0000" stop="20261220211900 +0000">
+    <title lang="ar">البروج : الهوس</title>
+    <desc lang="fr">Fayçal Ziraoui, un jeune polytechnicien, a découvert l&apos;affaire du Zodiac par hasard. A la fin des années 1960, ce tueur en série, qui n&apos;a jamais été identifié, a semé la terreur en Californie. Il mettait ses meurtres en scène et narguait la police en lui envoyant des lettres énigmatiques contenant des cryptogrammes à la presse et à la police. Cinq décennies plus tard, Fayçal relève le défi de déchiffrer les deux derniers codes envoyés par le tueur, ce qui lui permet d&apos;identifier un suspect.</desc>
+    <credits>
+      <director>Nicolas Brénéol</director>
+      <director>Raphaël Rouyer</director>
+    </credits>
+    <date>2025</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Judiciaire</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/f39d/f39d48b654fe41249a4299c9dfdf4a9b" />
+    <country lang="fr">France</country>
+    <episode-num system="onscreen">S1 E4</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261220211900 +0000" stop="20261220220000 +0000">
+    <title lang="ar">مذبحة مقاطعة بايك</title>
+    <sub-title lang="fr">Les Liens Du Sang</sub-title>
+    <desc lang="fr">Dans le comté de Pike, dans l&apos;Ohio, sept adultes et un adolescent de 16 ans, appartenant toutes à la famille Rhoden, sont abattus dans la nuit du 21 au 22 avril 2016. Il y a quatre scènes de crime : trois maisons adjacentes et un camping-car. Pour tout indice, la police ne dispose que de traces de pas ensanglantées. C&apos;est en fouillant dans la vie des victimes que les forces de l&apos;ordre vont découvrir le mobile de ce massacre et l&apos;identité des coupables.</desc>
+    <credits>
+      <actor>Joseph Morgan</actor>
+      <actor>Kenny Rhoden</actor>
+      <actor>Angie Canepa</actor>
+      <actor>Angenette Levy</actor>
+      <actor>John Parker</actor>
+      <actor>Mike DeWine</actor>
+      <actor>Mike Allen</actor>
+      <actor>Benjamin Suver</actor>
+      <director>Amanda Read</director>
+      <director>Clare O&apos;Donhue</director>
+      <producer>Stephanie Lydecker</producer>
+      <producer>Catharine Park</producer>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Judiciaire</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/ecd5/ecd5cf1a6766431dbf4618c7dba208f0" />
+    <country lang="fr">États-Unis d&apos;Amérique</country>
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>+10</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261220220000 +0000" stop="20261220224100 +0000">
+    <title lang="ar">مذبحة مقاطعة بايك</title>
+    <sub-title lang="fr">Elevés Pour Tuer</sub-title>
+    <desc lang="fr">Dans le comté de Pike, dans l&apos;Ohio, sept adultes et un adolescent de 16 ans, appartenant toutes à la famille Rhoden, sont abattus dans la nuit du 21 au 22 avril 2016. Il y a quatre scènes de crime : trois maisons adjacentes et un camping-car. Pour tout indice, la police ne dispose que de traces de pas ensanglantées. C&apos;est en fouillant dans la vie des victimes que les forces de l&apos;ordre vont découvrir le mobile de ce massacre et l&apos;identité des coupables.</desc>
+    <credits>
+      <actor>Joseph Morgan</actor>
+      <actor>Kenny Rhoden</actor>
+      <actor>Angie Canepa</actor>
+      <actor>Angenette Levy</actor>
+      <actor>John Parker</actor>
+      <actor>Mike DeWine</actor>
+      <actor>Mike Allen</actor>
+      <actor>Benjamin Suver</actor>
+      <director>Amanda Read</director>
+      <director>Clare O&apos;Donhue</director>
+      <producer>Stephanie Lydecker</producer>
+      <producer>Catharine Park</producer>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Judiciaire</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/ecd5/ecd5cf1a6766431dbf4618c7dba208f0" />
+    <country lang="fr">États-Unis d&apos;Amérique</country>
+    <episode-num system="onscreen">S1 E2</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>+10</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261220224100 +0000" stop="20261220232700 +0000">
+    <title lang="ar">مذبحة مقاطعة بايك</title>
+    <sub-title lang="fr">Pouvoir Et Contrôle</sub-title>
+    <desc lang="fr">Dans le comté de Pike, dans l&apos;Ohio, sept adultes et un adolescent de 16 ans, appartenant toutes à la famille Rhoden, sont abattus dans la nuit du 21 au 22 avril 2016. Il y a quatre scènes de crime : trois maisons adjacentes et un camping-car. Pour tout indice, la police ne dispose que de traces de pas ensanglantées. C&apos;est en fouillant dans la vie des victimes que les forces de l&apos;ordre vont découvrir le mobile de ce massacre et l&apos;identité des coupables.</desc>
+    <credits>
+      <actor>Joseph Morgan</actor>
+      <actor>Kenny Rhoden</actor>
+      <actor>Angie Canepa</actor>
+      <actor>Angenette Levy</actor>
+      <actor>John Parker</actor>
+      <actor>Mike DeWine</actor>
+      <actor>Mike Allen</actor>
+      <actor>Benjamin Suver</actor>
+      <director>Amanda Read</director>
+      <director>Clare O&apos;Donhue</director>
+      <producer>Stephanie Lydecker</producer>
+      <producer>Catharine Park</producer>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Judiciaire</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/ecd5/ecd5cf1a6766431dbf4618c7dba208f0" />
+    <country lang="fr">États-Unis d&apos;Amérique</country>
+    <episode-num system="onscreen">S1 E3</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>+10</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261220232700 +0000" stop="20261221001300 +0000">
+    <title lang="ar">المايا: حرب الملوك الإلهية</title>
+    <sub-title lang="fr">Le Réveil De La Cité Des Dieux</sub-title>
+    <desc lang="fr">Une évocation du &quot;Game of Thrones&quot; des Mayas, qui explique comment cette civilisation brillante s&apos;est effondrée au bout de deux siècles de lutte sans merci pour le pouvoir.</desc>
+    <credits>
+      <director>Alexandre Danchin</director>
+      <director>Lucile Bornot</director>
+    </credits>
+    <date>2025</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Histoire</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/9c3a/9c3aff74668f44e2b4521f277f724773" />
+    <country lang="fr">France</country>
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>+10</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261221001300 +0000" stop="20261221012900 +0000">
+    <title lang="ar">المايا: حرب الملوك الإلهية</title>
+    <sub-title lang="fr">La Domination Des Rois Serpents</sub-title>
+    <desc lang="fr">Une évocation du &quot;Game of Thrones&quot; des Mayas, qui explique comment cette civilisation brillante s&apos;est effondrée au bout de deux siècles de lutte sans merci pour le pouvoir.</desc>
+    <credits>
+      <director>Alexandre Danchin</director>
+      <director>Lucile Bornot</director>
+    </credits>
+    <date>2025</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Histoire</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/9c3a/9c3aff74668f44e2b4521f277f724773" />
+    <country lang="fr">France</country>
+    <episode-num system="onscreen">S1 E2</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>+10</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261221012900 +0000" stop="20261221025500 +0000">
+    <title lang="ar">ملوك الشاشة</title>
+    <sub-title lang="fr">Doc. Société</sub-title>
+    <desc lang="fr">L&apos;omniprésence des écrans dans notre société soulève des inquiétudes sur leur influence auprès des jeunes. Les mécanismes cérébraux face aux outils numériques sont décryptés comme leurs effets sur le développement des enfants. Experts, enseignants et adolescents partagent leurs expériences, tandis que des solutions pratiques sont proposées pour une utilisation plus équilibrée des technologies.</desc>
+    <credits>
+      <director>Carole Bienaimée Besse</director>
+    </credits>
+    <date>2024</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Societe</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/unit/27972904/canal-ouah_50001/STD169/Ecransrois16x9-BUYQ" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>+10</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261221025500 +0000" stop="20261221061100 +0000">
+    <title lang="ar">نهاية البرامج</title>
+    <sub-title lang="fr">Divers</sub-title>
+    <desc lang="fr">Fermeture de l&apos;antenne à la fin des diffusions de la journée.</desc>
+    <category lang="fr">Divertissement</category>
+    <category lang="fr">Divers</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/6585/658573a2e946467c866f8acaa4cbfeae" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261221061100 +0000" stop="20261221070800 +0000">
+    <title lang="ar">لأختي: قضية جنيفر باندوس</title>
+    <sub-title lang="fr">Disparition</sub-title>
+    <desc lang="fr">En 1987, à Williamsburg, en Virginie, alors qu&apos;il n&apos;était qu&apos;un jeune étudiant, la soeur alors âgée de 15 ans de Stephen Pandos a disparu, ne laissant que quelques mots. Plus de trente ans après, l&apos;homme entame des recherches, en quête de vérité, et persuadé que ses propres parents sont impliqués dans la disparition de Jennifer.</desc>
+    <credits>
+      <actor>Savannah Bruffey</actor>
+      <actor>Malcolm Albergo-Radisch</actor>
+      <actor>Cosmo Alexander</actor>
+      <actor>Nikki Alexander</actor>
+      <actor>Tori Barker</actor>
+      <actor>Jessica Bravo</actor>
+      <actor>Donna Broadt</actor>
+      <actor>Jennifer Broadt</actor>
+      <director>Cynthia Hill</director>
+      <producer>Christine Delp</producer>
+      <producer>Cynthia Hill</producer>
+      <writer>Joan Darling</writer>
+      <writer>Randy Redroad</writer>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Judiciaire</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/886e/886e152667794b85bc4494d10fbab5a1" />
+    <country lang="fr">États-Unis d&apos;Amérique</country>
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>+10</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261221070800 +0000" stop="20261221081000 +0000">
+    <title lang="ar">لأختي: قضية جنيفر باندوس</title>
+    <sub-title lang="fr">Révélations</sub-title>
+    <desc lang="fr">En 1987, à Williamsburg, en Virginie, alors qu&apos;il n&apos;était qu&apos;un jeune étudiant, la soeur alors âgée de 15 ans de Stephen Pandos a disparu, ne laissant que quelques mots. Plus de trente ans après, l&apos;homme entame des recherches, en quête de vérité, et persuadé que ses propres parents sont impliqués dans la disparition de Jennifer.</desc>
+    <credits>
+      <actor>Savannah Bruffey</actor>
+      <actor>Malcolm Albergo-Radisch</actor>
+      <actor>Cosmo Alexander</actor>
+      <actor>Nikki Alexander</actor>
+      <actor>Tori Barker</actor>
+      <actor>Jessica Bravo</actor>
+      <actor>Donna Broadt</actor>
+      <actor>Jennifer Broadt</actor>
+      <director>Cynthia Hill</director>
+      <producer>Christine Delp</producer>
+      <producer>Cynthia Hill</producer>
+      <writer>Joan Darling</writer>
+      <writer>Randy Redroad</writer>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Judiciaire</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/886e/886e152667794b85bc4494d10fbab5a1" />
+    <country lang="fr">États-Unis d&apos;Amérique</country>
+    <episode-num system="onscreen">S1 E2</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>+10</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261221081000 +0000" stop="20261221084200 +0000">
+    <title lang="ar">مخترع الأداة - 1000 حياة لجان شالوبان</title>
+    <sub-title lang="fr">Go Go Gadget Au Succès</sub-title>
+    <desc lang="fr">Cocréateur des séries d&apos;animation &quot;Inspecteur Gadget&quot;, &quot;Ulysse 31&quot; ou encore &quot;Les mystérieuses cités d&apos;or&quot;, Jean Chalopin a marqué la télévision des années 1980-1990. Cet entrepreneur, qui a dirigé le premier studio de dessin animé en France, mène sa vie comme une superproduction et traverse les décennies avec des succès mondiaux qui succèdent à des échecs flamboyants, porté par des idées qu&apos;il a avant tout le monde.</desc>
+    <credits>
+      <director>Pierre-Philippe Berson</director>
+      <director>Fabien Constant</director>
+      <writer>Pierre-Philippe Berson</writer>
+      <writer>Fabien Constant</writer>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Societe</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/ae27/ae274909c46540a6bb4b4603d4218dde" />
+    <country lang="fr">France</country>
+    <episode-num system="onscreen">E1</episode-num>
+    <video>
+      <quality>UHD&quot;,&quot;HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261221084200 +0000" stop="20261221091400 +0000">
+    <title lang="ar">مخترع الأداة - 1000 حياة لجان شالوبان</title>
+    <sub-title lang="fr">Jean Ou Les Conquérants De La Pierre</sub-title>
+    <desc lang="fr">Cocréateur des séries d&apos;animation &quot;Inspecteur Gadget&quot;, &quot;Ulysse 31&quot; ou encore &quot;Les mystérieuses cités d&apos;or&quot;, Jean Chalopin a marqué la télévision des années 1980-1990. Cet entrepreneur, qui a dirigé le premier studio de dessin animé en France, mène sa vie comme une superproduction et traverse les décennies avec des succès mondiaux qui succèdent à des échecs flamboyants, porté par des idées qu&apos;il a avant tout le monde.</desc>
+    <credits>
+      <director>Pierre-Philippe Berson</director>
+      <director>Fabien Constant</director>
+      <writer>Pierre-Philippe Berson</writer>
+      <writer>Fabien Constant</writer>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Societe</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/ae27/ae274909c46540a6bb4b4603d4218dde" />
+    <country lang="fr">France</country>
+    <episode-num system="onscreen">E2</episode-num>
+    <video>
+      <quality>UHD&quot;,&quot;HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261221091400 +0000" stop="20261221094600 +0000">
+    <title lang="ar">مخترع الأداة - 1000 حياة لجان شالوبان</title>
+    <sub-title lang="fr">Les Mystérieuses Idées D&apos;or</sub-title>
+    <desc lang="fr">Cocréateur des séries d&apos;animation &quot;Inspecteur Gadget&quot;, &quot;Ulysse 31&quot; ou encore &quot;Les mystérieuses cités d&apos;or&quot;, Jean Chalopin a marqué la télévision des années 1980-1990. Cet entrepreneur, qui a dirigé le premier studio de dessin animé en France, mène sa vie comme une superproduction et traverse les décennies avec des succès mondiaux qui succèdent à des échecs flamboyants, porté par des idées qu&apos;il a avant tout le monde.</desc>
+    <credits>
+      <director>Pierre-Philippe Berson</director>
+      <director>Fabien Constant</director>
+      <writer>Pierre-Philippe Berson</writer>
+      <writer>Fabien Constant</writer>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Societe</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/ae27/ae274909c46540a6bb4b4603d4218dde" />
+    <country lang="fr">France</country>
+    <episode-num system="onscreen">E3</episode-num>
+    <video>
+      <quality>UHD&quot;,&quot;HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261221094600 +0000" stop="20261221101200 +0000">
+    <title lang="ar">مغامرات غيريك ومونيك</title>
+    <sub-title lang="fr">Du Pôle Nord Au Pôle Sud En Route Vers L&apos;hivernage</sub-title>
+    <desc lang="fr">Guirec a grandi en Bretagne. Avide d&apos;aventures, le jeune homme se lance dans un tour du monde en voilier, bien qu&apos;il n&apos;y connaisse rien à la navigation. Il emmène avec lui Monique, une poule pondeuse. Il filme son périple, une expérience hors du commun, qu&apos;il raconte avec une sincérité revigorante.</desc>
+    <credits>
+      <director>Elsa Oudry</director>
+      <director>Guirec Soudée</director>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Aventure</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/c8d7/c8d73059c49f49e4b06b883146ba31fb" />
+    <country lang="fr">France</country>
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261221101200 +0000" stop="20261221104200 +0000">
+    <title lang="ar">مغامرات غيريك ومونيك</title>
+    <sub-title lang="fr">Du Pôle Nord Au Pôle Sud Les Spectres</sub-title>
+    <desc lang="fr">Guirec a grandi en Bretagne. Avide d&apos;aventures, le jeune homme se lance dans un tour du monde en voilier, bien qu&apos;il n&apos;y connaisse rien à la navigation. Il emmène avec lui Monique, une poule pondeuse. Il filme son périple, une expérience hors du commun, qu&apos;il raconte avec une sincérité revigorante.</desc>
+    <credits>
+      <director>Elsa Oudry</director>
+      <director>Guirec Soudée</director>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Aventure</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/c8d7/c8d73059c49f49e4b06b883146ba31fb" />
+    <country lang="fr">France</country>
+    <episode-num system="onscreen">S1 E2</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261221104200 +0000" stop="20261221111600 +0000">
+    <title lang="ar">مغامرات غيريك ومونيك</title>
+    <sub-title lang="fr">Du Pôle Nord Au Pôle Sud La Consécration</sub-title>
+    <desc lang="fr">Guirec a grandi en Bretagne. Avide d&apos;aventures, le jeune homme se lance dans un tour du monde en voilier, bien qu&apos;il n&apos;y connaisse rien à la navigation. Il emmène avec lui Monique, une poule pondeuse. Il filme son périple, une expérience hors du commun, qu&apos;il raconte avec une sincérité revigorante.</desc>
+    <credits>
+      <director>Elsa Oudry</director>
+      <director>Guirec Soudée</director>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Aventure</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/c8d7/c8d73059c49f49e4b06b883146ba31fb" />
+    <country lang="fr">France</country>
+    <episode-num system="onscreen">S1 E3</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261221111600 +0000" stop="20261221114700 +0000">
+    <title lang="ar">مغامرات غيريك ومونيك</title>
+    <sub-title lang="fr">Du Pôle Nord Au Pôle Sud La Libération</sub-title>
+    <desc lang="fr">Guirec a grandi en Bretagne. Avide d&apos;aventures, le jeune homme se lance dans un tour du monde en voilier, bien qu&apos;il n&apos;y connaisse rien à la navigation. Il emmène avec lui Monique, une poule pondeuse. Il filme son périple, une expérience hors du commun, qu&apos;il raconte avec une sincérité revigorante.</desc>
+    <credits>
+      <director>Elsa Oudry</director>
+      <director>Guirec Soudée</director>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Aventure</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/c8d7/c8d73059c49f49e4b06b883146ba31fb" />
+    <country lang="fr">France</country>
+    <episode-num system="onscreen">S1 E4</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261221114700 +0000" stop="20261221122100 +0000">
+    <title lang="ar">مغامرات غيريك ومونيك</title>
+    <sub-title lang="fr">Du Pôle Nord Au Pôle Sud Le Retour</sub-title>
+    <desc lang="fr">Guirec a grandi en Bretagne. Avide d&apos;aventures, le jeune homme se lance dans un tour du monde en voilier, bien qu&apos;il n&apos;y connaisse rien à la navigation. Il emmène avec lui Monique, une poule pondeuse. Il filme son périple, une expérience hors du commun, qu&apos;il raconte avec une sincérité revigorante.</desc>
+    <credits>
+      <director>Elsa Oudry</director>
+      <director>Guirec Soudée</director>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Aventure</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/c8d7/c8d73059c49f49e4b06b883146ba31fb" />
+    <country lang="fr">France</country>
+    <episode-num system="onscreen">S1 E5</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261221122100 +0000" stop="20261221140400 +0000">
+    <title lang="ar">أنا كارل لويس!</title>
+    <sub-title lang="fr">Doc. Sport</sub-title>
+    <desc lang="fr">Carl Lewis, athlète légendaire américain qui a pulvérisé plusieurs records du monde, a mené une vie extraordinaire. Ce documentaire dévoile l&apos;histoire de ce grand sportif, neuf fois médaillé d&apos;or olympique, qui s&apos;est battu pour révolutionner son sport. Des images d&apos;archives époustouflantes offrent un regard sans filtre sur l&apos;icône.</desc>
+    <credits>
+      <actor>Bob Costas</actor>
+      <actor>Carl Lewis</actor>
+      <actor>Phil Knight</actor>
+      <actor>Narada Michael Walden</actor>
+      <actor>Zina Garrison</actor>
+      <actor>Leroy Burrell</actor>
+      <actor>Brad Hunt</actor>
+      <actor>Tom Tellez</actor>
+      <director>Julie Anderson</director>
+      <director>Chris Hay</director>
+      <producer>Torquil Jones</producer>
+      <producer>Claudia Corbisiero</producer>
+      <writer>Chris Hay</writer>
+    </credits>
+    <date>2025</date>
+    <category lang="fr">Sport</category>
+    <category lang="fr">Doc Sport</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/unit/30896256/canal-ouah_50001/STD169/myCANAL_16x9_MEA_1920x1080--ZiL" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261221140400 +0000" stop="20261221153400 +0000">
+    <title lang="ar">فوضى كابول</title>
+    <sub-title lang="fr">Doc. Histoire</sub-title>
+    <desc lang="fr">Eté 2021, les Talibans reprennent le contrôle de l&apos;Afghanistan. À l&apos;ambassade de France de Kaboul, une poignée de diplomates et de forces spéciales tentent l&apos;impossible : sauver des centaines de civils avant qu&apos;il ne soit trop tard.</desc>
+    <credits>
+      <director>Thomas Brémond</director>
+      <director>David Périssère</director>
+      <producer>Myriam Weil</producer>
+      <producer>Jerome Pierdet</producer>
+      <writer>Thomas Brémond</writer>
+      <writer>Nils Montel</writer>
+    </credits>
+    <date>2024</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Histoire</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/unit/27470670/canal-ouah_50001/STD169/Kaboul_16x9_MEA_1920x10804-pZ0X" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>+10</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261221153400 +0000" stop="20261221161900 +0000">
+    <title lang="ar">إليزابيث تايلور: المتمردين والنجم</title>
+    <sub-title lang="fr">Gloire</sub-title>
+    <desc lang="fr">La carrière de l&apos;actrice américaine Elizabeth Taylor qui a envoûté et fasciné le public, tout en changeant la relation entre les cinéphiles et les stars. Ce portrait met également en lumière la femme d&apos;affaires, l&apos;activiste et la militante.</desc>
+    <credits>
+      <actor>Joan Collins</actor>
+      <actor>Anthony Fauci</actor>
+      <actor>George Hamilton</actor>
+      <actor>Paris Jackson</actor>
+      <actor>Kim Kardashian</actor>
+      <actor>Margaret O&apos;Brien</actor>
+      <actor>Sharon Stone</actor>
+      <actor>Elizabeth Taylor</actor>
+      <director>James House</director>
+      <director>Caroline Sciama</director>
+    </credits>
+    <date>2024</date>
+    <category lang="fr">Cinema</category>
+    <category lang="fr">Doc Cinema</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/639b/639bad5af7af4abe94d566211e21cbb8" />
+    <country lang="fr">Royaume-Uni</country>
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261221161900 +0000" stop="20261221170600 +0000">
+    <title lang="ar">إليزابيث تايلور: المتمردين والنجم</title>
+    <sub-title lang="fr">Passion</sub-title>
+    <desc lang="fr">La carrière de l&apos;actrice américaine Elizabeth Taylor qui a envoûté et fasciné le public, tout en changeant la relation entre les cinéphiles et les stars. Ce portrait met également en lumière la femme d&apos;affaires, l&apos;activiste et la militante.</desc>
+    <credits>
+      <actor>Joan Collins</actor>
+      <actor>Anthony Fauci</actor>
+      <actor>George Hamilton</actor>
+      <actor>Paris Jackson</actor>
+      <actor>Kim Kardashian</actor>
+      <actor>Margaret O&apos;Brien</actor>
+      <actor>Sharon Stone</actor>
+      <actor>Elizabeth Taylor</actor>
+      <director>James House</director>
+      <director>Caroline Sciama</director>
+    </credits>
+    <date>2024</date>
+    <category lang="fr">Cinema</category>
+    <category lang="fr">Doc Cinema</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/639b/639bad5af7af4abe94d566211e21cbb8" />
+    <country lang="fr">Royaume-Uni</country>
+    <episode-num system="onscreen">S1 E2</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261221170600 +0000" stop="20261221175400 +0000">
+    <title lang="ar">إليزابيث تايلور: المتمردين والنجم</title>
+    <sub-title lang="fr">Liberté</sub-title>
+    <desc lang="fr">La carrière de l&apos;actrice américaine Elizabeth Taylor qui a envoûté et fasciné le public, tout en changeant la relation entre les cinéphiles et les stars. Ce portrait met également en lumière la femme d&apos;affaires, l&apos;activiste et la militante.</desc>
+    <credits>
+      <actor>Joan Collins</actor>
+      <actor>Anthony Fauci</actor>
+      <actor>George Hamilton</actor>
+      <actor>Paris Jackson</actor>
+      <actor>Kim Kardashian</actor>
+      <actor>Margaret O&apos;Brien</actor>
+      <actor>Sharon Stone</actor>
+      <actor>Elizabeth Taylor</actor>
+      <director>James House</director>
+      <director>Caroline Sciama</director>
+    </credits>
+    <date>2024</date>
+    <category lang="fr">Cinema</category>
+    <category lang="fr">Doc Cinema</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/639b/639bad5af7af4abe94d566211e21cbb8" />
+    <country lang="fr">Royaume-Uni</country>
+    <episode-num system="onscreen">S1 E3</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261221175400 +0000" stop="20261221183200 +0000">
+    <title lang="ar">450 كجم من الديناميت</title>
+    <sub-title lang="fr">La Bombe</sub-title>
+    <desc lang="fr">En 1980, dans le Nevada, un engin explosif est découvert dans un casino. Des agents du FBI entament une course contre la montre pour déjouer cette tentative d&apos;extorsion.</desc>
+    <credits>
+      <director>Amy Storkel</director>
+      <director>Bryan Storkel</director>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Judiciaire</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/83ac/83ac9f81c39944be8e51ec78ea9454d0" />
+    <country lang="fr">États-Unis d&apos;Amérique</country>
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>+10</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261221183200 +0000" stop="20261221191200 +0000">
+    <title lang="ar">450 كجم من الديناميت</title>
+    <sub-title lang="fr">La Rançon</sub-title>
+    <desc lang="fr">En 1980, dans le Nevada, un engin explosif est découvert dans un casino. Des agents du FBI entament une course contre la montre pour déjouer cette tentative d&apos;extorsion.</desc>
+    <credits>
+      <director>Amy Storkel</director>
+      <director>Bryan Storkel</director>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Judiciaire</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/83ac/83ac9f81c39944be8e51ec78ea9454d0" />
+    <country lang="fr">États-Unis d&apos;Amérique</country>
+    <episode-num system="onscreen">S1 E2</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>+10</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261221191200 +0000" stop="20261221200000 +0000">
+    <title lang="ar">450 كجم من الديناميت</title>
+    <sub-title lang="fr">Chasse À L&apos;homme</sub-title>
+    <desc lang="fr">En 1980, dans le Nevada, un engin explosif est découvert dans un casino. Des agents du FBI entament une course contre la montre pour déjouer cette tentative d&apos;extorsion.</desc>
+    <credits>
+      <director>Amy Storkel</director>
+      <director>Bryan Storkel</director>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Judiciaire</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/83ac/83ac9f81c39944be8e51ec78ea9454d0" />
+    <country lang="fr">États-Unis d&apos;Amérique</country>
+    <episode-num system="onscreen">S1 E3</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>+10</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261221200000 +0000" stop="20261221214400 +0000">
+    <title lang="ar">جان لويس أوبيرت، أغنية الاحتمالات</title>
+    <sub-title lang="fr">Doc. Musique</sub-title>
+    <desc lang="fr">Le chanteur Jean-Louis Aubert est un homme heureux, que son bonheur passe par la musique, la liberté, ses amis, ses amours, son public. Pendant l&apos;écriture de son nouvel album qui sortira en septembre 2024, ce documentaire explore cette route du bonheur sur 45 ans de carrière qui l&apos;a amené à ce qu&apos;il est aujourd&apos;hui : un homme d&apos;une simplicité désarmante, un artiste précurseur, inclassable, plus que jamais dans l&apos;air du temps, et qui délivre un message d&apos;espoir.</desc>
+    <credits>
+      <director>Sophie Lesage</director>
+    </credits>
+    <date>2024</date>
+    <category lang="fr">Musique</category>
+    <category lang="fr">Doc Musique</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/unit/26044220/canal-ouah_50001/STD169/Aubert_16x9_MEA_1920x10802-SUGZ" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261221214400 +0000" stop="20261221230000 +0000">
+    <title lang="ar">مهدي الجعدي خيار الحرية</title>
+    <sub-title lang="fr">Doc. Société</sub-title>
+    <desc lang="fr">Révélation des César en 2016 et consacré par ses pairs avec une nomination aux Molières en 2023, Mehdi Djaadi est un comédien hors norme que rien ne destinait à fouler les planches. Ce documentaire retrace l&apos;histoire d&apos;un adolescent tiraillé entre l&apos;école républicaine et celle de la rue, qui ne résiste pas aux sirènes de la délinquance et du grand banditisme. Ses rencontres, ses amitiés et sa force d&apos;âme vont progressivement et douloureusement l&apos;arracher à la rue pour donner un nouveau sens à son existence. Une véritable ode à la vie.</desc>
+    <credits>
+      <actor>Mehdi Djaadi</actor>
+      <director>François Barré</director>
+      <writer>François Barré</writer>
+    </credits>
+    <date>2024</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Societe</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/unit/26007916/canal-ouah_50001/STD169/myCANAL_16x9_MEA_1920x1080-YVfq" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261221230000 +0000" stop="20261222001600 +0000">
+    <title lang="ar">أوديسي البلاستيكية: آفاق جديدة</title>
+    <sub-title lang="fr">Doc. Environnement</sub-title>
+    <desc lang="fr">De l&apos;Indonésie à la France, en passant par l&apos;Inde, le Mozambique et le Cap-Vert, le navire Plastic Odyssey et son équipage achèvent leur incroyable épopée. Trois ans de lutte contre la pollution plastique, et de partage de solutions de recyclage, et une volonté d&apos;inspirer les générations actuelles et futures.</desc>
+    <credits>
+      <director>Pierre de Parscau</director>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Environnement</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/unit/32304208/canal-ouah_50001/STD169/PlasticO16x9-jQQT" />
+    <video>
+      <quality>UHD&quot;,&quot;HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261222001600 +0000" stop="20261222010700 +0000">
+    <title lang="ar">تتحدث عنها</title>
+    <sub-title lang="fr">Géraldine Nakache Raconte Gisèle..</sub-title>
+    <desc lang="fr">Si Géraldine Nakache a pu percer dans le cinéma et faire des films, c&apos;est notamment grâce au combat de féministes comme Gisèle Halimi, grande avocate, qui ont lutté pour les droits des femmes. Pour construire une carrière à la hauteur de leurs ambitions, les deux femmes ont dû beaucoup travailler. Une rencontre des proches de l&apos;avocate et des images d&apos;archives permettent à Géraldine de retracer son destin et d&apos;évoquer, en parallèle, son propre parcours.</desc>
+    <credits>
+      <director>Damien Augeyrolles</director>
+      <director>Katia Chapoutier</director>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Culture</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/unit/23038644/canal-ouah_50001/STD169/Nakache_16x9_MEA_1920x10802" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261222010700 +0000" stop="20261222063700 +0000">
+    <title lang="ar">نهاية البرامج</title>
+    <sub-title lang="fr">Divers</sub-title>
+    <desc lang="fr">Fermeture de l&apos;antenne à la fin des diffusions de la journée.</desc>
+    <category lang="fr">Divertissement</category>
+    <category lang="fr">Divers</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/6585/658573a2e946467c866f8acaa4cbfeae" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261222063700 +0000" stop="20261222072800 +0000">
+    <title lang="ar">لأختي: قضية جنيفر باندوس</title>
+    <sub-title lang="fr">Soupçons</sub-title>
+    <desc lang="fr">En 1987, à Williamsburg, en Virginie, alors qu&apos;il n&apos;était qu&apos;un jeune étudiant, la soeur alors âgée de 15 ans de Stephen Pandos a disparu, ne laissant que quelques mots. Plus de trente ans après, l&apos;homme entame des recherches, en quête de vérité, et persuadé que ses propres parents sont impliqués dans la disparition de Jennifer.</desc>
+    <credits>
+      <actor>Savannah Bruffey</actor>
+      <actor>Malcolm Albergo-Radisch</actor>
+      <actor>Cosmo Alexander</actor>
+      <actor>Nikki Alexander</actor>
+      <actor>Tori Barker</actor>
+      <actor>Jessica Bravo</actor>
+      <actor>Donna Broadt</actor>
+      <actor>Jennifer Broadt</actor>
+      <director>Cynthia Hill</director>
+      <producer>Christine Delp</producer>
+      <producer>Cynthia Hill</producer>
+      <writer>Joan Darling</writer>
+      <writer>Randy Redroad</writer>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Judiciaire</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/886e/886e152667794b85bc4494d10fbab5a1" />
+    <country lang="fr">États-Unis d&apos;Amérique</country>
+    <episode-num system="onscreen">S1 E3</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>+10</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261222072800 +0000" stop="20261222082800 +0000">
+    <title lang="ar">لأختي: قضية جنيفر باندوس</title>
+    <sub-title lang="fr">Nouvelles Preuves</sub-title>
+    <desc lang="fr">En 1987, à Williamsburg, en Virginie, alors qu&apos;il n&apos;était qu&apos;un jeune étudiant, la soeur alors âgée de 15 ans de Stephen Pandos a disparu, ne laissant que quelques mots. Plus de trente ans après, l&apos;homme entame des recherches, en quête de vérité, et persuadé que ses propres parents sont impliqués dans la disparition de Jennifer.</desc>
+    <credits>
+      <actor>Savannah Bruffey</actor>
+      <actor>Malcolm Albergo-Radisch</actor>
+      <actor>Cosmo Alexander</actor>
+      <actor>Nikki Alexander</actor>
+      <actor>Tori Barker</actor>
+      <actor>Jessica Bravo</actor>
+      <actor>Donna Broadt</actor>
+      <actor>Jennifer Broadt</actor>
+      <director>Cynthia Hill</director>
+      <producer>Christine Delp</producer>
+      <producer>Cynthia Hill</producer>
+      <writer>Joan Darling</writer>
+      <writer>Randy Redroad</writer>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Judiciaire</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/886e/886e152667794b85bc4494d10fbab5a1" />
+    <country lang="fr">États-Unis d&apos;Amérique</country>
+    <episode-num system="onscreen">S1 E4</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>+10</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261222082800 +0000" stop="20261222092100 +0000">
+    <title lang="ar">أوروبا العجائب</title>
+    <sub-title lang="fr">Le Sacré Coeur, Une Chimère Devenue Réalité</sub-title>
+    <desc lang="fr">La Tour Eiffel, le Sacré-Cœur, le Panthéon à Rome et le Mont-Saint-Michel font partie des monuments européens les plus visités. Témoins presque vivants de l&apos;histoire du continent, ils sont les trésors de notre civilisation. Chacun des épisodes de cette nouvelle saison, narrée par André Dussollier, se penche sur l&apos;un de ces monuments et propose une immersion passionnante dans les coulisses de sa construction.</desc>
+    <credits>
+      <director>Anne-Sophie Chaumier Le Conte</director>
+      <director>Jean-Édouard Choppin</director>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Histoire</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/season/23714221/canal-ouah_50001/STD169/Europe_16x9_MEA_1920x10802-IM4M" />
+    <country lang="fr">France</country>
+    <episode-num system="onscreen">S2 E1</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261222092100 +0000" stop="20261222101300 +0000">
+    <title lang="ar">أوروبا العجائب</title>
+    <sub-title lang="fr">La Tour Eiffel, Le Pari De L&apos;ingénieur</sub-title>
+    <desc lang="fr">La Tour Eiffel, le Sacré-Cœur, le Panthéon à Rome et le Mont-Saint-Michel font partie des monuments européens les plus visités. Témoins presque vivants de l&apos;histoire du continent, ils sont les trésors de notre civilisation. Chacun des épisodes de cette nouvelle saison, narrée par André Dussollier, se penche sur l&apos;un de ces monuments et propose une immersion passionnante dans les coulisses de sa construction.</desc>
+    <credits>
+      <director>Anne-Sophie Chaumier Le Conte</director>
+      <director>Jean-Édouard Choppin</director>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Histoire</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/season/23714221/canal-ouah_50001/STD169/Europe_16x9_MEA_1920x10802-IM4M" />
+    <country lang="fr">France</country>
+    <episode-num system="onscreen">S2 E2</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261222101300 +0000" stop="20261222110200 +0000">
+    <title lang="ar">2080، رقم (أرقام) المستقبل (المستقبل)</title>
+    <sub-title lang="fr">Se Soigner</sub-title>
+    <desc lang="fr">Comment se nourrir, se soigner, se déplacer, se divertir en 2080 ? Des éléments de réponses avec des interviews d&apos;experts associées à des fictions en effets visuels numériques et séquences réelles.</desc>
+    <credits>
+      <actor>Marine Bedon</actor>
+      <actor>Eric Carlesi</actor>
+      <actor>Yann Compan</actor>
+      <actor>Abdelhakim Didane</actor>
+      <actor>Tristan Espigue</actor>
+      <actor>Juliette Fournis</actor>
+      <actor>Louise Grevin</actor>
+      <actor>Albertine Lambert-Coucot</actor>
+      <director>Sarah Carpentier</director>
+      <director>Pierre Lergenmuller</director>
+      <producer>Alexandre Amiel</producer>
+      <producer>Jean Mach</producer>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Fiction</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/35a0/35a0aa3321a145daa017ebf87797ab27" />
+    <country lang="fr">France</country>
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261222110200 +0000" stop="20261222115100 +0000">
+    <title lang="ar">2080، رقم (أرقام) المستقبل (المستقبل)</title>
+    <sub-title lang="fr">Se Déplacer</sub-title>
+    <desc lang="fr">Comment se nourrir, se soigner, se déplacer, se divertir en 2080 ? Des éléments de réponses avec des interviews d&apos;experts associées à des fictions en effets visuels numériques et séquences réelles.</desc>
+    <credits>
+      <actor>Marine Bedon</actor>
+      <actor>Eric Carlesi</actor>
+      <actor>Yann Compan</actor>
+      <actor>Abdelhakim Didane</actor>
+      <actor>Tristan Espigue</actor>
+      <actor>Juliette Fournis</actor>
+      <actor>Louise Grevin</actor>
+      <actor>Albertine Lambert-Coucot</actor>
+      <director>Sarah Carpentier</director>
+      <director>Pierre Lergenmuller</director>
+      <producer>Alexandre Amiel</producer>
+      <producer>Jean Mach</producer>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Fiction</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/35a0/35a0aa3321a145daa017ebf87797ab27" />
+    <country lang="fr">France</country>
+    <episode-num system="onscreen">S1 E2</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261222115100 +0000" stop="20261222122100 +0000">
+    <title lang="ar">في السعي وراء النقانق الروجيل</title>
+    <sub-title lang="fr">Celui Qui Retombe En Enfance</sub-title>
+    <desc lang="fr">Manu Payet et William Lebghil s&apos;offrent un road trip appétissant à travers La Réunion pour découvrir le meilleur rougail saucisse de l&apos;île, un plat local typique. A bord d&apos;un très voyant mini-van orange, le duo d&apos;épicuriens sillonne l&apos;île d&apos;est en ouest et du nord au sud pour une escapade qui mêle gastronomie, culture et amitié. Au programme, des dégustations et des rencontres inoubliables.</desc>
+    <credits>
+      <director>Sébastien Folin</director>
+      <producer>Sébastien Folin</producer>
+    </credits>
+    <date>2024</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Gastronomie</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/a2ad/a2ade0453986432bac49600b9ed618ea" />
+    <country lang="fr">France</country>
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261222122100 +0000" stop="20261222125400 +0000">
+    <title lang="ar">في السعي وراء النقانق الروجيل</title>
+    <sub-title lang="fr">Celui Qui A Encore Faim</sub-title>
+    <desc lang="fr">Manu Payet et William Lebghil s&apos;offrent un road trip appétissant à travers La Réunion pour découvrir le meilleur rougail saucisse de l&apos;île, un plat local typique. A bord d&apos;un très voyant mini-van orange, le duo d&apos;épicuriens sillonne l&apos;île d&apos;est en ouest et du nord au sud pour une escapade qui mêle gastronomie, culture et amitié. Au programme, des dégustations et des rencontres inoubliables.</desc>
+    <credits>
+      <director>Sébastien Folin</director>
+      <producer>Sébastien Folin</producer>
+    </credits>
+    <date>2024</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Gastronomie</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/a2ad/a2ade0453986432bac49600b9ed618ea" />
+    <country lang="fr">France</country>
+    <episode-num system="onscreen">S1 E2</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261222125400 +0000" stop="20261222132900 +0000">
+    <title lang="ar">في السعي وراء النقانق الروجيل</title>
+    <sub-title lang="fr">Celui Qui Pique Nique</sub-title>
+    <desc lang="fr">Manu Payet et William Lebghil s&apos;offrent un road trip appétissant à travers La Réunion pour découvrir le meilleur rougail saucisse de l&apos;île, un plat local typique. A bord d&apos;un très voyant mini-van orange, le duo d&apos;épicuriens sillonne l&apos;île d&apos;est en ouest et du nord au sud pour une escapade qui mêle gastronomie, culture et amitié. Au programme, des dégustations et des rencontres inoubliables.</desc>
+    <credits>
+      <director>Sébastien Folin</director>
+      <producer>Sébastien Folin</producer>
+    </credits>
+    <date>2024</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Gastronomie</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/a2ad/a2ade0453986432bac49600b9ed618ea" />
+    <country lang="fr">France</country>
+    <episode-num system="onscreen">S1 E3</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261222132900 +0000" stop="20261222150200 +0000">
+    <title lang="ar">لا توجد علامات ضعف</title>
+    <sub-title lang="fr">Film Documentaire</sub-title>
+    <desc lang="fr">Au sous-sol d&apos;un complexe sportif des Mureaux les futurs champions français de la boxe s&apos;entraînent sans relâche. Chaque soir, la fureur de l&apos;effort est ponctuée par les consignes martiales du coach : Abadila Hallab. Fin 2015, auréolé du titre de meilleur entraîneur de France, il est renvoyé du club par la direction. Une décision incompréhensible pour les boxeurs.</desc>
+    <credits>
+      <director>Frédéric Geffroy</director>
+      <director>Rachid Khafague</director>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">Cinema</category>
+    <category lang="fr">Film Documentaire</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/unit/32076174/canal-ouah_50001/STD169/Aucun16x9-89x0" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261222150200 +0000" stop="20261222164000 +0000">
+    <title lang="ar">نبي النشوة</title>
+    <sub-title lang="fr">Doc. Découvertes</sub-title>
+    <desc lang="fr">Prêtre catholique, Michael Clegg quitte le séminaire pour rejoindre le plus vaste réseau de distribution clandestin d&apos;ecstasy aux Etats-Unis. Il est arrêté en 1992. Autour de lui gravitaient une chimiste et un chercheur américain, défenseur des drogues psychédéliques dans le cadre de thérapies innovantes.</desc>
+    <credits>
+      <actor>Gregg Lowe</actor>
+      <actor>Daniel Rindress-Kay</actor>
+      <actor>Stephanie Sy</actor>
+      <actor>Michael Clegg</actor>
+      <actor>Rick Doblin</actor>
+      <actor>Kirk Field</actor>
+      <actor>Charles Grob</actor>
+      <actor>Debby Harlow</actor>
+      <director>Karen Cho</director>
+      <director>Elias Varoutsos</director>
+      <producer>Sergeo Kirby</producer>
+      <producer>Lori Braun</producer>
+      <writer>Jeffrey Blatt</writer>
+      <writer>Lori Braun</writer>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Decouvertes</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/unit/32304328/canal-ouah_50001/STD169/Prophete16x9-wqSG" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>+10</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261222164000 +0000" stop="20261222175400 +0000">
+    <title lang="ar">مهدي الجعدي خيار الحرية</title>
+    <sub-title lang="fr">Doc. Société</sub-title>
+    <desc lang="fr">Révélation des César en 2016 et consacré par ses pairs avec une nomination aux Molières en 2023, Mehdi Djaadi est un comédien hors norme que rien ne destinait à fouler les planches. Ce documentaire retrace l&apos;histoire d&apos;un adolescent tiraillé entre l&apos;école républicaine et celle de la rue, qui ne résiste pas aux sirènes de la délinquance et du grand banditisme. Ses rencontres, ses amitiés et sa force d&apos;âme vont progressivement et douloureusement l&apos;arracher à la rue pour donner un nouveau sens à son existence. Une véritable ode à la vie.</desc>
+    <credits>
+      <actor>Mehdi Djaadi</actor>
+      <director>François Barré</director>
+      <writer>François Barré</writer>
+    </credits>
+    <date>2024</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Societe</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/unit/26007916/canal-ouah_50001/STD169/myCANAL_16x9_MEA_1920x1080-YVfq" />
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261222175400 +0000" stop="20261222183500 +0000">
+    <title lang="ar">مذبحة مقاطعة بايك</title>
+    <sub-title lang="fr">Les Liens Du Sang</sub-title>
+    <desc lang="fr">Dans le comté de Pike, dans l&apos;Ohio, sept adultes et un adolescent de 16 ans, appartenant toutes à la famille Rhoden, sont abattus dans la nuit du 21 au 22 avril 2016. Il y a quatre scènes de crime : trois maisons adjacentes et un camping-car. Pour tout indice, la police ne dispose que de traces de pas ensanglantées. C&apos;est en fouillant dans la vie des victimes que les forces de l&apos;ordre vont découvrir le mobile de ce massacre et l&apos;identité des coupables.</desc>
+    <credits>
+      <actor>Joseph Morgan</actor>
+      <actor>Kenny Rhoden</actor>
+      <actor>Angie Canepa</actor>
+      <actor>Angenette Levy</actor>
+      <actor>John Parker</actor>
+      <actor>Mike DeWine</actor>
+      <actor>Mike Allen</actor>
+      <actor>Benjamin Suver</actor>
+      <director>Amanda Read</director>
+      <director>Clare O&apos;Donhue</director>
+      <producer>Stephanie Lydecker</producer>
+      <producer>Catharine Park</producer>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Judiciaire</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/ecd5/ecd5cf1a6766431dbf4618c7dba208f0" />
+    <country lang="fr">États-Unis d&apos;Amérique</country>
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>+10</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261222183500 +0000" stop="20261222191600 +0000">
+    <title lang="ar">مذبحة مقاطعة بايك</title>
+    <sub-title lang="fr">Elevés Pour Tuer</sub-title>
+    <desc lang="fr">Dans le comté de Pike, dans l&apos;Ohio, sept adultes et un adolescent de 16 ans, appartenant toutes à la famille Rhoden, sont abattus dans la nuit du 21 au 22 avril 2016. Il y a quatre scènes de crime : trois maisons adjacentes et un camping-car. Pour tout indice, la police ne dispose que de traces de pas ensanglantées. C&apos;est en fouillant dans la vie des victimes que les forces de l&apos;ordre vont découvrir le mobile de ce massacre et l&apos;identité des coupables.</desc>
+    <credits>
+      <actor>Joseph Morgan</actor>
+      <actor>Kenny Rhoden</actor>
+      <actor>Angie Canepa</actor>
+      <actor>Angenette Levy</actor>
+      <actor>John Parker</actor>
+      <actor>Mike DeWine</actor>
+      <actor>Mike Allen</actor>
+      <actor>Benjamin Suver</actor>
+      <director>Amanda Read</director>
+      <director>Clare O&apos;Donhue</director>
+      <producer>Stephanie Lydecker</producer>
+      <producer>Catharine Park</producer>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Judiciaire</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/ecd5/ecd5cf1a6766431dbf4618c7dba208f0" />
+    <country lang="fr">États-Unis d&apos;Amérique</country>
+    <episode-num system="onscreen">S1 E2</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>+10</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261222191600 +0000" stop="20261222200000 +0000">
+    <title lang="ar">مذبحة مقاطعة بايك</title>
+    <sub-title lang="fr">Pouvoir Et Contrôle</sub-title>
+    <desc lang="fr">Dans le comté de Pike, dans l&apos;Ohio, sept adultes et un adolescent de 16 ans, appartenant toutes à la famille Rhoden, sont abattus dans la nuit du 21 au 22 avril 2016. Il y a quatre scènes de crime : trois maisons adjacentes et un camping-car. Pour tout indice, la police ne dispose que de traces de pas ensanglantées. C&apos;est en fouillant dans la vie des victimes que les forces de l&apos;ordre vont découvrir le mobile de ce massacre et l&apos;identité des coupables.</desc>
+    <credits>
+      <actor>Joseph Morgan</actor>
+      <actor>Kenny Rhoden</actor>
+      <actor>Angie Canepa</actor>
+      <actor>Angenette Levy</actor>
+      <actor>John Parker</actor>
+      <actor>Mike DeWine</actor>
+      <actor>Mike Allen</actor>
+      <actor>Benjamin Suver</actor>
+      <director>Amanda Read</director>
+      <director>Clare O&apos;Donhue</director>
+      <producer>Stephanie Lydecker</producer>
+      <producer>Catharine Park</producer>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Judiciaire</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/ecd5/ecd5cf1a6766431dbf4618c7dba208f0" />
+    <country lang="fr">États-Unis d&apos;Amérique</country>
+    <episode-num system="onscreen">S1 E3</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>+10</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261222200000 +0000" stop="20261222204400 +0000">
+    <title lang="ar">رمسيس العظيم</title>
+    <sub-title lang="fr">Débuts D&apos;un Grand Règne</sub-title>
+    <desc lang="fr">Pendant ses soixante-sept ans de règne, Ramsès II a consolidé les frontières de l&apos;empire égyptien, instauré la paix avec les royaumes qui l&apos;entourent et bâti des temples à la splendeur inégalée. Béni par les dieux, il a gouverné si longtemps que son peuple le croyait immortel. Cette série relate la naissance de la XIXe dynastie, qui a marqué notablement l&apos;Egypte antique.</desc>
+    <credits>
+      <director>Sigrid Clément</director>
+      <director>Samuel Collardey</director>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Civilisations</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/13b6/13b697deea1047c8a5ef91c1bb370cd2" />
+    <country lang="fr">France</country>
+    <episode-num system="onscreen">S1 E3</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261222204400 +0000" stop="20261222213100 +0000">
+    <title lang="ar">رمسيس العظيم</title>
+    <sub-title lang="fr">Le Pharaon Stratège</sub-title>
+    <desc lang="fr">Pendant ses soixante-sept ans de règne, Ramsès II a consolidé les frontières de l&apos;empire égyptien, instauré la paix avec les royaumes qui l&apos;entourent et bâti des temples à la splendeur inégalée. Béni par les dieux, il a gouverné si longtemps que son peuple le croyait immortel. Cette série relate la naissance de la XIXe dynastie, qui a marqué notablement l&apos;Egypte antique.</desc>
+    <credits>
+      <director>Sigrid Clément</director>
+      <director>Samuel Collardey</director>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Civilisations</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/13b6/13b697deea1047c8a5ef91c1bb370cd2" />
+    <country lang="fr">France</country>
+    <episode-num system="onscreen">S1 E4</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261222213100 +0000" stop="20261222222400 +0000">
+    <title lang="ar">أوروبا العجائب</title>
+    <sub-title lang="fr">Le Panthéon De Rome, Une Ode À L&apos;empire</sub-title>
+    <desc lang="fr">La Tour Eiffel, le Sacré-Cœur, le Panthéon à Rome et le Mont-Saint-Michel font partie des monuments européens les plus visités. Témoins presque vivants de l&apos;histoire du continent, ils sont les trésors de notre civilisation. Chacun des épisodes de cette nouvelle saison, narrée par André Dussollier, se penche sur l&apos;un de ces monuments et propose une immersion passionnante dans les coulisses de sa construction.</desc>
+    <credits>
+      <director>Anne-Sophie Chaumier Le Conte</director>
+      <director>Jean-Édouard Choppin</director>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Histoire</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/season/23714221/canal-ouah_50001/STD169/Europe_16x9_MEA_1920x10802-IM4M" />
+    <country lang="fr">France</country>
+    <episode-num system="onscreen">S2 E3</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261222222400 +0000" stop="20261222231700 +0000">
+    <title lang="ar">أوروبا العجائب</title>
+    <sub-title lang="fr">Le Mont Saint Michel, La Forteresse Invincible De L&apos;archange</sub-title>
+    <desc lang="fr">La Tour Eiffel, le Sacré-Cœur, le Panthéon à Rome et le Mont-Saint-Michel font partie des monuments européens les plus visités. Témoins presque vivants de l&apos;histoire du continent, ils sont les trésors de notre civilisation. Chacun des épisodes de cette nouvelle saison, narrée par André Dussollier, se penche sur l&apos;un de ces monuments et propose une immersion passionnante dans les coulisses de sa construction.</desc>
+    <credits>
+      <director>Anne-Sophie Chaumier Le Conte</director>
+      <director>Jean-Édouard Choppin</director>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Histoire</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/season/23714221/canal-ouah_50001/STD169/Europe_16x9_MEA_1920x10802-IM4M" />
+    <country lang="fr">France</country>
+    <episode-num system="onscreen">S2 E4</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261222231700 +0000" stop="20261223000900 +0000">
+    <title lang="ar">السفر إلى أوتيستان</title>
+    <desc lang="fr">Rencontre avec Josef Schovanec, philosophe et autiste, qui milite pour la dignité des personnes comme lui neuroatypiques. Nomade et polyglotte, il est persuadé que les voyages lui ont sauvé la vie après une enfance et une adolescence particulièrement difficiles. Ecrivain, il partage son autre façon de voyager à travers ses ouvrages.</desc>
+    <credits>
+      <director>Guy Beauché</director>
+      <director>Guy Padovani</director>
+      <writer>Guy Padovani</writer>
+      <writer>Josef Schovanec</writer>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Voyage</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/6b53/6b5346954c9f4b35b70de0e903916097" />
+    <country lang="fr">France</country>
+    <episode-num system="onscreen">S1 E3</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
+<programme channel="CANAL+DOCS.fr" start="20261223000900 +0000" stop="20261223010700 +0000">
+    <title lang="ar">السفر إلى أوتيستان</title>
+    <desc lang="fr">Rencontre avec Josef Schovanec, philosophe et autiste, qui milite pour la dignité des personnes comme lui neuroatypiques. Nomade et polyglotte, il est persuadé que les voyages lui ont sauvé la vie après une enfance et une adolescence particulièrement difficiles. Ecrivain, il partage son autre façon de voyager à travers ses ouvrages.</desc>
+    <credits>
+      <director>Guy Beauché</director>
+      <director>Guy Padovani</director>
+      <writer>Guy Padovani</writer>
+      <writer>Josef Schovanec</writer>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">Decouverte</category>
+    <category lang="fr">Doc Voyage</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/256x143/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/6b53/6b5346954c9f4b35b70de0e903916097" />
+    <country lang="fr">France</country>
+    <episode-num system="onscreen">S1 E4</episode-num>
+    <video>
+      <quality>HD</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tous Publics</value>
+    </rating>
+  </programme>
 </tv>
