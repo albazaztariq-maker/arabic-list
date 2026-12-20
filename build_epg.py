@@ -38,6 +38,7 @@ SOURCES = [
     "https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_IL1.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_SE1.xml.gz",  # Kanal 5/9 Sweden
+    "https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz",  # Polsat Viasat PL docs
     # OSN official schedule via iptv-org osn.com grabber (rebuilt 12h)
     "https://raw.githubusercontent.com/bknbauer/amwaj-epg/main/osn.com.xml",
     # beIN entertainment (Drama/Movies/Series/Gourmet) via bein.com grabber
@@ -100,6 +101,9 @@ ALIASES = {
     "viasat history": "Viasat.History.cz",
     "spektrum": "Spektrum.cz",
     "love nature": "Love.Nature.cz",
+    # Polish Viasat documentary additions (2026-12-20, PL1 guide)
+    "polsat viasat history": "Polsat.Viasat.History.HD.pl",
+    "viasat explore classic": "Polsat.Viasat.Explore.HD.pl",
     # ---- 2026-12-19: full-guide expansion (verified ids, programmes > 0) ----
     # beIN Sports Arabic guides (BEIN1) + Turkish feeds (TR1)
     "bein sports 1": "beIN_SPORTS1_DIGITAL_Mono_AR.bein",
@@ -543,6 +547,7 @@ def main():
                "ID.cz", "Viasat.Explore.cz", "Viasat.History.cz",
                "Spektrum.cz", "Love.Nature.cz",
                "Viasat.Nature.cz", "Asharq.Documentary.HD.ae",
+               "Polsat.Viasat.History.HD.pl", "Polsat.Viasat.Explore.HD.pl",
                # SKY Italie: Arabic now/next/upcoming priority
                "Sky.Sport.Uno.it", "Sky.Sport.Calcio.it", "Sky.Sport.Max.it",
                "Sky.Sport.MotoGP.it", "Sky.Sport.Tennis.it", "Sky.Sport.NBA.it",
