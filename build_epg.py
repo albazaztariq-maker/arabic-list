@@ -37,6 +37,7 @@ SOURCES = [
     "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_IL1.xml.gz",
+    "https://epgshare01.online/epgshare01/epg_ripper_SE1.xml.gz",  # Kanal 5/9 Sweden
     # OSN official schedule via iptv-org osn.com grabber (rebuilt 12h)
     "https://raw.githubusercontent.com/bknbauer/amwaj-epg/main/osn.com.xml",
     # beIN entertainment (Drama/Movies/Series/Gourmet) via bein.com grabber
@@ -227,6 +228,8 @@ ALIASES = {
     "canal sport 360": "CANAL+SPORT360.fr",
     "canal sport cz": "Canal+.Sport.cz",
     "canal sport 2 cz": "Canal+.Sport.2.cz",
+    "kanal 5 sweden": "[KANL5HD].KANAL.5.HD.se",
+    "kanal 9": "[KANAL9H].Kanal.9.HD.se",
 }
 # Sky Primafila (PPV): checked 2026-12-19 in EPGShare IT1, epg.pw IT and
 # the guidatv.sky.it guide behind IT1 - NO published guide exists, so no
@@ -236,6 +239,29 @@ PENDING_IDS = {f"sky primafila {n}": f"Sky.Primafila.{n}.it"
                for n in (1, 2, 4, 5, 10, 11, 12, 14)}
 
 
+
+
+# Standing rule (Hussein, 2026-12-20): icons that do not show in TiviMate
+# are SVG logos - replace ONLY those with PNG; logos already displaying
+# (incl. Wikimedia .svg.png thumbnails, which ARE png) stay untouched.
+def png_logo(u):
+    if not u or ".svg" not in u.lower():
+        return u
+    if u.lower().split("?")[0].endswith(".png") or "format=png" in u.lower():
+        return u
+    m = re.match(r"(https?://(?:upload|thumb)\.wikimedia\.org/wikipedia/[^/]+)/([0-9a-f]/[0-9a-f]{2})/([^/?#]+\.svg)$", u, re.I)
+    if m:
+        return f"{m.group(1)}/thumb/{m.group(2)}/{m.group(3)}/500px-{m.group(3)}.png"
+    if "static.wikia.nocookie.net" in u and ".svg/revision/" in u:
+        base, _, q = u.partition("?")
+        if "/scale-to-width-down/" not in base:
+            base = base.rstrip("/") + "/scale-to-width-down/512"
+        return base + "?" + (q + "&" if q else "") + "format=png"
+    if u.lower().endswith(".svg"):
+        # other hosts: try same-path PNG (verified for some); caller
+        # keeps it only as logo candidate - SVG itself never displays.
+        return u[:-4] + ".png"
+    return u
 
 def norm(s):
     s = re.sub(r"\s*\|\d{3,4}P\|(HD)?\s*$", "", s)  # |1080P|HD naming suffix
@@ -593,7 +619,7 @@ def main():
             lines[i] = ln.replace("#EXTINF:-1", f'#EXTINF:-1 tvg-id="{cid}"', 1)
             ln = lines[i]
         if "tvg-logo=" not in ln and icons.get(cid):
-            lines[i] = ln.replace("#EXTINF:-1", f'#EXTINF:-1 tvg-logo="{icons[cid]}"', 1)
+            lines[i] = ln.replace("#EXTINF:-1", f'#EXTINF:-1 tvg-logo="{png_logo(icons[cid])}"', 1)
     # stamp pending ids (Primafila) so a future guide auto-fills them
     for i, name in entries:
         if i in matched:
@@ -620,6 +646,7 @@ def main():
                 n_logo += 1
         print("logo overrides applied:", n_logo)
 
+    lines = [re.sub(r'(tvg-logo|group-logo)="([^"]*)"', lambda m: f'{m.group(1)}="{png_logo(m.group(2))}"', _l) if _l.startswith("#EXTINF") else _l for _l in lines]
     open(M3U, "w", encoding="utf-8").write("\n".join(lines) + "\n")
     print("wrote", OUT, "and stamped", M3U)
 
