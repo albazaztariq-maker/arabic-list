@@ -338,14 +338,25 @@ def _sky_section(nm):
 # PNG logos only (2026-12-20): SVG tvg-logos may not render in TiviMate,
 # same fix as beIN Sports Turk. All verified 200 image/png.
 _CANAL_LOGO_SPORT = "https://static.wikia.nocookie.net/logopedia/images/2/25/Canal%2B_Sport_2023.svg/revision/latest/scale-to-width-down/512?cb=20230901182304&format=png"
+# 2026-12-20 fix: Hussein reported Canal+ Foot stopped and its icon
+# not showing. The old unit/canal_foot feed had degraded to a broken
+# audio-only / tiny-segment playlist; replaced with the iptv-org France
+# unit/foot feed, frame-verified +FOOT logo, Man City v Hull, measured
+# 1920x1080. Its logo is the direct tv-logos PNG below (the published
+# Wikimedia Special:FilePath redirect did not display in TiviMate).
+# Canal+ Sport 360 returned 404 on both omxx edges and no working
+# public alternative exists (iptv-org/Free-TV PL 360 and SK 1-8 dead),
+# so it is removed and excluded from the pool until a verified source
+# returns. The other three were frame-verified the same night
+# (CANAL+ SPORT, CANAL+ SPORT CZ promo, CANAL+ SPORT 2), all 1080P.
 CANAL_PLUS = [
- ("Canal+ Foot", "http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_foot/index.m3u8", 1080, "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/canal-plus-foot-fr.png"),
+ ("Canal+ Foot", "http://edge01.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8", 1080, "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/canal-plus-foot-fr.png"),
  ("Canal+ Sport", "http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_sport/index.m3u8", 1080, "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/canal-plus-sport-fr.png"),
- ("Canal+ Sport 360", "http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_sport_360/index.m3u8", 540, "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/canal-plus-sport-360-fr.png"),
  ("Canal+ Sport CZ", "http://edge01.cdn.omxx.net/live/cz/cz/unit/canal_plus_sport_1/index.m3u8", 1080, _CANAL_LOGO_SPORT),
  ("Canal+ Sport 2 CZ", "http://edge01.cdn.omxx.net/live/cz/cz/unit/canal_plus_sport_2/index.m3u8", 1080, "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/canal-plus-sport-2-cz.png"),
 ]
 CANAL_ORDER = {nm.lower(): i for i, (nm, _u, _p, _l) in enumerate(CANAL_PLUS)}
+CANAL_EXCLUDE = {"canal+ sport 360"}
 def _is_canal_plus(nm):
     return _base(nm).startswith("canal+")
 
@@ -527,16 +538,17 @@ kept.extend(_CZ_DOCS)
 kept = [r for r in kept if _base(r[0]) not in SKY_ORDER and _base(r[0]) not in SKY_EXCLUDE]
 for _nm, _slug, _p, _lg in SKY_ITALIE:
     # Sky Sport Uno (2026-12-20): Hussein reported intermittent/repeated
-    # broadcast. No better public live source exists (iptv-org/Free-TV
-    # carry only this omxx feed; Vavoo alternative returns 502). Use the
-    # edge02 CDN host for Uno as the alternate route; same 720p feed,
-    # frame-verified sky sport uno logo. Content may still repeat from
-    # the source itself until omxx restores the true live schedule.
-    _host = "edge02" if _slug == "sky-sport-uno" else "edge01"
+    # broadcast, then stopped entirely on the edge02 reroute. No better
+    # public live source exists (iptv-org carries only this omxx feed).
+    # Both edge01/edge02 playlists advance and frame-verify the real
+    # sky sport uno logo from here, but edge02 does not play on his TV
+    # in Basra, so keep the canonical edge01 route for Uno.
+    _host = "edge01"
     kept.append((_nm, f"http://{_host}.cdn.omxx.net/live/it/it/unit/{_slug}/index.m3u8", _p, _lg))
 # CANAL+ pinned set: exact ordered box; future new Canal+ channels from
-# the pool stay and sort after the pinned five automatically.
-kept = [r for r in kept if _base(r[0]) not in CANAL_ORDER]
+# the pool stay and sort after the pinned channels automatically,
+# except verified-dead ones in CANAL_EXCLUDE.
+kept = [r for r in kept if _base(r[0]) not in CANAL_ORDER and _base(r[0]) not in CANAL_EXCLUDE]
 kept.extend(CANAL_PLUS)
 # Logo rule (2026-12-19): every channel, especially any newly added one,
 # must carry its logo icon. Fill any missing logo from the source pool by
