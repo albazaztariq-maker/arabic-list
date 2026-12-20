@@ -17,7 +17,7 @@ SOURCES = {
 # (force-included below like Viasat Nature, with logos). ANY new channel
 # added in future must carry its logo icon (tvg-logo) and its EPG must be
 # translated to Arabic (now/next/upcoming) - see build_epg.py priority.
-PICK = re.compile(r"abu dhabi|dubai|sharqiya|rotana|\bosn\b|star action|nat geo|national geographic|animaux|ushuaia|sky (sport|cinema|primafila|serie|crime|documentaries|investigation|arte|atlantic|nature|adventure|voices|uno\b)|canal\+ (sport|foot)", re.I)
+PICK = re.compile(r"abu dhabi|dubai|sharqiya|rotana|\bosn\b|star action|nat geo|national geographic|animaux|ushuaia|sky (sport|cinema|primafila|serie|crime|documentaries|investigation|arte|atlantic|nature|adventure|voices|uno\b)|canal\+ (sport|foot|docs)|v sport", re.I)
 # Always include (fail from GitHub servers, Gulf-geo) - judged on the user's TV
 PINNED = ["abu dhabi tv","abu dhabi sports 1","abu dhabi sports 2","dubai tv","dubai one",
           "dubai sports 1","dubai sports 2","dubai sports 3","dubai racing 1","dubai racing 2",
@@ -25,7 +25,7 @@ PINNED = ["abu dhabi tv","abu dhabi sports 1","abu dhabi sports 2","dubai tv","d
           "al-sharqiya news","al-sharqiya","al sharqiya",
           "rotana cinema egypt","rotana comedy","rotana drama","rotana khalijia",
           "rotana cinema egypt","rotana comedy","rotana drama","rotana khalijia", "national geographic abu dhabi"]
-SPECIAL = re.compile(r"canal\+ (sport|foot)|sky (sport|cinema|primafila|serie|crime|documentaries|investigation|arte)|rotana|\bosn\b|star action|nrt|bbc earth|nat geo|national geographic|animal planet|travel channel|food network|hgtv|\btlc\b|cartoon network|\btcm\b|sudan|tayba|mcm top|cinema 1", re.I)  # kept from 540p up / unmeasured
+SPECIAL = re.compile(r"v sport|canal\+ (sport|foot)|sky (sport|cinema|primafila|serie|crime|documentaries|investigation|arte)|rotana|\bosn\b|star action|nrt|bbc earth|nat geo|national geographic|animal planet|travel channel|food network|hgtv|\btlc\b|cartoon network|\btcm\b|sudan|tayba|mcm top|cinema 1", re.I)  # kept from 540p up / unmeasured
 
 _country_by_url = {}
 _country_by_name = {}
@@ -272,7 +272,7 @@ def _base(nm):
     nm = re.sub(r"\s*\|\d{3,4}P\|(HD)?\s*$", "", nm)
     return re.sub(r"\s*\(\d{3,4}p\)\s*$", "", nm).strip().lower()
 
-GROUP_RANK = ['beIN Sports', 'Alkass', 'SKY Italie', 'CANAL+', 'رياضة', 'MBC', 'شاهد', 'OSN', 'Rotana', 'beIN', 'أفلام', 'مسلسلات ودراما', 'وثائقيات واكتشاف', 'أطفال', 'أخبار', 'الجزيرة', 'الشرق', 'موسيقى وطرب', 'طبخ ومنزل', 'سفر وسياحة', 'ترفيه', 'ثقافة وتعليم', 'دينية', 'عامة', 'رياضية كردية', 'قنوات للتجربة على التلفزيون']
+GROUP_RANK = ['beIN Sports', 'Alkass', 'SKY Italie', 'CANAL+', 'V Sport', 'رياضة', 'MBC', 'شاهد', 'OSN', 'Rotana', 'beIN', 'أفلام', 'مسلسلات ودراما', 'وثائقيات واكتشاف', 'أطفال', 'أخبار', 'الجزيرة', 'الشرق', 'موسيقى وطرب', 'طبخ ومنزل', 'سفر وسياحة', 'ترفيه', 'ثقافة وتعليم', 'دينية', 'عامة', 'رياضية كردية', 'قنوات للتجربة على التلفزيون']
 
 # SKY Italie (Hussein, 2026-12-19): one box, exact internal order
 # sports > movies/series (incl. Primafila) > documentaries, one after
@@ -376,12 +376,37 @@ CANAL_EXCLUDE = {"canal+ sport 360",
 def _is_canal_plus(nm):
     return _base(nm).startswith("canal+")
 
+
+# V Sport (Hussein, 2026-12-20): Swedish Viaplay group, one flat box
+# like CANAL+/SKY Italie. Football/Extra/Golf frame-verified 2026-12-20
+# (V sport FOOTBALL/EXTRA/GOLF logos on screen, Premier League/WTGL
+# content matching SE1 guide); Motor+Vinter gathered from رياضة.
+# Motor playlist consistently measures 960x540 (not the 1080 its old
+# iptv-org name claimed), so its suffix is corrected to |540P|.
+# PNG logos only; EPG from EPGShare SE1 translated to Arabic in
+# build_epg.py. STANDING RULE: any future new V Sport channel from the
+# pool automatically joins this box (classify_group + PICK) with its
+# logo and Arabic-translated EPG. Ultra HD excluded: feed is a looping
+# test card with no channel identity (frame-checked 2026-12-20).
+V_SPORT = [
+ ("V Sport Football", "http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_football/index.m3u8", 720, "http://dtil.tmsimg.com/assets/s77730_ll_h15_aa.png?w=360&h=270"),
+ ("V Sport Extra", "http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_extra/index.m3u8", 1080, "http://dtil.tmsimg.com/assets/s98543_ll_h15_ac.png?w=360&h=270"),
+ ("V Sport Motor", "http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_motor/index.m3u8", 540, "https://i.imgur.com/zspl8AY.png"),
+ ("V Sport Vinter", "http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_vinter/index.m3u8", 1080, "https://i.imgur.com/1vtjktv.png"),
+ ("V Sport Golf", "http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_golf/index.m3u8", 540, "https://i.imgur.com/wCw8Pmz.png"),
+]
+V_SPORT_ORDER = {nm.lower(): i for i, (nm, _u, _p, _l) in enumerate(V_SPORT)}
+V_SPORT_EXCLUDE = {"v sport ultra hd", "v sport ultra"}
+def _is_v_sport(nm):
+    return _base(nm).startswith("v sport")
+
 def classify_group(nm, url):
     # Network/content grouping (Hussein's clarification 2026-12-17):
     # each network is its own top-level group; the rest by programme type.
     n = nm.lower()
     if _is_sky_italie(nm): return "SKY Italie"
     if _is_canal_plus(nm): return "CANAL+"
+    if _is_v_sport(nm): return "V Sport"
     if re.search(r"bein sports", n): return "beIN Sports"
     if re.search(r"\bbein\b", n): return "beIN"
     if "alkass" in n: return "Alkass"
@@ -405,6 +430,10 @@ def group_sort_key(nm, url, p=0):
         return (gr, g, 1, _sky_section(nm), 0, -p, nm.lower())
     if g == "CANAL+":
         idx = CANAL_ORDER.get(_base(nm))
+        if idx is not None: return (gr, g, 0, idx, 0, 0, nm.lower())
+        return (gr, g, 1, 0, 0, -p, nm.lower())
+    if g == "V Sport":
+        idx = V_SPORT_ORDER.get(_base(nm))
         if idx is not None: return (gr, g, 0, idx, 0, 0, nm.lower())
         return (gr, g, 1, 0, 0, -p, nm.lower())
     if g == "beIN Sports":
@@ -566,6 +595,11 @@ for _nm, _slug, _p, _lg in SKY_ITALIE:
 # except verified-dead ones in CANAL_EXCLUDE.
 kept = [r for r in kept if _base(r[0]) not in CANAL_ORDER and _base(r[0]) not in CANAL_EXCLUDE]
 kept.extend(CANAL_PLUS)
+# V Sport pinned set: exact ordered box; future new V Sport channels
+# from the pool stay and sort after the pinned channels automatically,
+# except the fake-identity Ultra HD feed in V_SPORT_EXCLUDE.
+kept = [r for r in kept if _base(r[0]) not in V_SPORT_ORDER and _base(r[0]) not in V_SPORT_EXCLUDE]
+kept.extend(V_SPORT)
 # Logo rule (2026-12-19): every channel, especially any newly added one,
 # must carry its logo icon. Fill any missing logo from the source pool by
 # normalized name; the group-logo fallback at output is only a last resort.
