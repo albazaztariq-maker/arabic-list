@@ -319,7 +319,11 @@ SKY_ITALIE = [
 ]
 SKY_ORDER = {nm.lower(): i for i, (nm, _s, _p, _l) in enumerate(SKY_ITALIE)}
 SKY_EXCLUDE = {"sky cinema uno", "sky primafila 3", "sky primafila 8",
-               "sky primafila 15", "sky primafila 16"}
+               "sky primafila 15", "sky primafila 16",
+               # 2026-12-20 monitor: pool copy pointing at the NBA feed
+               # (fake Tennis identity) and unverified Primafila 18
+               # (no logo/EPG identity) - keep the verified 26 only.
+               "sky sport tennis (italy)", "sky primafila 18"}
 def _is_sky_italie(nm):
     n = _base(nm)
     return n.startswith("sky ") and "sky news" not in n and n not in SKY_EXCLUDE
@@ -358,7 +362,11 @@ CANAL_PLUS = [
  ("Canal+ Sport 2 CZ", "http://edge01.cdn.omxx.net/live/cz/cz/unit/canal_plus_sport_2/index.m3u8", 1080, "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/canal-plus-sport-2-cz.png"),
 ]
 CANAL_ORDER = {nm.lower(): i for i, (nm, _u, _p, _l) in enumerate(CANAL_PLUS)}
-CANAL_EXCLUDE = {"canal+ sport 360"}
+CANAL_EXCLUDE = {"canal+ sport 360",
+                 # 2026-12-20 monitor: non-sport pool copies auto-joined
+                 # the box on rebuild; the ordered box is the 4 sport
+                 # channels above (Box Office/Docs also had 0 EPG).
+                 "canal+", "canal+ box office", "canal+ docs"}
 def _is_canal_plus(nm):
     return _base(nm).startswith("canal+")
 
