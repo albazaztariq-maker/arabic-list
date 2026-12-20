@@ -440,6 +440,10 @@ def group_sort_key(nm, url, p=0):
         m = re.match(r"bein sports (\d+)(.*)", _base(nm))
         if m: return (gr, g, 0, int(m.group(1)), 0 if not m.group(2).strip(" hd") else 1, -p, nm.lower())
         return (gr, g, 1, 99, 0, -p, nm.lower())
+    if g == "وثائقيات واكتشاف":
+        # Hussein, 2026-12-20: Animaux is always the first channel in
+        # وثائقيات واكتشاف, ahead of higher-resolution documentary feeds.
+        return (gr, g, 0 if _base(nm) == "animaux" else 1, 0, 0, -p, nm.lower())
     return (gr, g, 0, 0, 0, -p, nm.lower())
 
 _load_lookups()
