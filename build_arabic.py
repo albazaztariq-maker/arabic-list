@@ -487,6 +487,7 @@ for k, e in pool.items():
     if is_radio(e["name"]): continue
     if clean(e["name"]).lower() in {"sky cinema uno","sky primafila 3","sky primafila 8","sky primafila 15","sky primafila 16"}: continue  # fake/duplicate Sky feeds, frame-checked 2026-12-19
     if clean(e["name"]).lower() == "osn": continue  # OSN removed at his request 2026-12-08
+    if clean(e["name"]).lower().startswith("pro cinema"): continue  # Pro Cinema deleted from أفلام at his request 2026-12-20, excluded forever
     if "[geo-blocked]" in e["name"].lower(): continue
     cands.append(e)
 # Sky News Arabia: keep only the main variant
@@ -509,7 +510,8 @@ for ch, p, ok in results:
         k = nm.lower()
         if k not in kept or p > kept[k][1]:
             kept[k] = (nm, ch["url"], p, ch.get("logo") or "")
-kept = [r for r in kept.values() if r[0].lower() not in EXTRA_NAMES]
+kept = [r for r in kept.values() if r[0].lower() not in EXTRA_NAMES
+        and not clean(r[0]).lower().startswith("pro cinema")]  # deleted 2026-12-20
 print("kept tested:", len(kept))
 
 kept.sort(key=lambda r: group_sort_key(r[0], r[1], r[2]))
