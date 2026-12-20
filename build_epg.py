@@ -231,6 +231,13 @@ ALIASES = {
     # Canal+ Docs (France, approved 2026-12-20): FR1 uppercase id
     # carries 72 programmes; translated to Arabic now/next/upcoming.
     "canal docs": "CANAL+DOCS.fr",
+    # V Sport Sweden box (2026-12-20, EPGShare SE1 ids verified with
+    # programmes; Football guide is published as "Fotboll").
+    "v sport football": "[VIAFOHD].V.Sport.Fotboll.HD.se",
+    "v sport extra": "[VSSPXHD].V.Sport.Extra.HD.se",
+    "v sport motor": "[VIASMHD].V.Sport.Motor.HD.se",
+    "v sport vinter": "[VSPOVIS].V.Sport.Vinter.se",
+    "v sport golf": "[VGOLFHD].V.Sport.Golf.HD.se",
     "kanal 5 sweden": "[KANL5HD].KANAL.5.HD.se",
     "kanal 9": "[KANAL9H].Kanal.9.HD.se",
 }
