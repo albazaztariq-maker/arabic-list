@@ -47,6 +47,29 @@ EXTRA_UA = [
  ("Nat Geo Wild (Czech)", "http://88.212.15.50/live/test_ngw/playlist.m3u8", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"),
 ]
 
+
+# Standing rule (Hussein, 2026-12-20): icons that do not show in TiviMate
+# are SVG logos - replace ONLY those with PNG; logos already displaying
+# (incl. Wikimedia .svg.png thumbnails, which ARE png) stay untouched.
+def png_logo(u):
+    if not u or ".svg" not in u.lower():
+        return u
+    if u.lower().split("?")[0].endswith(".png") or "format=png" in u.lower():
+        return u
+    m = re.match(r"(https?://(?:upload|thumb)\.wikimedia\.org/wikipedia/[^/]+)/([0-9a-f]/[0-9a-f]{2})/([^/?#]+\.svg)$", u, re.I)
+    if m:
+        return f"{m.group(1)}/thumb/{m.group(2)}/{m.group(3)}/500px-{m.group(3)}.png"
+    if "static.wikia.nocookie.net" in u and ".svg/revision/" in u:
+        base, _, q = u.partition("?")
+        if "/scale-to-width-down/" not in base:
+            base = base.rstrip("/") + "/scale-to-width-down/512"
+        return base + "?" + (q + "&" if q else "") + "format=png"
+    if u.lower().endswith(".svg"):
+        # other hosts: try same-path PNG (verified for some); caller
+        # keeps it only as logo candidate - SVG itself never displays.
+        return u[:-4] + ".png"
+    return u
+
 def fetch_text(url, timeout=60):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     return urllib.request.urlopen(req, timeout=timeout).read().decode("utf-8", "ignore")
@@ -63,7 +86,7 @@ def parse(text):
             m = re.search(r'http-referrer="([^"]+)"', ln)
             if m: ref = m.group(1)
             m = re.search(r'tvg-logo="([^"]+)"', ln)
-            logo = m.group(1) if m else None
+            logo = png_logo(m.group(1)) if m else None
             gm = re.search(r'group-title="([^"]*)"', ln)
             group = gm.group(1) if gm else ""
             i += 1; url = None
@@ -650,5 +673,6 @@ for _l in out:
                 _l = _l.replace("group-title=", f'group-logo="{_lg.group(1)}" group-title=')
     _fixed.append(_l)
 out = _fixed
+out = [re.sub(r'(tvg-logo|group-logo)="([^"]*)"', lambda m: f'{m.group(1)}="{png_logo(m.group(2))}"', _l) if _l.startswith("#EXTINF") else _l for _l in out]
 open(OUT, "w").write("\n".join(out) + "\n")
 print("wrote", OUT, "total:", len(kept) + len(pinned))
