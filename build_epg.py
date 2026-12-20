@@ -228,6 +228,9 @@ ALIASES = {
     "canal sport 360": "CANAL+SPORT360.fr",
     "canal sport cz": "Canal+.Sport.cz",
     "canal sport 2 cz": "Canal+.Sport.2.cz",
+    # Canal+ Docs (France, approved 2026-12-20): FR1 uppercase id
+    # carries 72 programmes; translated to Arabic now/next/upcoming.
+    "canal docs": "CANAL+DOCS.fr",
     "kanal 5 sweden": "[KANL5HD].KANAL.5.HD.se",
     "kanal 9": "[KANAL9H].Kanal.9.HD.se",
 }
@@ -544,7 +547,7 @@ def main():
                "Asharq.Discovery.HD.ae", "Nat.Geo.Abu.Dhabi.HD.ae",
                # CANAL+ box: Arabic now/next/upcoming priority
                "CANAL+FOOT.fr", "CANAL+SPORT.fr", "CANAL+SPORT360.fr",
-               "Canal+.Sport.cz", "Canal+.Sport.2.cz"}
+               "Canal+.Sport.cz", "Canal+.Sport.2.cz", "CANAL+DOCS.fr"}
     # Priority: now/next programme of EVERY channel first (title+desc),
     # then documentary channels, then all titles by start time, then
     # descriptions by start time. So even when translation quota runs
