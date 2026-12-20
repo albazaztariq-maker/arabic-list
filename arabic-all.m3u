@@ -135,7 +135,7 @@ http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_sport/index.m3u8
 http://edge01.cdn.omxx.net/live/cz/cz/unit/canal_plus_sport_1/index.m3u8
 #EXTINF:-1 tvg-id="Canal+.Sport.2.cz" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/canal-plus-sport-2-cz.png" group-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/canal-plus-sport-2-cz.png" group-title="CANAL+",Canal+ Sport 2 CZ |1080P|HD
 http://edge01.cdn.omxx.net/live/cz/cz/unit/canal_plus_sport_2/index.m3u8
-#EXTINF:-1 tvg-id="CANAL+DOCS.fr" tvg-logo="https://i.imgur.com/WFXhE8f.png" group-logo="https://i.imgur.com/WFXhE8f.png" group-title="CANAL+",Canal+ Docs |720P|HD
+#EXTINF:-1 tvg-id="CANAL+DOCS.fr" tvg-logo="https://i.imgur.com/WFXhE8f.png" group-logo="https://i.imgur.com/WFXhE8f.png" group-title="CANAL+",Canal+ Docs |1080P|HD
 http://edge01.cdn.omxx.net/live/fr/fr/unit/canala_docs_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/IRIB_TV3_LOGO.svg/960px-IRIB_TV3_LOGO.svg.png" group-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/IRIB_TV3_LOGO.svg/960px-IRIB_TV3_LOGO.svg.png" group-title="رياضة",IRIB 3 |1082P|HD
 http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_3/index.m3u8
