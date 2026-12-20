@@ -74,7 +74,7 @@ http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_2/index.m3u8
 #EXTINF:-1 tvg-logo="https://shoof.alkass.net/assets/images/shoof2.png" group-logo="https://shoof.alkass.net/assets/images/shoof2.png" group-title="Alkass",Alkass SHOOF 2 |720P|HD
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8
 #EXTINF:-1 tvg-id="Sky.Sport.Uno.it" tvg-logo="https://guidatv.sky.it/logo/23skysportuno_Light_Fit.png" group-logo="https://guidatv.sky.it/logo/23skysportuno_Light_Fit.png" group-title="SKY Italie",Sky Sport Uno |720P|HD
-http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-uno/index.m3u8
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-uno/index.m3u8
 #EXTINF:-1 tvg-id="Sky.Sport.Calcio.it" tvg-logo="https://guidatv.sky.it/logo/209skysportcalcio_Light_Fit.png" group-logo="https://guidatv.sky.it/logo/209skysportcalcio_Light_Fit.png" group-title="SKY Italie",Sky Sport Calcio |1080P|HD
 http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-calcio/index.m3u8
 #EXTINF:-1 tvg-id="Sky.Sport.Max.it" tvg-logo="https://i.imgur.com/WS3JZ4F.png" group-logo="https://i.imgur.com/WS3JZ4F.png" group-title="SKY Italie",Sky Sport Max |1080P|HD
