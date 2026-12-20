@@ -360,13 +360,19 @@ CANAL_PLUS = [
  ("Canal+ Sport", "http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_sport/index.m3u8", 1080, "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/canal-plus-sport-fr.png"),
  ("Canal+ Sport CZ", "http://edge01.cdn.omxx.net/live/cz/cz/unit/canal_plus_sport_1/index.m3u8", 1080, _CANAL_LOGO_SPORT),
  ("Canal+ Sport 2 CZ", "http://edge01.cdn.omxx.net/live/cz/cz/unit/canal_plus_sport_2/index.m3u8", 1080, "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/canal-plus-sport-2-cz.png"),
+ # 2026-12-20: Hussein approved adding Canal+ Docs (France,
+ # documentary) to the CANAL+ box. Frame-verified logo/content
+ # matching its guide; measured 1280x720 so |720P|HD (not 1080P).
+ # PNG logo from iptv-org France entry, verified loading.
+ ("Canal+ Docs", "http://edge01.cdn.omxx.net/live/fr/fr/unit/canala_docs_hd/index.m3u8", 720, "https://i.imgur.com/WFXhE8f.png"),
 ]
 CANAL_ORDER = {nm.lower(): i for i, (nm, _u, _p, _l) in enumerate(CANAL_PLUS)}
 CANAL_EXCLUDE = {"canal+ sport 360",
                  # 2026-12-20 monitor: non-sport pool copies auto-joined
-                 # the box on rebuild; the ordered box is the 4 sport
-                 # channels above (Box Office/Docs also had 0 EPG).
-                 "canal+", "canal+ box office", "canal+ docs"}
+                 # the box on rebuild. Canal+ Docs was later approved by
+                 # Hussein and is pinned above; main/Box Office feeds
+                 # were looping without confirmed identity, stay excluded.
+                 "canal+", "canal+ box office"}
 def _is_canal_plus(nm):
     return _base(nm).startswith("canal+")
 
