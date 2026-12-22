@@ -432,6 +432,8 @@ def classify_group(nm, url):
     if _base(nm) == "inwild": return "وثائقيات واكتشاف"
     # Love the Planet nature documentary (Hussein, 2026-12-22).
     if _base(nm) == "love the planet": return "وثائقيات واكتشاف"
+    # Documentary+ general documentary (Hussein, 2026-12-22).
+    if _base(nm) == "documentary+": return "وثائقيات واكتشاف"
     # Restored true-4K set (Hussein, 2026-12-22): documentary feeds
     # to وثائقيات واكتشاف, Bloomberg business/news to أخبار.
     if _base(nm) in {"love nature 4k", "clarity 4k", "irib faratar uhd"}:
@@ -724,6 +726,43 @@ kept = [r for r in kept if r[1] != _LTP[1]
         and _base(r[0]) not in {"love the planet", "love the planet de",
                                 "love the planet es", "love the planet it"}]
 kept.append(_LTP)
+# Documentary+ (Hussein, 2026-12-22: add to documentaries, best
+# resolution, verified working, Arabic EPG always). XTR documentary
+# FAST channel; best public feed is the Samsung TV Plus US Akamai
+# master, measured 1920x1080, frame-verified 2026-12-22 (US Capitol
+# with "DOCUMENTARY+" logo on screen). Daily mechanism like Clarity:
+# every build fetches the BuddyChewChew Samsung US playlist
+# (regenerated daily), resolves the jmp2.uk intermediary to the
+# direct Akamai master and publishes ONLY the direct URL (query kept:
+# MediaTailor masters can 400 without it), verifying a real
+# 1920x1080 variant; falls back to the verified static master.
+# Official Samsung PNG logo; Arabic EPG from i.mjh.nz SamsungTVPlus
+# us guide (id USAJ3504701A) in build_epg.py.
+_DOCPLUS_FALLBACK = ("Documentary+ |1080P|HD",
+  "https://pb-fsy6n7g7hw9gn.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-fsy6n7g7hw9gn/playlist.m3u8?ads.ads_cdn=ak&ads.afsdk_params=%7BAFSDK_VALUE%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.cdn=ak&ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.privacy_values=%7BPRIVACY_VALUES%7D&ads.private1=%7BPRIVATE1%7D&ads.service_id=USAJ3504701A&ads.ssai_vendor=SSSLIVE&ads.us_privacy=%7BUS_PRIVACY%7D&pb_type=pb-fsy6n7g7hw9gn_akamai_mediatailor",
+  "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ3504701A_20260421T141824SQUARE.png")
+def _docplus_channel():
+    nm, fb, lg = _DOCPLUS_FALLBACK
+    out = (nm, fb, 1080, lg)
+    try:
+        txt = fetch_text("https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_us.m3u")
+        m = re.search(r'tvg-id="USAJ3504701A"[^\n]*tvg-logo="([^"]+)"[^\n]*\n(https?://\S+)', txt)
+        if m:
+            logo, jmp = m.group(1), m.group(2).strip()
+            req = urllib.request.Request(jmp, headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                direct = resp.geturl()
+                master = resp.read().decode("utf-8", "ignore")
+            if "1920x1080" in master and "jmp2.uk" not in direct:
+                out = (nm, direct, 1080, logo or lg)
+                print("documentary+ daily direct:", nm, direct)
+    except Exception as ex:
+        print("documentary+ daily fetch fail, using verified fallback:", ex)
+    return out
+_DOCPLUS = _docplus_channel()
+kept = [r for r in kept if r[1] != _DOCPLUS[1]
+        and _base(r[0]) != "documentary+"]
+kept.append(_DOCPLUS)
 # Korean true-4K additions (Hussein approved 2026-12-22, condition:
 # daily-updating + stable source). Samsung TV Plus KR channels,
 # frame-verified 2026-12-22 (tvN Korean drama scene; SAMSUNG UHD
