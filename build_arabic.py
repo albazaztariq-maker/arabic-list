@@ -479,6 +479,7 @@ UHD_PINS = [
     ('Love Nature 4K', 'https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8', 'https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png', 'وثائقيات واكتشاف', 'USBA3400003IP', ('LoveNature.ca@4K',)),
     ('Clarity 4K', 'https://pb-qyrvophnifz47.akamaized.net/Clarity_4K.m3u8', 'https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA3800005NI_20260721T032814SQUARE.png', 'وثائقيات واكتشاف', 'USBA3800005NI', ('Clarity4K.us@SD', 'Clarity4K.us')),
     ('Bloomberg TV+ UHD', 'https://d8975dc3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9CbG9vbWJlcmdUVlBsdXNfSExT/playlist.m3u8', 'https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBA3300033C2_20260421T123851SQUARE.png', 'أخبار', 'GBBA3300033C2', ('BloombergTV.us@Plus',)),
+    ('Guizhou TV 4K', 'https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8', 'https://i.imgur.com/nkcKCdr.png', 'وثائقيات واكتشاف', 'GuizhouTV4K.cn', ('GuizhouTV.cn@SD', 'GuizhouTV.cn@4K', 'GuizhouTV.cn')),
     ('IRIB Faratar UHD', 'https://ncdn.telewebion.ir/faratar/live/playlist.m3u8', 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/IRIB_FARATAR_UHD.png/960px-IRIB_FARATAR_UHD.png', 'قنوات للتجربة على التلفزيون', '', ('IRIBUHD.ir@4K', 'IRIBUHD.ir')),
 ]
 UHD_REFRESH = {

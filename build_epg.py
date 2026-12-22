@@ -23,6 +23,10 @@ import urllib.request
 import xml.etree.ElementTree as ET
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+# The broadcaster confirms that the HD and 4K services simulcast. Use the
+# 51zmt Chinese-local (+0800) schedule, verified against the 4K output.
+GUIZHOU_SOURCE = "https://dl.51zmt.top/dl/e.xml"
+GUIZHOU_ID = "GuizhouTV4K.cn"
 SOURCES = [
     "https://epgshare01.online/epgshare01/epg_ripper_AE1.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_SA2.xml.gz",
@@ -54,6 +58,7 @@ SOURCES = [
     # Feed-specific EPG for the approved Samsung TV Plus UHD streams.
     "https://i.mjh.nz/SamsungTVPlus/us.xml.gz",
     "https://i.mjh.nz/SamsungTVPlus/gb.xml.gz",
+    GUIZHOU_SOURCE,
 ]
 M3U = "arabic-all.m3u"
 OUT = "epg.xml"
@@ -114,6 +119,7 @@ ALIASES = {
     "love nature": "Love.Nature.cz",
     "love nature 4k": "USBA3400003IP",
     "clarity 4k": "USBA3800005NI",
+    "guizhou 4k": GUIZHOU_ID,
     "bloomberg + uhd": "GBBA3300033C2",
     "bloomberg uhd": "GBBA3300033C2",
     # Polish Viasat documentary additions (2026-12-20, PL1 guide)
@@ -328,9 +334,40 @@ def fetch_gz(url):
         return raw
 
 
+def load_guizhou(now):
+    """Return only the verified Guizhou schedule, never other XMLTV IDs."""
+    raw = ET.fromstring(fetch_gz(GUIZHOU_SOURCE))
+    guide = ET.Element("tv")
+    source_id = "44"
+    if not any(c.get("id") == source_id and any(
+            (n.text or "").strip() in {"贵州卫视", "贵州卫视HD", "贵州卫视4K"}
+            for n in c.findall("display-name")) for c in raw.findall("channel")):
+        return guide
+    programmes = []
+    for p in raw.findall("programme"):
+        if p.get("channel") != source_id or not (p.findtext("title") or "").strip():
+            continue
+        start, stop = p.get("start", ""), p.get("stop", "")
+        if not (start.endswith(" +0800") and stop.endswith(" +0800")):
+            continue
+        st, sp = parse_xmltv_time(start), parse_xmltv_time(stop)
+        if st is None or sp is None or not (now - 12 * 3600 <= st <= now + 8 * 86400 and st < sp):
+            continue
+        p.set("channel", GUIZHOU_ID)
+        programmes.append((sp, p))
+    if not any(sp > now for sp, _ in programmes):
+        return guide
+    ch = ET.SubElement(guide, "channel", {"id": GUIZHOU_ID})
+    ET.SubElement(ch, "display-name", {"lang": "en"}).text = "Guizhou TV 4K"
+    ET.SubElement(ch, "icon", {"src": "https://i.imgur.com/nkcKCdr.png"})
+    guide.extend(p for _, p in programmes)
+    return guide
+
+
 CACHE = "translations_cache.json"
 AR_RE = re.compile(r"[\u0600-\u06FF]")
-LETTER_RE = re.compile(r"[A-Za-z\u00C0-\u024F\u0400-\u04FF]")
+HAN_RE = re.compile(r"[\u3400-\u9FFF]")
+LETTER_RE = re.compile(r"[A-Za-z\u00C0-\u024F\u0400-\u04FF\u3400-\u9FFF]")
 _state = {"google_dead": False, "memory_dead": False, "deadline": 0.0}
 
 
@@ -344,7 +381,7 @@ def _google(q):
 
 def _mymemory(q):
     url = "https://api.mymemory.translated.net/get?" + urllib.parse.urlencode(
-        {"q": q, "langpair": "en|ar"})
+        {"q": q, "langpair": "zh-CN|ar" if HAN_RE.search(q) else "en|ar"})
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     d = json.loads(urllib.request.urlopen(req, timeout=25).read().decode("utf-8"))
     t = (d.get("responseData") or {}).get("translatedText") or ""
@@ -401,7 +438,7 @@ def translate_texts(texts, checkpoint=None):
                 parts = res.split("\n")
                 if len(parts) == len(batch):
                     for s, a in zip(batch, parts):
-                        if a.strip():
+                        if a.strip() and (not HAN_RE.search(s) or AR_RE.search(a)):
                             out[s] = a.strip()
                     done = True
             except Exception:
@@ -412,7 +449,7 @@ def translate_texts(texts, checkpoint=None):
                 if time.time() > _state["deadline"]:
                     break
                 a = _one(s)
-                if a.strip():
+                if a.strip() and (not HAN_RE.search(s) or AR_RE.search(a)):
                     out[s] = a.strip()
                 time.sleep(0.15)
         i += 40
@@ -423,7 +460,7 @@ def translate_texts(texts, checkpoint=None):
         if time.time() > _state["deadline"] or (_state["google_dead"] and _state["memory_dead"]):
             break
         a = _one(s[:900])
-        if a.strip():
+        if a.strip() and (not HAN_RE.search(s) or AR_RE.search(a)):
             out[s] = a.strip()
         time.sleep(0.15)
     save()
@@ -476,13 +513,16 @@ def main():
     inv = {}       # match key -> channel id
     chan_els = {}  # channel id -> element (deep copy)
     icons = {}     # channel id -> logo url
+    guizhou_root = None
     for url in SOURCES:
         try:
-            data = fetch_gz(url)
-        except Exception as e:
+            if url == GUIZHOU_SOURCE:
+                guizhou_root = root = load_guizhou(time.time())
+            else:
+                root = ET.fromstring(fetch_gz(url))
+        except (OSError, ET.ParseError) as e:
             print("source fail", url, e)
             continue
-        root = ET.fromstring(data)
         n = 0
         for ch in root.findall("channel"):
             cid = ch.get("id")
@@ -532,10 +572,14 @@ def main():
     win_hi = time.time() + 8 * 86400
     for url in SOURCES:
         try:
-            data = fetch_gz(url)
-        except Exception:
+            if url == GUIZHOU_SOURCE:
+                if guizhou_root is None:
+                    continue
+                root = guizhou_root
+            else:
+                root = ET.fromstring(fetch_gz(url))
+        except (OSError, ET.ParseError):
             continue
-        root = ET.fromstring(data)
         for prog in root.findall("programme"):
             if prog.get("channel") in used:
                 st = parse_xmltv_time(prog.get("start"))
@@ -569,7 +613,7 @@ def main():
                "Discovery.Channel.cz", "History.Channel.cz", "History2.cz",
                "ID.cz", "Viasat.Explore.cz", "Viasat.History.cz",
                "Spektrum.cz", "Love.Nature.cz",
-               "USBA3400003IP", "USBA3800005NI", "GBBA3300033C2",
+               "USBA3400003IP", "USBA3800005NI", "GBBA3300033C2", GUIZHOU_ID,
                "Viasat.Nature.cz", "Asharq.Documentary.HD.ae",
                "Polsat.Viasat.History.HD.pl", "Polsat.Viasat.Explore.HD.pl",
                # Curiosity Now + History Hit: Arabic now/next/upcoming

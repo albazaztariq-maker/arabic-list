@@ -1618,7 +1618,8 @@
     <display-name>Bloomberg TV+ UHD |2160P|HD</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBA3300033C2_20260421T123851SQUARE.png" />
   </channel>
-  <programme start="20261221200000 +0000" stop="20261221210000 +0000" channel="Abu.Dhabi.HD.ae">
+  <channel id="GuizhouTV4K.cn"><display-name lang="en">Guizhou TV 4K |2160P|HD</display-name><icon src="https://i.imgur.com/nkcKCdr.png" /></channel>
+<programme start="20261221200000 +0000" stop="20261221210000 +0000" channel="Abu.Dhabi.HD.ae">
     <title lang="ar">سليبي هولو</title>
     <desc lang="ar">بعد قرنين ونصف من وفاته، يتم إيقاظ إيكابود كرين من قبره لحل لغز سببته تعويذة دموية ألقيت أثناء الثورة. يكتشف أنه عند استيقاظه، عاد الفارس مقطوع الرأس لترويع المدينة. نيكول بيهاري، توم ميسون.</desc>
     <date>2015</date>
@@ -206312,4 +206313,240 @@ Córka D'Artagnana (Michael York), piękna Valentine (Susie Amy), trafia do Pary
       <value>3</value>
     </rating>
   </programme>
-  </tv>
+  <programme start="20261222053000 +0800" stop="20261222060000 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">يو فاي(8)</title>
+    </programme>
+    
+<programme start="20261222060000 +0800" stop="20261222063500 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">برنامج وثائقي</title>
+    </programme>
+    
+<programme start="20261222063500 +0800" stop="20261222070100 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">نشرة أخبار قويتشو</title>
+    </programme>
+    
+<programme start="20261222070100 +0800" stop="20261222080000 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">المواضيع</title>
+    </programme>
+    
+<programme start="20261222080000 +0800" stop="20261222083000 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">رسوم متحركة</title>
+    </programme>
+    
+<programme start="20261222083000 +0800" stop="20261222092500 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">شيويه بينغي ووانغ باوشوان(8)</title>
+    </programme>
+    
+<programme start="20261222092500 +0800" stop="20261222102000 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">شيويه بينغي ووانغ باوشوان(9)</title>
+    </programme>
+    
+<programme start="20261222102000 +0800" stop="20261222111500 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">شيويه بينغي ووانغ باوشوان(10)</title>
+    </programme>
+    
+<programme start="20261222111500 +0800" stop="20261222121000 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">شيويه بينغي ووانغ باوشوان(11)</title>
+    </programme>
+    
+<programme start="20261222121000 +0800" stop="20261222130500 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">شيويه بينغي ووانغ باوشوان(12)</title>
+    </programme>
+    
+<programme start="20261222130500 +0800" stop="20261222140000 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">شيويه بينغي ووانغ باوشوان(13)</title>
+    </programme>
+    
+<programme start="20261222140000 +0800" stop="20261222140500 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">أخبار الطقس</title>
+    </programme>
+    
+<programme start="20261222140500 +0800" stop="20261222143500 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">شيويه بينغي ووانغ باوشوان(14)</title>
+    </programme>
+    
+<programme start="20261222143500 +0800" stop="20261222150500 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">شيويه بينغي ووانغ باوشوان(15)</title>
+    </programme>
+    
+<programme start="20261222150500 +0800" stop="20261222175000 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">مقاتلو السهول</title>
+    </programme>
+    
+<programme start="20261222175000 +0800" stop="20261222180000 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">مسلسل قصير جداً</title>
+    </programme>
+    
+<programme start="20261222180000 +0800" stop="20261222183000 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">أخبار دونغجينغ</title>
+    </programme>
+    
+<programme start="20261222183000 +0800" stop="20261222185500 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">نشرة أخبار قويتشو</title>
+    </programme>
+    
+<programme start="20261222185500 +0800" stop="20261222190000 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">توقعات الطقس</title>
+    </programme>
+    
+<programme start="20261222190000 +0800" stop="20261222193500 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">بث نشرة أخبار التلفزيون المركزي الصيني</title>
+    </programme>
+    
+<programme start="20261222193500 +0800" stop="20261222194500 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">أهلاً بكم في قريتنا (الحلقة 5)</title>
+    </programme>
+    
+<programme start="20261222194500 +0800" stop="20261222203200 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">الزمن الجميل (33)</title>
+    </programme>
+    
+<programme start="20261222203200 +0800" stop="20261222212000 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">الزمن الجميل (34)</title>
+    </programme>
+    
+<programme start="20261222212000 +0800" stop="20261222213000 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">لحظة الكنز الوطني الثاني</title>
+    </programme>
+    
+<programme start="20261222213000 +0800" stop="20261222223000 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">قوة قويتشو</title>
+    </programme>
+    
+<programme start="20261222223000 +0800" stop="20261222233000 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">قوة قويتشو</title>
+    </programme>
+    
+<programme start="20261222233000 +0800" stop="20261223000000 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">قوة قويتشو</title>
+    </programme>
+    
+<programme start="20261223000000 +0800" stop="20261223003000 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">نشرة أخبار قويتشو</title>
+    </programme>
+    
+<programme start="20261223003000 +0800" stop="20261223012000 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">يو فاي(9)</title>
+    </programme>
+    
+<programme start="20261223012000 +0800" stop="20261223021000 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">يو فاي (10)</title>
+    </programme>
+    
+<programme start="20261223021000 +0800" stop="20261223040000 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">يو فاي(11)</title>
+    </programme>
+    
+<programme start="20261223040000 +0800" stop="20261223053000 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">يو فاي(11)</title>
+    </programme>
+    
+<programme start="20261223053000 +0800" stop="20261223060000 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">يو فاي(11)</title>
+    </programme>
+    
+<programme start="20261223060000 +0800" stop="20261223063500 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">برنامج وثائقي</title>
+    </programme>
+    
+<programme start="20261223063500 +0800" stop="20261223070100 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">نشرة أخبار قويتشو</title>
+    </programme>
+    
+<programme start="20261223070100 +0800" stop="20261223080000 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">المواضيع</title>
+    </programme>
+    
+<programme start="20261223080000 +0800" stop="20261223083000 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">رسوم متحركة</title>
+    </programme>
+    
+<programme start="20261223083000 +0800" stop="20261223092500 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">شيويه بينغي ووانغ باوشوان(16)</title>
+    </programme>
+    
+<programme start="20261223092500 +0800" stop="20261223102000 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">شيويه بينغي ووانغ باوشوان(17)</title>
+    </programme>
+    
+<programme start="20261223102000 +0800" stop="20261223111500 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">شيويه بينغي ووانغ باوشوان(18)</title>
+    </programme>
+    
+<programme start="20261223111500 +0800" stop="20261223121000 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">شيويه بينغي ووانغ باوشوان(19)</title>
+    </programme>
+    
+<programme start="20261223121000 +0800" stop="20261223130500 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">شيويه بينغي ووانغ باوشوان (20)</title>
+    </programme>
+    
+<programme start="20261223130500 +0800" stop="20261223140000 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">شيويه بينغي ووانغ باوشوان(21)</title>
+    </programme>
+    
+<programme start="20261223140000 +0800" stop="20261223140500 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">أخبار الطقس</title>
+    </programme>
+    
+<programme start="20261223140500 +0800" stop="20261223143500 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">شيويه بينغي ووانغ باوشوان(22)</title>
+    </programme>
+    
+<programme start="20261223143500 +0800" stop="20261223150500 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">شيويه بينغي ووانغ باوشوان(23)</title>
+    </programme>
+    
+<programme start="20261223150500 +0800" stop="20261223175000 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">دخول المدينة الجبلية ثلاث مرات</title>
+    </programme>
+    
+<programme start="20261223175000 +0800" stop="20261223180000 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">مسلسل قصير جداً</title>
+    </programme>
+    
+<programme start="20261223180000 +0800" stop="20261223183000 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">أخبار دونغجينغ</title>
+    </programme>
+    
+<programme start="20261223183000 +0800" stop="20261223185500 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">نشرة أخبار قويتشو</title>
+    </programme>
+    
+<programme start="20261223185500 +0800" stop="20261223190000 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">توقعات الطقس</title>
+    </programme>
+    
+<programme start="20261223190000 +0800" stop="20261223193500 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">بث نشرة أخبار التلفزيون المركزي الصيني</title>
+    </programme>
+    
+<programme start="20261223193500 +0800" stop="20261223194500 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">مرحبا بكم في قريتنا (6)</title>
+    </programme>
+    
+<programme start="20261223194500 +0800" stop="20261223203200 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">الزمن الجميل (35)</title>
+    </programme>
+    
+<programme start="20261223203200 +0800" stop="20261223212000 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">الزمن الجميل (36)</title>
+    </programme>
+    
+<programme start="20261223212000 +0800" stop="20261223213000 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">لحظة الكنز الوطني الثاني</title>
+    </programme>
+    
+<programme start="20261223213000 +0800" stop="20261223223000 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">مطبخ جيمس</title>
+    </programme>
+    
+<programme start="20261223223000 +0800" stop="20261223233000 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">مطبخ جيمس</title>
+    </programme>
+    
+<programme start="20261223233000 +0800" stop="20261224000000 +0800" channel="GuizhouTV4K.cn">
+      <title lang="ar">مطبخ جيمس</title>
+    </programme>
+    
+</tv>
