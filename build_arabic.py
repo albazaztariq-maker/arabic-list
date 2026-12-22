@@ -670,7 +670,7 @@ def _kr4k_channels():
     try:
         txt = fetch_text("https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_kr.m3u")
         for cid, (nm, _fb, lg) in _KR4K_FALLBACK.items():
-            m = re.search(r'tvg-id="' + cid + r'"[^>]*tvg-logo="([^"]+)"[^\n]*\n(https?://\S+)', txt)
+            m = re.search(r'tvg-id="' + cid + r'"[^\n]*tvg-logo="([^"]+)"[^\n]*\n(https?://\S+)', txt)
             if not m:
                 continue
             logo, jmp = m.group(1), m.group(2).strip()
@@ -709,7 +709,7 @@ def _ocean_channel():
     out = (nm, fb, 2160, lg)
     try:
         txt = fetch_text("https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_at.m3u")
-        m = re.search(r'tvg-id="AT2000008Q7"[^>]*tvg-logo="([^"]+)"[^\n]*\n(https?://\S+)', txt)
+        m = re.search(r'tvg-id="AT2000008Q7"[^\n]*tvg-logo="([^"]+)"[^\n]*\n(https?://\S+)', txt)
         if m:
             logo, jmp = m.group(1), m.group(2).strip()
             req = urllib.request.Request(jmp, headers={"User-Agent": UA})
@@ -753,7 +753,7 @@ def _clarity_channel():
     out = (nm, fb, 2160, lg)
     try:
         txt = fetch_text("https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_us.m3u")
-        m = re.search(r'tvg-id="USBA3800005NI"[^>]*tvg-logo="([^"]+)"[^\n]*\n(https?://\S+)', txt)
+        m = re.search(r'tvg-id="USBA3800005NI"[^\n]*tvg-logo="([^"]+)"[^\n]*\n(https?://\S+)', txt)
         if m:
             logo, jmp = m.group(1), m.group(2).strip()
             req = urllib.request.Request(jmp, headers={"User-Agent": UA})
