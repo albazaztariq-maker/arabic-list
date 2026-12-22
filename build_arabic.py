@@ -418,7 +418,7 @@ def classify_group(nm, url):
     if _is_sky_italie(nm): return "SKY Italie"
     if _is_canal_plus(nm): return "CANAL+"
     if _is_v_sport(nm): return "V Sport"
-    # Swiss additions (Hussein, 2026-12-20): Carac 1 films -> أفلام,
+# Swiss additions (Hussein, 2026-12-20): Carac 1 films -> أفلام,
     # SRF zwei + blue Zoom D sport -> رياضة (names carry no category word)
     if _base(nm) == "carac 1": return "أفلام"
     if _base(nm) in {"srf zwei", "blue zoom d"}: return "رياضة"
@@ -426,6 +426,13 @@ def classify_group(nm, url):
     # SAMSUNG UHD documentary -> وثائقيات واكتشاف.
     if _base(nm) == "tvn 4k": return "مسلسلات ودراما"
     if _base(nm) == "samsung uhd": return "وثائقيات واكتشاف"
+    # Ocean Vibes true-4K (Hussein approved 2026-12-22) -> documentaries.
+    if _base(nm) == "ocean vibes": return "وثائقيات واكتشاف"
+    # Restored true-4K set (Hussein, 2026-12-22): documentary feeds
+    # to وثائقيات واكتشاف, Bloomberg business/news to أخبار.
+    if _base(nm) in {"love nature 4k", "clarity 4k", "irib faratar uhd"}:
+        return "وثائقيات واكتشاف"
+    if _base(nm) == "bloomberg tv+ uhd": return "أخبار"
     # Hussein approved 2026-12-22: beIN 4K belongs in beIN Sports
     # (not the entertainment beIN group), as its first channel.
     if _base(nm) == "bein 4k": return "beIN Sports"
@@ -682,6 +689,61 @@ _kr_urls = {u for _n, u, _p, _l in _KR4K}
 kept = [r for r in kept if r[1] not in _kr_urls
         and _base(r[0]) not in {"tvn 4k", "samsung uhd"}]
 kept.extend(_KR4K)
+# Ocean Vibes true-4K (Hussein approved 2026-12-22, condition: stable
+# daily-updating source). Samsung TV Plus AT channel, frame-verified
+# 2026-12-22 (coral-reef/lionfish frame matching its guide's
+# "Coral Kingdoms"), master measured 3840x2160 HEVC ~11.6 Mbps.
+# Same daily mechanism as the Korean pair: every build fetches the
+# BuddyChewChew Samsung AT playlist (regenerated daily), resolves the
+# jmp2.uk intermediary to the direct CloudFront master and publishes
+# ONLY the direct URL; falls back to the last verified direct URL if
+# the fetch/resolve/3840-check fails. PNG logo from Samsung; Arabic
+# EPG from i.mjh.nz SamsungTVPlus at guide in build_epg.py.
+_OCEAN_FALLBACK = ("Ocean Vibes |2160P|HD",
+  "https://d3etgtcmzwxcqj.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-p7uh16updm9eg/SONOS45.m3u8",
+  "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT2000008Q7_20260609T041745SQUARE.png")
+def _ocean_channel():
+    nm, fb, lg = _OCEAN_FALLBACK
+    out = (nm, fb, 2160, lg)
+    try:
+        txt = fetch_text("https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_at.m3u")
+        m = re.search(r'tvg-id="AT2000008Q7"[^>]*tvg-logo="([^"]+)"[^\n]*\n(https?://\S+)', txt)
+        if m:
+            logo, jmp = m.group(1), m.group(2).strip()
+            req = urllib.request.Request(jmp, headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                direct = resp.geturl().split("?")[0]
+                master = resp.read().decode("utf-8", "ignore")
+            if "3840x2160" in master and "jmp2.uk" not in direct:
+                out = (nm, direct, 2160, logo or lg)
+                print("ocean daily direct:", nm, direct)
+    except Exception as ex:
+        print("ocean daily fetch fail, using verified fallback:", ex)
+    return out
+_OCEAN = _ocean_channel()
+kept = [r for r in kept if r[1] != _OCEAN[1]
+        and _base(r[0]) != "ocean vibes"]
+kept.append(_OCEAN)
+# Restored true-4K channels (Hussein, 2026-12-22): these were reported
+# as already present but were missing from the live Arabic list (only
+# beIN 4K was there; Love Nature was the separate 1080P Czech feed).
+# Public iptv-org/Samsung/Telewebion masters re-measured 2026-12-22,
+# each containing a real 3840x2160 variant. Force-included exactly
+# once with PNG logos; Arabic EPG in build_epg.py (Samsung US guide
+# for Love Nature 4K/Clarity 4K/Bloomberg TV+ UHD; Telewebion guide
+# for IRIB Faratar UHD, Persian titles translated to Arabic).
+_TRUE4K = [
+ ("Love Nature 4K |2160P|HD", "https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8", 2160, "https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png"),
+ ("Clarity 4K |2160P|HD", "https://pb-qyrvophnifz47.akamaized.net/Clarity_4K.m3u8", 2160, "https://i.imgur.com/M87kbVk.png"),
+ ("Bloomberg TV+ UHD |2160P|HD", "https://d8975dc3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9CbG9vbWJlcmdUVlBsdXNfSExT/playlist.m3u8", 2160, "https://i.imgur.com/OuogLHx.png"),
+ ("IRIB Faratar UHD |2160P|HD", "https://ncdn.telewebion.ir/faratar/live/playlist.m3u8", 2160, "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/IRIB_FARATAR_UHD.png/960px-IRIB_FARATAR_UHD.png"),
+]
+_true4k_urls = {u for _n, u, _p, _l in _TRUE4K}
+kept = [r for r in kept if r[1] not in _true4k_urls
+        and _base(r[0]) not in {"love nature 4k", "clarity 4k",
+                                "bloomberg tv+ uhd", "bloomberg tv +",
+                                "irib faratar uhd", "irib uhd"}]
+kept.extend(_TRUE4K)
 # Swiss additions (Hussein, 2026-12-20): Carac 1 (French films,
 # iptv-org CH Infomaniak feed) -> أفلام; SRF zwei (live sport) and
 # blue Zoom D (football), omxx CH feeds -> رياضة. All frame-verified
