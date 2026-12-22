@@ -356,6 +356,16 @@ _state = {"google_dead": False, "memory_dead": False, "deadline": 0.0}
 # these exact strings are force-translated to Arabic.
 FORCE_TRANSLATE = set()
 
+SEED_TRANSLATIONS = {
+    "커브드 뷰티(Curved Beauty)": "الجمال المنحني",
+    "댄스 언톨드 스토리(Dance Untold Story)": "قصة الرقص التي لا توصف",
+    "순례자의 길 (I Walk Toscana)": "طريق الحاج (أمشي في توسكانا)",
+    "트래블 위드 마이 펫 (Travel with my pet)": "السفر مع حيواني الأليف",
+    "7대 불가사의 다큐멘터리 ep.1": "7 عجائب وثائقي الحلقة 1",
+    "7대 불가사의 다큐멘터리 ep.2": "7 عجائب وثائقي الحلقة 2",
+    "레드불 See the unexpected 메이킹 필름": "ريد بول شاهد الفيلم غير المتوقع",
+}
+
 
 def _google(q):
     url = "https://translate.googleapis.com/translate_a/single?" + urllib.parse.urlencode(
@@ -366,12 +376,23 @@ def _google(q):
 
 
 def _mymemory(q):
+    # MyMemory needs the real source language: en|ar leaves Korean
+    # (SAMSUNG UHD / tvN 4K titles) untranslated.
+    if re.search(r"[\uAC00-\uD7A3]", q):
+        pair = "ko|ar"
+    elif re.search(r"[\u0400-\u04FF]", q):
+        pair = "ru|ar"
+    else:
+        pair = "en|ar"
     url = "https://api.mymemory.translated.net/get?" + urllib.parse.urlencode(
-        {"q": q, "langpair": "en|ar"})
+        {"q": q, "langpair": pair})
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     d = json.loads(urllib.request.urlopen(req, timeout=25).read().decode("utf-8"))
     t = (d.get("responseData") or {}).get("translatedText") or ""
-    return t if t and "QUERY LENGTH LIMIT" not in t and "INVALID" not in t else ""
+    if not t or "QUERY LENGTH LIMIT" in t or "INVALID" in t:
+        return ""
+    # reject unchanged / non-Arabic results so they never poison cache
+    return t if AR_RE.search(t) else ""
 
 
 def _one(q):
@@ -676,6 +697,14 @@ def main():
         if s not in cache and s not in seen:
             seen.add(s)
             todo.append(s)
+    for k, v in SEED_TRANSLATIONS.items():
+        cache.setdefault(k, v)
+    # tvN episode titles: seed pattern via cache keys present in todo
+    for s_ in todo:
+        m = re.match(r"어느 날 우리 집 현관으로 멸망이 들어왔다 (\d+)회", s_)
+        if m:
+            cache[s_] = f"ذات يوم وصل الدمار إلى باب منزلي الحلقة {m.group(1)}"
+    todo = [s_ for s_ in todo if s_ not in cache]
     if todo:
         cache.update(translate_texts(todo, checkpoint=cache))
         json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
