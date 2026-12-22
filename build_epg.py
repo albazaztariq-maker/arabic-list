@@ -393,6 +393,8 @@ _state = {"google_dead": False, "memory_dead": False, "deadline": 0.0}
 FORCE_TRANSLATE = set()
 
 SEED_TRANSLATIONS = {
+    "DAZN Ringside": "حلبة DAZN",
+    "DAZN Combat": "قتال DAZN",
     "커브드 뷰티(Curved Beauty)": "الجمال المنحني",
     "댄스 언톨드 스토리(Dance Untold Story)": "قصة الرقص التي لا توصف",
     "순례자의 길 (I Walk Toscana)": "طريق الحاج (أمشي في توسكانا)",
