@@ -44,6 +44,13 @@ SOURCES = [
     "https://raw.githubusercontent.com/bknbauer/amwaj-epg/main/osn.com.xml",
     # beIN entertainment (Drama/Movies/Series/Gourmet) via bein.com grabber
     "https://raw.githubusercontent.com/bknbauer/amwaj-epg/main/bein.com.xml",
+    # Curiosity Now + History Hit (Hussein approved 2026-12-22, Arabic
+    # EPG always): epg.pw single-channel guide (id 465140, ~26-27
+    # programmes/day; schedule may be offset from the stream at times)
+    # and Plex US guide (History Hit id verified, 55 programmes,
+    # matched the stream exactly at check).
+    "https://epg.pw/api/epg.xml?channel_id=465140",
+    "https://i.mjh.nz/Plex/us.xml.gz",
 ]
 M3U = "arabic-all.m3u"
 OUT = "epg.xml"
@@ -105,6 +112,9 @@ ALIASES = {
     # Polish Viasat documentary additions (2026-12-20, PL1 guide)
     "polsat viasat history": "Polsat.Viasat.History.HD.pl",
     "viasat explore classic": "Polsat.Viasat.Explore.HD.pl",
+    # Curiosity Now + History Hit (2026-12-22, Arabic EPG always)
+    "curiosity now": "465140",
+    "history hit": "6a1610bebdf296985fd95603-5f74cf83ffbe690040689f50",
     # ---- 2026-12-19: full-guide expansion (verified ids, programmes > 0) ----
     # beIN Sports Arabic guides (BEIN1) + Turkish feeds (TR1)
     "bein sports 1": "beIN_SPORTS1_DIGITAL_Mono_AR.bein",
@@ -554,6 +564,9 @@ def main():
                "Spektrum.cz", "Love.Nature.cz",
                "Viasat.Nature.cz", "Asharq.Documentary.HD.ae",
                "Polsat.Viasat.History.HD.pl", "Polsat.Viasat.Explore.HD.pl",
+               # Curiosity Now + History Hit: Arabic now/next/upcoming
+               "465140",
+               "6a1610bebdf296985fd95603-5f74cf83ffbe690040689f50",
                # SKY Italie: Arabic now/next/upcoming priority
                "Sky.Sport.Uno.it", "Sky.Sport.Calcio.it", "Sky.Sport.Max.it",
                "Sky.Sport.MotoGP.it", "Sky.Sport.Tennis.it", "Sky.Sport.NBA.it",
