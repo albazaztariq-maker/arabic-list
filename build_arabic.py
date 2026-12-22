@@ -17,7 +17,7 @@ SOURCES = {
 # (force-included below like Viasat Nature, with logos). ANY new channel
 # added in future must carry its logo icon (tvg-logo) and its EPG must be
 # translated to Arabic (now/next/upcoming) - see build_epg.py priority.
-PICK = re.compile(r"abu dhabi|dubai|sharqiya|rotana|\bosn\b|star action|nat geo|national geographic|animaux|ushuaia|curiosity now|history hit|sky (sport|cinema|primafila|serie|crime|documentaries|investigation|arte|atlantic|nature|adventure|voices|uno\b)|canal\+ (sport|foot|docs)|v sport|carac 1|srf zwei|blue zoom", re.I)
+PICK = re.compile(r"abu dhabi|dubai|sharqiya|rotana|\bosn\b|star action|nat geo|national geographic|animaux|ushuaia|curiosity now|history hit|sky (sport|cinema|primafila|serie|crime|documentaries|investigation|arte|atlantic|nature|adventure|voices|uno\b)|canal\+ (sport|foot|docs)|v sport|dazn|zona dazn|carac 1|srf zwei|blue zoom", re.I)
 # Always include (fail from GitHub servers, Gulf-geo) - judged on the user's TV
 PINNED = ["abu dhabi tv","abu dhabi sports 1","abu dhabi sports 2","dubai tv","dubai one",
           "dubai sports 1","dubai sports 2","dubai sports 3","dubai racing 1","dubai racing 2",
@@ -283,7 +283,7 @@ def _base(nm):
     nm = re.sub(r"\s*\|\d{3,4}P\|(HD)?\s*$", "", nm)
     return re.sub(r"\s*\(\d{3,4}p\)\s*$", "", nm).strip().lower()
 
-GROUP_RANK = ['beIN Sports', 'Alkass', 'SKY Italie', 'CANAL+', 'V Sport', 'رياضة', 'MBC', 'شاهد', 'OSN', 'Rotana', 'beIN', 'أفلام', 'مسلسلات ودراما', 'وثائقيات واكتشاف', 'أطفال', 'أخبار', 'الجزيرة', 'الشرق', 'موسيقى وطرب', 'طبخ ومنزل', 'سفر وسياحة', 'ترفيه', 'ثقافة وتعليم', 'دينية', 'عامة', 'رياضية كردية', 'قنوات للتجربة على التلفزيون']
+GROUP_RANK = ['beIN Sports', 'Alkass', 'SKY Italie', 'CANAL+', 'V Sport', 'DAZN', 'رياضة', 'MBC', 'شاهد', 'OSN', 'Rotana', 'beIN', 'أفلام', 'مسلسلات ودراما', 'وثائقيات واكتشاف', 'أطفال', 'أخبار', 'الجزيرة', 'الشرق', 'موسيقى وطرب', 'طبخ ومنزل', 'سفر وسياحة', 'ترفيه', 'ثقافة وتعليم', 'دينية', 'عامة', 'رياضية كردية', 'قنوات للتجربة على التلفزيون']
 
 # SKY Italie (Hussein, 2026-12-19): one box, exact internal order
 # sports > movies/series (incl. Primafila) > documentaries, one after
@@ -411,6 +411,40 @@ V_SPORT_EXCLUDE = {"v sport ultra hd", "v sport ultra"}
 def _is_v_sport(nm):
     return _base(nm).startswith("v sport")
 
+# DAZN (Hussein, 2026-12-22): collect ALL working DAZN channels into
+# one flat DAZN box after V Sport, Spanish channels FIRST at his
+# order, verified working before adding, Arabic EPG always.
+# Frame-verified 2026-12-22: DAZN 1 Spain (Real Madrid-Osasuna, DAZN
+# logo), DAZN 3 Spain (DAZN 3 slate), DAZN F1 Spain (F1 race, DAZN/F1
+# logos) and Zona DAZN Italy (World Darts, DAZN logo, matching its
+# IT1 guide) all measured 1920x1080 on omxx edge02; DAZN TV / Ringside
+# / Combat / Darts / Heldinnen on Pluto TV (jmp2.uk) frame-verified
+# (Ringside/Combat start-time slates, Darts/Heldinnen DAZN logos on
+# screen), masters declare h(720) max. NOTE: the Spanish omxx feeds
+# were looping older content vs the ES1 guide at check (like beIN 4K).
+# EXCLUDED as not working from here: DAZN FAST+ (AT/DE Samsung, 403
+# geo-blocked), DAZN Lite (FR Samsung, 403), DAZN Rise / Ringside
+# Samsung versions (DRM-encrypted CMAF, cannot frame-verify; the
+# working Pluto Ringside is pinned instead). PNG logos verified 200.
+# Arabic EPG in build_epg.py: ES1 (Spain), IT1 (Zona), Pluto CA/GB/
+# FR/DE guides, translated now/next/upcoming with priority.
+DAZN = [
+ ("DAZN 1 Spain", "http://edge02.cdn.omxx.net/live/es/es/unit/dazn_1_fhd/index.m3u8", 1080, "https://i.imgur.com/2Z2EmZF.png"),
+ ("DAZN 3 Spain", "http://edge02.cdn.omxx.net/live/es/es/unit/dazn_3/index.m3u8", 1080, "https://i.imgur.com/2rXsq2m.png"),
+ ("DAZN F1 Spain", "http://edge02.cdn.omxx.net/live/es/es/unit/dazn_f1_fhd/index.m3u8", 1080, "https://i.imgur.com/yFCr5XX.png"),
+ ("Zona DAZN", "http://edge02.cdn.omxx.net/live/it/it/dazn/dazn-1/index.m3u8", 1080, "https://i.imgur.com/Jop3Vip.png"),
+ ("DAZN TV", "https://jmp2.uk/plu-647f07e74cfc2c0008a2e557.m3u8", 720, "https://images.pluto.tv/channels/647f07e74cfc2c0008a2e557/colorLogoPNG.png"),
+ ("DAZN Ringside", "https://jmp2.uk/plu-65b14aae0cb1a100087a216e.m3u8", 720, "https://images.pluto.tv/channels/65b14aae0cb1a100087a216e/colorLogoPNG.png"),
+ ("DAZN Combat", "https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8", 720, "https://images.pluto.tv/channels/64d626ac9b414d000820e2fc/colorLogoPNG.png"),
+ ("DAZN Darts x Pluto TV", "https://jmp2.uk/plu-64b67f0424ade50008a3be17.m3u8", 720, "https://images.pluto.tv/channels/64b67f0424ade50008a3be17/colorLogoPNG.png"),
+ ("DAZN Heldinnen x Pluto TV", "https://jmp2.uk/plu-64afe50c5dc16600087f3227.m3u8", 720, "https://images.pluto.tv/channels/64afe50c5dc16600087f3227/colorLogoPNG.png"),
+]
+DAZN_ORDER = {nm.lower(): i for i, (nm, _u, _p, _l) in enumerate(DAZN)}
+DAZN_EXCLUDE = {"dazn fast+", "dazn fast", "dazn lite", "dazn rise"}
+def _is_dazn(nm):
+    n = _base(nm)
+    return (n.startswith("dazn") or n.startswith("zona dazn")) and n not in DAZN_EXCLUDE
+
 def classify_group(nm, url):
     # Network/content grouping (Hussein's clarification 2026-12-17):
     # each network is its own top-level group; the rest by programme type.
@@ -418,6 +452,7 @@ def classify_group(nm, url):
     if _is_sky_italie(nm): return "SKY Italie"
     if _is_canal_plus(nm): return "CANAL+"
     if _is_v_sport(nm): return "V Sport"
+    if _is_dazn(nm): return "DAZN"
 # Swiss additions (Hussein, 2026-12-20): Carac 1 films -> أفلام,
     # SRF zwei + blue Zoom D sport -> رياضة (names carry no category word)
     if _base(nm) == "carac 1": return "أفلام"
@@ -469,6 +504,10 @@ def group_sort_key(nm, url, p=0):
         return (gr, g, 1, 0, 0, -p, nm.lower())
     if g == "V Sport":
         idx = V_SPORT_ORDER.get(_base(nm))
+        if idx is not None: return (gr, g, 0, idx, 0, 0, nm.lower())
+        return (gr, g, 1, 0, 0, -p, nm.lower())
+    if g == "DAZN":
+        idx = DAZN_ORDER.get(_base(nm))
         if idx is not None: return (gr, g, 0, idx, 0, 0, nm.lower())
         return (gr, g, 1, 0, 0, -p, nm.lower())
     if g == "beIN Sports":
@@ -937,6 +976,10 @@ kept.extend(CANAL_PLUS)
 # except the fake-identity Ultra HD feed in V_SPORT_EXCLUDE.
 kept = [r for r in kept if _base(r[0]) not in V_SPORT_ORDER and _base(r[0]) not in V_SPORT_EXCLUDE]
 kept.extend(V_SPORT)
+# DAZN pinned set: exact ordered box, Spanish first; pool duplicates
+# and verified-not-working FAST+/Lite/Rise excluded.
+kept = [r for r in kept if _base(r[0]) not in DAZN_ORDER and _base(r[0]) not in DAZN_EXCLUDE]
+kept.extend(DAZN)
 # beIN 4K (Hussein approved 2026-12-22): move from entertainment beIN
 # to FIRST in beIN Sports. Frame-verified true 3840x2160 HEVC with
 # beIN 4K logo on screen; keep the existing PNG logo and Arabic EPG
