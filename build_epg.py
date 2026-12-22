@@ -67,6 +67,11 @@ SOURCES = [
     # IRIB Faratar UHD (Persian titles translated to Arabic below).
     "https://i.mjh.nz/SamsungTVPlus/us.xml.gz",
     "https://raw.githubusercontent.com/Samhouston010/persiana-tv-epg/main/irib.xml",
+    # INWILD (Hussein, 2026-12-22, Arabic EPG always): Samsung TV Plus
+    # IN guide, id INBA4900007JX verified with real programmes
+    # (Outback Vet etc. matching the stream), titles/descs machine-
+    # translated to Arabic now/next/upcoming.
+    "https://i.mjh.nz/SamsungTVPlus/in.xml.gz",
 ]
 M3U = "arabic-all.m3u"
 OUT = "epg.xml"
@@ -141,6 +146,8 @@ ALIASES = {
     "clarity 4k": "USBA3800005NI",
     "bloomberg uhd": "USAJ3400011A8",
     "irib faratar uhd": "IRIB1.ir",
+    # INWILD (2026-12-22, Samsung TV Plus IN guide)
+    "inwild": "INBA4900007JX",
     # ---- 2026-12-19: full-guide expansion (verified ids, programmes > 0) ----
     # beIN Sports Arabic guides (BEIN1) + Turkish feeds (TR1)
     "bein sports 1": "beIN_SPORTS1_DIGITAL_Mono_AR.bein",
@@ -627,6 +634,8 @@ def main():
                # Restored true-4K: Arabic now/next/upcoming priority
                "USBA3400003IP", "USBA3800005NI", "USAJ3400011A8",
                "IRIB1.ir",
+               # INWILD: Arabic now/next/upcoming priority
+               "INBA4900007JX",
                # SKY Italie: Arabic now/next/upcoming priority
                "Sky.Sport.Uno.it", "Sky.Sport.Calcio.it", "Sky.Sport.Max.it",
                "Sky.Sport.MotoGP.it", "Sky.Sport.Tennis.it", "Sky.Sport.NBA.it",
@@ -670,6 +679,7 @@ def main():
     # their now/next/upcoming translate before the general queue, so a
     # translation-quota failure cannot leave a new channel in English.
     FIRST_CH = {"AT2000008Q7", "KRBC4500001A5", "KRAH2201403A",
+                "INBA4900007JX",
                 "465140",
                 "6a1610bebdf296985fd95603-5f74cf83ffbe690040689f50"}
     first, nn, prio, titles, descs = [], [], [], [], []
