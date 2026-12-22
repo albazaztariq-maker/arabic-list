@@ -428,6 +428,8 @@ def classify_group(nm, url):
     if _base(nm) == "samsung uhd": return "وثائقيات واكتشاف"
     # Ocean Vibes true-4K (Hussein approved 2026-12-22) -> documentaries.
     if _base(nm) == "ocean vibes": return "وثائقيات واكتشاف"
+    # INWILD wildlife documentary (Hussein, 2026-12-22) -> documentaries.
+    if _base(nm) == "inwild": return "وثائقيات واكتشاف"
     # Restored true-4K set (Hussein, 2026-12-22): documentary feeds
     # to وثائقيات واكتشاف, Bloomberg business/news to أخبار.
     if _base(nm) in {"love nature 4k", "clarity 4k", "irib faratar uhd"}:
@@ -646,6 +648,42 @@ _new_names = {n.lower() for n, _u, _p, _l in _NEW_DOCS}
 kept = [r for r in kept if r[1] not in _new_urls and r[0].lower() not in _new_names
         and _base(r[0]) not in {"curiosity now", "history hit"}]
 kept.extend(_NEW_DOCS)
+# INWILD (Hussein, 2026-12-22: best resolution, verified working,
+# Arabic EPG). Insight TV wildlife documentary channel; best public
+# feed measured 1920x1080 (no true-4K public feed: Samsung TV Plus
+# IN/GB Amagi masters top out at 1080P, frame-verified 2026-12-22
+# with INWILD logo on screen, Outback Vet matching its guide).
+# Daily mechanism like Clarity: every build fetches the BuddyChewChew
+# Samsung IN playlist (regenerated daily), resolves the jmp2.uk
+# intermediary to the direct Amagi master and publishes ONLY the
+# direct URL, verifying a real 1920x1080 variant; falls back to the
+# verified static master. Official Samsung PNG logo; Arabic EPG from
+# i.mjh.nz SamsungTVPlus in guide in build_epg.py.
+_INWILD_FALLBACK = ("INWILD |1080P|HD",
+  "https://amg00861-terninternation-inwild-samsungin-sskuo.amagi.tv/playlist/amg00861-terninternation-inwild-samsungin/playlist.m3u8",
+  "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBA4900007JX_20260623T012404SQUARE.png")
+def _inwild_channel():
+    nm, fb, lg = _INWILD_FALLBACK
+    out = (nm, fb, 1080, lg)
+    try:
+        txt = fetch_text("https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_in.m3u")
+        m = re.search(r'tvg-id="INBA4900007JX"[^\n]*tvg-logo="([^"]+)"[^\n]*\n(https?://\S+)', txt)
+        if m:
+            logo, jmp = m.group(1), m.group(2).strip()
+            req = urllib.request.Request(jmp, headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                direct = resp.geturl()
+                master = resp.read().decode("utf-8", "ignore")
+            if "1920x1080" in master and "jmp2.uk" not in direct:
+                out = (nm, direct, 1080, logo or lg)
+                print("inwild daily direct:", nm, direct)
+    except Exception as ex:
+        print("inwild daily fetch fail, using verified fallback:", ex)
+    return out
+_INWILD = _inwild_channel()
+kept = [r for r in kept if r[1] != _INWILD[1]
+        and _base(r[0]) != "inwild"]
+kept.append(_INWILD)
 # Korean true-4K additions (Hussein approved 2026-12-22, condition:
 # daily-updating + stable source). Samsung TV Plus KR channels,
 # frame-verified 2026-12-22 (tvN Korean drama scene; SAMSUNG UHD
