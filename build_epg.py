@@ -331,7 +331,7 @@ def fetch_gz(url):
 
 CACHE = "translations_cache.json"
 AR_RE = re.compile(r"[\u0600-\u06FF]")
-LETTER_RE = re.compile(r"[A-Za-z\u00C0-\u024F\u0400-\u04FF]")
+LETTER_RE = re.compile(r"[A-Za-z\u00C0-\u024F\u0400-\u04FF\uAC00-\uD7A3\u4E00-\u9FFF]")  # +Hangul/CJK (Korean 4K EPG, 2026-12-22)
 _state = {"google_dead": False, "memory_dead": False, "deadline": 0.0}
 
 
