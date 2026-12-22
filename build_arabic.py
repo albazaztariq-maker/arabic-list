@@ -699,8 +699,10 @@ kept.extend(_KR4K)
 # ONLY the direct URL; falls back to the last verified direct URL if
 # the fetch/resolve/3840-check fails. PNG logo from Samsung; Arabic
 # EPG from i.mjh.nz SamsungTVPlus at guide in build_epg.py.
+# NOTE: unlike the Korean pair, this CloudFront master returns 400
+# without its ads query string, so the direct URL keeps the query.
 _OCEAN_FALLBACK = ("Ocean Vibes |2160P|HD",
-  "https://d3etgtcmzwxcqj.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-p7uh16updm9eg/SONOS45.m3u8",
+  "https://d3etgtcmzwxcqj.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-p7uh16updm9eg/SONOS45.m3u8?ads.ads_cdn=cf&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.cdn=cf&ads.consent=%7BTC_STRING%7D&ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.privacy_values=%7BPRIVACY_VALUES%7D&ads.private1=%7BPRIVATE1%7D&ads.service_id=AT2000008Q7&ads.ssai_vendor=SSSLIVE&pb_type=pb-p7uh16updm9eg_cloudfront_mediatailor",
   "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT2000008Q7_20260609T041745SQUARE.png")
 def _ocean_channel():
     nm, fb, lg = _OCEAN_FALLBACK
@@ -712,7 +714,7 @@ def _ocean_channel():
             logo, jmp = m.group(1), m.group(2).strip()
             req = urllib.request.Request(jmp, headers={"User-Agent": UA})
             with urllib.request.urlopen(req, timeout=30) as resp:
-                direct = resp.geturl().split("?")[0]
+                direct = resp.geturl()
                 master = resp.read().decode("utf-8", "ignore")
             if "3840x2160" in master and "jmp2.uk" not in direct:
                 out = (nm, direct, 2160, logo or lg)
