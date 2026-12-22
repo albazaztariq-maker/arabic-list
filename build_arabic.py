@@ -978,7 +978,8 @@ kept = [r for r in kept if _base(r[0]) not in V_SPORT_ORDER and _base(r[0]) not 
 kept.extend(V_SPORT)
 # DAZN pinned set: exact ordered box, Spanish first; pool duplicates
 # and verified-not-working FAST+/Lite/Rise excluded.
-kept = [r for r in kept if _base(r[0]) not in DAZN_ORDER and _base(r[0]) not in DAZN_EXCLUDE]
+kept = [r for r in kept if _base(r[0]) not in DAZN_ORDER and _base(r[0]) not in DAZN_EXCLUDE
+        and r[1] not in {u for _n, u, _p, _l in DAZN}]
 kept.extend(DAZN)
 # beIN 4K (Hussein approved 2026-12-22): move from entertainment beIN
 # to FIRST in beIN Sports. Frame-verified true 3840x2160 HEVC with
