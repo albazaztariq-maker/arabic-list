@@ -76,6 +76,16 @@ SOURCES = [
     # Samsung TV Plus GB guide, id GBBD500001F5 verified with real
     # programmes matching the stream (Caracal, The Lone Cat Society).
     "https://i.mjh.nz/SamsungTVPlus/gb.xml.gz",
+    # DAZN box (Hussein, 2026-12-22, Arabic EPG always, Spanish
+    # first): EPGShare ES1 carries DAZN 1/3/F1 Spain with real
+    # programmes; IT1 above carries Zona DAZN (DAZN.1.it.it, matched
+    # the stream); Pluto CA/GB/FR/DE guides carry DAZN TV / Ringside
+    # / Combat (FR guide names it Ringside) / Darts / Heldinnen.
+    "https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz",
+    "https://i.mjh.nz/PlutoTV/ca.xml.gz",
+    "https://i.mjh.nz/PlutoTV/gb.xml.gz",
+    "https://i.mjh.nz/PlutoTV/fr.xml.gz",
+    "https://i.mjh.nz/PlutoTV/de.xml.gz",
 ]
 M3U = "arabic-all.m3u"
 OUT = "epg.xml"
@@ -157,6 +167,16 @@ ALIASES = {
     # Documentary+ (2026-12-22, Samsung TV Plus US guide; norm()
     # strips the "+" so the key is plain "documentary")
     "documentary": "USAJ3504701A",
+    # DAZN box (2026-12-22; norm() strips "tv", so DAZN TV -> "dazn")
+    "dazn 1 spain": "DAZN.1.es",
+    "dazn 3 spain": "DAZN.3.es",
+    "dazn f1 spain": "DAZN.F1.es",
+    "zona dazn": "DAZN.1.it.it",
+    "dazn": "647f07e74cfc2c0008a2e557",
+    "dazn ringside": "65b14aae0cb1a100087a216e",
+    "dazn combat": "64d626ac9b414d000820e2fc",
+    "dazn darts x pluto": "64b67f0424ade50008a3be17",
+    "dazn heldinnen x pluto": "64afe50c5dc16600087f3227",
     # ---- 2026-12-19: full-guide expansion (verified ids, programmes > 0) ----
     # beIN Sports Arabic guides (BEIN1) + Turkish feeds (TR1)
     "bein sports 1": "beIN_SPORTS1_DIGITAL_Mono_AR.bein",
@@ -649,6 +669,11 @@ def main():
                "GBBD500001F5",
                # Documentary+: Arabic now/next/upcoming priority
                "USAJ3504701A",
+               # DAZN box: Arabic now/next/upcoming priority
+               "DAZN.1.es", "DAZN.3.es", "DAZN.F1.es", "DAZN.1.it.it",
+               "647f07e74cfc2c0008a2e557", "65b14aae0cb1a100087a216e",
+               "64d626ac9b414d000820e2fc", "64b67f0424ade50008a3be17",
+               "64afe50c5dc16600087f3227",
                # SKY Italie: Arabic now/next/upcoming priority
                "Sky.Sport.Uno.it", "Sky.Sport.Calcio.it", "Sky.Sport.Max.it",
                "Sky.Sport.MotoGP.it", "Sky.Sport.Tennis.it", "Sky.Sport.NBA.it",
@@ -693,6 +718,10 @@ def main():
     # translation-quota failure cannot leave a new channel in English.
     FIRST_CH = {"AT2000008Q7", "KRBC4500001A5", "KRAH2201403A",
                 "INBA4900007JX", "GBBD500001F5",
+                "DAZN.1.es", "DAZN.3.es", "DAZN.F1.es", "DAZN.1.it.it",
+                "647f07e74cfc2c0008a2e557", "65b14aae0cb1a100087a216e",
+                "64d626ac9b414d000820e2fc", "64b67f0424ade50008a3be17",
+                "64afe50c5dc16600087f3227",
                 "465140",
                 "6a1610bebdf296985fd95603-5f74cf83ffbe690040689f50"}
     first, nn, prio, titles, descs = [], [], [], [], []
