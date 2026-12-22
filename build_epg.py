@@ -72,6 +72,10 @@ SOURCES = [
     # (Outback Vet etc. matching the stream), titles/descs machine-
     # translated to Arabic now/next/upcoming.
     "https://i.mjh.nz/SamsungTVPlus/in.xml.gz",
+    # Love the Planet (Hussein, 2026-12-22, Arabic EPG always):
+    # Samsung TV Plus GB guide, id GBBD500001F5 verified with real
+    # programmes matching the stream (Caracal, The Lone Cat Society).
+    "https://i.mjh.nz/SamsungTVPlus/gb.xml.gz",
 ]
 M3U = "arabic-all.m3u"
 OUT = "epg.xml"
@@ -148,6 +152,8 @@ ALIASES = {
     "irib faratar uhd": "IRIB1.ir",
     # INWILD (2026-12-22, Samsung TV Plus IN guide)
     "inwild": "INBA4900007JX",
+    # Love the Planet (2026-12-22, Samsung TV Plus GB guide)
+    "love the planet": "GBBD500001F5",
     # ---- 2026-12-19: full-guide expansion (verified ids, programmes > 0) ----
     # beIN Sports Arabic guides (BEIN1) + Turkish feeds (TR1)
     "bein sports 1": "beIN_SPORTS1_DIGITAL_Mono_AR.bein",
@@ -636,6 +642,8 @@ def main():
                "IRIB1.ir",
                # INWILD: Arabic now/next/upcoming priority
                "INBA4900007JX",
+               # Love the Planet: Arabic now/next/upcoming priority
+               "GBBD500001F5",
                # SKY Italie: Arabic now/next/upcoming priority
                "Sky.Sport.Uno.it", "Sky.Sport.Calcio.it", "Sky.Sport.Max.it",
                "Sky.Sport.MotoGP.it", "Sky.Sport.Tennis.it", "Sky.Sport.NBA.it",
@@ -679,7 +687,7 @@ def main():
     # their now/next/upcoming translate before the general queue, so a
     # translation-quota failure cannot leave a new channel in English.
     FIRST_CH = {"AT2000008Q7", "KRBC4500001A5", "KRAH2201403A",
-                "INBA4900007JX",
+                "INBA4900007JX", "GBBD500001F5",
                 "465140",
                 "6a1610bebdf296985fd95603-5f74cf83ffbe690040689f50"}
     first, nn, prio, titles, descs = [], [], [], [], []
