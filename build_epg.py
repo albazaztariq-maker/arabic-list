@@ -56,6 +56,17 @@ SOURCES = [
     # (SAMSUNG UHD documentary + tvN 4K drama, Korean titles/descs
     # machine-translated to Arabic now/next/upcoming).
     "https://i.mjh.nz/SamsungTVPlus/kr.xml.gz",
+    # Ocean Vibes true-4K (Hussein approved 2026-12-22, Arabic EPG
+    # always): Samsung TV Plus AT guide, id AT2000008Q7 verified with
+    # real programmes ("Coral Kingdoms" etc.), titles/descs machine-
+    # translated to Arabic now/next/upcoming.
+    "https://i.mjh.nz/SamsungTVPlus/at.xml.gz",
+    # Restored true-4K (Hussein, 2026-12-22, Arabic EPG always):
+    # Samsung TV Plus US guide carries Love Nature 4K, Clarity 4K and
+    # Bloomberg TV+ with real programmes; Telewebion guide carries
+    # IRIB Faratar UHD (Persian titles translated to Arabic below).
+    "https://i.mjh.nz/SamsungTVPlus/us.xml.gz",
+    "https://raw.githubusercontent.com/Samhouston010/persiana-tv-epg/main/irib.xml",
 ]
 M3U = "arabic-all.m3u"
 OUT = "epg.xml"
@@ -123,6 +134,13 @@ ALIASES = {
     # Korean true-4K (2026-12-22, Samsung TV Plus KR guide)
     "tvn 4k": "KRBC4500001A5",
     "samsung uhd": "KRAH2201403A",
+    # Ocean Vibes true-4K (2026-12-22, Samsung TV Plus AT guide)
+    "ocean vibes": "AT2000008Q7",
+    # Restored true-4K (2026-12-22, Samsung US + Telewebion guides)
+    "love nature 4k": "USBA3400003IP",
+    "clarity 4k": "USBA3800005NI",
+    "bloomberg tv uhd": "USAJ3400011A8",
+    "irib faratar uhd": "IRIB1.ir",
     # ---- 2026-12-19: full-guide expansion (verified ids, programmes > 0) ----
     # beIN Sports Arabic guides (BEIN1) + Turkish feeds (TR1)
     "bein sports 1": "beIN_SPORTS1_DIGITAL_Mono_AR.bein",
@@ -333,6 +351,10 @@ CACHE = "translations_cache.json"
 AR_RE = re.compile(r"[\u0600-\u06FF]")
 LETTER_RE = re.compile(r"[A-Za-z\u00C0-\u024F\u0400-\u04FF\uAC00-\uD7A3\u4E00-\u9FFF]")  # +Hangul/CJK (Korean 4K EPG, 2026-12-22)
 _state = {"google_dead": False, "memory_dead": False, "deadline": 0.0}
+# Persian-script programme text (IRIB Faratar UHD) shares the Arabic
+# script, so the generic Arabic-skip would leave it untranslated;
+# these exact strings are force-translated to Arabic.
+FORCE_TRANSLATE = set()
 
 
 def _google(q):
@@ -385,7 +407,9 @@ def translate_texts(texts, checkpoint=None):
             except Exception:
                 pass
     _state["deadline"] = time.time() + 20 * 60
-    todo = [t for t in texts if LETTER_RE.search(t) and not AR_RE.search(t)]
+    todo = [t for t in texts
+            if (LETTER_RE.search(t) and not AR_RE.search(t))
+            or t in FORCE_TRANSLATE]
     print("to translate:", len(todo))
     # titles first (short): batch via google when alive
     short = [t for t in todo if len(t) <= 90]
@@ -577,6 +601,11 @@ def main():
                "6a1610bebdf296985fd95603-5f74cf83ffbe690040689f50",
                # Korean true-4K: Arabic now/next/upcoming priority
                "KRBC4500001A5", "KRAH2201403A",
+               # Ocean Vibes true-4K: Arabic now/next/upcoming priority
+               "AT2000008Q7",
+               # Restored true-4K: Arabic now/next/upcoming priority
+               "USBA3400003IP", "USBA3800005NI", "USAJ3400011A8",
+               "IRIB1.ir",
                # SKY Italie: Arabic now/next/upcoming priority
                "Sky.Sport.Uno.it", "Sky.Sport.Calcio.it", "Sky.Sport.Max.it",
                "Sky.Sport.MotoGP.it", "Sky.Sport.Tennis.it", "Sky.Sport.NBA.it",
@@ -619,10 +648,12 @@ def main():
     nn, prio, titles, descs = [], [], [], []
     for prog in sorted(tv.findall("programme"),
                        key=lambda p: parse_xmltv_time(p.get("start")) or 0):
-        for tag in ("title", "desc"):
+        for tag in ("title", "sub-title", "desc"):
             for e in prog.findall(tag):
                 if e.text and e.text.strip():
                     s = e.text.strip()
+                    if prog.get("channel") == "IRIB1.ir":
+                        FORCE_TRANSLATE.add(s)
                     if id(prog) in nownext_ids:
                         nn.append(s)
                     elif prog.get("channel") in PRIO_CH:
@@ -642,7 +673,7 @@ def main():
         json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
     applied = 0
     for prog in tv.findall("programme"):
-        for tag in ("title", "desc"):
+        for tag in ("title", "sub-title", "desc"):
             for e in prog.findall(tag):
                 if e.text and e.text.strip() in cache:
                     e.text = cache[e.text.strip()]
