@@ -734,9 +734,41 @@ kept.append(_OCEAN)
 # once with PNG logos; Arabic EPG in build_epg.py (Samsung US guide
 # for Love Nature 4K/Clarity 4K/Bloomberg TV+ UHD; Telewebion guide
 # for IRIB Faratar UHD, Persian titles translated to Arabic).
+# Clarity 4K fix (Hussein, 2026-12-22 evening: not playing on his TV,
+# no guide showing). The static Akamai origin master and the Arabic
+# EPG both verified live from here (frame: kangaroos + clarity 4K
+# logo, matching the guide's Australia programme; 3840x2160 HEVC),
+# so publish the official Samsung TV Plus US playback route instead:
+# every build fetches the BuddyChewChew Samsung US playlist
+# (regenerated daily), resolves the jmp2.uk intermediary to the
+# direct Akamai master and publishes ONLY the direct URL (query kept:
+# this master returns 400 without it, like Ocean Vibes), verifying a
+# real 3840x2160 variant; falls back to the verified static master.
+# Official Samsung PNG logo (the old imgur logo was rate-limited 429).
+_CLARITY_FALLBACK = ("Clarity 4K |2160P|HD",
+  "https://pb-qyrvophnifz47.akamaized.net/Clarity_4K.m3u8",
+  "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA3800005NI_20260721T032814SQUARE.png")
+def _clarity_channel():
+    nm, fb, lg = _CLARITY_FALLBACK
+    out = (nm, fb, 2160, lg)
+    try:
+        txt = fetch_text("https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_us.m3u")
+        m = re.search(r'tvg-id="USBA3800005NI"[^>]*tvg-logo="([^"]+)"[^\n]*\n(https?://\S+)', txt)
+        if m:
+            logo, jmp = m.group(1), m.group(2).strip()
+            req = urllib.request.Request(jmp, headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                direct = resp.geturl()
+                master = resp.read().decode("utf-8", "ignore")
+            if "3840x2160" in master and "jmp2.uk" not in direct:
+                out = (nm, direct, 2160, logo or lg)
+                print("clarity daily direct:", nm, direct)
+    except Exception as ex:
+        print("clarity daily fetch fail, using verified fallback:", ex)
+    return out
 _TRUE4K = [
  ("Love Nature 4K |2160P|HD", "https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8", 2160, "https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png"),
- ("Clarity 4K |2160P|HD", "https://pb-qyrvophnifz47.akamaized.net/Clarity_4K.m3u8", 2160, "https://i.imgur.com/M87kbVk.png"),
+ _clarity_channel(),
  ("Bloomberg TV+ UHD |2160P|HD", "https://d8975dc3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9CbG9vbWJlcmdUVlBsdXNfSExT/playlist.m3u8", 2160, "https://i.imgur.com/OuogLHx.png"),
  ("IRIB Faratar UHD |2160P|HD", "https://ncdn.telewebion.ir/faratar/live/playlist.m3u8", 2160, "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/IRIB_FARATAR_UHD.png/960px-IRIB_FARATAR_UHD.png"),
 ]
