@@ -17,7 +17,7 @@ SOURCES = {
 # (force-included below like Viasat Nature, with logos). ANY new channel
 # added in future must carry its logo icon (tvg-logo) and its EPG must be
 # translated to Arabic (now/next/upcoming) - see build_epg.py priority.
-PICK = re.compile(r"abu dhabi|dubai|sharqiya|rotana|\bosn\b|star action|nat geo|national geographic|animaux|ushuaia|sky (sport|cinema|primafila|serie|crime|documentaries|investigation|arte|atlantic|nature|adventure|voices|uno\b)|canal\+ (sport|foot|docs)|v sport|carac 1|srf zwei|blue zoom", re.I)
+PICK = re.compile(r"abu dhabi|dubai|sharqiya|rotana|\bosn\b|star action|nat geo|national geographic|animaux|ushuaia|curiosity now|history hit|sky (sport|cinema|primafila|serie|crime|documentaries|investigation|arte|atlantic|nature|adventure|voices|uno\b)|canal\+ (sport|foot|docs)|v sport|carac 1|srf zwei|blue zoom", re.I)
 # Always include (fail from GitHub servers, Gulf-geo) - judged on the user's TV
 PINNED = ["abu dhabi tv","abu dhabi sports 1","abu dhabi sports 2","dubai tv","dubai one",
           "dubai sports 1","dubai sports 2","dubai sports 3","dubai racing 1","dubai racing 2",
@@ -266,7 +266,7 @@ def _country_of(nm, url):
 def _category_of(nm, url):
     n = nm.lower()
     if re.search(r"sport|alkass|racing|bein sports", n): return "رياضة"
-    if re.search(r"nat geo|national geographic|bbc earth|animal planet|discovery|documentary|viasat (nature|explore|history)|spektrum|love nature|animaux|ushuaia|history|\bh2\b|\bid \|", n): return "وثائقيات واكتشاف"
+    if re.search(r"nat geo|national geographic|bbc earth|animal planet|discovery|documentary|viasat (nature|explore|history)|spektrum|love nature|animaux|ushuaia|curiosity now|history hit|history|\bh2\b|\bid \|", n): return "وثائقيات واكتشاف"
     if re.search(r"travel channel", n): return "سفر وسياحة"
     if re.search(r"food network|fatafeat|hgtv|\btlc\b|cooking", n): return "طبخ ومنزل"
     if re.search(r"cartoon|kids|mbc 3|jeem|baraem|baby|nick|spacetoon|4kids", n): return "أطفال"
@@ -612,6 +612,22 @@ _pl_urls = {u for _n, u, _p, _l in _PL_DOCS}
 _pl_names = {n.lower() for n, _u, _p, _l in _PL_DOCS}
 kept = [r for r in kept if r[1] not in _pl_urls and r[0].lower() not in _pl_names]
 kept.extend(_PL_DOCS)
+# Curiosity Now + History Hit (Hussein approved 2026-12-22 after logo
+# preview; logos shown first, Arabic EPG always). Public iptv-org
+# feeds, frame-verified 2026-12-22 with channel logos on screen, both
+# playlists measured 1920x1080. Force-included in وثائقيات واكتشاف
+# with the previewed PNG logos; Arabic EPG in build_epg.py (Curiosity
+# Now: epg.pw channel 465140, may be offset from stream at times;
+# History Hit: Plex guide, matched stream exactly at check).
+_NEW_DOCS = [
+ ("Curiosity Now |1080P|HD", "https://eafbca58.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/U2VsZWN0VFZfQ3VyaW9zaXR5Tk9XVVNfSExT/playlist.m3u8", 1080, "https://i.imgur.com/gJ9eMaG.png"),
+ ("History Hit |1080P|HD", "https://lds-timeline-rakuten.amagi.tv/playlist.m3u8", 1080, "https://i.imgur.com/ulHoqlP.png"),
+]
+_new_urls = {u for _n, u, _p, _l in _NEW_DOCS}
+_new_names = {n.lower() for n, _u, _p, _l in _NEW_DOCS}
+kept = [r for r in kept if r[1] not in _new_urls and r[0].lower() not in _new_names
+        and _base(r[0]) not in {"curiosity now", "history hit"}]
+kept.extend(_NEW_DOCS)
 # Swiss additions (Hussein, 2026-12-20): Carac 1 (French films,
 # iptv-org CH Infomaniak feed) -> أفلام; SRF zwei (live sport) and
 # blue Zoom D (football), omxx CH feeds -> رياضة. All frame-verified
