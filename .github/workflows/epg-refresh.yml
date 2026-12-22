@@ -1,0 +1,31 @@
+name: epg-refresh
+# Samsung TV Plus guides (SAMSUNG UHD / tvN 4K / Ocean Vibes) only
+# publish ~6 hours of programmes, so a daily EPG build expires and
+# those channels show no programme info. Refresh the EPG every
+# 3 hours; the channel list itself still rebuilds daily.
+on:
+  schedule:
+    - cron: "15 */3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: arabic-list-build
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build EPG
+        run: python build_epg.py
+      - name: Commit if changed
+        run: |
+          git config user.name "arabic-list bot"
+          git config user.email "actions@github.com"
+          git add epg.xml translations_cache.json
+          git diff --cached --quiet || git commit -m "epg refresh"
+          git push
