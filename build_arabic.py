@@ -430,6 +430,8 @@ def classify_group(nm, url):
     if _base(nm) == "ocean vibes": return "وثائقيات واكتشاف"
     # INWILD wildlife documentary (Hussein, 2026-12-22) -> documentaries.
     if _base(nm) == "inwild": return "وثائقيات واكتشاف"
+    # Love the Planet nature documentary (Hussein, 2026-12-22).
+    if _base(nm) == "love the planet": return "وثائقيات واكتشاف"
     # Restored true-4K set (Hussein, 2026-12-22): documentary feeds
     # to وثائقيات واكتشاف, Bloomberg business/news to أخبار.
     if _base(nm) in {"love nature 4k", "clarity 4k", "irib faratar uhd"}:
@@ -684,6 +686,44 @@ _INWILD = _inwild_channel()
 kept = [r for r in kept if r[1] != _INWILD[1]
         and _base(r[0]) != "inwild"]
 kept.append(_INWILD)
+# Love the Planet (Hussein, 2026-12-22: open in his Arabic list,
+# find a working public source, Arabic EPG always). Love TV Channels
+# nature/environment FAST channel; best public feed is the English
+# Samsung TV Plus GB Amagi master, measured 1920x1080, frame-verified
+# 2026-12-22 (penguins, "Love ThePlanet" logo on screen, programme
+# matching its guide). DE/ES/IT feeds are geo-blocked (403) and not
+# used. Daily mechanism like INWILD: every build fetches the
+# BuddyChewChew Samsung GB playlist (regenerated daily), resolves the
+# jmp2.uk intermediary to the direct Amagi master and publishes ONLY
+# the direct URL, verifying a real 1920x1080 variant; falls back to
+# the verified static master. Official Samsung PNG logo; Arabic EPG
+# from i.mjh.nz SamsungTVPlus gb guide in build_epg.py.
+_LTP_FALLBACK = ("Love the Planet |1080P|HD",
+  "https://amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk-apopw.amagi.tv/playlist/amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk/playlist.m3u8",
+  "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBD500001F5_20250722T005724SQUARE.png")
+def _ltp_channel():
+    nm, fb, lg = _LTP_FALLBACK
+    out = (nm, fb, 1080, lg)
+    try:
+        txt = fetch_text("https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_gb.m3u")
+        m = re.search(r'tvg-id="GBBD500001F5"[^\n]*tvg-logo="([^"]+)"[^\n]*\n(https?://\S+)', txt)
+        if m:
+            logo, jmp = m.group(1), m.group(2).strip()
+            req = urllib.request.Request(jmp, headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                direct = resp.geturl().split("?")[0]
+                master = resp.read().decode("utf-8", "ignore")
+            if "1920x1080" in master and "jmp2.uk" not in direct:
+                out = (nm, direct, 1080, logo or lg)
+                print("love the planet daily direct:", nm, direct)
+    except Exception as ex:
+        print("love the planet daily fetch fail, using verified fallback:", ex)
+    return out
+_LTP = _ltp_channel()
+kept = [r for r in kept if r[1] != _LTP[1]
+        and _base(r[0]) not in {"love the planet", "love the planet de",
+                                "love the planet es", "love the planet it"}]
+kept.append(_LTP)
 # Korean true-4K additions (Hussein approved 2026-12-22, condition:
 # daily-updating + stable source). Samsung TV Plus KR channels,
 # frame-verified 2026-12-22 (tvN Korean drama scene; SAMSUNG UHD
