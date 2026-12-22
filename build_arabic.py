@@ -1,5 +1,6 @@
 import re, subprocess, urllib.request
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlsplit
+from playlist_identity import _entries, name_key, stream_key
 from concurrent.futures import ThreadPoolExecutor
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
@@ -79,6 +80,7 @@ def parse(text):
     while i < len(lines):
         ln = lines[i]
         if ln.startswith("#EXTINF"):
+            id_match = re.search(r'tvg-id="([^"]+)"', ln)
             name = ln.rsplit(",", 1)[-1].strip()
             ua = ref = None
             m = re.search(r'http-user-agent="([^"]+)"', ln)
@@ -111,7 +113,7 @@ def parse(text):
                 # Risk: edge02 previously stopped on his TV for Sky Sport
                 # Uno; his on-TV verdict decides, revert = remove this.
                 url = url.replace("edge01.cdn.omxx.net", "edge02.cdn.omxx.net")
-                out.append({"name": name, "url": url, "ua": ua, "ref": ref, "logo": logo, "group": group})
+                out.append({"name": name, "url": url, "ua": ua, "ref": ref, "logo": logo, "group": group, "cid": id_match[1] if id_match else ""})
         else: i += 1
     return out
 
@@ -469,6 +471,146 @@ def group_sort_key(nm, url, p=0):
         _doc_rank = {"animaux": 0, "ushuaia tv": 1}.get(_base(nm), 2)
         return (gr, g, _doc_rank, 0, 0, -p, nm.lower())
     return (gr, g, 0, 0, 0, -p, nm.lower())
+
+# Viewer-approved UHD feeds. Keep a last-known-good entry on temporary or
+# regional failures. Catalogs can refresh only these exact feeds, never add
+# unknown channels or replace these feeds with another platform's edition.
+UHD_PINS = [
+    ('Love Nature 4K', 'https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8', 'https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png', 'وثائقيات واكتشاف', 'USBA3400003IP', ('LoveNature.ca@4K',)),
+    ('Clarity 4K', 'https://pb-qyrvophnifz47.akamaized.net/Clarity_4K.m3u8', 'https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA3800005NI_20260721T032814SQUARE.png', 'وثائقيات واكتشاف', 'USBA3800005NI', ('Clarity4K.us@SD', 'Clarity4K.us')),
+    ('Bloomberg TV+ UHD', 'https://d8975dc3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9CbG9vbWJlcmdUVlBsdXNfSExT/playlist.m3u8', 'https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBA3300033C2_20260421T123851SQUARE.png', 'أخبار', 'GBBA3300033C2', ('BloombergTV.us@Plus',)),
+    ('IRIB Faratar UHD', 'https://ncdn.telewebion.ir/faratar/live/playlist.m3u8', 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/IRIB_FARATAR_UHD.png/960px-IRIB_FARATAR_UHD.png', 'قنوات للتجربة على التلفزيون', '', ('IRIBUHD.ir@4K', 'IRIBUHD.ir')),
+]
+UHD_REFRESH = {
+    "iptv-org": "https://iptv-org.github.io/iptv/index.m3u",
+    "Nexus": "https://dearbulut.github.io/iptv/playlists/online.m3u",
+    "Nexonic": "https://nexonic-technologies.github.io/nexonic-iptv/playlists/verified.m3u",
+}
+
+
+def uhd_name_key(name):
+    tagged = bool(re.search(r'\|2160P\||(?<!\w)(?:4K|UHD|2160P)(?!\w)', name, re.I))
+    base = re.sub(r'\s*\|\d{3,4}P\|(?:HD)?\s*$', '', name, flags=re.I)
+    base = re.sub(r'(?<!\w)(?:4K|UHD|2160P)(?!\w)', '', base, flags=re.I)
+    base = name_key(base)
+    aliases = {"irib": "irib faratar", "iribu hd hdr": "irib faratar", "irib hdr": "irib faratar"}
+    return aliases.get(base, base), tagged
+
+
+def insert_uhd(lines, pairs):
+    # The HD and UHD Love Nature are intentionally separate; duplicate UHD
+    # names, URLs and IDs are not. Preserve existing rows and group order.
+    seen_names, seen_urls, seen_ids = set(), set(), set()
+    for info, url in _entries(lines):
+        seen_names.add(uhd_name_key(info.rsplit(',', 1)[-1]))
+        seen_urls.add(stream_key(url))
+        cid = re.search(r'tvg-id="([^"]+)"', info)
+        if cid:
+            seen_ids.add(cid[1].casefold())
+    for info, url in pairs:
+        name = uhd_name_key(info.rsplit(',', 1)[-1])
+        uri = stream_key(url)
+        cid = re.search(r'tvg-id="([^"]+)"', info)
+        cid = cid[1].casefold() if cid else ''
+        if name in seen_names or uri in seen_urls or (cid and cid in seen_ids):
+            continue
+        group = re.search(r'group-title="([^"]+)"', info)[0]
+        matching = [i for i, row in enumerate(lines) if row.startswith('#EXTINF:') and group in row]
+        if matching:
+            pos = matching[-1] + 1
+            while pos < len(lines) and not lines[pos].startswith('#EXTINF:'):
+                pos += 1
+        else:
+            pos = len(lines)
+        lines[pos:pos] = [info, url]
+        seen_names.add(name)
+        seen_urls.add(uri)
+        if cid:
+            seen_ids.add(cid)
+    return lines
+
+
+def check_uhd(url):
+    # Probe the >=2160p variant itself, not the first/lowest rendition.
+    try:
+        ua = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+        def get(candidate, limit):
+            req = urllib.request.Request(candidate, headers={'User-Agent': ua})
+            with urllib.request.urlopen(req, timeout=12) as response:
+                return response.geturl(), response.read(limit)
+
+        url, b = get(url, 500_000)
+        master = b.decode('utf-8', 'ignore')
+        if not master.startswith('#EXTM3U'):
+            return False
+        variants = []
+        for m in re.finditer(r'(?m)^#EXT-X-STREAM-INF:([^\n]*)\n\s*([^#\s][^\n]*)', master):
+            res = re.search(r'RESOLUTION=(\d+)x(\d+)', m[1])
+            if res and int(res[1]) >= 3840 and int(res[2]) >= 2160:
+                variants.append((int(res[1]) * int(res[2]), urljoin(url, m[2].strip())))
+        if '#EXT-X-STREAM-INF' in master:
+            if not variants:
+                return False
+            _, url = max(variants)
+            url, b = get(url, 500_000)
+            master = b.decode('utf-8', 'ignore')
+        segs = [s.strip() for s in master.splitlines() if s.strip() and not s.startswith('#')]
+        if not master.startswith('#EXTM3U') or not segs:
+            return False
+        segment_url = urljoin(url, segs[-2] if len(segs) > 1 else segs[-1])
+        _, payload = get(segment_url, 16 * 1024 * 1024)
+        import tempfile
+        with tempfile.NamedTemporaryFile(suffix='.ts') as sample:
+            sample.write(payload)
+            sample.flush()
+            result = subprocess.run(
+                ['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries',
+                 'stream=width,height', '-of', 'csv=p=0', sample.name],
+                capture_output=True, timeout=12,
+            )
+        return any(int(w) >= 3840 and int(h) >= 2160
+                   for w, h in re.findall(rb'(\d{3,5}),(\d{3,5})', result.stdout))
+    except Exception:
+        return False
+
+
+def uhd_pairs(entries_by_source, probe=check_uhd):
+    def item(pin):
+        name, original, logo, group, cid, ids = pin
+        urls = [original]
+        original_path = urlsplit(original)
+        for label, entries in entries_by_source.items():
+            for e in entries:
+                if e.get('cid', '') not in ids or not e['url'].startswith('https://'):
+                    continue
+                p = urlsplit(e['url'])
+                # Match both the official origin and its verified edition path.
+                if (p.hostname, p.path) != (original_path.hostname, original_path.path):
+                    continue
+                if e['url'] not in urls:
+                    urls.append(e['url'])
+        url = next((candidate for candidate in urls if probe(candidate)), None)
+        if url is None:
+            if probe is check_uhd:
+                print('UHD not confirmed on this run; keeping approved URL:', name)
+            url = original
+        attrs = f' tvg-id="{cid}"' if cid else ''
+        return (f'#EXTINF:-1{attrs} tvg-logo="{logo}" group-logo="{logo}" group-title="{group}",{name} |2160P|HD', url)
+    with ThreadPoolExecutor(max_workers=4) as ex:
+        return list(ex.map(item, UHD_PINS))
+
+
+def load_uhd_catalogs():
+    def load(item):
+        label, url = item
+        try:
+            return label, parse(fetch_text(url, timeout=15))
+        except Exception as exc:
+            print('UHD source unavailable:', label, exc)
+            return label, []
+    with ThreadPoolExecutor(max_workers=3) as ex:
+        return dict(ex.map(load, UHD_REFRESH.items()))
+
 
 _load_lookups()
 
@@ -833,7 +975,7 @@ for _l in out:
             if "group-logo=" not in _l:
                 _l = _l.replace("group-title=", f'group-logo="{_lg.group(1)}" group-title=')
     _fixed.append(_l)
-out = _fixed
+out = insert_uhd(_fixed, uhd_pairs(load_uhd_catalogs()))
 out = [re.sub(r'(tvg-logo|group-logo)="([^"]*)"', lambda m: f'{m.group(1)}="{png_logo(m.group(2))}"', _l) if _l.startswith("#EXTINF") else _l for _l in out]
 open(OUT, "w").write("\n".join(out) + "\n")
 print("wrote", OUT, "total:", len(kept) + len(pinned))

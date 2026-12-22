@@ -51,6 +51,9 @@ SOURCES = [
     # matched the stream exactly at check).
     "https://epg.pw/api/epg.xml?channel_id=465140",
     "https://i.mjh.nz/Plex/us.xml.gz",
+    # Feed-specific EPG for the approved Samsung TV Plus UHD streams.
+    "https://i.mjh.nz/SamsungTVPlus/us.xml.gz",
+    "https://i.mjh.nz/SamsungTVPlus/gb.xml.gz",
 ]
 M3U = "arabic-all.m3u"
 OUT = "epg.xml"
@@ -109,6 +112,10 @@ ALIASES = {
     "viasat history": "Viasat.History.cz",
     "spektrum": "Spektrum.cz",
     "love nature": "Love.Nature.cz",
+    "love nature 4k": "USBA3400003IP",
+    "clarity 4k": "USBA3800005NI",
+    "bloomberg + uhd": "GBBA3300033C2",
+    "bloomberg uhd": "GBBA3300033C2",
     # Polish Viasat documentary additions (2026-12-20, PL1 guide)
     "polsat viasat history": "Polsat.Viasat.History.HD.pl",
     "viasat explore classic": "Polsat.Viasat.Explore.HD.pl",
@@ -562,6 +569,7 @@ def main():
                "Discovery.Channel.cz", "History.Channel.cz", "History2.cz",
                "ID.cz", "Viasat.Explore.cz", "Viasat.History.cz",
                "Spektrum.cz", "Love.Nature.cz",
+               "USBA3400003IP", "USBA3800005NI", "GBBA3300033C2",
                "Viasat.Nature.cz", "Asharq.Documentary.HD.ae",
                "Polsat.Viasat.History.HD.pl", "Polsat.Viasat.Explore.HD.pl",
                # Curiosity Now + History Hit: Arabic now/next/upcoming

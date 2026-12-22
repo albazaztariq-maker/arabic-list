@@ -1606,6 +1606,18 @@
     <icon src="https://dmi-vod-prod.akamaized.net/images/channels_transparent/Noor_Dubai_TV_1280x720.png" />
     <url>http://www.dubaiplus.net</url>
   </channel>
+  <channel id="USBA3400003IP">
+    <display-name>Love Nature 4K |2160P|HD</display-name>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA3400003IP_20260421T142045SQUARE.png" />
+  </channel>
+  <channel id="USBA3800005NI">
+    <display-name>Clarity 4K |2160P|HD</display-name>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA3800005NI_20260721T032814SQUARE.png" />
+  </channel>
+  <channel id="GBBA3300033C2">
+    <display-name>Bloomberg TV+ UHD |2160P|HD</display-name>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBA3300033C2_20260421T123851SQUARE.png" />
+  </channel>
   <programme start="20261221200000 +0000" stop="20261221210000 +0000" channel="Abu.Dhabi.HD.ae">
     <title lang="ar">سليبي هولو</title>
     <desc lang="ar">بعد قرنين ونصف من وفاته، يتم إيقاظ إيكابود كرين من قبره لحل لغز سببته تعويذة دموية ألقيت أثناء الثورة. يكتشف أنه عند استيقاظه، عاد الفارس مقطوع الرأس لترويع المدينة. نيكول بيهاري، توم ميسون.</desc>
@@ -206135,5 +206147,169 @@ Córka D'Artagnana (Michael York), piękna Valentine (Susie Amy), trafia do Pary
   <programme channel="6a1610bebdf296985fd95603-5f74cf83ffbe690040689f50" start="20261223222433 +0000" stop="20261224003622 +0000">
     <title lang="ar">ستالينغراد: الرسائل الأخيرة</title>
     <desc lang="ar">فبراير 1943 استسلام الجيش السادس الألماني في ستالينغراد، مما أدى إلى تغيير زخم الحرب العالمية الثانية.</desc>
+  </programme>
+  <programme channel="USBA3400003IP" start="20261222063121 +0000" stop="20261222073000 +0000">
+    <title lang="ar">البرية الزرقاء العظيمة</title>
+    <sub-title>Socorro Islands</sub-title>
+    <desc lang="ar">استعد للقاءات مذهلة مع الحياة البحرية حول جزيرة سوكورو.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_2284306174_0_20251214T172327538Z_1_imageprocessorclient-tvplus-linear-584c967455-p84b2.jpeg" />
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme channel="USBA3400003IP" start="20261222073000 +0000" stop="20261222083224 +0000">
+    <title lang="ar">أسرار الغابات المسحورة</title>
+    <sub-title>Extreme</sub-title>
+    <desc lang="ar">أطلق العنان لاستراتيجيات البقاء على قيد الحياة في بعض التضاريس الأكثر جفافًا التي توفرها الأرض.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_2219873152_0_20251129T013659875Z_63_imageprocessorclient-tvplus-linear-584c967455-6w4wn.jpeg" />
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme channel="USBA3400003IP" start="20261222083224 +0000" stop="20261222092843 +0000">
+    <title lang="ar">الجزر: مختبرات الطبيعة البرية</title>
+    <sub-title>Vancouver Island</sub-title>
+    <desc lang="ar">شاهد كيف يوفر المحيط والغابات القديمة للمجتمعات البرية في الجزيرة.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_1849802373_0_20250820T130456074Z_94_imageprocessorclient-tvplus-linear-d7c8c765b-69wjt.jpeg" />
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme channel="USBA3400003IP" start="20261222092843 +0000" stop="20261222102858 +0000">
+    <title lang="ar">البرية الزرقاء العظيمة</title>
+    <sub-title>Giants Of Palau</sub-title>
+    <desc lang="ar">من خندق تحت الماء إلى الشعاب المرجانية الشهيرة، استكشف عمالقة بالاو.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_3397476806_0_20260829T012843926Z_21_imageprocessorclient-tvplus-linear-6b56cc9f55-x5z8k.jpeg" />
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme channel="USBA3400003IP" start="20261222102858 +0000" stop="20261222110000 +0000">
+    <title lang="ar">مخلوقات غريبة</title>
+    <sub-title>Ocean Oddballs</sub-title>
+    <desc lang="ar">ألقِ نظرة على بعض الأسماك المروعة والقشريات القاتلة (حرفيًا).</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_3660940793_1_20261024T020632413Z_108_imageprocessorclient-tvplus-linear-6b56cc9f55-6s7bl.jpeg" />
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme channel="USBA3400003IP" start="20261222110000 +0000" stop="20261222115617 +0000">
+    <title lang="ar">الجزر: مختبرات الطبيعة البرية</title>
+    <sub-title>K'gari</sub-title>
+    <desc lang="ar">شاهد المنافسة الشرسة على الموارد في أكبر جزيرة رملية في العالم.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_1849802373_0_20250820T130456074Z_94_imageprocessorclient-tvplus-linear-d7c8c765b-69wjt.jpeg" />
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme channel="USBA3400003IP" start="20261222115617 +0000" stop="20261222125234 +0000">
+    <title lang="ar">الجزر: مختبرات الطبيعة البرية</title>
+    <sub-title>Baffin Island</sub-title>
+    <desc lang="ar">اكتشف كيف يساعد ذوبان الجليد في الصيف الحياة في هذه الجزيرة القطبية الشمالية ويعوقها.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_1849802373_0_20250820T130456074Z_94_imageprocessorclient-tvplus-linear-d7c8c765b-69wjt.jpeg" />
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme channel="USBA3400003IP" start="20261222125234 +0000" stop="20261222132343 +0000">
+    <title lang="ar">مخلوقات غريبة</title>
+    <sub-title>Giant Creepy Crawlers</sub-title>
+    <desc lang="ar">تعلم كيف تحمي أشرس الحشرات في العالم نفسها في البرية.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_3660940793_1_20261024T020632413Z_108_imageprocessorclient-tvplus-linear-6b56cc9f55-6s7bl.jpeg" />
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme channel="USBA3800005NI" start="20261222071119 +0000" stop="20261222081020 +0000">
+    <title lang="ar">يوميات الحياة البرية في كينيا</title>
+    <sub-title>Vanishing Wilderness</sub-title>
+    <desc lang="ar">"اختفاء البرية" - بينما يتنافس البشر والحياة البرية على الأرض، هل يستطيع دعاة الحفاظ على البيئة المتفانون في كينيا إقناع السكان المحليين بتقاسم الموارد؟</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_3324468805_1_20260813T012550018Z_51_imageprocessorclient-tvplus-linear-9468c5484-n9vwh.jpeg" />
+    <rating>
+      <value>NA</value>
+    </rating>
+  </programme>
+  <programme channel="USBA3800005NI" start="20261222081020 +0000" stop="20261222090259 +0000">
+    <title lang="ar">آسيا</title>
+    <sub-title>Secret Lives, Hidden Places - Kinabatangan River: Borneo - Forgotten Paradise</sub-title>
+    <desc lang="ar">تمتد رياح كيناباتانجان لأكثر من 560 كيلومترًا عبر شمال بورنيو. لا يوجد أي مكان آخر في صباح يعيش فيه هذا العدد من الحيوانات البرية والنادرة كما هو الحال على طول النهر: إنسان الغابة والفيلة والتماسيح وقرود الململة. لكن التنوع البيولوجي معرض للخطر لأن المزيد والمزيد من مزارع زيت النخيل تحل محل الغابات المطيرة. يقاتل السكان الأصليون من أجل الحفاظ على الغابة والحياة البرية الفريدة.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_1324565238_3_20250514T062836855Z_80_imageprocessorclient-tvplus-linear-b76dd9bbb-b7djg.jpeg" />
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme channel="USBA3800005NI" start="20261222090259 +0000" stop="20261222095537 +0000">
+    <title lang="ar">آسيا</title>
+    <sub-title>Secret Lives, Hidden Places - Pu Mat National Park: Vietnam - Of Bears and Men</sub-title>
+    <desc lang="ar">الغابة في شمال فيتنام لا يمكن اختراقها تقريبًا، وهناك أجزاء لم تطأها قدم إنسان من قبل. تعد الغابات المطيرة في كثير من الأحيان منتزه بو مات الوطني ملاذًا للحيوانات المهددة بالانقراض مثل الدب الأسود الآسيوي أو حيوان البنجونلين أو الأنواع النادرة من القرود. يستكشف توان، عالم الأحياء والمتخصص في الدببة، المناطق البكر في الحديقة الوطنية للعثور على الدب الأسود. الحيوانات التي يتم اصطيادها أكثر من غيرها هي البنجولين. يُعتقد أن قشورها لها قوة شفاء ويعتبر لحمها طعامًا شهيًا. تناضل منظمة حماية الحيوان الفيتنامية الصغيرة من أجل بقاء هذا النوع.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_1324565238_3_20250514T062836855Z_80_imageprocessorclient-tvplus-linear-b76dd9bbb-b7djg.jpeg" />
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme channel="USBA3800005NI" start="20261222095537 +0000" stop="20261222105106 +0000">
+    <title lang="ar">بلاد الكوالا</title>
+    <desc lang="ar">تستكشف هذه الحلقة كيف تختلف الحياة بالنسبة للكوالا في أجزاء مختلفة من أستراليا.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_3324457503_2_20260813T012549082Z_97_imageprocessorclient-tvplus-linear-9468c5484-z2djr.jpeg" />
+    <rating>
+      <value>NA</value>
+    </rating>
+  </programme>
+  <programme channel="USBA3800005NI" start="20261222105106 +0000" stop="20261222114522 +0000">
+    <title lang="ar">الحدائق الكبرى في أفريقيا</title>
+    <sub-title>Isimangoliso</sub-title>
+    <desc lang="ar">يمكنك السباحة في فسيفساء النظم البيئية الفريدة في iSimangaliso Wetland Park. استكشف الأراضي العشبية والغابات والمستنقعات والبحيرات والشواطئ والشعاب المرجانية، وشاهد الحياة الحيوانية المتنوعة بشكل لا يصدق التي تدعمها المناطق المناخية المتنوعة.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_3856330109_0_20261203T184649757Z_28_imageprocessorclient-tvplus-linear-5c7d889c66-zzlm9.jpeg" />
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+  </programme>
+  <programme channel="USBA3800005NI" start="20261222114522 +0000" stop="20261222124224 +0000">
+    <title lang="ar">الهجرة</title>
+    <desc lang="ar">رحلة إلى الأماكن الجميلة والخطيرة التي تستضيف هجرات وتجمعات الحياة البرية.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_3295175420_0_20260806T191245313Z_48_imageprocessorclient-tvplus-linear-9468c5484-2n2hv.jpeg" />
+    <rating>
+      <value>NA</value>
+    </rating>
+  </programme>
+  <programme channel="USBA3800005NI" start="20261222124224 +0000" stop="20261222133923 +0000">
+    <title lang="ar">الحيوانات البرية</title>
+    <desc lang="ar">رحلة إلى الأماكن الجميلة والخطيرة التي تستضيف هجرات وتجمعات الحياة البرية.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/US_USQT620324A_3295224316_0_20260806T191245313Z_1_imageprocessorclient-tvplus-linear-9468c5484-2n2hv.jpeg" />
+    <rating>
+      <value>NA</value>
+    </rating>
+  </programme>
+  <programme channel="GBBA3300033C2" start="20261222070000 +0000" stop="20261222090000 +0000">
+    <title lang="ar">بلومبرج التجارة الافتتاحية</title>
+    <desc lang="ar">يستكشف "التجارة الافتتاحية" الأشياء التي يجب معرفتها مع فتح الأسواق في جميع أنحاء أوروبا، وهو تحليل غير متوفر في أي مكان آخر، وهو تفصيل لأكبر القصص اليومية وأبرز الضيوف الذين شاركوا في اللعبة.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQU352137A_1444873278_1_20251218T064421755Z_86_imageprocessorclient-tvplus-linear-85d7d49859-2hv8g.jpeg" />
+    <rating>
+      <value>3</value>
+    </rating>
+  </programme>
+  <programme channel="GBBA3300033C2" start="20261222090000 +0000" stop="20261222100000 +0000">
+    <title lang="ar">النبض مع فرانسين لاكوا</title>
+    <desc lang="ar">يدور "النبض مع فرانسين لاكوا" حول المحادثات مع ضيوف رفيعي المستوى في القلب النابض للأعمال التجارية والاقتصاد والمالية والسياسة العالمية ومقرها لندن، نذهب أينما كانت القصة، ونقدم لك مقابلات حصرية ومجارف تحرك السوق.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQU352137A_1675520774_0_20260305T213027748Z_108_imageprocessorclient-tvplus-linear-85d7d49859-flccm.jpeg" />
+    <rating>
+      <value>3</value>
+    </rating>
+  </programme>
+  <programme channel="GBBA3300033C2" start="20261222100000 +0000" stop="20261222110000 +0000">
+    <title lang="ar">موجز بلومبرج</title>
+    <desc lang="ar">يقدم "موجز بلومبرج" أخبار السوق والبيانات والتحليلات التي يحتاجها المشاهدون لتحديد جداول أعمالهم.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQU352137A_2082764482_0_20260806T210651028Z_1_imageprocessorclient-tvplus-linear-648598f6b5-lmz49.jpeg" />
+    <rating>
+      <value>3</value>
+    </rating>
+  </programme>
+  <programme channel="GBBA3300033C2" start="20261222110000 +0000" stop="20261222140000 +0000">
+    <title lang="ar">مراقبة بلومبرج</title>
+    <desc lang="ar">جوناثان فيرو، وليزا أبراموفيتش، وأنماري هوررن، يضعون الاقتصاد والأسواق العالمية "تحت المراقبة" في محادثاتهم اليومية مع القادة وصناع القرار من وول ستريت إلى واشنطن وخارجها، وتغطي آخر الأخبار في مجال الأعمال والاستثمار والجغرافيا السياسية، ولا يوجد برنامج آخر يضع المستثمرين والمديرين التنفيذيين بشكل أفضل في يوم التداول.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQU352137A_2393553612_0_20261121T220604715Z_143_imageprocessorclient-tvplus-linear-b5879c6c6-tnmp9.jpeg" />
+    <rating>
+      <value>3</value>
+    </rating>
   </programme>
   </tv>
