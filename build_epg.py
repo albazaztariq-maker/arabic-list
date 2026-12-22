@@ -139,7 +139,7 @@ ALIASES = {
     # Restored true-4K (2026-12-22, Samsung US + Telewebion guides)
     "love nature 4k": "USBA3400003IP",
     "clarity 4k": "USBA3800005NI",
-    "bloomberg tv uhd": "USAJ3400011A8",
+    "bloomberg uhd": "USAJ3400011A8",
     "irib faratar uhd": "IRIB1.ir",
     # ---- 2026-12-19: full-guide expansion (verified ids, programmes > 0) ----
     # beIN Sports Arabic guides (BEIN1) + Turkish feeds (TR1)
