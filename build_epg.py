@@ -154,6 +154,9 @@ ALIASES = {
     "inwild": "INBA4900007JX",
     # Love the Planet (2026-12-22, Samsung TV Plus GB guide)
     "love the planet": "GBBD500001F5",
+    # Documentary+ (2026-12-22, Samsung TV Plus US guide; norm()
+    # strips the "+" so the key is plain "documentary")
+    "documentary": "USAJ3504701A",
     # ---- 2026-12-19: full-guide expansion (verified ids, programmes > 0) ----
     # beIN Sports Arabic guides (BEIN1) + Turkish feeds (TR1)
     "bein sports 1": "beIN_SPORTS1_DIGITAL_Mono_AR.bein",
@@ -644,6 +647,8 @@ def main():
                "INBA4900007JX",
                # Love the Planet: Arabic now/next/upcoming priority
                "GBBD500001F5",
+               # Documentary+: Arabic now/next/upcoming priority
+               "USAJ3504701A",
                # SKY Italie: Arabic now/next/upcoming priority
                "Sky.Sport.Uno.it", "Sky.Sport.Calcio.it", "Sky.Sport.Max.it",
                "Sky.Sport.MotoGP.it", "Sky.Sport.Tennis.it", "Sky.Sport.NBA.it",
