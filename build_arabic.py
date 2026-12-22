@@ -422,6 +422,9 @@ def classify_group(nm, url):
     # SRF zwei + blue Zoom D sport -> رياضة (names carry no category word)
     if _base(nm) == "carac 1": return "أفلام"
     if _base(nm) in {"srf zwei", "blue zoom d"}: return "رياضة"
+    # Hussein approved 2026-12-22: beIN 4K belongs in beIN Sports
+    # (not the entertainment beIN group), as its first channel.
+    if _base(nm) == "bein 4k": return "beIN Sports"
     if re.search(r"bein sports", n): return "beIN Sports"
     if re.search(r"\bbein\b", n): return "beIN"
     if "alkass" in n: return "Alkass"
@@ -452,6 +455,10 @@ def group_sort_key(nm, url, p=0):
         if idx is not None: return (gr, g, 0, idx, 0, 0, nm.lower())
         return (gr, g, 1, 0, 0, -p, nm.lower())
     if g == "beIN Sports":
+        # Hussein approved 2026-12-22: beIN 4K first, before Sports 1;
+        # the numbered channels keep their numeric order after it.
+        if _base(nm) == "bein 4k":
+            return (gr, g, -1, 0, 0, -p, nm.lower())
         m = re.match(r"bein sports (\d+)(.*)", _base(nm))
         if m: return (gr, g, 0, int(m.group(1)), 0 if not m.group(2).strip(" hd") else 1, -p, nm.lower())
         return (gr, g, 1, 99, 0, -p, nm.lower())
@@ -670,6 +677,18 @@ kept.extend(CANAL_PLUS)
 # except the fake-identity Ultra HD feed in V_SPORT_EXCLUDE.
 kept = [r for r in kept if _base(r[0]) not in V_SPORT_ORDER and _base(r[0]) not in V_SPORT_EXCLUDE]
 kept.extend(V_SPORT)
+# beIN 4K (Hussein approved 2026-12-22): move from entertainment beIN
+# to FIRST in beIN Sports. Frame-verified true 3840x2160 HEVC with
+# beIN 4K logo on screen; keep the existing PNG logo and Arabic EPG
+# alias in build_epg.py ("bein 4k" -> 4k_DIGITAL_Mono_AR.bein).
+# Force-included exactly once so a daily rebuild cannot drop it or
+# duplicate it back into the beIN group. Note: at approval time its
+# content was looping an old match vs the guide (like Sky Sport Uno).
+_BEIN_4K = ("beIN 4K |2160P|HD",
+            "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_4k_hdr/index.m3u8",
+            2160, "https://i.imgur.com/TTxh9tZ.png")
+kept = [r for r in kept if _base(r[0]) != "bein 4k" and r[1] != _BEIN_4K[1]]
+kept.append(_BEIN_4K)
 # Logo rule (2026-12-19): every channel, especially any newly added one,
 # must carry its logo icon. Fill any missing logo from the source pool by
 # normalized name; the group-logo fallback at output is only a last resort.
