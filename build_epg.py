@@ -645,7 +645,13 @@ def main():
                       if (parse_xmltv_time(p.get("start")) or 0) > now]
             for prog in future[:2]:
                 nownext_ids.add(id(prog))
-    nn, prio, titles, descs = [], [], [], []
+    # Newest additions first (Hussein: Arabic EPG always, 2026-12-22):
+    # their now/next/upcoming translate before the general queue, so a
+    # translation-quota failure cannot leave a new channel in English.
+    FIRST_CH = {"AT2000008Q7", "KRBC4500001A5", "KRAH2201403A",
+                "465140",
+                "6a1610bebdf296985fd95603-5f74cf83ffbe690040689f50"}
+    first, nn, prio, titles, descs = [], [], [], [], []
     for prog in sorted(tv.findall("programme"),
                        key=lambda p: parse_xmltv_time(p.get("start")) or 0):
         for tag in ("title", "sub-title", "desc"):
@@ -654,7 +660,9 @@ def main():
                     s = e.text.strip()
                     if prog.get("channel") == "IRIB1.ir":
                         FORCE_TRANSLATE.add(s)
-                    if id(prog) in nownext_ids:
+                    if prog.get("channel") in FIRST_CH:
+                        first.append(s)
+                    elif id(prog) in nownext_ids:
                         nn.append(s)
                     elif prog.get("channel") in PRIO_CH:
                         prio.append(s)
@@ -664,7 +672,7 @@ def main():
                         descs.append(s)
     seen = set()
     todo = []
-    for s in nn + prio + titles + descs:
+    for s in first + nn + prio + titles + descs:
         if s not in cache and s not in seen:
             seen.add(s)
             todo.append(s)
