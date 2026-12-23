@@ -266,7 +266,7 @@ def _country_of(nm, url):
 def _category_of(nm, url):
     n = nm.lower()
     if re.search(r"sport|alkass|racing|bein sports", n): return "رياضة"
-    if re.search(r"nat geo|national geographic|bbc earth|animal planet|discovery|documentary|viasat (nature|explore|history)|spektrum|love nature|animaux|ushuaia|curiosity now|history hit|history|\bh2\b|\bid \|", n): return "وثائقيات واكتشاف"
+    if re.search(r"nat geo|national geographic|bbc earth|animal planet|discovery|documentary|viasat (nature|explore|history)|spektrum|love nature|animaux|ushuaia|curiosity now|history hit|history|magellantv now|waterbear|\bh2\b|\bid \|", n): return "وثائقيات واكتشاف"
     if re.search(r"travel channel|4k travel|travelxp", n): return "سفر وسياحة"
     if re.search(r"food network|fatafeat|hgtv|\btlc\b|cooking", n): return "طبخ ومنزل"
     if re.search(r"cartoon|kids|mbc 3|jeem|baraem|baby|nick|spacetoon|4kids", n): return "أطفال"
@@ -469,6 +469,10 @@ def classify_group(nm, url):
     if _base(nm) == "love the planet": return "وثائقيات واكتشاف"
     # Documentary+ general documentary (Hussein, 2026-12-22).
     if _base(nm) == "documentary+": return "وثائقيات واكتشاف"
+    # MagellanTV Now + WaterBear documentaries (Hussein, 2026-12-23:
+    # add only these two, leave Love Pets out).
+    if _base(nm) in {"magellantv now", "waterbear"}:
+        return "وثائقيات واكتشاف"
     # Restored true-4K set (Hussein, 2026-12-22): documentary feeds
     # to وثائقيات واكتشاف, Bloomberg business/news to أخبار.
     # Clarity 4K (Hussein, 2026-12-23): every public route failed on
@@ -962,6 +966,59 @@ _TRAVELXP = _travelxp_channel()
 kept = [r for r in kept if r[1] != _TRAVELXP[1]
         and not _base(r[0]).startswith("travelxp")]
 kept.append(_TRAVELXP)
+
+# MagellanTV Now + WaterBear (Hussein, 2026-12-23: add only these
+# two to وثائقيات واكتشاف, leave Love Pets out). Both are official
+# FAST playouts on Amagi: MagellanTV Now via Samsung TV Plus AU,
+# WaterBear via Samsung TV Plus UK. Frame-verified 2026-12-23
+# (Magellan "M" bug over nature documentary; WaterBear logo over
+# savanna matching its GB guide's Explore the Wildlife Kingdom),
+# masters probed 3x 200, top segments measured 1920x1080 h264
+# ~5 Mbps, so |1080P|HD. Daily mechanism like Travelxp: every
+# build re-reads the iptv-org documentary playlist for the current
+# Amagi URL and verifies a real 1920x1080 variant; falls back to
+# the verified pinned master. Original logos self-hosted PNG
+# (logos_map.json), clearly visible on TiviMate's dark background.
+# Arabic EPG in build_epg.py: WaterBear Samsung GB guide
+# GBBC300003UQ translated; MagellanTV Now has no published guide
+# in the checked Samsung/Plex/Pluto guides (only its sibling
+# MagellanTV Wildest, a different channel), so a stable pending
+# id is stamped and auto-fills/translates if a guide appears --
+# no programmes fabricated.
+_MAGELLAN_LOGO = "https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/magellantv-now.png"
+_WATERBEAR_LOGO = "https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/waterbear.png"
+_DOC_FAST = [
+ ("MagellanTV Now |1080P|HD", "MagellanTV Now",
+  "https://amg00376-magellan-amg00376c5-samsung-au-1708.playouts.now.amagi.tv/playlist/amg00376-magellantv-magellantvnowww-samsungau/playlist.m3u8",
+  _MAGELLAN_LOGO),
+ ("WaterBear |1080P|HD", "WaterBear",
+  "https://amg01415-waterbearnetwor-waterbear-samsunguk-1h0y8.amagi.tv/playlist/amg01415-waterbearnetwor-waterbear-samsunguk/playlist.m3u8",
+  _WATERBEAR_LOGO),
+]
+def _doc_fast_channels():
+    out = [(nm, fb, 1080, lg) for nm, _key, fb, lg in _DOC_FAST]
+    try:
+        txt = fetch_text("https://iptv-org.github.io/iptv/categories/documentary.m3u")
+        for i, (nm, key, fb, lg) in enumerate(_DOC_FAST):
+            m = re.search(re.escape(key) + r"[^\n]*\n(https?://\S+)", txt)
+            if not m:
+                print("doc fast daily feed missing, using fallback:", nm)
+                continue
+            cand = m.group(1).strip()
+            master = fetch_text(cand)
+            if "amagi.tv" in cand and "1920x1080" in master:
+                out[i] = (nm, cand, 1080, lg)
+                print("doc fast daily iptv-org feed:", nm, cand)
+            else:
+                print("doc fast daily feed unverified, using fallback:", nm)
+    except Exception as ex:
+        print("doc fast daily fetch fail, using verified fallbacks:", ex)
+    return out
+_DOC_FAST_KEPT = _doc_fast_channels()
+_doc_fast_urls = {u for _n, u, _p, _l in _DOC_FAST_KEPT}
+kept = [r for r in kept if r[1] not in _doc_fast_urls
+        and _base(r[0]) not in {"magellantv now", "waterbear"}]
+kept.extend(_DOC_FAST_KEPT)
 # Korean true-4K additions (Hussein approved 2026-12-22, condition:
 # daily-updating + stable source). Samsung TV Plus KR channels,
 # frame-verified 2026-12-22 (tvN Korean drama scene; SAMSUNG UHD
