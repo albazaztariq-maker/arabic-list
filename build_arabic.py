@@ -283,7 +283,7 @@ def _base(nm):
     nm = re.sub(r"\s*\|\d{3,4}P\|(HD)?\s*$", "", nm)
     return re.sub(r"\s*\(\d{3,4}p\)\s*$", "", nm).strip().lower()
 
-GROUP_RANK = ['beIN Sports', 'Alkass', 'SKY Italie', 'CANAL+', 'V Sport', 'DAZN', 'رياضة', 'MBC', 'شاهد', 'OSN', 'Rotana', 'beIN', 'أفلام', 'مسلسلات ودراما', 'وثائقيات واكتشاف', 'أطفال', 'أخبار', 'الجزيرة', 'الشرق', 'موسيقى وطرب', 'طبخ ومنزل', 'سفر وسياحة', 'ترفيه', 'ثقافة وتعليم', 'دينية', 'عامة', 'رياضية كردية', 'قنوات للتجربة على التلفزيون']
+GROUP_RANK = ['beIN Sports', 'Alkass', 'SKY Italie', 'CANAL+', 'V Sport', 'DAZN', 'رياضة', 'MBC', 'شاهد', 'OSN', 'Rotana', 'beIN', 'أفلام', 'مسلسلات ودراما', 'وثائقيات واكتشاف', 'أطفال', 'أخبار', 'الجزيرة', 'الشرق', 'موسيقى وطرب', 'طبخ ومنزل', 'سفر وسياحة', 'ترفيه', 'ثقافة وتعليم', 'دينية', 'عامة', 'رياضية كردية', 'قنوات للتجربة على التلفزيون', 'محجوبة جغرافياً']
 
 # SKY Italie (Hussein, 2026-12-19): one box, exact internal order
 # sports > movies/series (incl. Primafila) > documentaries, one after
@@ -471,7 +471,12 @@ def classify_group(nm, url):
     if _base(nm) == "documentary+": return "وثائقيات واكتشاف"
     # Restored true-4K set (Hussein, 2026-12-22): documentary feeds
     # to وثائقيات واكتشاف, Bloomberg business/news to أخبار.
-    if _base(nm) in {"love nature 4k", "clarity 4k", "irib faratar uhd"}:
+    # Clarity 4K (Hussein, 2026-12-23): every public route failed on
+    # his Basra TV (Akamai host blocked in Iraq, US-only channel), so
+    # he ordered it moved out of documentaries into the geo-blocked
+    # group. Force-pinned below in _TRUE4K, so it stays there daily.
+    if _base(nm) == "clarity 4k": return "محجوبة جغرافياً"
+    if _base(nm) in {"love nature 4k", "irib faratar uhd"}:
         return "وثائقيات واكتشاف"
     if _base(nm) == "bloomberg tv+ uhd": return "أخبار"
     # Hussein approved 2026-12-22: beIN 4K belongs in beIN Sports
@@ -725,6 +730,29 @@ _INWILD = _inwild_channel()
 kept = [r for r in kept if r[1] != _INWILD[1]
         and _base(r[0]) != "inwild"]
 kept.append(_INWILD)
+# BBC Earth two original different broadcasts (Hussein, 2026-12-23:
+# Middle East feed often stopped, bring two original stable high-res
+# sources with different broadcasts). 1) BBC Earth US: official BBC
+# Studios FAST playout (Amagi/Vizio), clean direct 1080p variant with
+# relative .ts segments (no beacon/ads placeholders that fail on his
+# TV), frame-verified 2026-12-23 BBC EARTH logo, 1920x1080 h264.
+# Arabic EPG from Samsung TV Plus US guide id USBD1700001RW (same US
+# schedule). 2) BBC Earth Middle East: existing beIN/omxx edge02 feed,
+# different schedule, master 1920x1080. Czechia HEVC test feed was
+# rejected (EOF/unreliable). Both force-pinned; any other BBC Earth
+# copy is removed so exactly these two remain.
+_BBC_EARTH = [
+ ("BBC Earth US |1080P|HD",
+  "https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/1080p-en-cc/index.m3u8",
+  1080,
+  "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD1700001RW_20261023T182355SQUARE.png"),
+ ("BBC Earth Middle East |1080P|HD",
+  "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8",
+  1080,
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/BBC_Earth.svg/500px-BBC_Earth.svg.png"),
+]
+kept = [r for r in kept if not _base(r[0]).startswith("bbc earth")]
+kept.extend(_BBC_EARTH)
 # Love the Planet (Hussein, 2026-12-22: open in his Arabic list,
 # find a working public source, Arabic EPG always). Love TV Channels
 # nature/environment FAST channel; best public feed is the English
