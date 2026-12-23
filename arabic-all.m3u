@@ -465,7 +465,7 @@ https://lds-timeline-rakuten.amagi.tv/playlist.m3u8
 http://88.212.15.50/live/test_history/playlist.m3u8
 #EXTINF:-1 tvg-id="ID.cz" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/21/Investigation_Discovery_%28No_Excuse_For_Abuse%29.svg/revision/latest/scale-to-width-down/512?cb=20261123012003&format=png" group-logo="https://static.wikia.nocookie.net/logopedia/images/2/21/Investigation_Discovery_%28No_Excuse_For_Abuse%29.svg/revision/latest/scale-to-width-down/512?cb=20261123012003&format=png" group-title="وثائقيات واكتشاف",ID |1080P|HD
 http://88.212.15.50/live/test_id_hevc_atktv/playlist.m3u8
-#EXTINF:-1 tvg-id="INBA4900007JX" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBA4900007JX_20260623T012404SQUARE.png" group-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBA4900007JX_20260623T012404SQUARE.png" group-title="وثائقيات واكتشاف",INWILD |1080P|HD
+#EXTINF:-1 tvg-id="INBA4900007JX" tvg-logo="https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/inwild-original-green.png" group-logo="https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/inwild-original-green.png" group-title="وثائقيات واكتشاف",INWILD |1080P|HD
 https://amg00861-amg00861c7-stirr-us-8227.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Love.Nature.cz" tvg-logo="https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png" group-logo="https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png" group-title="وثائقيات واكتشاف",Love Nature |1080P|HD
 http://88.212.15.50/live/test_lovenature/playlist.m3u8
