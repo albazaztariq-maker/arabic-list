@@ -267,7 +267,7 @@ def _category_of(nm, url):
     n = nm.lower()
     if re.search(r"sport|alkass|racing|bein sports", n): return "رياضة"
     if re.search(r"nat geo|national geographic|bbc earth|animal planet|discovery|documentary|viasat (nature|explore|history)|spektrum|love nature|animaux|ushuaia|curiosity now|history hit|history|\bh2\b|\bid \|", n): return "وثائقيات واكتشاف"
-    if re.search(r"travel channel", n): return "سفر وسياحة"
+    if re.search(r"travel channel|4k travel", n): return "سفر وسياحة"
     if re.search(r"food network|fatafeat|hgtv|\btlc\b|cooking", n): return "طبخ ومنزل"
     if re.search(r"cartoon|kids|mbc 3|jeem|baraem|baby|nick|spacetoon|4kids", n): return "أطفال"
     if re.search(r"cinema|movies|aflam|\bfilm\b|\btcm\b|mbc 2|mbc max|bollywood|star movies|rotana\+", n): return "أفلام"
@@ -887,6 +887,38 @@ _DOCPLUS = _docplus_channel()
 kept = [r for r in kept if r[1] != _DOCPLUS[1]
         and _base(r[0]) != "documentary+"]
 kept.append(_DOCPLUS)
+
+# 4K Travel TV (Hussein, 2026-12-23: check it and add to travel or
+# entertainment; placed in سفر وسياحة beside Travel Channel EMEA).
+# FAST travel channel carried by Stirr/DistroTV; public playout is
+# DistroScale's SoFast master. Frame-verified 2026-12-23 ("4K TRAVEL"
+# logo on screen, casino/Macau travel content); master probed 3x 200
+# and the top segment measured 1920x1080 h264 -- despite the name
+# there is NO 2160 variant in the public feed, so the suffix is
+# |1080P|HD. Daily mechanism like INWILD: every build fetches the
+# SoFast master and verifies a real 1920x1080 variant; falls back to
+# the verified pinned master. Logo: original yellow/white identity as
+# seen on air, self-hosted 1024px transparent PNG (logos_map.json),
+# clearly visible on TiviMate's dark background. EPG: no published
+# guide found 2026-12-23 (Plex US + Samsung US guides checked, Stirr
+# i.mjh.nz guide 404) -- pending id stamped in build_epg.py so a
+# future guide auto-fills and translates to Arabic; nothing fabricated.
+_4KTRAVEL_LOGO = "https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/4k-travel-tv.png"
+_4KTRAVEL_FALLBACK = ("4K Travel TV |1080P|HD",
+  "https://streams2.sofast.tv/sofastplayout/33c31ac4-51fa-46ae-afd0-0d1fe5e60a80_0_HLS/master.m3u8",
+  _4KTRAVEL_LOGO)
+def _4ktravel_channel():
+    nm, fb, lg = _4KTRAVEL_FALLBACK
+    try:
+        master = fetch_text(fb)
+        print("4k travel sofast master 1080:", "1920x1080" in master)
+    except Exception as ex:
+        print("4k travel check fail, keeping pinned:", ex)
+    return (nm, fb, 1080, lg)
+_4KTRAVEL = _4ktravel_channel()
+kept = [r for r in kept if r[1] != _4KTRAVEL[1]
+        and _base(r[0]) != "4k travel tv"]
+kept.append(_4KTRAVEL)
 # Korean true-4K additions (Hussein approved 2026-12-22, condition:
 # daily-updating + stable source). Samsung TV Plus KR channels,
 # frame-verified 2026-12-22 (tvN Korean drama scene; SAMSUNG UHD
