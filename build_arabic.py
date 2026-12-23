@@ -903,16 +903,28 @@ _CLARITY_FALLBACK = ("Clarity 4K |2160P|HD",
   "https://pb-qyrvophnifz47.akamaized.net/Clarity_4K.m3u8",
   "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA3800005NI_20260721T032814SQUARE.png")
 def _clarity_channel():
-    # Hussein, 2026-12-23: mediatailor form with {PSID} placeholders
-    # still not working on his TV; clean origin master (simple
-    # relative variants, 3840x2160 HEVC, frame-verified clarity 4K
-    # logo) is the only public route - no alternative host exists.
+    # Hussein, 2026-12-23: checked every Samsung TV Plus country list
+    # (BuddyChewChew AT/CA/CH/DE/ES/FR/GB/IN/IT/KR/US + i.mjh.nz
+    # all.xml): Clarity 4K exists ONLY in the US lineup
+    # (USBA3800005NI); iptv-org tags the same Akamai master
+    # [Geo-blocked]. Clean origin master also failed on his TV
+    # (3rd failure), so publish Samsung's own global playback route
+    # sis-global.prod.samsungtv.plus WITHOUT the ad-placeholder
+    # query: it redirects to a clean mediatailor master, frame-
+    # verified 2026-12-23 (safari sunset, clarity 4K logo, matching
+    # Arabic EPG), real 3840x2160 HEVC. On-TV verdict pending; if
+    # this also fails the Akamai host itself is blocked in Iraq and
+    # no public alternative exists in any country.
     nm, fb, lg = _CLARITY_FALLBACK
+    sis = "https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-yy3yq4g4n42ia.m3u8"
     try:
-        master = fetch_text(fb)
-        print("clarity clean master 2160:", "3840x2160" in master)
+        master = fetch_text(sis)
+        if "3840x2160" in master:
+            print("clarity sis-global 2160: True")
+            return (nm, sis, 2160, lg)
+        print("clarity sis-global no 2160, fallback")
     except Exception as ex:
-        print("clarity clean check fail, keeping pinned:", ex)
+        print("clarity sis-global fail, fallback:", ex)
     return (nm, fb, 2160, lg)
 _TRUE4K = [
  ("Love Nature 4K |2160P|HD", "https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8", 2160, "https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png"),
