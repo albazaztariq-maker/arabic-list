@@ -735,49 +735,53 @@ _INWILD = _inwild_channel()
 kept = [r for r in kept if r[1] != _INWILD[1]
         and _base(r[0]) != "inwild"]
 kept.append(_INWILD)
-# BBC Earth two different broadcasts (Hussein, 2026-12-23: delete the
-# current BBC Earth US + BBC Earth Samsung FR, neither worked on his
-# TV; find two BBC Earth with different programmes, best stability and
-# quality, one directly above the other). Chosen after frame checks:
-# BBC Earth Spain + BBC Earth Italy (Samsung TV Plus ES/IT official
-# BBC Studios FAST feeds, different schedules/programmes, both
-# frame-verified 2026-12-23 with BBC EARTH logo on screen, masters
-# declare a real 1920x1080 variant). Published as the clean adaptive
-# MASTER playlist (no ads placeholders, no jmp2.uk intermediary) so
-# TiviMate can start on a lower variant and step up to 1080P, unlike
-# the deleted single-variant feeds. Daily mechanism: every build
-# fetches the BuddyChewChew Samsung ES/IT playlists (regenerated
-# daily), resolves the jmp2.uk intermediary to the Amagi master,
-# strips the ads query, verifies a 1920x1080 variant and publishes
-# only the clean master; falls back to the verified static master.
+# BBC Earth block (revised 2026-12-23 evening): Hussein reported the
+# Samsung TV Plus Italy + Spain Amagi feeds do NOT work on his TV in
+# Basra (the Samsung France Amagi feed failed earlier too), and asked
+# to check confirmed sources, specifically the Czech one, and put the
+# Czech feed in place of the Italian or Spanish one. Replacements:
+# BBC Earth Czech + BBC Earth Hungary from the public iptv-org CZ/HU
+# lists (Antik host 88.212.7.14, same family as the Czech documentary
+# feeds already in this list -- NOT the Amagi EU host that failed).
+# Evidence 2026-12-23: 13 playlist/segment polls over ~4.5 minutes,
+# both 13/13 HTTP 200 with media sequence advancing every round and
+# full segments downloading (no EOF/cutting like the earlier Czech
+# rejection); frames show the BBC EARTH logo on screen; Czech measured
+# 1920x1080 HEVC, Hungary 1920x1080 H264. Honest caveat: Czech and
+# Hungary carry the SAME Central-Europe schedule/programmes at the
+# same time (frame-identical scene; guides match), differing in audio
+# language -- the different-programme feed in the block is BBC Earth
+# US (kept third, unchanged; Hussein only reported Italy/Spain).
+# Alternatives checked and rejected 2026-12-23: Samsung DE (same Amagi
+# EU playout family as the failed IT/ES/FR), Pluto TV IT/DE/NO/SE/DK
+# (720P max, jmp2.uk intermediary repeatedly EOF/RemoteDisconnected
+# in probes, Pluto guide titles are generic "BBC Earth" only), and
+# BBC Earth Middle East omxx (frame showed a "channel temporarily
+# unavailable" slate). Daily mechanism: every build fetches the
+# iptv-org CZ/HU country playlists (live M3U sources), extracts the
+# current BBC Earth URL, verifies its playlist answers with segments,
+# and falls back to the verified pinned URL below. US keeps the clean
+# Amagi Vizio master verified daily for a 1920x1080 variant.
 # Logo (Hussein, 2026-12-23, approved from preview): original white
-# BBC Earth US added third (Hussein, 2026-12-23, asked can it be
-# brought): Samsung US feed is mediatailor with ads placeholders and
-# its clean master returns 400, Pluto US caps at 720P; chosen feed is
-# the BBC Studios Amagi Vizio US clean adaptive MASTER (240-1080P, no
-# ads placeholders), frame-verified 2026-12-23 (Wild Japan matching
-# the Samsung US guide USBD1700001RW, segment measured 1920x1080).
-# Published as the master (not a single variant) like Italy/Spain so
-# it can start light and step up. Sorts third, adjacent Italy/Spain/US.
-# BBC Earth logo on a green background like the original identity,
-# self-hosted 1024x1024 PNG in this repo, pinned for ALL channels
-# (the daily Samsung fetch must not overwrite it with the zebra
-# artwork). Arabic EPG from i.mjh.nz SamsungTVPlus es/it guides in
-# build_epg.py. Both force-pinned; any other BBC Earth copy is
-# removed so exactly these three remain, adjacent in وثائقيات واكتشاف.
+# BBC Earth logo on a green background, self-hosted 1024x1024 PNG,
+# pinned for ALL BBC Earth channels. Arabic EPG in build_epg.py:
+# Czech from EPGShare CZ1 (BBC.Earth.CZ.cz), Hungary from HU1
+# (BBC.Earth.hu), US from Samsung US guide. Force-pinned; any other
+# BBC Earth copy is removed so exactly these three remain adjacent
+# (Czech, Hungary, US by documentary sort) in وثائقيات واكتشاف.
 BBC_EARTH_GREEN_LOGO = "https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/bbc-earth-white-green.png"
 _BBC_EARTH_FEEDS = [
- ("BBC Earth Spain |1080P|HD", "es", "ES3200001F1",
-  "https://amg00793-amg00793c24-samsung-es-4784.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthspain-samsunges/playlist.m3u8",
+ ("BBC Earth Czech |1080P|HD", "cz",
+  "http://88.212.7.14/live/test_bbc_eartch_hevc/playlist.m3u8",
   BBC_EARTH_GREEN_LOGO),
- ("BBC Earth Italy |1080P|HD", "it", "IT3200002L5",
-  "https://amg00793-amg00793c23-samsung-it-4780.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthitaly-samsungit/playlist.m3u8",
+ ("BBC Earth Hungary |1080P|HD", "hu",
+  "http://88.212.7.14/live/bbce_hun/index.m3u8",
   BBC_EARTH_GREEN_LOGO),
- ("BBC Earth US |1080P|HD", "us", "USBD1700001RW",
+ ("BBC Earth US |1080P|HD", "us",
   "https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthaall-vizious/playlist.m3u8",
   BBC_EARTH_GREEN_LOGO),
 ]
-def _bbc_earth_channel(nm, cc, cid, fb, lg):
+def _bbc_earth_channel(nm, cc, fb, lg):
     out = (nm, fb, 1080, lg)
     if cc == "us":
         # Samsung US resolves to mediatailor ads placeholders (clean
@@ -790,22 +794,15 @@ def _bbc_earth_channel(nm, cc, cid, fb, lg):
             print("bbc earth us check fail, keeping pinned:", ex)
         return out
     try:
-        txt = fetch_text(f"https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_{cc}.m3u")
-        m = re.search(rf'tvg-id="{cid}"[^\n]*tvg-logo="([^"]+)"[^\n]*\n(https?://\S+)', txt)
-        if m:
-            logo, jmp = m.group(1), m.group(2).strip()
-            req = urllib.request.Request(jmp, headers={"User-Agent": UA})
-            with urllib.request.urlopen(req, timeout=30) as resp:
-                direct = resp.geturl()
-                resp.read()
-            clean = direct.split("?")[0]
-            if "jmp2.uk" not in clean and clean.endswith("/playlist.m3u8"):
-                master = fetch_text(clean)
-                if "1920x1080" in master:
-                    # Keep the pinned approved logo (lg); never let the
-                    # daily Samsung artwork overwrite it.
-                    out = (nm, clean, 1080, lg)
-                    print("bbc earth daily direct master:", nm, clean)
+        txt = fetch_text(f"https://iptv-org.github.io/iptv/countries/{cc}.m3u")
+        m = re.search(r"BBC Earth[^\n]*\n(?:#EXTVLCOPT:[^\n]*\n)?(https?://\S+)", txt)
+        cand = m.group(1).strip() if m else fb
+        pl = fetch_text(cand)
+        if "#EXT-X-MEDIA-SEQUENCE" in pl and ".ts" in pl:
+            out = (nm, cand, 1080, lg)
+            print("bbc earth daily iptv-org feed:", nm, cand)
+        else:
+            print("bbc earth daily feed unverified, using fallback:", nm)
     except Exception as ex:
         print("bbc earth daily fetch fail, using verified fallback:", nm, ex)
     return out
@@ -1138,7 +1135,7 @@ kept = [(nm, url, p, BEIN_TURK_LOGOS.get(clean(nm).lower(), logo)) for nm, url, 
 # after asking to see it first): original white BBC Earth logo on a
 # green background like the original identity, self-hosted 1024x1024
 # PNG, clearly visible on TiviMate's dark background. Applied to both
-# pinned channels (Italy/Spain/US); same logo, distinguished by name.
+# pinned channels (Czech/Hungary/US); same logo, distinguished by name.
 BBC_EARTH_LOGO = "https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/bbc-earth-white-green.png"
 kept = [(nm, url, p, BBC_EARTH_LOGO if clean(nm).lower().startswith("bbc earth")
          else logo) for nm, url, p, logo in kept]
