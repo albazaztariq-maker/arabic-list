@@ -180,6 +180,11 @@ ALIASES = {
     # Documentary+ (2026-12-22, Samsung TV Plus US guide; norm()
     # strips the "+" so the key is plain "documentary")
     "documentary": "USAJ3504701A",
+    # 4K Travel TV (2026-12-23): no published guide found (Plex US +
+    # Samsung US checked, Stirr i.mjh.nz guide 404); alias + pending
+    # id below auto-activate and translate to Arabic if a guide in
+    # SOURCES starts publishing it. No programmes fabricated.
+    "4k travel": "4K.Travel.TV.us",
     # DAZN box (2026-12-22; norm() strips "tv", so DAZN TV -> "dazn")
     "dazn 1 spain": "DAZN.1.es",
     "dazn 3 spain": "DAZN.3.es",
@@ -342,6 +347,7 @@ ALIASES = {
 # day a guide starts publishing them (same pattern as Alkass 9/10).
 PENDING_IDS = {f"sky primafila {n}": f"Sky.Primafila.{n}.it"
                for n in (1, 2, 4, 5, 10, 11, 12, 14)}
+PENDING_IDS["4k travel"] = "4K.Travel.TV.us"  # no guide yet, see ALIASES
 
 
 
