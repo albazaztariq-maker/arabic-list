@@ -730,61 +730,55 @@ _INWILD = _inwild_channel()
 kept = [r for r in kept if r[1] != _INWILD[1]
         and _base(r[0]) != "inwild"]
 kept.append(_INWILD)
-# BBC Earth two original different broadcasts (Hussein, 2026-12-23:
-# American + European side by side; then BBC Earth from the Samsung
-# lists in place of one of them). 1) BBC Earth US: official BBC
-# Studios FAST playout (Amagi/Vizio), clean direct 1080p variant with
-# relative .ts segments (no beacon/ads placeholders that fail on his
-# TV), frame-verified 2026-12-23 BBC EARTH logo, 1920x1080 h264.
-# Arabic EPG from Samsung TV Plus US guide id USBD1700001RW (same US
-# schedule). 2) BBC Earth Samsung: Samsung TV Plus France feed
-# (id FR3200001NQ; also present in Samsung DE/IT/ES lists, US list
-# version is Akamai MediaTailor with ads placeholders and its clean
-# master 400s, so the European Samsung feed is used), replacing the
-# often-stopped Middle East beIN/omxx feed. Published as the clean
-# direct Amagi 1080p-fr variant (relative .ts segments, no beacon/
-# ads placeholders), frame-verified 2026-12-23 with BBC EARTH logo
-# on screen, 1920x1080 h264. Daily mechanism: every build fetches
-# the BuddyChewChew Samsung FR playlist (regenerated daily), resolves
-# the jmp2.uk intermediary to the Amagi host, derives the clean
-# 1080p-fr variant and publishes ONLY that, verifying it answers;
-# falls back to the verified static variant. Original Samsung logo
-# unchanged (Hussein, 2026-12-23: original logo/icon, high quality,
-# clearly visible); Arabic EPG from i.mjh.nz SamsungTVPlus fr guide
-# in build_epg.py. Both force-pinned; any other BBC Earth copy is
-# removed so exactly these two remain, side by side.
-_BBC_SAMSUNG_FALLBACK = ("BBC Earth Samsung |1080P|HD",
-  "https://amg00793-amg00793c22-samsung-fr-4776.playouts.now.amagi.tv/1080p-fr/index.m3u8",
-  "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR3200001NQ_20260505T035829SQUARE.png")
-def _bbc_samsung_channel():
-    nm, fb, lg = _BBC_SAMSUNG_FALLBACK
+# BBC Earth two different broadcasts (Hussein, 2026-12-23: delete the
+# current BBC Earth US + BBC Earth Samsung FR, neither worked on his
+# TV; find two BBC Earth with different programmes, best stability and
+# quality, one directly above the other). Chosen after frame checks:
+# BBC Earth Spain + BBC Earth Italy (Samsung TV Plus ES/IT official
+# BBC Studios FAST feeds, different schedules/programmes, both
+# frame-verified 2026-12-23 with BBC EARTH logo on screen, masters
+# declare a real 1920x1080 variant). Published as the clean adaptive
+# MASTER playlist (no ads placeholders, no jmp2.uk intermediary) so
+# TiviMate can start on a lower variant and step up to 1080P, unlike
+# the deleted single-variant feeds. Daily mechanism: every build
+# fetches the BuddyChewChew Samsung ES/IT playlists (regenerated
+# daily), resolves the jmp2.uk intermediary to the Amagi master,
+# strips the ads query, verifies a 1920x1080 variant and publishes
+# only the clean master; falls back to the verified static master.
+# Original Samsung logos unchanged (Hussein, 2026-12-23: original
+# logo/icon itself, high quality, clearly visible); Arabic EPG from
+# i.mjh.nz SamsungTVPlus es/it guides in build_epg.py. Both
+# force-pinned; any other BBC Earth copy is removed so exactly these
+# two remain, adjacent in وثائقيات واكتشاف.
+_BBC_EARTH_FEEDS = [
+ ("BBC Earth Spain |1080P|HD", "es", "ES3200001F1",
+  "https://amg00793-amg00793c24-samsung-es-4784.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthspain-samsunges/playlist.m3u8",
+  "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3200001F1_20260804T051214SQUARE.png"),
+ ("BBC Earth Italy |1080P|HD", "it", "IT3200002L5",
+  "https://amg00793-amg00793c23-samsung-it-4780.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthitaly-samsungit/playlist.m3u8",
+  "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT3200002L5_20261110T044219SQUARE.png"),
+]
+def _bbc_earth_channel(nm, cc, cid, fb, lg):
     out = (nm, fb, 1080, lg)
     try:
-        txt = fetch_text("https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_fr.m3u")
-        m = re.search(r'tvg-id="FR3200001NQ"[^\n]*tvg-logo="([^"]+)"[^\n]*\n(https?://\S+)', txt)
+        txt = fetch_text(f"https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_{cc}.m3u")
+        m = re.search(rf'tvg-id="{cid}"[^\n]*tvg-logo="([^"]+)"[^\n]*\n(https?://\S+)', txt)
         if m:
             logo, jmp = m.group(1), m.group(2).strip()
             req = urllib.request.Request(jmp, headers={"User-Agent": UA})
             with urllib.request.urlopen(req, timeout=30) as resp:
                 direct = resp.geturl()
                 resp.read()
-            host = re.match(r"(https://[^/]+)", direct)
-            if host and "jmp2.uk" not in direct:
-                clean = host.group(1) + "/1080p-fr/index.m3u8"
-                variant = fetch_text(clean)
-                if ".ts" in variant:
+            clean = direct.split("?")[0]
+            if "jmp2.uk" not in clean and clean.endswith("/playlist.m3u8"):
+                master = fetch_text(clean)
+                if "1920x1080" in master:
                     out = (nm, clean, 1080, logo or lg)
-                    print("bbc earth samsung daily direct:", nm, clean)
+                    print("bbc earth daily direct master:", nm, clean)
     except Exception as ex:
-        print("bbc earth samsung daily fetch fail, using verified fallback:", ex)
+        print("bbc earth daily fetch fail, using verified fallback:", nm, ex)
     return out
-_BBC_EARTH = [
- ("BBC Earth US |1080P|HD",
-  "https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/1080p-en-cc/index.m3u8",
-  1080,
-  "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD1700001RW_20261023T182355SQUARE.png"),
- _bbc_samsung_channel(),
-]
+_BBC_EARTH = [_bbc_earth_channel(*f) for f in _BBC_EARTH_FEEDS]
 kept = [r for r in kept if not _base(r[0]).startswith("bbc earth")]
 kept.extend(_BBC_EARTH)
 # Love the Planet (Hussein, 2026-12-22: open in his Arabic list,
@@ -1086,7 +1080,7 @@ kept = [(nm, url, p, BEIN_TURK_LOGOS.get(clean(nm).lower(), logo)) for nm, url, 
 # text, verified visible on dark), so they are exempt from the override.
 BBC_EARTH_LOGO = "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/BBC_Earth.svg/500px-BBC_Earth.svg.png"
 kept = [(nm, url, p, BBC_EARTH_LOGO if clean(nm).lower().startswith("bbc earth")
-         and clean(nm).lower() not in {"bbc earth us", "bbc earth samsung"}
+         and clean(nm).lower() not in {"bbc earth spain", "bbc earth italy"}
          else logo) for nm, url, p, logo in kept]
 # Discovery Channel icon pinned 2026-12-20 at Hussein's report: source
 # logo is solid black on transparent, invisible on TiviMate's dark
