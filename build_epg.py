@@ -86,11 +86,12 @@ SOURCES = [
     "https://i.mjh.nz/PlutoTV/gb.xml.gz",
     "https://i.mjh.nz/PlutoTV/fr.xml.gz",
     "https://i.mjh.nz/PlutoTV/de.xml.gz",
-    # BBC Earth Samsung (Hussein, 2026-12-23: BBC Earth from the
-    # Samsung lists in place of one source, Arabic EPG always):
-    # Samsung TV Plus FR guide, id FR3200001NQ verified with real
-    # programmes (Le Gange etc. matching the Samsung FR feed).
-    "https://i.mjh.nz/SamsungTVPlus/fr.xml.gz",
+    # BBC Earth Spain + Italy (Hussein, 2026-12-23: two BBC Earth
+    # with different programmes, Arabic EPG always): Samsung TV Plus
+    # ES/IT guides, ids ES3200001F1 / IT3200002L5 verified with real
+    # programmes matching their feeds.
+    "https://i.mjh.nz/SamsungTVPlus/es.xml.gz",
+    "https://i.mjh.nz/SamsungTVPlus/it.xml.gz",
 ]
 M3U = "arabic-all.m3u"
 OUT = "epg.xml"
@@ -129,11 +130,10 @@ ALIASES = {
     # network's published guide; titles/descs machine-translated to Arabic
     "animal planet europe": "Animal.Planet.cz",
     "bbc earth middle east": "BBC.Earth.ENG.cz",
-    # BBC Earth US (2026-12-23, Samsung TV Plus US guide, same schedule)
-    "bbc earth us": "USBD1700001RW",
-    # BBC Earth Samsung (2026-12-23, Samsung TV Plus FR guide, replacing
-    # the Middle East source in the playlist)
-    "bbc earth samsung": "FR3200001NQ",
+    # BBC Earth Spain + Italy (2026-12-23, Samsung TV Plus ES/IT guides;
+    # the deleted US/Samsung-FR feeds are gone from the playlist)
+    "bbc earth spain": "ES3200001F1",
+    "bbc earth italy": "IT3200002L5",
     "investigation discovery europe": "Discovery.Investigation.fr",
     "nat geo middle east": "National.Geographic.HD.cz",
     "nat geo wild middle east": "National.Geographic.Wild.cz",
@@ -403,25 +403,13 @@ _state = {"google_dead": False, "memory_dead": False, "deadline": 0.0}
 FORCE_TRANSLATE = set()
 
 SEED_TRANSLATIONS = {
-    # BBC Earth US recurring titles (2026-12-23, Arabic EPG always)
-    "When the North Wind Blows": "عندما تهب رياح الشمال",
-    "Wild Caribbean": "الكاريبي البري",
-    "Treasure Islands": "جزر الكنز",
-    "Reefs and Wrecks": "الشعاب والحطام",
-    "Hurricane Hell": "جحيم الإعصار",
-    "Secret Shores": "الشواطئ السرية",
-    "Wild Mexico": "المكسيك البرية",
-    "Mountain Worlds": "عوالم الجبال",
-    "Forest of the Maya": "غابة المايا",
-    "A Winter's Tale": "حكاية شتوية",
-    # BBC Earth Samsung (FR guide) recurring titles, Arabic EPG always
-    "Le Gange": "نهر الغانج",
-    "Fils des montagnes": "أبناء الجبال",
-    "Fleuve de vie": "نهر الحياة",
-    "Sos Macaques": "إنقاذ قرود المكاك",
-    "Belettes : féroces et sans peur": "ابن عرس: شرس وبلا خوف",
-    "Orang-outan : les grands singes": "إنسان الغاب: القردة العظيمة",
-    "Afrique sauvage": "أفريقيا البرية",
+    # BBC Earth Spain recurring titles (2026-12-23, Arabic EPG always)
+    "Pacífico sur": "جنوب المحيط الهادئ",
+    "Sudamérica salvaje: de Los Andes al Amazonas": "أمريكا الجنوبية البرية: من الأنديز إلى الأمازون",
+    "Mambas negras: un problema mortal": "المامبا السوداء: مشكلة قاتلة",
+    # BBC Earth Italy recurring titles (2026-12-23, Arabic EPG always)
+    "David Attenborough e le curiosità della natura": "ديفيد أتينبورو وعجائب الطبيعة",
+    "Filatori e tessitori": "الغازلون والنساجون",
     "DAZN Ringside": "حلبة DAZN",
     "DAZN Combat": "قتال DAZN",
     "커브드 뷰티(Curved Beauty)": "الجمال المنحني",
@@ -677,8 +665,8 @@ def main():
                # documentary group first so their guide is Arabic even if
                # translation of the rest runs out of time
                "Animaux.fr", "Ushuaia.TV.fr", "UshuaiaTV.fr",
-               "Animal.Planet.cz", "BBC.Earth.ENG.cz", "USBD1700001RW",
-               "FR3200001NQ",
+               "Animal.Planet.cz", "BBC.Earth.ENG.cz", "ES3200001F1",
+               "IT3200002L5",
                "Discovery.Investigation.fr", "National.Geographic.Wild.cz",
                "Discovery.Channel.cz", "History.Channel.cz", "History2.cz",
                "ID.cz", "Viasat.Explore.cz", "Viasat.History.cz",
@@ -748,7 +736,7 @@ def main():
     # Newest additions first (Hussein: Arabic EPG always, 2026-12-22):
     # their now/next/upcoming translate before the general queue, so a
     # translation-quota failure cannot leave a new channel in English.
-    FIRST_CH = {"USBD1700001RW", "FR3200001NQ", "AT2000008Q7", "KRBC4500001A5", "KRAH2201403A",
+    FIRST_CH = {"ES3200001F1", "IT3200002L5", "AT2000008Q7", "KRBC4500001A5", "KRAH2201403A",
                 "INBA4900007JX", "GBBD500001F5",
                 "DAZN.1.es", "DAZN.3.es", "DAZN.F1.es", "DAZN.1.it.it",
                 "647f07e74cfc2c0008a2e557", "65b14aae0cb1a100087a216e",
