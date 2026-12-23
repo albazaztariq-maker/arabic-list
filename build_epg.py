@@ -29,6 +29,10 @@ SOURCES = [
     "https://epgshare01.online/epgshare01/epg_ripper_ALJAZEERA1.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz",
+    # BBC Earth Hungary (2026-12-23, Arabic EPG always): EPGShare HU1
+    # guide, id BBC.Earth.hu verified with real programmes matching
+    # the Antik feed (same Central-Europe schedule as Czech).
+    "https://epgshare01.online/epgshare01/epg_ripper_HU1.xml.gz",
     "https://epg.pw/xmltv/epg_DE.xml",
     "https://epgshare01.online/epgshare01/epg_ripper_BEIN1.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
@@ -86,10 +90,10 @@ SOURCES = [
     "https://i.mjh.nz/PlutoTV/gb.xml.gz",
     "https://i.mjh.nz/PlutoTV/fr.xml.gz",
     "https://i.mjh.nz/PlutoTV/de.xml.gz",
-    # BBC Earth Spain + Italy (Hussein, 2026-12-23: two BBC Earth
-    # with different programmes, Arabic EPG always): Samsung TV Plus
-    # ES/IT guides, ids ES3200001F1 / IT3200002L5 verified with real
-    # programmes matching their feeds.
+    # Samsung TV Plus ES/IT guides retained for name matching of other
+    # channels; BBC Earth Spain/Italy themselves were removed
+    # 2026-12-23 evening (Amagi feeds did not work on Hussein's TV)
+    # and replaced by Czech (CZ1 above) + Hungary (HU1 above).
     "https://i.mjh.nz/SamsungTVPlus/es.xml.gz",
     "https://i.mjh.nz/SamsungTVPlus/it.xml.gz",
 ]
@@ -130,10 +134,12 @@ ALIASES = {
     # network's published guide; titles/descs machine-translated to Arabic
     "animal planet europe": "Animal.Planet.cz",
     "bbc earth middle east": "BBC.Earth.ENG.cz",
-    # BBC Earth Spain + Italy (2026-12-23, Samsung TV Plus ES/IT guides;
-    # the deleted US/Samsung-FR feeds are gone from the playlist)
-    "bbc earth spain": "ES3200001F1",
-    "bbc earth italy": "IT3200002L5",
+    # BBC Earth Czech + Hungary (2026-12-23 evening, replacing the
+    # non-working Samsung Italy/Spain Amagi feeds at Hussein's order;
+    # Czech guide BBC.Earth.CZ.cz in CZ1, Hungary BBC.Earth.hu in HU1,
+    # both verified with real programmes matching their feeds)
+    "bbc earth czech": "BBC.Earth.CZ.cz",
+    "bbc earth hungary": "BBC.Earth.hu",
     # BBC Earth US (2026-12-23, Samsung TV Plus US guide above;
     # schedule verified matching the Amagi Vizio US feed)
     "bbc earth us": "USBD1700001RW",
@@ -420,6 +426,15 @@ SEED_TRANSLATIONS = {
     "Wild Mexico": "المكسيك البرية",
     "Wild Japan": "اليابان البرية",
     "Wild Indonesia": "إندونيسيا البرية",
+    # BBC Earth Czech/Hungary recurring titles (2026-12-23, Arabic EPG always)
+    "Cesty Hrůzy": "أخطر طرق العالم",
+    "Veszélyes utak": "أخطر طرق العالم",
+    "Zelená planeta": "الكوكب الأخضر",
+    "Zöld bolygó": "الكوكب الأخضر",
+    "Život pod bodem mrazu": "الحياة تحت الصفر",
+    "Élet a fagypont alatt": "الحياة تحت الصفر",
+    "Skandinávie se Simonem Reevem": "اسكندنافيا مع سايمون ريف",
+    "Skandináv kalandok Simon Reeve-vel": "اسكندنافيا مع سايمون ريف",
     # BBC Earth Italy recurring titles (2026-12-23, Arabic EPG always)
     "David Attenborough e le curiosità della natura": "ديفيد أتينبورو وعجائب الطبيعة",
     "Filatori e tessitori": "الغازلون والنساجون",
@@ -846,8 +861,8 @@ def main():
                # documentary group first so their guide is Arabic even if
                # translation of the rest runs out of time
                "Animaux.fr", "Ushuaia.TV.fr", "UshuaiaTV.fr",
-               "Animal.Planet.cz", "BBC.Earth.ENG.cz", "ES3200001F1",
-               "IT3200002L5", "USBD1700001RW",
+               "Animal.Planet.cz", "BBC.Earth.ENG.cz", "BBC.Earth.CZ.cz",
+               "BBC.Earth.hu", "USBD1700001RW",
                "Discovery.Investigation.fr", "National.Geographic.Wild.cz",
                "Discovery.Channel.cz", "History.Channel.cz", "History2.cz",
                "ID.cz", "Viasat.Explore.cz", "Viasat.History.cz",
@@ -917,7 +932,7 @@ def main():
     # Newest additions first (Hussein: Arabic EPG always, 2026-12-22):
     # their now/next/upcoming translate before the general queue, so a
     # translation-quota failure cannot leave a new channel in English.
-    FIRST_CH = {"ES3200001F1", "IT3200002L5", "USBD1700001RW", "AT2000008Q7", "KRBC4500001A5", "KRAH2201403A",
+    FIRST_CH = {"BBC.Earth.CZ.cz", "BBC.Earth.hu", "USBD1700001RW", "AT2000008Q7", "KRBC4500001A5", "KRAH2201403A",
                 "INBA4900007JX", "GBBD500001F5",
                 "DAZN.1.es", "DAZN.3.es", "DAZN.F1.es", "DAZN.1.it.it",
                 "647f07e74cfc2c0008a2e557", "65b14aae0cb1a100087a216e",
