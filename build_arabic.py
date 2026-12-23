@@ -111,6 +111,15 @@ def parse(text):
                 # Risk: edge02 previously stopped on his TV for Sky Sport
                 # Uno; his on-TV verdict decides, revert = remove this.
                 url = url.replace("edge01.cdn.omxx.net", "edge02.cdn.omxx.net")
+                # 2026-12-23 hourly monitor: El Watania 2's ?DVR variant
+                # chunklist is dead (404, repeated), while the same
+                # official tanitweb playlist without ?DVR plays and
+                # frame-verified as الوطنية 2 (720p). Strip ?DVR at
+                # ingestion so the daily rebuild keeps the working URL;
+                # measured resolution then names it |720P|HD.
+                if "watania2/playlist.m3u8?DVR" in url:
+                    url = url.replace("watania2/playlist.m3u8?DVR",
+                                      "watania2/playlist.m3u8")
                 out.append({"name": name, "url": url, "ua": ua, "ref": ref, "logo": logo, "group": group})
         else: i += 1
     return out
