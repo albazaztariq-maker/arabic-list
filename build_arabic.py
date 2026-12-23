@@ -715,9 +715,14 @@ kept.extend(_NEW_DOCS)
 # INWILD logo, 1920x1080 h264) with clean relative variants and direct
 # .ts segments, no beacon/ads placeholders. Arabic EPG unchanged
 # (same schedule). Daily check below verifies 1080 variant exists.
+# INWILD icon pinned (Hussein, 2026-12-23, approved from preview):
+# original green INWILD logo (Insight TV), self-hosted high-res PNG,
+# clearly visible on TiviMate's dark background; replaces the Samsung
+# artwork. Logo only — stream/order/group/EPG unchanged.
+INWILD_GREEN_LOGO = "https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/inwild-original-green.png"
 _INWILD_FALLBACK = ("INWILD |1080P|HD",
   "https://amg00861-amg00861c7-stirr-us-8227.playouts.now.amagi.tv/playlist.m3u8",
-  "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBA4900007JX_20260623T012404SQUARE.png")
+  INWILD_GREEN_LOGO)
 def _inwild_channel():
     nm, fb, lg = _INWILD_FALLBACK
     try:
@@ -1104,6 +1109,10 @@ kept = [(nm, url, p, BEIN_TURK_LOGOS.get(clean(nm).lower(), logo)) for nm, url, 
 # pinned channels (Italy/Spain/US); same logo, distinguished by name.
 BBC_EARTH_LOGO = "https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/bbc-earth-white-green.png"
 kept = [(nm, url, p, BBC_EARTH_LOGO if clean(nm).lower().startswith("bbc earth")
+         else logo) for nm, url, p, logo in kept]
+# INWILD icon pinned (Hussein, 2026-12-23, approved from preview):
+# original green logo, self-hosted PNG. Logo only.
+kept = [(nm, url, p, INWILD_GREEN_LOGO if clean(nm).lower() == "inwild"
          else logo) for nm, url, p, logo in kept]
 # Discovery Channel icon pinned 2026-12-20 at Hussein's report: source
 # logo is solid black on transparent, invisible on TiviMate's dark
