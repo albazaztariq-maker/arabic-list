@@ -124,6 +124,8 @@ ALIASES = {
     # network's published guide; titles/descs machine-translated to Arabic
     "animal planet europe": "Animal.Planet.cz",
     "bbc earth middle east": "BBC.Earth.ENG.cz",
+    # BBC Earth US (2026-12-23, Samsung TV Plus US guide, same schedule)
+    "bbc earth us": "USBD1700001RW",
     "investigation discovery europe": "Discovery.Investigation.fr",
     "nat geo middle east": "National.Geographic.HD.cz",
     "nat geo wild middle east": "National.Geographic.Wild.cz",
@@ -648,7 +650,7 @@ def main():
                # documentary group first so their guide is Arabic even if
                # translation of the rest runs out of time
                "Animaux.fr", "Ushuaia.TV.fr", "UshuaiaTV.fr",
-               "Animal.Planet.cz", "BBC.Earth.ENG.cz",
+               "Animal.Planet.cz", "BBC.Earth.ENG.cz", "USBD1700001RW",
                "Discovery.Investigation.fr", "National.Geographic.Wild.cz",
                "Discovery.Channel.cz", "History.Channel.cz", "History2.cz",
                "ID.cz", "Viasat.Explore.cz", "Viasat.History.cz",
@@ -718,7 +720,7 @@ def main():
     # Newest additions first (Hussein: Arabic EPG always, 2026-12-22):
     # their now/next/upcoming translate before the general queue, so a
     # translation-quota failure cannot leave a new channel in English.
-    FIRST_CH = {"AT2000008Q7", "KRBC4500001A5", "KRAH2201403A",
+    FIRST_CH = {"USBD1700001RW", "AT2000008Q7", "KRBC4500001A5", "KRAH2201403A",
                 "INBA4900007JX", "GBBD500001F5",
                 "DAZN.1.es", "DAZN.3.es", "DAZN.F1.es", "DAZN.1.it.it",
                 "647f07e74cfc2c0008a2e557", "65b14aae0cb1a100087a216e",
