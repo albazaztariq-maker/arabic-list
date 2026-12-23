@@ -191,6 +191,12 @@ ALIASES = {
     # id below auto-activate and translate to Arabic if a guide in
     # SOURCES starts publishing it. No programmes fabricated.
     "4k travel": "4K.Travel.TV.us",
+    # Travelxp 4K (Hussein, 2026-12-23, Arabic EPG always): Samsung
+    # TV Plus IN guide above carries Travelxp HD id IN300000210 with
+    # real programmes (13 at check); titles machine-translated to
+    # Arabic now/next/upcoming. The pinned stream is the Czech
+    # 2560x1440 feed, so its schedule may differ from this guide.
+    "travelxp 4k": "IN300000210",
     # DAZN box (2026-12-22; norm() strips "tv", so DAZN TV -> "dazn")
     "dazn 1 spain": "DAZN.1.es",
     "dazn 3 spain": "DAZN.3.es",
