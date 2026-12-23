@@ -571,13 +571,158 @@ def parse_xmltv_time(v):
     return epoch
 
 
+# ---- LIVE badge (Hussein, 2026-12-23) ----
+# Prefix genuine live sports-event titles with "🟢 LIVE | " so TiviMate
+# shows it beside the current programme in the guide/info bar (TiviMate
+# cannot render a separate green pill). Detection runs on the ORIGINAL
+# source title/sub-title/desc/category, before Arabic translation, and
+# is deliberately conservative: sports channels only, hard exclusions
+# for replays/highlights/studio/news/magazines, and FAST loop channels
+# (Pluto DAZN, TV4 Sport Live) need an explicit live marker because
+# their guides repeat recorded matches all day (their <live/> element
+# only means "linear channel", so it is ignored). The same match
+# repeated on one channel within 20h is labelled only at its first
+# showing. The prefix is applied after translation, never duplicated.
+LIVE_PREFIX = "🟢 LIVE | "
+_LIVE_WORD = re.compile(
+    r"(\blive\b|مباشر|بث حي|نقل حي|en direct|en directo|en vivo|"
+    r"diretta|ao vivo|canlı|canli|na żywo|živě|naživo|"
+    r"liveübertragung|direktübertragung)", re.I)
+_LIVE_HARD_NO = re.compile(
+    r"(replay|re-run|rerun|highlights?|ملخص|أبرز|ابرز|إعادة|اعادة|"
+    r"مسجل|تسجيل|studio|استوديو|إستوديو|استديو|إستديو|magazine|magazin|مجلة|"
+    r"news bulletin|نشرة أخبار|documentary|documentaire|documentario|"
+    r"وثائق|توثيق|\bdoku\b|review|مراجعة|"
+    r"sändningsuppehåll|off air|جرايد|صحف الصباح|"
+    r"previously shown|classic match|مباراة كلاسيكية)", re.I)
+_LIVE_SOFT_NO = re.compile(
+    r"(analysis|تحليل|talk|interview|مقابلة|film|movie|فيلم|series|"
+    r"مسلسل|episode|حلقة|classic|كلاسيك|archive|أرشيف|preview|"
+    r"press conference|مؤتمر صحفي|special|خاص|\bshow\b|feature|"
+    r"stor(y|ies)|قصص|قصة|training|تدريب|countdown|best of|"
+    r"pre-?match|post-?match|build-?up|warm-?up|weigh-?in|"
+    r"behind the|inside the|أهداف|اهداف|\bgoals\b|top \d+|"
+    r"resultados|risultati|résultats|ergebnisse)", re.I)
+_LIVE_GENERIC = re.compile(
+    r"(live coverage|تغطية مباشرة|مباشرة وحصرية|live and exclusive|"
+    r"coverage of (the )?(best|top|premium)|فعاليات رياضية مميزة)", re.I)
+_MATCH_VS = re.compile(r"(\bvs\.?\b|\bversus\b|\sضد\s|\s@\s)", re.I)
+_MATCH_DASH = re.compile(r"^(.{2,45}?)\s[-–—]\s(.{2,45})$")
+_EVENT_WORD = re.compile(
+    r"(grand prix|qualifying|qualifiche|clasificación|classificação|"
+    r"\brace\b|gara \d|carrera|corrida|\bfinal\b|finale|semifinal|"
+    r"semi-final|quarterfinal|quarter-final|round of \d+|matchday|"
+    r"jornada|giornata|journée|spieltag|session \d|sesión|sessione|"
+    r"heat \d|main card|fight night|title fight|cup final|"
+    r"نهائي|نصف النهائي|ربع النهائي|سباق|تصفيات|المباراة النهائية)", re.I)
+_SPORTS_GROUPS = {"beIN Sports", "Alkass", "V Sport", "DAZN",
+                  "رياضة", "رياضية كردية"}
+_FAST_NAMES = {"dazn tv", "dazn ringside", "dazn combat",
+               "dazn darts x pluto tv", "dazn heldinnen x pluto tv"}
+_GENERAL_NAMES = {"srf zwei", "blue zoom d", "irib 3"}
+_NON_SPORTS = re.compile(
+    r"(news|أخبار|sky (cinema|serie|crime|documentaries|investigation|"
+    r"arte|primafila)|canal\+ docs|bein (drama|movies|series|gourmet))", re.I)
+_SPORTS_NAME = re.compile(
+    r"(\bsports?\b|الرياضية|alkass|dazn|espn|nba tv|big ten|fanduel|"
+    r"tv4 (tennis|hockey|motor|sport)|ziggo sport|prima sport|"
+    r"premier sports|rmc sport|rai sport|racing|beIN 4K)", re.I)
+
+
+def sports_tier(group, name):
+    """None, or 'dedicated' / 'general' / 'fast' for a playlist channel."""
+    base = re.sub(r"\s*\|\d{3,4}P\|(HD)?\s*$", "", name).strip()
+    low = base.lower()
+    if _NON_SPORTS.search(base):
+        return None
+    if low in _FAST_NAMES or low.startswith("tv4 sport live"):
+        return "fast"
+    if low in _GENERAL_NAMES:
+        return "general"
+    if group in _SPORTS_GROUPS:
+        return "dedicated"
+    if group == "SKY Italie" and low.startswith("sky sport"):
+        return "dedicated"
+    if group == "CANAL+" and re.search(r"canal\+ (foot|sport)", low):
+        return "dedicated"
+    if _SPORTS_NAME.search(base):
+        return "dedicated"
+    return None
+
+
+def _is_match_text(text):
+    if not text:
+        return False
+    if _MATCH_VS.search(text):
+        return True
+    m = _MATCH_DASH.match(text.strip())
+    if m and all(re.search(r"[A-Za-z\u0600-\u06FF]", side)
+                 and not _LIVE_HARD_NO.search(side)
+                 and not _LIVE_SOFT_NO.search(side)
+                 for side in m.groups()):
+        return True
+    return False
+
+
+def is_live_sports_event(prog, tier, channel_name=""):
+    if not tier or prog.find("previously-shown") is not None:
+        return False
+    title = (prog.findtext("title") or "").strip()
+    sub = (prog.findtext("sub-title") or "").strip()
+    desc = (prog.findtext("desc") or "").strip()
+    cats = " ".join((c.text or "") for c in prog.findall("category"))
+    head = f"{title} {sub}"
+    if not title or _LIVE_HARD_NO.search(head) or _LIVE_HARD_NO.search(cats):
+        return False
+    # generic filler / channel-name-as-title is never an event
+    if norm(title) and norm(title) == norm(channel_name):
+        return False
+    st, sp = parse_xmltv_time(prog.get("start")), parse_xmltv_time(prog.get("stop"))
+    if st and sp and not (35 * 60 <= sp - st <= 8 * 3600):
+        return False
+    if re.search(r"\d{1,2}/\d{1,2}/\d{4}", title) or re.search(
+            r"\b\d{1,2}\s+(يناير|فبراير|مارس|أبريل|ابريل|مايو|يونيو|يوليو|"
+            r"أغسطس|اغسطس|سبتمبر|أكتوبر|اكتوبر|نوفمبر|ديسمبر|january|"
+            r"february|march|april|may|june|july|august|september|"
+            r"october|november|december)\b", title, re.I):
+        return False  # dated title = recorded event (e.g. horse racing)
+    explicit = bool(_LIVE_WORD.search(head))
+    match = _is_match_text(title) or _is_match_text(sub)
+    if tier == "general" and not explicit and not _is_match_text(title):
+        match = False  # a dash in a general channel's sub-title is not a match
+    if _LIVE_GENERIC.search(head) and not match:
+        return False
+    if _LIVE_SOFT_NO.search(head) and not (explicit and match):
+        return False
+    if tier == "fast":
+        return explicit and (match or bool(_EVENT_WORD.search(head)))
+    if explicit and (match or _EVENT_WORD.search(head)
+                     or re.search(r"sport|football|soccer|tennis|golf|"
+                                  r"basket|hockey|motori|calcio|الرياضة|"
+                                  r"كرة|تنس|سباق", cats, re.I)):
+        return True
+    if match:
+        return True
+    if tier == "dedicated" and _EVENT_WORD.search(head):
+        return True
+    # competition title whose sub-title/desc names the two sides
+    if tier == "dedicated" and _is_match_text(desc[:120]) \
+            and re.search(r"cup|league|championship|tournament|كأس|دوري|"
+                          r"بطولة|liga|coppa|coupe|pokal", title, re.I):
+        return True
+    return False
+
+
 def main():
     # ---- playlist channels (in order) ----
     lines = open(M3U, encoding="utf-8").read().splitlines()
     entries = []  # (line_index, display_name)
+    line_group = {}
     for i, ln in enumerate(lines):
         if ln.startswith("#EXTINF"):
             entries.append((i, ln.rsplit(",", 1)[-1].strip()))
+            gm = re.search(r'group-title="([^"]*)"', ln)
+            line_group[i] = gm.group(1) if gm else ""
     print("playlist channels:", len(entries))
 
     # ---- pass 1: channel inventories ----
@@ -610,6 +755,8 @@ def main():
     # ---- match playlist -> epg ids ----
     matched = {}  # line_index -> channel id
     used = {}
+    cid_tier = {}  # channel id -> sports tier for the LIVE badge
+    _tier_rank = {"dedicated": 3, "general": 2, "fast": 1}
     for i, name in entries:
         base = re.sub(r"^\d+\.\s*", "", name)
         cid = None
@@ -625,7 +772,11 @@ def main():
         if cid:
             matched[i] = cid
             used[cid] = name
-    print("matched:", len(matched), "of", len(entries))
+            tier = sports_tier(line_group.get(i, ""), name)
+            if tier and _tier_rank[tier] > _tier_rank.get(cid_tier.get(cid), 0):
+                cid_tier[cid] = tier
+    print("matched:", len(matched), "of", len(entries),
+          "| sports channels for LIVE badge:", len(cid_tier))
 
     # ---- pass 2: programmes for matched channels ----
     tv = ET.Element("tv", {"generator-info-name": "arabic-list epg builder"})
@@ -660,6 +811,23 @@ def main():
                 tv.append(prog)
                 total_prog += 1
     print("programmes:", total_prog)
+
+    # ---- LIVE badge detection on ORIGINAL text, before translation ----
+    live_ids = set()
+    _live_seen = {}  # (channel, title, sub) -> first start epoch
+    for prog in sorted(tv.findall("programme"),
+                       key=lambda p: parse_xmltv_time(p.get("start")) or 0):
+        cid = prog.get("channel")
+        if not is_live_sports_event(prog, cid_tier.get(cid), used.get(cid, "")):
+            continue
+        key = (cid, norm(prog.findtext("title") or ""),
+               norm(prog.findtext("sub-title") or ""))
+        st = parse_xmltv_time(prog.get("start")) or 0
+        if key in _live_seen and st - _live_seen[key] < 20 * 3600:
+            continue  # repeat showing of the same match, not live again
+        _live_seen[key] = st
+        live_ids.add(id(prog))
+    print("live sports events labelled:", len(live_ids))
 
     # ---- translate all programme text to Arabic (cached across runs) ----
     cache = {}
@@ -796,6 +964,22 @@ def main():
                     e.set("lang", "ar")
                     applied += 1
     print("arabic applied to elements:", applied, "| cache size:", len(cache))
+
+    # ---- apply the LIVE badge after translation (never duplicated) ----
+    badged = 0
+    for prog in tv.findall("programme"):
+        if id(prog) not in live_ids:
+            continue
+        t = prog.find("title")
+        if t is None or not (t.text or "").strip():
+            continue
+        text = t.text.strip()
+        while text.startswith(LIVE_PREFIX) or text.startswith("🟢 LIVE|"):
+            text = text[len(LIVE_PREFIX):].lstrip() \
+                if text.startswith(LIVE_PREFIX) else text[len("🟢 LIVE|"):].lstrip()
+        t.text = LIVE_PREFIX + text
+        badged += 1
+    print("LIVE badge applied:", badged)
 
     ET.ElementTree(tv).write(OUT, encoding="utf-8", xml_declaration=True)
 
