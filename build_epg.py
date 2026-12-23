@@ -395,6 +395,17 @@ _state = {"google_dead": False, "memory_dead": False, "deadline": 0.0}
 FORCE_TRANSLATE = set()
 
 SEED_TRANSLATIONS = {
+    # BBC Earth US recurring titles (2026-12-23, Arabic EPG always)
+    "When the North Wind Blows": "عندما تهب رياح الشمال",
+    "Wild Caribbean": "الكاريبي البري",
+    "Treasure Islands": "جزر الكنز",
+    "Reefs and Wrecks": "الشعاب والحطام",
+    "Hurricane Hell": "جحيم الإعصار",
+    "Secret Shores": "الشواطئ السرية",
+    "Wild Mexico": "المكسيك البرية",
+    "Mountain Worlds": "عوالم الجبال",
+    "Forest of the Maya": "غابة المايا",
+    "A Winter's Tale": "حكاية شتوية",
     "DAZN Ringside": "حلبة DAZN",
     "DAZN Combat": "قتال DAZN",
     "커브드 뷰티(Curved Beauty)": "الجمال المنحني",
