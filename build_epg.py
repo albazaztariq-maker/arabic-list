@@ -86,6 +86,11 @@ SOURCES = [
     "https://i.mjh.nz/PlutoTV/gb.xml.gz",
     "https://i.mjh.nz/PlutoTV/fr.xml.gz",
     "https://i.mjh.nz/PlutoTV/de.xml.gz",
+    # BBC Earth Samsung (Hussein, 2026-12-23: BBC Earth from the
+    # Samsung lists in place of one source, Arabic EPG always):
+    # Samsung TV Plus FR guide, id FR3200001NQ verified with real
+    # programmes (Le Gange etc. matching the Samsung FR feed).
+    "https://i.mjh.nz/SamsungTVPlus/fr.xml.gz",
 ]
 M3U = "arabic-all.m3u"
 OUT = "epg.xml"
@@ -126,6 +131,9 @@ ALIASES = {
     "bbc earth middle east": "BBC.Earth.ENG.cz",
     # BBC Earth US (2026-12-23, Samsung TV Plus US guide, same schedule)
     "bbc earth us": "USBD1700001RW",
+    # BBC Earth Samsung (2026-12-23, Samsung TV Plus FR guide, replacing
+    # the Middle East source in the playlist)
+    "bbc earth samsung": "FR3200001NQ",
     "investigation discovery europe": "Discovery.Investigation.fr",
     "nat geo middle east": "National.Geographic.HD.cz",
     "nat geo wild middle east": "National.Geographic.Wild.cz",
@@ -406,6 +414,14 @@ SEED_TRANSLATIONS = {
     "Mountain Worlds": "عوالم الجبال",
     "Forest of the Maya": "غابة المايا",
     "A Winter's Tale": "حكاية شتوية",
+    # BBC Earth Samsung (FR guide) recurring titles, Arabic EPG always
+    "Le Gange": "نهر الغانج",
+    "Fils des montagnes": "أبناء الجبال",
+    "Fleuve de vie": "نهر الحياة",
+    "Sos Macaques": "إنقاذ قرود المكاك",
+    "Belettes : féroces et sans peur": "ابن عرس: شرس وبلا خوف",
+    "Orang-outan : les grands singes": "إنسان الغاب: القردة العظيمة",
+    "Afrique sauvage": "أفريقيا البرية",
     "DAZN Ringside": "حلبة DAZN",
     "DAZN Combat": "قتال DAZN",
     "커브드 뷰티(Curved Beauty)": "الجمال المنحني",
@@ -662,6 +678,7 @@ def main():
                # translation of the rest runs out of time
                "Animaux.fr", "Ushuaia.TV.fr", "UshuaiaTV.fr",
                "Animal.Planet.cz", "BBC.Earth.ENG.cz", "USBD1700001RW",
+               "FR3200001NQ",
                "Discovery.Investigation.fr", "National.Geographic.Wild.cz",
                "Discovery.Channel.cz", "History.Channel.cz", "History2.cz",
                "ID.cz", "Viasat.Explore.cz", "Viasat.History.cz",
@@ -731,7 +748,7 @@ def main():
     # Newest additions first (Hussein: Arabic EPG always, 2026-12-22):
     # their now/next/upcoming translate before the general queue, so a
     # translation-quota failure cannot leave a new channel in English.
-    FIRST_CH = {"USBD1700001RW", "AT2000008Q7", "KRBC4500001A5", "KRAH2201403A",
+    FIRST_CH = {"USBD1700001RW", "FR3200001NQ", "AT2000008Q7", "KRBC4500001A5", "KRAH2201403A",
                 "INBA4900007JX", "GBBD500001F5",
                 "DAZN.1.es", "DAZN.3.es", "DAZN.F1.es", "DAZN.1.it.it",
                 "647f07e74cfc2c0008a2e557", "65b14aae0cb1a100087a216e",
