@@ -134,6 +134,9 @@ ALIASES = {
     # the deleted US/Samsung-FR feeds are gone from the playlist)
     "bbc earth spain": "ES3200001F1",
     "bbc earth italy": "IT3200002L5",
+    # BBC Earth US (2026-12-23, Samsung TV Plus US guide above;
+    # schedule verified matching the Amagi Vizio US feed)
+    "bbc earth us": "USBD1700001RW",
     "investigation discovery europe": "Discovery.Investigation.fr",
     "nat geo middle east": "National.Geographic.HD.cz",
     "nat geo wild middle east": "National.Geographic.Wild.cz",
@@ -407,6 +410,10 @@ SEED_TRANSLATIONS = {
     "Pacífico sur": "جنوب المحيط الهادئ",
     "Sudamérica salvaje: de Los Andes al Amazonas": "أمريكا الجنوبية البرية: من الأنديز إلى الأمازون",
     "Mambas negras: un problema mortal": "المامبا السوداء: مشكلة قاتلة",
+    # BBC Earth US recurring titles (2026-12-23, Arabic EPG always)
+    "Wild Mexico": "المكسيك البرية",
+    "Wild Japan": "اليابان البرية",
+    "Wild Indonesia": "إندونيسيا البرية",
     # BBC Earth Italy recurring titles (2026-12-23, Arabic EPG always)
     "David Attenborough e le curiosità della natura": "ديفيد أتينبورو وعجائب الطبيعة",
     "Filatori e tessitori": "الغازلون والنساجون",
@@ -666,7 +673,7 @@ def main():
                # translation of the rest runs out of time
                "Animaux.fr", "Ushuaia.TV.fr", "UshuaiaTV.fr",
                "Animal.Planet.cz", "BBC.Earth.ENG.cz", "ES3200001F1",
-               "IT3200002L5",
+               "IT3200002L5", "USBD1700001RW",
                "Discovery.Investigation.fr", "National.Geographic.Wild.cz",
                "Discovery.Channel.cz", "History.Channel.cz", "History2.cz",
                "ID.cz", "Viasat.Explore.cz", "Viasat.History.cz",
@@ -736,7 +743,7 @@ def main():
     # Newest additions first (Hussein: Arabic EPG always, 2026-12-22):
     # their now/next/upcoming translate before the general queue, so a
     # translation-quota failure cannot leave a new channel in English.
-    FIRST_CH = {"ES3200001F1", "IT3200002L5", "AT2000008Q7", "KRBC4500001A5", "KRAH2201403A",
+    FIRST_CH = {"ES3200001F1", "IT3200002L5", "USBD1700001RW", "AT2000008Q7", "KRBC4500001A5", "KRAH2201403A",
                 "INBA4900007JX", "GBBD500001F5",
                 "DAZN.1.es", "DAZN.3.es", "DAZN.F1.es", "DAZN.1.it.it",
                 "647f07e74cfc2c0008a2e557", "65b14aae0cb1a100087a216e",
