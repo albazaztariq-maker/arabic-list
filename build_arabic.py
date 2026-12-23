@@ -745,18 +745,21 @@ kept.append(_INWILD)
 # daily), resolves the jmp2.uk intermediary to the Amagi master,
 # strips the ads query, verifies a 1920x1080 variant and publishes
 # only the clean master; falls back to the verified static master.
-# Original Samsung logos unchanged (Hussein, 2026-12-23: original
-# logo/icon itself, high quality, clearly visible); Arabic EPG from
-# i.mjh.nz SamsungTVPlus es/it guides in build_epg.py. Both
-# force-pinned; any other BBC Earth copy is removed so exactly these
-# two remain, adjacent in وثائقيات واكتشاف.
+# Logo (Hussein, 2026-12-23, approved from preview): original white
+# BBC Earth logo on a green background like the original identity,
+# self-hosted 1024x1024 PNG in this repo, pinned for BOTH channels
+# (the daily Samsung fetch must not overwrite it with the zebra
+# artwork). Arabic EPG from i.mjh.nz SamsungTVPlus es/it guides in
+# build_epg.py. Both force-pinned; any other BBC Earth copy is
+# removed so exactly these two remain, adjacent in وثائقيات واكتشاف.
+BBC_EARTH_GREEN_LOGO = "https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/bbc-earth-white-green.png"
 _BBC_EARTH_FEEDS = [
  ("BBC Earth Spain |1080P|HD", "es", "ES3200001F1",
   "https://amg00793-amg00793c24-samsung-es-4784.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthspain-samsunges/playlist.m3u8",
-  "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3200001F1_20260804T051214SQUARE.png"),
+  BBC_EARTH_GREEN_LOGO),
  ("BBC Earth Italy |1080P|HD", "it", "IT3200002L5",
   "https://amg00793-amg00793c23-samsung-it-4780.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthitaly-samsungit/playlist.m3u8",
-  "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT3200002L5_20261110T044219SQUARE.png"),
+  BBC_EARTH_GREEN_LOGO),
 ]
 def _bbc_earth_channel(nm, cc, cid, fb, lg):
     out = (nm, fb, 1080, lg)
@@ -773,7 +776,9 @@ def _bbc_earth_channel(nm, cc, cid, fb, lg):
             if "jmp2.uk" not in clean and clean.endswith("/playlist.m3u8"):
                 master = fetch_text(clean)
                 if "1920x1080" in master:
-                    out = (nm, clean, 1080, logo or lg)
+                    # Keep the pinned approved logo (lg); never let the
+                    # daily Samsung artwork overwrite it.
+                    out = (nm, clean, 1080, lg)
                     print("bbc earth daily direct master:", nm, clean)
     except Exception as ex:
         print("bbc earth daily fetch fail, using verified fallback:", nm, ex)
@@ -1071,16 +1076,13 @@ BEIN_TURK_LOGOS = {
  "bein sports 3 turk": "https://static.wikia.nocookie.net/logopedia/images/5/53/BeIN_Sports_3_2017_Rectangle.png/revision/latest/scale-to-width-down/512?cb=20251213114000&format=png",
 }
 kept = [(nm, url, p, BEIN_TURK_LOGOS.get(clean(nm).lower(), logo)) for nm, url, p, logo in kept]
-# BBC Earth icon pinned 2026-12-20 at Hussein's report: source logo
-# (BBC_Earth_2023) is near-black dark green, invisible on TiviMate's dark
-# background. Use the white/blue BBC Earth logo as PNG so it displays.
-# Exception (Hussein, 2026-12-23: original logo/icon itself unchanged,
-# high quality and clearly visible): the two pinned BBC Earth channels
-# keep their original Samsung logos (zebra artwork, white BBC EARTH
-# text, verified visible on dark), so they are exempt from the override.
-BBC_EARTH_LOGO = "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/BBC_Earth.svg/500px-BBC_Earth.svg.png"
+# BBC Earth icon pinned (Hussein, 2026-12-23, approved from preview
+# after asking to see it first): original white BBC Earth logo on a
+# green background like the original identity, self-hosted 1024x1024
+# PNG, clearly visible on TiviMate's dark background. Applied to both
+# pinned channels (Italy/Spain); same logo, distinguished by name.
+BBC_EARTH_LOGO = "https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/bbc-earth-white-green.png"
 kept = [(nm, url, p, BBC_EARTH_LOGO if clean(nm).lower().startswith("bbc earth")
-         and clean(nm).lower() not in {"bbc earth spain", "bbc earth italy"}
          else logo) for nm, url, p, logo in kept]
 # Discovery Channel icon pinned 2026-12-20 at Hussein's report: source
 # logo is solid black on transparent, invisible on TiviMate's dark
