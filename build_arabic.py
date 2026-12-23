@@ -622,8 +622,11 @@ if not any("viasat nature" in n.lower() for n,_,_,_ in kept):
 # index). iptv-org FR feeds, frame-verified 2026-12-19: ANIMAUX and
 # Ushuaia TV logos on screen, master playlist 1280x720. Force-included
 # with logos so no daily rebuild can drop them silently.
-if not any("animaux" in n.lower() for n,_,_,_ in kept):
-    kept.append(("Animaux", "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8", 720, "https://i.imgur.com/FM9FVAG.png"))
+# Hussein, 2026-12-23: redge Animaux not working on his TV in Basra.
+# Same channel/content on omxx edge02 (frame-verified 2026-12-23,
+# ANIMAUX logo, same dragonfly programme, 1280x720 h264) - force it.
+kept = [r for r in kept if _base(r[0]) != "animaux"]
+kept.append(("Animaux", "http://edge02.cdn.omxx.net/live/fr/fr/unit/animaux/index.m3u8", 720, "https://i.imgur.com/FM9FVAG.png"))
 if not any("ushuaia" in n.lower() for n,_,_,_ in kept):
     kept.append(("Ushuaia TV", "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ushuaia/live.livx/playlist.m3u8", 720, "https://i.imgur.com/WjjlqbP.png"))
 # Czech documentary feeds (Hussein, 2026-12-20: Czech instead of the
@@ -702,27 +705,22 @@ kept.extend(_NEW_DOCS)
 # direct URL, verifying a real 1920x1080 variant; falls back to the
 # verified static master. Official Samsung PNG logo; Arabic EPG from
 # i.mjh.nz SamsungTVPlus in guide in build_epg.py.
+# Hussein, 2026-12-23: Samsung IN beacon-style feed not working on
+# his TV. Stirr playout is the same INWILD feed/timing (frame-verified
+# INWILD logo, 1920x1080 h264) with clean relative variants and direct
+# .ts segments, no beacon/ads placeholders. Arabic EPG unchanged
+# (same schedule). Daily check below verifies 1080 variant exists.
 _INWILD_FALLBACK = ("INWILD |1080P|HD",
-  "https://amg00861-terninternation-inwild-samsungin-sskuo.amagi.tv/playlist/amg00861-terninternation-inwild-samsungin/playlist.m3u8",
+  "https://amg00861-amg00861c7-stirr-us-8227.playouts.now.amagi.tv/playlist.m3u8",
   "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBA4900007JX_20260623T012404SQUARE.png")
 def _inwild_channel():
     nm, fb, lg = _INWILD_FALLBACK
-    out = (nm, fb, 1080, lg)
     try:
-        txt = fetch_text("https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_in.m3u")
-        m = re.search(r'tvg-id="INBA4900007JX"[^\n]*tvg-logo="([^"]+)"[^\n]*\n(https?://\S+)', txt)
-        if m:
-            logo, jmp = m.group(1), m.group(2).strip()
-            req = urllib.request.Request(jmp, headers={"User-Agent": UA})
-            with urllib.request.urlopen(req, timeout=30) as resp:
-                direct = resp.geturl()
-                master = resp.read().decode("utf-8", "ignore")
-            if "1920x1080" in master and "jmp2.uk" not in direct:
-                out = (nm, direct, 1080, logo or lg)
-                print("inwild daily direct:", nm, direct)
+        master = fetch_text(fb)
+        print("inwild stirr master 1080:", "1920x1080" in master)
     except Exception as ex:
-        print("inwild daily fetch fail, using verified fallback:", ex)
-    return out
+        print("inwild stirr check fail, keeping pinned:", ex)
+    return (nm, fb, 1080, lg)
 _INWILD = _inwild_channel()
 kept = [r for r in kept if r[1] != _INWILD[1]
         and _base(r[0]) != "inwild"]
@@ -905,23 +903,17 @@ _CLARITY_FALLBACK = ("Clarity 4K |2160P|HD",
   "https://pb-qyrvophnifz47.akamaized.net/Clarity_4K.m3u8",
   "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA3800005NI_20260721T032814SQUARE.png")
 def _clarity_channel():
+    # Hussein, 2026-12-23: mediatailor form with {PSID} placeholders
+    # still not working on his TV; clean origin master (simple
+    # relative variants, 3840x2160 HEVC, frame-verified clarity 4K
+    # logo) is the only public route - no alternative host exists.
     nm, fb, lg = _CLARITY_FALLBACK
-    out = (nm, fb, 2160, lg)
     try:
-        txt = fetch_text("https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_us.m3u")
-        m = re.search(r'tvg-id="USBA3800005NI"[^\n]*tvg-logo="([^"]+)"[^\n]*\n(https?://\S+)', txt)
-        if m:
-            logo, jmp = m.group(1), m.group(2).strip()
-            req = urllib.request.Request(jmp, headers={"User-Agent": UA})
-            with urllib.request.urlopen(req, timeout=30) as resp:
-                direct = resp.geturl()
-                master = resp.read().decode("utf-8", "ignore")
-            if "3840x2160" in master and "jmp2.uk" not in direct:
-                out = (nm, direct, 2160, logo or lg)
-                print("clarity daily direct:", nm, direct)
+        master = fetch_text(fb)
+        print("clarity clean master 2160:", "3840x2160" in master)
     except Exception as ex:
-        print("clarity daily fetch fail, using verified fallback:", ex)
-    return out
+        print("clarity clean check fail, keeping pinned:", ex)
+    return (nm, fb, 2160, lg)
 _TRUE4K = [
  ("Love Nature 4K |2160P|HD", "https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8", 2160, "https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png"),
  _clarity_channel(),
