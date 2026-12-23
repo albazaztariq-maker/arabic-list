@@ -197,6 +197,18 @@ ALIASES = {
     # Arabic now/next/upcoming. The pinned stream is the Czech
     # 2560x1440 feed, so its schedule may differ from this guide.
     "travelxp 4k": "IN300000210",
+    # MagellanTV Now + WaterBear (Hussein, 2026-12-23, Arabic EPG
+    # always; Love Pets deliberately not added). WaterBear: Samsung
+    # TV Plus GB guide above, id GBBC300003UQ verified with real
+    # programmes matching the Samsung UK Amagi stream (Explore the
+    # Wildlife Kingdom on air at check), translated to Arabic
+    # now/next/upcoming. MagellanTV Now: no published guide in the
+    # checked Samsung all/US/CA/GB/DE, Plex US or Pluto US guides
+    # (only sibling MagellanTV Wildest, a different channel), so
+    # the alias + pending id below auto-activate and translate if
+    # a guide in SOURCES starts publishing it. Nothing fabricated.
+    "waterbear": "GBBC300003UQ",
+    "magellantv now": "MagellanTVNow.us",
     # DAZN box (2026-12-22; norm() strips "tv", so DAZN TV -> "dazn")
     "dazn 1 spain": "DAZN.1.es",
     "dazn 3 spain": "DAZN.3.es",
@@ -360,6 +372,7 @@ ALIASES = {
 PENDING_IDS = {f"sky primafila {n}": f"Sky.Primafila.{n}.it"
                for n in (1, 2, 4, 5, 10, 11, 12, 14)}
 PENDING_IDS["4k travel"] = "4K.Travel.TV.us"  # no guide yet, see ALIASES
+PENDING_IDS["magellantv now"] = "MagellanTVNow.us"  # no guide yet, see ALIASES
 
 
 
@@ -891,6 +904,8 @@ def main():
                "GBBD500001F5",
                # Documentary+: Arabic now/next/upcoming priority
                "USAJ3504701A",
+               # WaterBear: Arabic now/next/upcoming priority
+               "GBBC300003UQ",
                # DAZN box: Arabic now/next/upcoming priority
                "DAZN.1.es", "DAZN.3.es", "DAZN.F1.es", "DAZN.1.it.it",
                "647f07e74cfc2c0008a2e557", "65b14aae0cb1a100087a216e",
@@ -939,7 +954,7 @@ def main():
     # their now/next/upcoming translate before the general queue, so a
     # translation-quota failure cannot leave a new channel in English.
     FIRST_CH = {"BBC.Earth.CZ.cz", "BBC.Earth.hu", "USBD1700001RW", "AT2000008Q7", "KRBC4500001A5", "KRAH2201403A",
-                "INBA4900007JX", "GBBD500001F5",
+                "INBA4900007JX", "GBBD500001F5", "GBBC300003UQ",
                 "DAZN.1.es", "DAZN.3.es", "DAZN.F1.es", "DAZN.1.it.it",
                 "647f07e74cfc2c0008a2e557", "65b14aae0cb1a100087a216e",
                 "64d626ac9b414d000820e2fc", "64b67f0424ade50008a3be17",
