@@ -267,7 +267,7 @@ def _category_of(nm, url):
     n = nm.lower()
     if re.search(r"sport|alkass|racing|bein sports", n): return "رياضة"
     if re.search(r"nat geo|national geographic|bbc earth|animal planet|discovery|documentary|viasat (nature|explore|history)|spektrum|love nature|animaux|ushuaia|curiosity now|history hit|history|\bh2\b|\bid \|", n): return "وثائقيات واكتشاف"
-    if re.search(r"travel channel|4k travel", n): return "سفر وسياحة"
+    if re.search(r"travel channel|4k travel|travelxp", n): return "سفر وسياحة"
     if re.search(r"food network|fatafeat|hgtv|\btlc\b|cooking", n): return "طبخ ومنزل"
     if re.search(r"cartoon|kids|mbc 3|jeem|baraem|baby|nick|spacetoon|4kids", n): return "أطفال"
     if re.search(r"cinema|movies|aflam|\bfilm\b|\btcm\b|mbc 2|mbc max|bollywood|star movies|rotana\+", n): return "أفلام"
@@ -916,6 +916,52 @@ _4KTRAVEL = _4ktravel_channel()
 kept = [r for r in kept if r[1] != _4KTRAVEL[1]
         and _base(r[0]) != "4k travel tv"]
 kept.append(_4KTRAVEL)
+
+# Travelxp 4K (Hussein, 2026-12-23: add it at its original
+# resolution, in سفر وسياحة). Checked 2026-12-23: NO public version
+# is true 3840x2160 -- the official 4K HDR feed is paid-app/DRM and
+# the Tata Sky Akamai 2160 feed is geo-blocked 403. Highest public
+# feed is the Czech iptv-org feed (same host family as the Czech
+# documentary channels), frame-verified 2026-12-23 ("travelxp 4K HDR"
+# bug on screen, Finland programme credits), segment measured
+# 2560x1440 h264 BT.2020 ~10 Mbps, playlist advancing and segments
+# downloading repeatedly -- so the honest suffix is |1440P|HD, not
+# 2160. (Czech HD sibling is 1920x1080, Samsung IN Amagi 1080
+# geo-labelled, Wurl 720.) Daily mechanism: every build re-reads
+# the iptv-org travel playlist for the current Travelxp 4K Czechia
+# URL and verifies its playlist answers with segments; falls back
+# to the verified pinned URL. Original white travelxp logo,
+# self-hosted PNG (logos_map.json), visible on dark background.
+# Arabic EPG in build_epg.py (Samsung IN Travelxp guide, translated;
+# schedule may differ from the Czech feed). Insight TV flagship was
+# checked the same day and NOT added: no true-2160/1080 public
+# feed, only a stale Samsung UK Amagi 720 playout (programme date
+# 2023-04-28, segments 403); INTRAVEL 1080 is a different channel.
+_TRAVELXP_LOGO = "https://raw.githubusercontent.com/albazaztariq-maker/arabic-list/main/logos/travelxp.png"
+_TRAVELXP_FALLBACK = ("Travelxp 4K |1440P|HD",
+  "http://88.212.7.14/live/travel_xp_4k/index.m3u8",
+  _TRAVELXP_LOGO)
+def _travelxp_channel():
+    nm, fb, lg = _TRAVELXP_FALLBACK
+    out = (nm, fb, 1440, lg)
+    try:
+        txt = fetch_text("https://iptv-org.github.io/iptv/categories/travel.m3u")
+        m = re.search(r"Travelxp 4K Czechia[^\n]*\n(https?://\S+)", txt)
+        if m:
+            cand = m.group(1).strip()
+            pl = fetch_text(cand)
+            if ".ts" in pl:
+                out = (nm, cand, 1440, lg)
+                print("travelxp daily iptv-org feed:", cand)
+            else:
+                print("travelxp daily feed unverified, using fallback")
+    except Exception as ex:
+        print("travelxp daily fetch fail, using verified fallback:", ex)
+    return out
+_TRAVELXP = _travelxp_channel()
+kept = [r for r in kept if r[1] != _TRAVELXP[1]
+        and not _base(r[0]).startswith("travelxp")]
+kept.append(_TRAVELXP)
 # Korean true-4K additions (Hussein approved 2026-12-22, condition:
 # daily-updating + stable source). Samsung TV Plus KR channels,
 # frame-verified 2026-12-22 (tvN Korean drama scene; SAMSUNG UHD
