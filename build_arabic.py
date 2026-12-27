@@ -482,6 +482,9 @@ def classify_group(nm, url):
     # add only these two, leave Love Pets out).
     if _base(nm) in {"magellantv now", "waterbear"}:
         return "وثائقيات واكتشاف"
+    # Terra Mater WILD English nature documentary (Hussein,
+    # 2026-12-27; he called it "TerraMaster" British documentary).
+    if _base(nm) == "terra mater wild": return "وثائقيات واكتشاف"
     # Restored true-4K set (Hussein, 2026-12-22): documentary feeds
     # to وثائقيات واكتشاف, Bloomberg business/news to أخبار.
     # Clarity 4K (Hussein, 2026-12-23): every public route failed on
@@ -1028,6 +1031,46 @@ _doc_fast_urls = {u for _n, u, _p, _l in _DOC_FAST_KEPT}
 kept = [r for r in kept if r[1] not in _doc_fast_urls
         and _base(r[0]) not in {"magellantv now", "waterbear"}]
 kept.extend(_DOC_FAST_KEPT)
+# Terra Mater WILD (Hussein, 2026-12-27: "TerraMaster" British
+# documentary channel missing, add to documentaries). English
+# nature/wildlife FAST channel (Terra Mater Studios) on Samsung
+# TV Plus UK, id GB700006X7. Frame-verified 2026-12-27 ("TERRA
+# MATER WILD" bug on screen over goat herd, matching GB guide
+# nature programmes); Wurl master probed 3x 200, top variant
+# measured 1280x720 h264 ~3.0 Mbps (no 1080 variant in the public
+# feed), so the honest suffix is |720P|HD. Daily mechanism like
+# Love the Planet: every build fetches the BuddyChewChew Samsung
+# GB playlist (regenerated daily), resolves the jmp2.uk
+# intermediary to the direct Wurl master and publishes ONLY the
+# direct URL, verifying a real 1280x720 variant; falls back to
+# the verified static master. Official Samsung PNG logo; Arabic
+# EPG from i.mjh.nz SamsungTVPlus gb guide (GB700006X7) in
+# build_epg.py.
+_TERRA_FALLBACK = ("Terra Mater WILD |720P|HD",
+  "https://4de3fc84.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9UZXJyYU1hdGVyV0lMREVOX0hMUw/playlist.m3u8",
+  "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB700006X7_20260930T010853SQUARE.png")
+def _terra_channel():
+    nm, fb, lg = _TERRA_FALLBACK
+    out = (nm, fb, 720, lg)
+    try:
+        txt = fetch_text("https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_gb.m3u")
+        m = re.search(r'tvg-id="GB700006X7"[^\\n]*tvg-logo="([^"]+)"[^\\n]*\\n(https?://\\S+)', txt)
+        if m:
+            logo, jmp = m.group(1), m.group(2).strip()
+            req = urllib.request.Request(jmp, headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                direct = resp.geturl().split("?")[0]
+                master = resp.read().decode("utf-8", "ignore")
+            if "1280x720" in master and "jmp2.uk" not in direct:
+                out = (nm, direct, 720, logo or lg)
+                print("terra mater wild daily direct:", nm, direct)
+    except Exception as ex:
+        print("terra mater wild daily fetch fail, using verified fallback:", ex)
+    return out
+_TERRA = _terra_channel()
+kept = [r for r in kept if r[1] != _TERRA[1]
+        and _base(r[0]) not in {"terra mater wild", "terramaster"}]
+kept.append(_TERRA)
 # Korean true-4K additions (Hussein approved 2026-12-22, condition:
 # daily-updating + stable source). Samsung TV Plus KR channels,
 # frame-verified 2026-12-22 (tvN Korean drama scene; SAMSUNG UHD
