@@ -209,6 +209,12 @@ ALIASES = {
     # a guide in SOURCES starts publishing it. Nothing fabricated.
     "waterbear": "GBBC300003UQ",
     "magellantv now": "MagellanTVNow.us",
+    # Terra Mater WILD (Hussein, 2026-12-27, Arabic EPG always):
+    # Samsung TV Plus GB guide above, id GB700006X7 verified with
+    # real programmes (Next to Nature, Wild Winners) matching the
+    # Samsung UK Wurl stream frame-checked the same day; titles/
+    # descs machine-translated to Arabic now/next/upcoming.
+    "terra mater wild": "GB700006X7",
     # DAZN box (2026-12-22; norm() strips "tv", so DAZN TV -> "dazn")
     "dazn 1 spain": "DAZN.1.es",
     "dazn 3 spain": "DAZN.3.es",
@@ -906,6 +912,8 @@ def main():
                "USAJ3504701A",
                # WaterBear: Arabic now/next/upcoming priority
                "GBBC300003UQ",
+               # Terra Mater WILD: Arabic now/next/upcoming priority
+               "GB700006X7",
                # DAZN box: Arabic now/next/upcoming priority
                "DAZN.1.es", "DAZN.3.es", "DAZN.F1.es", "DAZN.1.it.it",
                "647f07e74cfc2c0008a2e557", "65b14aae0cb1a100087a216e",
@@ -954,7 +962,7 @@ def main():
     # their now/next/upcoming translate before the general queue, so a
     # translation-quota failure cannot leave a new channel in English.
     FIRST_CH = {"BBC.Earth.CZ.cz", "BBC.Earth.hu", "USBD1700001RW", "AT2000008Q7", "KRBC4500001A5", "KRAH2201403A",
-                "INBA4900007JX", "GBBD500001F5", "GBBC300003UQ",
+                "INBA4900007JX", "GBBD500001F5", "GBBC300003UQ", "GB700006X7",
                 "DAZN.1.es", "DAZN.3.es", "DAZN.F1.es", "DAZN.1.it.it",
                 "647f07e74cfc2c0008a2e557", "65b14aae0cb1a100087a216e",
                 "64d626ac9b414d000820e2fc", "64b67f0424ade50008a3be17",
