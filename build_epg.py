@@ -96,6 +96,16 @@ SOURCES = [
     # and replaced by Czech (CZ1 above) + Hungary (HU1 above).
     "https://i.mjh.nz/SamsungTVPlus/es.xml.gz",
     "https://i.mjh.nz/SamsungTVPlus/it.xml.gz",
+    # Fast&FunBox (Hussein, 2026-12-27, Arabic guide always):
+    # EPGShare LU1 carries FastandfunBox.lu with real current
+    # programmes; titles translated to Arabic now/next/upcoming.
+    "https://epgshare01.online/epgshare01/epg_ripper_LU1.xml.gz",
+    # Star World Middle East (Hussein, 2026-12-27): elCinema's
+    # published Star World guide (channel 1329), scraped by
+    # fetch_elcinema_star_world() below. The bein.com guide id
+    # StarWorldMiddleEast.ae@SD carries Bloomberg programmes (wrong
+    # mapping, verified 2026-12-27) and must NOT be used for it.
+    "elcinema:star-world",
 ]
 M3U = "arabic-all.m3u"
 OUT = "epg.xml"
@@ -215,6 +225,15 @@ ALIASES = {
     # Samsung UK Wurl stream frame-checked the same day; titles/
     # descs machine-translated to Arabic now/next/upcoming.
     "terra mater wild": "GB700006X7",
+    # eLife selections (Hussein, 2026-12-27, Arabic guide confirmed
+    # first): Star World via elCinema scrape below; Spacetoon AE1
+    # en:.Spacetoon.ae (273 programmes at check); JimJam Czech
+    # feed via CZ1 Jim.Jam.cz (582 programmes, Czech titles
+    # translated); Fast&FunBox via LU1 FastandfunBox.lu.
+    "star world middle east": "StarWorldMiddleEast.elcinema",
+    "spacetoon arabic": "en:.Spacetoon.ae",
+    "jimjam": "Jim.Jam.cz",
+    "fast funbox": "FastandfunBox.lu",
     # DAZN box (2026-12-22; norm() strips "tv", so DAZN TV -> "dazn")
     "dazn 1 spain": "DAZN.1.es",
     "dazn 3 spain": "DAZN.3.es",
@@ -424,7 +443,85 @@ def keys(s):
     return {n, n.replace(" ", "")}
 
 
+def fetch_elcinema_star_world():
+    """Star World Middle East guide from elCinema (channel 1329).
+
+    Hussein, 2026-12-27: Arabic guide confirmed first. elCinema
+    publishes the current Star World schedule (verified against the
+    stream's Mark Moriarty promo); no XMLTV source carries it (the
+    bein.com id for this name holds Bloomberg programmes). Times
+    are taken as Africa/Cairo (+0200), elCinema's home timezone.
+    Returns XMLTV bytes; raises on fetch/parse failure so the
+    caller logs it and the rest of the guide still builds.
+    """
+    import datetime
+    import html as _html
+    url = "https://elcinema.com/en/tvguide/1329/"
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    page = urllib.request.urlopen(req, timeout=60).read().decode("utf-8", "ignore")
+    text = re.sub(r"<script.*?</script>|<style.*?</style>", "", page, flags=re.S)
+    text = _html.unescape(re.sub(r"<[^>]+>", "\n", text))
+    lines = [l.strip() for l in text.splitlines() if l.strip()]
+    months = {m: i + 1 for i, m in enumerate(
+        ["January", "February", "March", "April", "May", "June", "July",
+         "August", "September", "October", "November", "December"])}
+    today = datetime.date.today()
+    cur = None
+    progs = []
+    for i, ln in enumerate(lines):
+        m = re.match(r"(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday) (\d{1,2}) (\w+)$", ln)
+        if m and m.group(2) in months:
+            month, day = months[m.group(2)], int(m.group(1))
+            year = today.year + (1 if (month, day) < (today.month, today.day)
+                                 and today.month == 12 and month == 1 else 0)
+            cur = datetime.date(year, month, day)
+            continue
+        m = re.match(r"(\d{1,2}):(\d{2})\s+(AM|PM)$", ln)
+        if not m or cur is None or i + 1 >= len(lines):
+            continue
+        dm = re.match(r"\[(\d+) minutes\]", lines[i + 1])
+        if not dm:
+            continue
+        title = None
+        if i > 0 and lines[i - 1].startswith("برنامج "):
+            title = lines[i - 1][len("برنامج "):].strip()
+        elif i + 2 < len(lines) and not re.match(r"\d{1,2}:\d{2}\s+(AM|PM)$", lines[i + 2]):
+            title = lines[i + 2].strip()
+        if not title:
+            continue
+        hour = int(m.group(1)) % 12 + (12 if m.group(3) == "PM" else 0)
+        start = datetime.datetime(cur.year, cur.month, cur.day, hour, int(m.group(2)))
+        stop = start + datetime.timedelta(minutes=int(dm.group(1)))
+        progs.append((start, stop, title))
+    if not progs:
+        raise ValueError("elCinema Star World guide parsed empty")
+    # elCinema lists a broadcast day starting in the morning; a
+    # programme after midnight belongs to the next calendar day.
+    fixed = []
+    prev = None
+    for start, stop, title in progs:
+        if prev is not None and start < prev - datetime.timedelta(hours=12):
+            start += datetime.timedelta(days=1)
+            stop += datetime.timedelta(days=1)
+        fixed.append((start, stop, title))
+        prev = start
+    tv = ET.Element("tv")
+    ch = ET.SubElement(tv, "channel", {"id": "StarWorldMiddleEast.elcinema"})
+    dn = ET.SubElement(ch, "display-name")
+    dn.text = "Star World Middle East"
+    for start, stop, title in fixed:
+        p = ET.SubElement(tv, "programme", {
+            "start": start.strftime("%Y%m%d%H%M%S +0200"),
+            "stop": stop.strftime("%Y%m%d%H%M%S +0200"),
+            "channel": "StarWorldMiddleEast.elcinema"})
+        t = ET.SubElement(p, "title", {"lang": "en"})
+        t.text = title
+    return ET.tostring(tv, encoding="utf-8", xml_declaration=True)
+
+
 def fetch_gz(url):
+    if url == "elcinema:star-world":
+        return fetch_elcinema_star_world()
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     raw = urllib.request.urlopen(req, timeout=120).read()
     try:
@@ -968,7 +1065,10 @@ def main():
                 "64d626ac9b414d000820e2fc", "64b67f0424ade50008a3be17",
                 "64afe50c5dc16600087f3227",
                 "465140",
-                "6a1610bebdf296985fd95603-5f74cf83ffbe690040689f50"}
+                "6a1610bebdf296985fd95603-5f74cf83ffbe690040689f50",
+                # eLife selections 2026-12-27: Arabic guide first
+                "StarWorldMiddleEast.elcinema", "en:.Spacetoon.ae",
+                "Jim.Jam.cz", "FastandfunBox.lu"}
     first, nn, prio, titles, descs = [], [], [], [], []
     for prog in sorted(tv.findall("programme"),
                        key=lambda p: parse_xmltv_time(p.get("start")) or 0):
