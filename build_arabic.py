@@ -485,6 +485,10 @@ def classify_group(nm, url):
     # Terra Mater WILD English nature documentary (Hussein,
     # 2026-12-27; he called it "TerraMaster" British documentary).
     if _base(nm) == "terra mater wild": return "وثائقيات واكتشاف"
+    # eLife selections (Hussein, 2026-12-27, with Arabic guide):
+    if _base(nm) == "star world middle east": return "ترفيه"
+    if _base(nm) in {"spacetoon arabic", "jimjam"}: return "أطفال"
+    if _base(nm) == "fast&funbox": return "رياضة"
     # Restored true-4K set (Hussein, 2026-12-22): documentary feeds
     # to وثائقيات واكتشاف, Bloomberg business/news to أخبار.
     # Clarity 4K (Hussein, 2026-12-23): every public route failed on
@@ -1071,6 +1075,45 @@ _TERRA = _terra_channel()
 kept = [r for r in kept if r[1] != _TERRA[1]
         and _base(r[0]) not in {"terra mater wild", "terramaster"}]
 kept.append(_TERRA)
+# eLife selections (Hussein, 2026-12-27: add WITH Arabic guide,
+# guide confirmed first). Frame-verified 2026-12-27:
+# Star World Middle East omxx beIN feed 1280x720 (Star promo with
+# KSA/UAE times on screen; Arabic guide via elCinema in build_epg.py
+# -- the bein.com guide id for this name carries Bloomberg
+# programmes, a wrong mapping, deliberately NOT used).
+# Spacetoon Arabic official spacetoongo stream 720x576, Spacetoon
+# logo + Arabic subtitles on screen; needs http-referrer
+# https://spacetoon.com (emitted at output below); Arabic guide
+# EPGShare AE1 en:.Spacetoon.ae.
+# JimJam Czech Antik feed 1024x576, JimJam mascots on screen;
+# Czech guide EPGShare CZ1 Jim.Jam.cz translated to Arabic; audio
+# is the Czech feed's (no language tag in stream metadata).
+# Fast&FunBox Antik feed 1920x1080, FAST&FUN BOX HD logo on
+# screen; guide EPGShare LU1 FastandfunBox.lu translated to Arabic.
+# QU4TRE Liege Media ("Liege 1") NOT added: official freecaster
+# stream returned 403 with/without referrer and its official guide
+# fetch was banned from here, so identity/guide could not be
+# frame-confirmed; no substitute added.
+_ELIFE_PICKS = [
+ ("Star World Middle East |720P|HD",
+  "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_star_world_hd/index.m3u8",
+  720, "https://i.imgur.com/TD8d1eQ.png"),
+ ("Spacetoon Arabic |576P|",
+  "https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8",
+  576, "https://upload.wikimedia.org/wikipedia/en/2/2b/Spacetoon_logo.png"),
+ ("JimJam |576P|",
+  "http://88.212.15.50/live/test_jim_jam/playlist.m3u8",
+  576, "https://i.imgur.com/ODhkYyx.png"),
+ ("Fast&FunBox |1080P|HD",
+  "https://dash3.antik.sk/live/test_fast_and_funbox_medium_atk/playlist.m3u8",
+  1080, "https://i.imgur.com/a9ZtP17.png"),
+]
+_elife_urls = {u for _n, u, _p, _l in _ELIFE_PICKS}
+kept = [r for r in kept if r[1] not in _elife_urls
+        and _base(r[0]) not in {"star world middle east",
+                                "spacetoon arabic", "spacetoon",
+                                "jimjam", "fast&funbox"}]
+kept.extend(_ELIFE_PICKS)
 # Korean true-4K additions (Hussein approved 2026-12-22, condition:
 # daily-updating + stable source). Samsung TV Plus KR channels,
 # frame-verified 2026-12-22 (tvN Korean drama scene; SAMSUNG UHD
@@ -1339,9 +1382,16 @@ if _unmeasured:
         _probed = list(_ex.map(lambda r: probe_p(r[1]), _unmeasured))
     _pmap = {r[1]: pp for r, pp in zip(_unmeasured, _probed)}
     kept = [(nm, url, p or _pmap.get(url, 0), logo) for nm, url, p, logo in kept]
+# Per-channel playback headers (Hussein, 2026-12-27): Spacetoon's
+# official stream only plays with its site as referrer; emit both
+# the EXTINF attribute and EXTVLCOPT so TiviMate/SHIELD TV send it.
+_CHANNEL_REFERRER = {"spacetoon arabic": "https://spacetoon.com"}
 for nm, url, p, logo in kept:
     la = f' tvg-logo="{logo}"' if logo else ''
-    out.append(f'#EXTINF:-1{la} group-title="{classify_group(nm, url)}",{fmt_name(nm, p)}')
+    _ref = _CHANNEL_REFERRER.get(_base(nm))
+    _ra = f' http-referrer="{_ref}"' if _ref else ''
+    out.append(f'#EXTINF:-1{la}{_ra} group-title="{classify_group(nm, url)}",{fmt_name(nm, p)}')
+    if _ref: out.append(f'#EXTVLCOPT:http-referrer={_ref}')
     out.append(url)
 SHAHID_EXTRA = [
  ("MBC 4 (1080p)", "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8", "https://i.imgur.com/BcXASJp.png"),
