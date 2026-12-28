@@ -1,4 +1,4 @@
-import re, subprocess, urllib.request
+import re, subprocess, urllib.request, urllib.error
 from urllib.parse import urljoin
 from concurrent.futures import ThreadPoolExecutor
 
@@ -144,7 +144,7 @@ def fmt_name(name, p=0):
 
 def probe_p(url, ua=None, ref=None):
     try:
-        _ch, p, ok = test({"name": "", "url": url, "ua": ua, "ref": ref})
+        _ch, p, ok, _err = test({"name": "", "url": url, "ua": ua, "ref": ref})
         return p if ok else 0
     except Exception:
         return 0
@@ -159,6 +159,27 @@ def clean(n):
 def is_radio(n):
     nl = n.lower()
     return ("radio" in nl) or bool(re.search(r'\bfm\b', nl)) or nl.startswith("mfm")
+
+# 2026-12-28 hourly monitor: omxx edge02 began returning HTTP 401 to
+# Muse/GitHub probe networks (auth gate before routing) while the
+# channels were already published and judged on Hussein's Basra TV.
+# The delayed daily rebuild therefore dropped 246 previously published
+# omxx channels (564 -> 327) on probe evidence alone. Preserve ONLY
+# previously published omxx entries when their rebuild test fails with
+# exactly HTTP 401, keeping their published name/logo/resolution; new
+# channels and every other failure still have to pass the normal test.
+PREV_OMXX = {}
+PREV_OMXX_BY_NAME = {}
+RETAINED_GROUPS = {}
+try:
+    with open(OUT, encoding="utf-8", errors="ignore") as _fh:
+        for _e in parse(_fh.read()):
+            if "omxx" in _e["url"]:
+                PREV_OMXX[_e["url"]] = _e
+                PREV_OMXX_BY_NAME.setdefault(clean(_e["name"]).lower(), _e)
+except Exception as _ex:
+    print("previous list read fail", _ex)
+print("previous omxx entries:", len(PREV_OMXX))
 
 def fetch(url, ua=None, ref=None, timeout=9, rng=None, read=131072):
     h = {"User-Agent": ua or UA}
@@ -193,29 +214,31 @@ def test(ch):
     try:
         s, body = fetch(url, ua, ref)
         t = body.decode("utf-8", "ignore")
-        if "#EXTM3U" not in t: return (ch, 0, False)
+        if "#EXTM3U" not in t: return (ch, 0, False, s)
         ress = re.findall(r'RESOLUTION=(\d+)x(\d+)', t)
         p = 0
         if ress:
             w, h = max(((int(a), int(b)) for a, b in ress), key=lambda x: x[0] * x[1])
             p = h if w >= h else w
         items = [l.strip() for l in t.splitlines() if l.strip() and not l.startswith("#")]
-        if not items: return (ch, p, False)
+        if not items: return (ch, p, False, s)
         if "#EXT-X-STREAM-INF" in t:
             vurl = urljoin(url, items[0]); s2, b2 = fetch(vurl, ua, ref)
             t2 = b2.decode("utf-8", "ignore")
-            if "#EXTM3U" not in t2: return (ch, p, False)
+            if "#EXTM3U" not in t2: return (ch, p, False, s2)
             segs = [l.strip() for l in t2.splitlines() if l.strip() and not l.startswith("#")]
-            if not segs: return (ch, p, False)
+            if not segs: return (ch, p, False, s2)
             seg = urljoin(vurl, segs[0])
         else:
             seg = urljoin(url, items[0])
         s, _ = fetch(seg, ua, ref, rng="bytes=0-2047")
-        if s not in (200, 206): return (ch, p, False)
+        if s not in (200, 206): return (ch, p, False, s)
         if not p: p = seg_probe(seg, ua, ref)
-        return (ch, p, True)
+        return (ch, p, True, s)
+    except urllib.error.HTTPError as e:
+        return (ch, 0, False, e.code)
     except Exception:
-        return (ch, 0, False)
+        return (ch, 0, False, 0)
 
 # ---- Country | category grouping (2026-12-17, Hussein's request) ----
 # Country is the main group name, programme type inside it, famous-playlist style.
@@ -455,6 +478,10 @@ def _is_dazn(nm):
     return (n.startswith("dazn") or n.startswith("zona dazn")) and n not in DAZN_EXCLUDE
 
 def classify_group(nm, url):
+    # Retained previously published omxx entries keep their published
+    # group (the public category index no longer carries omxx rows).
+    if url in RETAINED_GROUPS:
+        return RETAINED_GROUPS[url]
     # Network/content grouping (Hussein's clarification 2026-12-17):
     # each network is its own top-level group; the rest by programme type.
     n = nm.lower()
@@ -601,17 +628,71 @@ results = []
 with ThreadPoolExecutor(max_workers=15) as ex:
     results = list(ex.map(test, cands))
 kept = {}
-for ch, p, ok in results:
-    if not ok: continue
+_retained_401 = 0
+for ch, p, ok, err in results:
+    if not ok:
+        # Auth-gate retention (see PREV_OMXX above): a previously
+        # published omxx channel that now only fails with HTTP 401 is
+        # kept exactly as published, not deleted on probe evidence.
+        if err == 401 and "omxx" in ch["url"]:
+            prev = PREV_OMXX.get(ch["url"]) or PREV_OMXX_BY_NAME.get(clean(ch["name"]).lower())
+            if prev:
+                nm = clean(prev["name"])
+                m = re.search(r'\|(\d{3,4})P\|', prev["name"])
+                pp = int(m.group(1)) if m else 0
+                k = nm.lower()
+                if k not in kept:
+                    kept[k] = (nm, prev["url"], pp, prev.get("logo") or ch.get("logo") or "")
+                    RETAINED_GROUPS[prev["url"]] = prev.get("group") or classify_group(nm, prev["url"])
+                    _retained_401 += 1
+        continue
     nm = clean(ch["name"])
     if nm.lower() == "nat geo": nm = "Nat Geo Czech HD 1080"  # his naming: Czech feed, name carries the measured resolution
     if p >= 700 or (SPECIAL.search(nm) and p >= 500) or (SPECIAL.search(nm) and p == 0):
         k = nm.lower()
-        if k not in kept or p > kept[k][1]:
+        if k not in kept or p > kept[k][2]:
             kept[k] = (nm, ch["url"], p, ch.get("logo") or "")
+print("retained previous omxx on 401:", _retained_401)
 kept = [r for r in kept.values() if r[0].lower() not in EXTRA_NAMES
         and not clean(r[0]).lower().startswith("pro cinema")]  # deleted 2026-12-20
 print("kept tested:", len(kept))
+
+# The public sources also removed every omxx row, so most previously
+# published omxx channels no longer reach the candidate test at all.
+# If a sample of the missing previously published omxx entries still
+# answers HTTP 401 (auth gate, not a confirmed stoppage in Basra),
+# restore those exact published entries; explicit exclusions and
+# channels already kept/pinned under the same name are not duplicated.
+_prev_exclude = SKY_EXCLUDE | CANAL_EXCLUDE | V_SPORT_EXCLUDE | DAZN_EXCLUDE | {"osn"}
+_kept_names_now = {clean(r[0]).lower() for r in kept}
+_kept_urls_now = {r[1] for r in kept}
+_pinned_names_now = {clean(e["name"]).lower() for e in pinned}
+_missing_prev = []
+for _e in PREV_OMXX.values():
+    _k = clean(_e["name"]).lower()
+    if _k in _kept_names_now or _k in _pinned_names_now or _e["url"] in _kept_urls_now:
+        continue
+    if _k in _prev_exclude or _k.startswith("pro cinema"):
+        continue
+    _missing_prev.append(_e)
+if _missing_prev:
+    _gate_401 = False
+    for _e in _missing_prev[:3]:
+        _c, _p, _ok, _err = test(_e)
+        print("previous omxx sample:", _e["name"], _err)
+        if _err == 401:
+            _gate_401 = True
+            break
+    if _gate_401:
+        for _e in _missing_prev:
+            _nm = clean(_e["name"])
+            _m = re.search(r'\|(\d{3,4})P\|', _e["name"])
+            _pp = int(_m.group(1)) if _m else 0
+            kept.append((_nm, _e["url"], _pp, _e.get("logo") or ""))
+            RETAINED_GROUPS[_e["url"]] = _e.get("group") or classify_group(_nm, _e["url"])
+        print("restored previous omxx entries:", len(_missing_prev))
+    else:
+        print("previous omxx entries not restored (no 401 gate):", len(_missing_prev))
 
 kept.sort(key=lambda r: group_sort_key(r[0], r[1], r[2]))
 # Logo pinned 2026-12-19: empty logo made the group-logo fallback copy
