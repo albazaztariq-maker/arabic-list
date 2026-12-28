@@ -1060,12 +1060,6 @@
     <display-name lang="en">Noor Dubai</display-name>
     <url>http://www.dubaiplus.net</url>
   </channel>
-  <programme start="20261227230000 +0000" stop="20261227233000 +0000" channel="Abu.Dhabi.HD.ae">
-    <title lang="ar">أبوظبي خلف الكواليس</title>
-    <desc lang="ar">يتتبع الفيلم العمال الاستثنائيين والمهرة في عملهم في جميع أنحاء أبوظبي، بما في ذلك أولئك الذين يقومون بتصميم وتنفيذ أعمدة الإنارة في المدينة، والعاملين في التخلص من النفايات الطبية، وعمال التوصيل، ودوريات فرسان أبوظبي، وغيرهم. عيسى الكعبي.</desc>
-    <category lang="en">Show</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-2482894.jpg" />
-  </programme>
   <programme start="20261227233000 +0000" stop="20261228002600 +0000" channel="Abu.Dhabi.HD.ae">
     <title lang="ar">فهد البطل</title>
     <desc lang="ar">بعد أن شهد مقتل والده واختطاف أخيه، وسُجن دفاعًا عن شرف أخته، ينطلق فهد للانتقام، لكن أقرب من يثق بهم يخونونه، فيُجبر على خوض معركة لا رحمة فيها. أحمد العوضي، ميرنا نور الدين.</desc>
@@ -1668,12 +1662,6 @@
     <category lang="en">Show</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6192.svg" />
   </programme>
-  <programme start="20261227230000 +0000" stop="20261227234500 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
-    <title lang="ar">الحرب العالمية الثانية: أسرار من الأعلى</title>
-    <desc lang="ar">التاريخ من خلال منظور جوي مميز، يتم الكشف عن أسرار جديدة حول الحرب العالمية الثانية من خلال تتبع جميع بقايا حطام السفن الغارقة ومتابعة الحقائق النازية التي لم يتم ذكرها من قبل.</desc>
-    <category lang="en">Culture</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
-  </programme>
   <programme start="20261227234500 +0000" stop="20261228003100 +0000" channel="Nat.Geo.Abu.Dhabi.HD.ae">
     <title lang="ar">أخطر المجموعات في العالم</title>
     <desc lang="ar">الطبيعة الطبيعة لديها مخلوقات قاتلة مذهلة. يكشف فريق ناشيونال جيوغرافيك عن أخطر الحيوانات على الكوكب، بدءًا من أسماك القرش البيضاء الكبيرة والأسود وحتى الكوبرا السامة والعناكب.</desc>
@@ -2265,15 +2253,6 @@
     <desc lang="ar">الحيوانات: سرد قصص قوية عن الأنواع الموجودة على الأرض، مع التركيز على هجراتها المذهلة، والتي تكشف عن الدور الحيوي الذي تلعبه كل الأنواع في الحفاظ على التوازن البيئي.</desc>
     <category lang="en">Documentary</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
-  </programme>
-  <programme start="20261227224500 +0000" stop="20261227232900 +0000" channel="MBC.1.ae">
-    <title lang="ar">ياسين عبد الملك</title>
-    <desc lang="ar">مع تطور حياة عائلة ياسين عبد الملك، تظهر أسرار مدفونة، لتكشف شبكة متشابكة من الخداع والخيانة بين الأقارب، مما يؤدي إلى عواقب وخيمة تؤدي إلى توتر روابطهم وإعادة تشكيل علاقاتهم. سعد الفرج، عبد الرحمن العاقل.</desc>
-    <date>2024</date>
-    <category lang="en">Series</category>
-    <category lang="en">Thriller</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
-    <episode-num system="onscreen">E15</episode-num>
   </programme>
   <programme start="20261227232900 +0000" stop="20261228002000 +0000" channel="MBC.1.ae">
     <title lang="ar">أفضل مصير</title>
@@ -3532,15 +3511,6 @@
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
     <episode-num system="onscreen">E51</episode-num>
   </programme>
-  <programme start="20261227230900 +0000" stop="20261227234000 +0000" channel="MBC.4.ae">
-    <title lang="ar">الغسيل القذر</title>
-    <desc lang="ar">في إسطنبول، تعيش العائلات الأكثر ثراءً حياة مليئة بالأسرار الخفية والألغاز والأنشطة غير المشروعة، والتي غالبًا ما تشمل الخادمات المطلعات على هذه الأمور السرية. أيكا بينجول، سيرين موراي.</desc>
-    <date>2023</date>
-    <category lang="en">Series</category>
-    <category lang="en">Thriller</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
-    <episode-num system="onscreen">E98</episode-num>
-  </programme>
   <programme start="20261227234000 +0000" stop="20261228001500 +0000" channel="MBC.4.ae">
     <title lang="ar">القلب البري</title>
     <desc lang="ar">يُخطف يمان من عائلته الثرية وهو طفل، فينشأ في الشوارع ويكوّن روابط وثيقة في طريقه. وبعد سنوات، يجتمع مجدداً بعائلته البيولوجية لكنه يكافح للتأقلم مع حياة الرفاهية التي لم يعد يتذكرها. خالد أوزغور ساري، سيماي بارلاس.</desc>
@@ -4624,15 +4594,6 @@
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
     <episode-num system="onscreen">E154</episode-num>
   </programme>
-  <programme start="20261227231500 +0000" stop="20261228001000 +0000" channel="MBC.Drama.ae">
-    <title lang="ar">قمر مكتمل</title>
-    <desc lang="ar">تتغير حياة جمعان تماماً بسبب الجن، فهل سيتمكن من التخلص منهم والعودة إلى الحياة الطبيعية؟ فيصل العميري، ريم عبدالله.</desc>
-    <date>2019</date>
-    <category lang="en">Series</category>
-    <category lang="en">Thriller</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
-    <episode-num system="onscreen">E1</episode-num>
-  </programme>
   <programme start="20261228001000 +0000" stop="20261228010000 +0000" channel="MBC.Drama.ae">
     <title lang="ar">الحفرة</title>
     <desc lang="ar">رغم أنه ترك حبه وراءه وبدأ من جديد، فإن الحضور المفاجئ لوالدة ياماش يقلب مشاعره كلها، إذ تطلب منه العودة ومساعدة إرث العائلة. أراس بولوت إينيملي، إركان كولتشاك كوستنديل.</desc>
@@ -5244,13 +5205,6 @@
     <category lang="en">Thriller</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
     <episode-num system="onscreen">E4</episode-num>
-  </programme>
-  <programme start="20261227230500 +0000" stop="20261228013000 +0000" channel="MBC.Action.ae">
-    <title lang="ar">إعادة شحن العتاد الخامس</title>
-    <desc lang="ar">رياضة السيارات نظرة متجددة على معرض السيارات البريطاني طويل الأمد، واستكشاف أحدث التطورات في السيارات الكهربائية ومستقبل القيادة. ريتشارد هيلي.</desc>
-    <category lang="en">Show</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
-    <episode-num system="onscreen">E8</episode-num>
   </programme>
   <programme start="20261228013000 +0000" stop="20261228020000 +0000" channel="MBC.Action.ae">
     <title lang="ar">عالم الرياضات الحرة</title>
@@ -5949,15 +5903,6 @@
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6205.svg" />
     <episode-num system="onscreen">E6</episode-num>
   </programme>
-  <programme start="20261227225900 +0000" stop="20261227234500 +0000" channel="MBC.Bollywood.ae">
-    <title lang="ar">بارينيتي</title>
-    <desc lang="ar">صديقان مخلصان، معروفان بدعمهما غير المشروط لبعضهما البعض في جميع الظروف، يواجهان سيناريو معقد بعد أن ينتهي الأمر بزواجهما من نفس الرجل. أنشال ساهو، أنكور فيرما.</desc>
-    <date>2022</date>
-    <category lang="en">Series</category>
-    <category lang="en">Romance</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
-    <episode-num system="onscreen">E253</episode-num>
-  </programme>
   <programme start="20261227234500 +0000" stop="20261228005500 +0000" channel="MBC.Bollywood.ae">
     <title lang="ar">منات</title>
     <desc lang="ar">تعمل منات، الطاهية الموهوبة، تحت إدارة مديرة هي دون أن تعلم أمها البيولوجية، وبينما تصطدم أحلامها للمستقبل بحقائق ماضيها المخفية، يبدأ القدر بإعادة ترتيب حياتها. عائشة سينغ، عدنان خان.</desc>
@@ -6603,15 +6548,6 @@
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
     <episode-num system="onscreen">E223</episode-num>
   </programme>
-  <programme start="20261227224500 +0000" stop="20261228000000 +0000" channel="MBC.Masr.HD.ae">
-    <title lang="ar">80 ألف</title>
-    <desc lang="ar">في مواجهة أزمة مالية تهدد زواجها، تحصل بوسي على وظيفة جديدة كمصففة شعر خاصة في منازل العملاء. لكن رحلتها عبر حياتهم تكشف عن عالم لم تتخيله أبدًا، مما يغير حياتها بالكامل. هدى المفتي، انتصار.</desc>
-    <date>2025</date>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
-    <episode-num system="onscreen">E1</episode-num>
-  </programme>
   <programme start="20261228000000 +0000" stop="20261228010000 +0000" channel="MBC.Masr.HD.ae">
     <title lang="ar">حلم اشرف</title>
     <desc lang="ar">أشرف، طفل وحيد نشأ في دار للأيتام، ينجذب إلى عالم الجريمة ويرقى في النهاية ليصبح شخصية قوية فيه. لكن حياته فجأة تدخل في حالة من الفوضى عندما يلتقي بنيسان، الموسيقي الطموح، ويقع في الحب بشكل غير متوقع. شاتاي أولوسوي، ديميت أوزديمير.</desc>
@@ -7109,14 +7045,6 @@
     <category lang="en">Comedy</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
     <episode-num system="onscreen">E4</episode-num>
-  </programme>
-  <programme start="20261227230000 +0000" stop="20261228000000 +0000" channel="Rotana.Khalijia.ae">
-    <title lang="ar">متاهة</title>
-    <desc lang="ar">يواجه المحقق فيصل أصعب قضية في مسيرته، قضية تهدد حياته وعائلته. عليه أن يفكك صراعات عائلية واجتماعية معقدة، ويتعامل مع عادات مجتمعه، ويكشف أدلة ضائعة في أعماق الماضي. فوز الشطي، فيصل الأميري.</desc>
-    <date>2026</date>
-    <category lang="en">Series</category>
-    <category lang="en">Thriller</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
   </programme>
   <programme start="20261228000000 +0000" stop="20261228013000 +0000" channel="Rotana.Khalijia.ae">
     <title lang="ar">روتانا سبورت</title>
@@ -7694,14 +7622,6 @@
     <category lang="en">Thriller</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
   </programme>
-  <programme start="20261227230000 +0000" stop="20261228010000 +0000" channel="Rotana.Cinema.KSA.ae">
-    <title lang="ar">التعليق والحظر</title>
-    <desc lang="ar">بعد فشلهم في العثور على وظائف مناسبة تمكنهم من العيش حياة كريمة وتلبية احتياجاتهم، يقرر ثلاثة أصدقاء فقراء سرقة بنك صغير، متأثرين بفيلم أجنبي شاهدوه في السينما الصيفية من سطح منزلهم. ليلى علوي، محمد هنيدي.</desc>
-    <date>1997</date>
-    <category lang="en">Movie</category>
-    <category lang="en">Thriller</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6199.svg" />
-  </programme>
   <programme start="20261228010000 +0000" stop="20261228030000 +0000" channel="Rotana.Cinema.KSA.ae">
     <title lang="ar">مطبات الحياة</title>
     <desc lang="ar">يأتي رجل طموح من الإسماعيلية إلى القاهرة بحثًا عن وظيفة مرضية. ومع ذلك، يجد نفسه مسؤولاً عن ممتلكات رجل أعمال وابنته، مما يضعه في موقف صعب. أحمد حلمي، عزت أبو عوف.</desc>
@@ -7989,14 +7909,6 @@
     <category lang="en">Movie</category>
     <category lang="en">Romance</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6199.svg" />
-  </programme>
-  <programme start="20261227230000 +0000" stop="20261228010000 +0000" channel="Rotana.Cinema.Egypt.ae">
-    <title lang="ar">عرض هلا</title>
-    <desc lang="ar">تستضيف الإعلامية المتميزة هالة سرحان كبار النجوم للحديث عن أحدث أعمالهم الرمضانية المميزة، مع قليل من السخرية المرحة من الأحداث الجارية في مصر. هالة سرحان.</desc>
-    <date>2013</date>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Show</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6196.svg" />
   </programme>
   <programme start="20261228010000 +0000" stop="20261228030000 +0000" channel="Rotana.Cinema.Egypt.ae">
     <title lang="ar">الغطاس:</title>
@@ -8533,14 +8445,6 @@
     <category lang="en">Movie</category>
     <category lang="en">Thriller</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6199.svg" />
-  </programme>
-  <programme start="20261227230000 +0000" stop="20261228000000 +0000" channel="Rotana.Drama.ae">
-    <title lang="ar">المرأة الباسلة</title>
-    <desc lang="ar">عندما يُقتل زوجها بوحشية في يوم زفافهما، تنهار حياة غالية. وإذ تواجه مصاعب غير متوقعة، تُضطر إلى العمل سائقة ميكروباص من أجل البقاء. سمية الخشاب، باسم سمرة، محمود عبد المغني، سلوى خطاب، صلاح عبد الله، إبرام نشأت، محمود حمدان، نانسي صلاح، أسماء إبراهيم، محمد القوس، سما إبراهيم، محمد القص، محمد رضوان، محمد عبد العظيم، محمود عبد المغني، سمية الخشاب، سمية الخشاب، محمود عبد المغني، محمد رضوان، سمية الخشاب، محمود عبد المغني، محمود عبد المغني، محمد عبد العظيم، محمود عبد المغني، محمد عبد العظيم.</desc>
-    <date>2024</date>
-    <category lang="en">Series</category>
-    <category lang="en">Action</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-423552.jpg" />
   </programme>
   <programme start="20261228000000 +0000" stop="20261228010000 +0000" channel="Rotana.Drama.ae">
     <title lang="ar">الطريق الذهبي</title>
@@ -9747,12 +9651,6 @@
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
     <episode-num system="onscreen">E6</episode-num>
   </programme>
-  <programme start="20261227230000 +0000" stop="20261228000000 +0000" channel="Al.Hadath.ae">
-    <title lang="ar">مساء الحدث</title>
-    <desc lang="ar">أبرز الأحداث العالمية والتطورات الدولية.</desc>
-    <category lang="en">News</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-2958348.jpg" />
-  </programme>
   <programme start="20261228000000 +0000" stop="20261228010000 +0000" channel="Al.Hadath.ae">
     <title lang="ar">مساء الحدث</title>
     <desc lang="ar">أبرز الأحداث العالمية والتطورات الدولية.</desc>
@@ -10184,13 +10082,6 @@
     <desc lang="ar">أبرز الأحداث العالمية والتطورات الدولية.</desc>
     <category lang="en">News</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/no-img.svg" />
-  </programme>
-  <programme start="20261227230000 +0000" stop="20261228000000 +0000" channel="Sky.News.Arabia.HD.ae">
-    <title lang="en">سكاي نيوز عربية</title>
-    <desc lang="ar">لا يوجد وصف متاح.</desc>
-    <date>2026</date>
-    <category lang="en">Show</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-2057897.jpg" />
   </programme>
   <programme start="20261228000000 +0000" stop="20261228010000 +0000" channel="Sky.News.Arabia.HD.ae">
     <title lang="en">سكاي نيوز عربية</title>
@@ -10695,15 +10586,6 @@
     <date>2026</date>
     <category lang="en">Show</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
-  </programme>
-  <programme start="20261227230000 +0000" stop="20261227233000 +0000" channel="Zee.Alwan.ae">
-    <title lang="ar">رحلة لاخمي</title>
-    <desc lang="ar">لاكشمي فتاة قروية بسيطة، تجد نفسها تواجه العديد من العقبات منذ وفاة والديها، وتغيرت خطة زواجها. والآن، هي ذاهبة إلى مومباي لتلتقي بمصيرها الجديد. روهيت سوشانتي، ايشواريا كهري.</desc>
-    <date>2021</date>
-    <category lang="en">Series</category>
-    <category lang="en">Romance</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
-    <episode-num system="onscreen">E28</episode-num>
   </programme>
   <programme start="20261227233000 +0000" stop="20261228000000 +0000" channel="Zee.Alwan.ae">
     <title lang="ar">رحلة لاخمي</title>
@@ -12010,15 +11892,6 @@
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
     <episode-num system="onscreen">E31</episode-num>
   </programme>
-  <programme start="20261227231500 +0000" stop="20261228000000 +0000" channel="MBC.Masr.2.HD.ae">
-    <title lang="ar">ساحرة الجنوب</title>
-    <desc lang="ar">روح فتاة صعيدية تتعرّض لحادث خطير في سن مبكرة. وللأسف، ترتبط بالجن والعالم الآخر وتنشر المتاعب في قريتها. حورية فرغلي، سوسن بدر.</desc>
-    <date>2015</date>
-    <category lang="en">Series</category>
-    <category lang="en">Thriller</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
-    <episode-num system="onscreen">E24</episode-num>
-  </programme>
   <programme start="20261228000000 +0000" stop="20261228010000 +0000" channel="MBC.Masr.2.HD.ae">
     <title lang="ar">أسود فاتح</title>
     <desc lang="ar">رانيا متهمة بجريمة قتل لم ترتكبها، وينهار العالم الذي تعرفه فجأة، مما يضطرها إلى الانطلاق في رحلة مليئة بالخيانة لتبرئة اسمها واستعادة حياتها القديمة. هيفاء وهبي، أحمد فهمي.</desc>
@@ -12583,12 +12456,6 @@
     <category lang="en">Thriller</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
     <episode-num system="onscreen">E27</episode-num>
-  </programme>
-  <programme start="20261227230000 +0000" stop="20261228050000 +0000" channel="Sharjah.HD.ae">
-    <title lang="ar">أماسي</title>
-    <desc lang="ar">البرامج الحوارية تسلط الضوء على التقاليد النابضة بالحياة والفعاليات المجتمعية والتراث المميز للإمارة المبتسمة، وتقدم تجارب تفاعلية تعكس هويتها وروحها الفريدة. محمد الريسي .</desc>
-    <category lang="en">Entertainment</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-222213.jpg" />
   </programme>
   <programme start="20261228050000 +0000" stop="20261228061500 +0000" channel="Sharjah.HD.ae">
     <title lang="ar">الشارقة صباح</title>
@@ -13805,15 +13672,6 @@
     <category lang="en">Children</category>
     <category lang="en">Adventure</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6191.svg" />
-  </programme>
-  <programme start="20261227230000 +0000" stop="20261227233000 +0000" channel="Rotana.Music.ae">
-    <title lang="ar">بي بي سي نيوز</title>
-    <desc lang="ar">. آخر الأخبار من بي بي سي.</desc>
-    <date>2026</date>
-    <category lang="en">News</category>
-    <category lang="en">2026</category>
-    <category lang="en">Season</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images3/epg-2948620.jpg" />
   </programme>
   <programme start="20261227233000 +0000" stop="20261228000000 +0000" channel="Rotana.Music.ae">
     <title lang="ar">مراجعة</title>
@@ -15048,15 +14906,6 @@
     <category lang="en">Series</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
   </programme>
-  <programme start="20261227230000 +0000" stop="20261227233000 +0000" channel="Rotana.Clip.ae">
-    <title lang="ar">بي بي سي نيوز</title>
-    <desc lang="ar">. آخر الأخبار من بي بي سي.</desc>
-    <date>2026</date>
-    <category lang="en">News</category>
-    <category lang="en">2026</category>
-    <category lang="en">Season</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images3/epg-2948620.jpg" />
-  </programme>
   <programme start="20261227233000 +0000" stop="20261228000000 +0000" channel="Rotana.Clip.ae">
     <title lang="ar">مراجعة</title>
     <desc lang="ar">. بي بي سي نيوز تتحدث عن أحداث مهمة للعائلة المالكة هذا العام.</desc>
@@ -16289,15 +16138,6 @@
     <date>2014</date>
     <category lang="en">Series</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
-  </programme>
-  <programme start="20261227230000 +0000" stop="20261227233000 +0000" channel="Chada.TV.ae">
-    <title lang="ar">بي بي سي نيوز</title>
-    <desc lang="ar">. آخر الأخبار من بي بي سي.</desc>
-    <date>2026</date>
-    <category lang="en">News</category>
-    <category lang="en">2026</category>
-    <category lang="en">Season</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images3/epg-2948620.jpg" />
   </programme>
   <programme start="20261227233000 +0000" stop="20261228000000 +0000" channel="Chada.TV.ae">
     <title lang="ar">مراجعة</title>
@@ -17532,15 +17372,6 @@
     <category lang="en">Series</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
   </programme>
-  <programme start="20261227230500 +0000" stop="20261228000600 +0000" channel="MBC.Masr.Drama.HD.ae">
-    <title lang="ar">المعلم الفقير</title>
-    <desc lang="ar">يجد عيسى صعوبة في حل مشكلاته المالية وهو يعمل مدرسًا فقط، فيسعى إلى مصدر دخل آخر، ما يجره ببطء إلى عالم الجريمة. أحمد السقا، مي عمر.</desc>
-    <date>2019</date>
-    <category lang="en">Series</category>
-    <category lang="en">Thriller</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
-    <episode-num system="onscreen">E12</episode-num>
-  </programme>
   <programme start="20261228000600 +0000" stop="20261228005700 +0000" channel="MBC.Masr.Drama.HD.ae">
     <title lang="ar">الحصان الأسود</title>
     <desc lang="ar">يقع فارس في حب امرأة جميلة، لكنها تتركه لتتزوج من رجل الأعمال أيمن واصل الذي يكبرها بثلاثين عامًا. عندما يختفي زوجها، تعود لتطلب من فارس المساعدة في العثور عليه. أحمد السقا، شيري عادل.</desc>
@@ -18161,15 +17992,6 @@
     <category lang="en">Thriller</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
     <episode-num system="onscreen">E8</episode-num>
-  </programme>
-  <programme start="20261227230000 +0000" stop="20261227234000 +0000" channel="MBC.Iraq.HD.ae">
-    <title lang="ar">عبقري</title>
-    <desc lang="ar">يواجه ديفران، العبقري في الرياضيات، والده الذي تخلى عنهم قبل سنوات، بينما يستعد لمغادرة البلاد. تظهر الجروح القديمة من جديد، مما يعيد إشعال رغبته في الانتقام ويصعد المعركة بين الخير والشر. آراس بولوت إينملي، أوغور بولات.</desc>
-    <date>2024</date>
-    <category lang="en">Series</category>
-    <category lang="en">Action</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
-    <episode-num system="onscreen">E78</episode-num>
   </programme>
   <programme start="20261227234000 +0000" stop="20261228002500 +0000" channel="MBC.Iraq.HD.ae">
     <title lang="ar">البطل</title>
@@ -19469,14 +19291,6 @@
     <category lang="en">Movie</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6199.svg" />
   </programme>
-  <programme start="20261227230000 +0000" stop="20261228000000 +0000" channel="Saudi.Thikrayat.ae">
-    <title lang="ar">أين أنت يا طريق الحظ؟</title>
-    <desc lang="ar">في قرية يزدهر فيها الحب والتعاون، هناك تهديد واحد يعطل السلام، ويجب على القرويين التصرف بشكل حاسم لحماية مجتمعهم. خالد الحربي، عبير عيسى.</desc>
-    <date>2002</date>
-    <category lang="en">Series</category>
-    <category lang="en">Drama</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images3/epg-2432765.jpg" />
-  </programme>
   <programme start="20261228000000 +0000" stop="20261228010000 +0000" channel="Saudi.Thikrayat.ae">
     <title lang="ar">عجاج ابو الليل</title>
     <desc lang="ar">فيلم تشويق اعتقادًا منها بأن زوجها عجاج ووالدها قد قُتلا في عملية تهريب عبر الحدود، تتزوج ناهد من الضابط ممدوح. عندما يعود عجاج فجأة، يأخذهم أسرى، ويعذب ممدوح، ويطالب ناهد بمغادرة البلاد معه. سلوى سعيد، أديب قدورة.</desc>
@@ -20288,12 +20102,6 @@
     <category lang="en">Show</category>
     <category lang="en">Debate</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
-  </programme>
-  <programme start="20261227225000 +0000" stop="20261227235500 +0000" channel="Saudia.Alaan.TV.ae">
-    <title lang="ar">كن آمنا</title>
-    <desc lang="ar">العرض مسابقة مبتكرة يستضيفها علي نجم حيث يتنافس فريقان من ثلاثة مشاركين للحصول على جائزة نقدية. تمتد على أربعة أجزاء بأسئلة مختلفة، وتزداد حدتها. الفريق الحاصل على أعلى الدرجات يفوز.</desc>
-    <category lang="en">Game</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-689377.jpg" />
   </programme>
   <programme start="20261227235500 +0000" stop="20261228002000 +0000" channel="Saudia.Alaan.TV.ae">
     <title lang="ar">ما هو الطبخ ماركو؟</title>
@@ -21120,12 +20928,6 @@
     <category lang="en">Show</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
   </programme>
-  <programme start="20261227225000 +0000" stop="20261227235500 +0000" channel="Bahrain.TV.HD.ae">
-    <title lang="ar">كن آمنا</title>
-    <desc lang="ar">العرض مسابقة مبتكرة يستضيفها علي نجم حيث يتنافس فريقان من ثلاثة مشاركين للحصول على جائزة نقدية. تمتد على أربعة أجزاء بأسئلة مختلفة، وتزداد حدتها. الفريق الحاصل على أعلى الدرجات يفوز.</desc>
-    <category lang="en">Game</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-689377.jpg" />
-  </programme>
   <programme start="20261227235500 +0000" stop="20261228002000 +0000" channel="Bahrain.TV.HD.ae">
     <title lang="ar">ما هو الطبخ ماركو؟</title>
     <desc lang="ar">يجمع الشيف ماركو بين طرق الطبخ الغربية والشرقية لإعداد وصفات كويتية بلمسة إيطالية والعكس. ماركو فيوروت.</desc>
@@ -21950,12 +21752,6 @@
     <desc lang="ar">تحقيق مناقشة وتحليل وجهات نظر متنوعة حول القضايا السياسية والاقتصادية التي تؤثر على المجتمع الكويتي من خلال محادثات مع شخصيات بارزة.</desc>
     <category lang="en">Show</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
-  </programme>
-  <programme start="20261227225000 +0000" stop="20261227235500 +0000" channel="Bahrain.International.ae">
-    <title lang="ar">كن آمنا</title>
-    <desc lang="ar">العرض مسابقة مبتكرة يستضيفها علي نجم حيث يتنافس فريقان من ثلاثة مشاركين للحصول على جائزة نقدية. تمتد على أربعة أجزاء بأسئلة مختلفة، وتزداد حدتها. الفريق الحاصل على أعلى الدرجات يفوز.</desc>
-    <category lang="en">Game</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-689377.jpg" />
   </programme>
   <programme start="20261227235500 +0000" stop="20261228002000 +0000" channel="Bahrain.International.ae">
     <title lang="ar">ما هو الطبخ ماركو؟</title>
@@ -22782,14 +22578,6 @@
     <category lang="en">Show</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
   </programme>
-  <programme start="20261227230000 +0000" stop="20261227233000 +0000" channel="Oman.TV.Mubasher.HD.ae">
-    <title lang="ar">علمني</title>
-    <desc lang="ar">الانطلاق في رحلة عبر قصص النبي محمد، كما رواها لأصحابه، كاشفة لمحات عميقة من حياته وتعاليمه.</desc>
-    <date>2017</date>
-    <category lang="en">Show</category>
-    <category lang="en">Religion</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-64575.jpg" />
-  </programme>
   <programme start="20261227233000 +0000" stop="20261228003000 +0000" channel="Oman.TV.Mubasher.HD.ae">
     <title lang="ar">صباح البركة</title>
     <desc lang="ar">مناقشة: عرض ومناقشة أهم هموم المواطن القطري بشكل عام والمرأة بشكل خاص. حصة السويدي، دعاء الفياض، نيلة الملا، نور المنصوري، حنان بلان، شايع الفاضل.</desc>
@@ -23281,14 +23069,6 @@
     <desc lang="ar">مناقشة: عرض ومناقشة أهم هموم المواطن القطري بشكل عام والمرأة بشكل خاص. حصة السويدي، دعاء الفياض، نيلة الملا، نور المنصوري، حنان بلان، شايع الفاضل.</desc>
     <category lang="en">Show</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
-  </programme>
-  <programme start="20261227230000 +0000" stop="20261227233000 +0000" channel="Al.Rayyan.HD.ae">
-    <title lang="ar">علمني</title>
-    <desc lang="ar">الانطلاق في رحلة عبر قصص النبي محمد، كما رواها لأصحابه، كاشفة لمحات عميقة من حياته وتعاليمه.</desc>
-    <date>2017</date>
-    <category lang="en">Show</category>
-    <category lang="en">Religion</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-64575.jpg" />
   </programme>
   <programme start="20261227233000 +0000" stop="20261228003000 +0000" channel="Al.Rayyan.HD.ae">
     <title lang="ar">صباح البركة</title>
@@ -25088,12 +24868,6 @@
     <category lang="en">Show</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
   </programme>
-  <programme start="20261227230000 +0000" stop="20261227234500 +0000" channel="Al.Sharqiya.TV.HD.ae">
-    <title lang="ar">خارج التغطية</title>
-    <desc lang="ar">الاستكشاف يستكشف المضيفان مواقع متنوعة في جميع أنحاء العالم، ويخوضان مغامرات مثيرة وتجارب فريدة تعكس ثقافات مختلفة، وكل ذلك مع الاستمتاع بالمواقف الفكاهية والمفاجآت المبهجة في كل وجهة.</desc>
-    <category lang="en">Show</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
-  </programme>
   <programme start="20261227234500 +0000" stop="20261228000000 +0000" channel="Al.Sharqiya.TV.HD.ae">
     <title lang="ar">برنامج تلفزيوني</title>
     <desc lang="ar">متابعة أهم الأحداث والقضايا الاجتماعية والسياسية والاقتصادية التي تهم الجمهور وتؤثر مباشرة في حياتهم، باستضافة أفضل الخبراء في كل مجال.</desc>
@@ -25604,13 +25378,6 @@
     <category lang="en">Thriller</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6203.svg" />
   </programme>
-  <programme start="20261227230000 +0000" stop="20261228000000 +0000" channel="Alawla.ae">
-    <title lang="ar">إيران الدولية</title>
-    <desc lang="ar">. آخر أخبار إيران. مصدر رائد للأخبار المعمقة والتحليلات والرؤى والآراء حول إيران بقلم صحفيين وخبراء إيرانيين وغير إيرانيين.</desc>
-    <date>2026</date>
-    <category lang="en">Show</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
-  </programme>
   <programme start="20261228000000 +0000" stop="20261228010000 +0000" channel="Alawla.ae">
     <title lang="ar">إيران الدولية</title>
     <desc lang="ar">. آخر أخبار إيران. مصدر رائد للأخبار المعمقة والتحليلات والرؤى والآراء حول إيران بقلم صحفيين وخبراء إيرانيين وغير إيرانيين.</desc>
@@ -26109,13 +25876,6 @@
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
   </programme>
   <programme start="20261230230000 +0000" stop="20261231000000 +0000" channel="Alawla.ae">
-    <title lang="ar">إيران الدولية</title>
-    <desc lang="ar">. آخر أخبار إيران. مصدر رائد للأخبار المعمقة والتحليلات والرؤى والآراء حول إيران بقلم صحفيين وخبراء إيرانيين وغير إيرانيين.</desc>
-    <date>2026</date>
-    <category lang="en">Show</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
-  </programme>
-  <programme start="20261227230000 +0000" stop="20261228000000 +0000" channel="Kurdsat.ae">
     <title lang="ar">إيران الدولية</title>
     <desc lang="ar">. آخر أخبار إيران. مصدر رائد للأخبار المعمقة والتحليلات والرؤى والآراء حول إيران بقلم صحفيين وخبراء إيرانيين وغير إيرانيين.</desc>
     <date>2026</date>
@@ -27402,12 +27162,6 @@
     <category lang="en">Culture</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6194.svg" />
   </programme>
-  <programme start="20261227230000 +0000" stop="20261228005300 +0000" channel="Palestine.Edu.HD.ae">
-    <title lang="ar">الحدود الخفية للجزيرة العربية</title>
-    <desc lang="ar">يشرع المغامر المغامر رضا باكرافان في رحلة محفوفة بالمخاطر إلى الأعماق المجهولة لشبه الجزيرة العربية، ساعيًا إلى الكشف عن الوديان المخفية وإمكانية وجود حضارات غير مكتشفة.</desc>
-    <category lang="en">Documentary</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
-  </programme>
   <programme start="20261228005300 +0000" stop="20261228015200 +0000" channel="Palestine.Edu.HD.ae">
     <title lang="ar">مرآب غير صالح</title>
     <desc lang="ar">تقوم مجموعة من الأشخاص بإطلاق النار على ورشة عمل GAS Monkey في محاولة لإثبات أنهم يستحقونهم. توم سميث، توماس ويكس.</desc>
@@ -27899,12 +27653,6 @@
   <programme start="20261230230000 +0000" stop="20261231000000 +0000" channel="Palestine.Edu.HD.ae">
     <title lang="ar">آخر الحطاب</title>
     <desc lang="ar">يواجه جاريد دوغلاس، مسجل الطبيعة المتمرس، مخاطر هائلة لسقوط بعض أكبر الأشجار على وجه الأرض. في هذه المهنة المحفوفة بالمخاطر، حتى أدنى خطأ يمكن أن يؤدي إلى كارثة مالية أو عواقب وخيمة.</desc>
-    <category lang="en">Documentary</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
-  </programme>
-  <programme start="20261227230000 +0000" stop="20261228005300 +0000" channel="Asharq.Discovery.HD.ae">
-    <title lang="ar">الحدود الخفية للجزيرة العربية</title>
-    <desc lang="ar">يشرع المغامر المغامر رضا باكرافان في رحلة محفوفة بالمخاطر إلى الأعماق المجهولة لشبه الجزيرة العربية، ساعيًا إلى الكشف عن الوديان المخفية وإمكانية وجود حضارات غير مكتشفة.</desc>
     <category lang="en">Documentary</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
   </programme>
@@ -28694,12 +28442,6 @@
     <category lang="en">News</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6201.svg" />
   </programme>
-  <programme start="20261227230000 +0000" stop="20261228000000 +0000" channel="Asharq.News.HD.ae">
-    <title lang="ar">مساء الشرق</title>
-    <desc lang="ar">تحديثات إخبارية شاملة مع التركيز على العالم العربي والتطورات العالمية.</desc>
-    <category lang="en">News</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-2951108.jpg" />
-  </programme>
   <programme start="20261228000000 +0000" stop="20261228010000 +0000" channel="Asharq.News.HD.ae">
     <title lang="ar">مساء الشرق</title>
     <desc lang="ar">تحديثات إخبارية شاملة مع التركيز على العالم العربي والتطورات العالمية.</desc>
@@ -29131,12 +28873,6 @@
     <desc lang="ar">تحديثات إخبارية شاملة مع التركيز على العالم العربي والتطورات العالمية.</desc>
     <category lang="en">News</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/no-img.svg" />
-  </programme>
-  <programme start="20261227230000 +0000" stop="20261227233000 +0000" channel="Al.Arabiya.Business.ae">
-    <title lang="ar">نشرة الأخبار</title>
-    <desc lang="ar">تغطية متميزة لآخر الأخبار والتطورات في الساحتين العربية والدولية عبر تقارير تأتيكم من قلب الأحداث.</desc>
-    <category lang="en">News</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-203543.jpg" />
   </programme>
   <programme start="20261227233000 +0000" stop="20261228000000 +0000" channel="Al.Arabiya.Business.ae">
     <title lang="ar">مراقبة وسائل الإعلام</title>
@@ -29756,12 +29492,6 @@
     <category lang="en">News</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6201.svg" />
   </programme>
-  <programme start="20261227230000 +0000" stop="20261227233000 +0000" channel="Al.Mashhad.ae">
-    <title lang="ar">نشرة الأخبار</title>
-    <desc lang="ar">تغطية متميزة لآخر الأخبار والتطورات في الساحتين العربية والدولية عبر تقارير تأتيكم من قلب الأحداث.</desc>
-    <category lang="en">News</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-203543.jpg" />
-  </programme>
   <programme start="20261227233000 +0000" stop="20261228000000 +0000" channel="Al.Mashhad.ae">
     <title lang="ar">مراقبة وسائل الإعلام</title>
     <desc lang="ar">مجلة تسلط الضوء على التطورات المثيرة في فضاء الإعلام التقليدي والتطورات التكنولوجية الثورية لكامل وسائل الإعلام الرقمية وكوكبة الإنترنت. نهاد الجريري.</desc>
@@ -30380,12 +30110,6 @@
     <category lang="en">News</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6201.svg" />
   </programme>
-  <programme start="20261227230000 +0000" stop="20261228000000 +0000" channel="Al.Jazeera.Mobasher.HD.ae">
-    <title lang="ar">تقييم الوضع</title>
-    <desc lang="ar">مناقشة القضايا السياسية الراهنة في المنطقة العربية إلى جانب تقارير لعرض الصورة الكاملة وتوقع ما قد يحدث في المستقبل.</desc>
-    <category lang="en">Show</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-222127.jpg" />
-  </programme>
   <programme start="20261228000000 +0000" stop="20261228003000 +0000" channel="Al.Jazeera.Mobasher.HD.ae">
     <title lang="ar">أخبار</title>
     <desc lang="ar">تغطية في الوقت المناسب لأحدث الأحداث الكبرى في أنحاء المنطقة وحول العالم.</desc>
@@ -30913,12 +30637,6 @@
     <desc lang="ar">مناقشة القضايا السياسية الراهنة في المنطقة العربية إلى جانب تقارير لعرض الصورة الكاملة وتوقع ما قد يحدث في المستقبل.</desc>
     <category lang="en">Show</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
-  </programme>
-  <programme start="20261227230000 +0000" stop="20261228000000 +0000" channel="Al.Jazeera.Mobasher.2.HD.ae">
-    <title lang="ar">تقييم الوضع</title>
-    <desc lang="ar">مناقشة القضايا السياسية الراهنة في المنطقة العربية إلى جانب تقارير لعرض الصورة الكاملة وتوقع ما قد يحدث في المستقبل.</desc>
-    <category lang="en">Show</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-222127.jpg" />
   </programme>
   <programme start="20261228000000 +0000" stop="20261228003000 +0000" channel="Al.Jazeera.Mobasher.2.HD.ae">
     <title lang="ar">أخبار</title>
@@ -31448,12 +31166,6 @@
     <category lang="en">Show</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
   </programme>
-  <programme start="20261227230000 +0000" stop="20261228000000 +0000" channel="Al.Araby.HD.ae">
-    <title lang="ar">تقييم الوضع</title>
-    <desc lang="ar">مناقشة القضايا السياسية الراهنة في المنطقة العربية إلى جانب تقارير لعرض الصورة الكاملة وتوقع ما قد يحدث في المستقبل.</desc>
-    <category lang="en">Show</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-222127.jpg" />
-  </programme>
   <programme start="20261228000000 +0000" stop="20261228003000 +0000" channel="Al.Araby.HD.ae">
     <title lang="ar">أخبار</title>
     <desc lang="ar">تغطية في الوقت المناسب لأحدث الأحداث الكبرى في أنحاء المنطقة وحول العالم.</desc>
@@ -31981,18 +31693,6 @@
     <desc lang="ar">مناقشة القضايا السياسية الراهنة في المنطقة العربية إلى جانب تقارير لعرض الصورة الكاملة وتوقع ما قد يحدث في المستقبل.</desc>
     <category lang="en">Show</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
-  </programme>
-  <programme start="20261227224500 +0000" stop="20261227230000 +0000" channel="CNBC.Arabiya.ae">
-    <title lang="en">DW نيوز زووم</title>
-    <desc lang="ar">لا يوجد وصف متاح.</desc>
-    <category lang="en">News</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-2951108.jpg" />
-  </programme>
-  <programme start="20261227230000 +0000" stop="20261228003000 +0000" channel="CNBC.Arabiya.ae">
-    <title lang="en">وثائقي</title>
-    <desc lang="ar">لا يوجد وصف متاح.</desc>
-    <category lang="en">Documentary</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-2948685.jpg" />
   </programme>
   <programme start="20261228003000 +0000" stop="20261228010000 +0000" channel="CNBC.Arabiya.ae">
     <title lang="en">صحتك بين يديك</title>
@@ -32792,18 +32492,6 @@
     <category lang="en">Documentary</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
   </programme>
-  <programme start="20261227224500 +0000" stop="20261227230000 +0000" channel="DW.Arabia.HD.ae">
-    <title lang="en">DW نيوز زووم</title>
-    <desc lang="ar">لا يوجد وصف متاح.</desc>
-    <category lang="en">News</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-2951108.jpg" />
-  </programme>
-  <programme start="20261227230000 +0000" stop="20261228003000 +0000" channel="DW.Arabia.HD.ae">
-    <title lang="en">وثائقي</title>
-    <desc lang="ar">لا يوجد وصف متاح.</desc>
-    <category lang="en">Documentary</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-2948685.jpg" />
-  </programme>
   <programme start="20261228003000 +0000" stop="20261228010000 +0000" channel="DW.Arabia.HD.ae">
     <title lang="en">صحتك بين يديك</title>
     <desc lang="ar">لا يوجد وصف متاح.</desc>
@@ -33602,13 +33290,6 @@
     <category lang="en">Documentary</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6195.svg" />
   </programme>
-  <programme start="20261227230000 +0000" stop="20261228000000 +0000" channel="Palestine.Live.HD.ae">
-    <title lang="en">أخبار الميادين</title>
-    <desc lang="ar">لا يوجد وصف متاح.</desc>
-    <date>2026</date>
-    <category lang="en">Show</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images3/epg-2056797.jpg" />
-  </programme>
   <programme start="20261228000000 +0000" stop="20261228010000 +0000" channel="Palestine.Live.HD.ae">
     <title lang="en">أخبار الميادين</title>
     <desc lang="ar">لا يوجد وصف متاح.</desc>
@@ -34112,12 +33793,6 @@
     <date>2026</date>
     <category lang="en">Show</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
-  </programme>
-  <programme start="20261227230000 +0000" stop="20261228000000 +0000" channel="Al.sharqiya.News.HD.ae">
-    <title lang="ar">لعبة الكرسي</title>
-    <desc lang="ar">استضافة قادة سياسيين لمناقشة وتحليل أحداث العراق الحاسمة وإيجاد حلول مناسبة. ختام الغراوي، سيف علي.</desc>
-    <category lang="en">Show</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/epg-222230.jpg" />
   </programme>
   <programme start="20261228000000 +0000" stop="20261228010000 +0000" channel="Al.sharqiya.News.HD.ae">
     <title lang="ar">النصف الثالث</title>
@@ -34736,12 +34411,6 @@
     <desc lang="ar">لا يوجد وصف متاح.</desc>
     <category lang="en">Show</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
-  </programme>
-  <programme start="20261227230000 +0000" stop="20261227233000 +0000" channel="TRT.Arabiya.ae">
-    <title lang="ar">أخبار</title>
-    <desc lang="ar">تحقيق يستعرض أحدث الأخبار وأجددها حول العالم.</desc>
-    <category lang="en">News</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-1993785.jpg" />
   </programme>
   <programme start="20261227233000 +0000" stop="20261228000000 +0000" channel="TRT.Arabiya.ae">
     <title lang="ar">ما وراء القصة</title>
@@ -35575,13 +35244,6 @@
     <date>2026</date>
     <category lang="en">News</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/no-img.svg" />
-  </programme>
-  <programme start="20261227230000 +0000" stop="20261227233000 +0000" channel="Alghadeer.TV.ae">
-    <title lang="ar">أخبار حية</title>
-    <desc lang="ar">. آخر الأخبار والتحليلات من جميع أنحاء العالم.</desc>
-    <date>2026</date>
-    <category lang="en">News</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images3/epg-2948495.jpg" />
   </programme>
   <programme start="20261227233000 +0000" stop="20261228000000 +0000" channel="Alghadeer.TV.ae">
     <title lang="ar">داخل القصة</title>
@@ -36417,13 +36079,6 @@
     <category lang="en">News</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/no-img.svg" />
   </programme>
-  <programme start="20261227230000 +0000" stop="20261227233000 +0000" channel="I.News.HD.ae">
-    <title lang="ar">أخبار حية</title>
-    <desc lang="ar">. آخر الأخبار والتحليلات من جميع أنحاء العالم.</desc>
-    <date>2026</date>
-    <category lang="en">News</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images3/epg-2948495.jpg" />
-  </programme>
   <programme start="20261227233000 +0000" stop="20261228000000 +0000" channel="I.News.HD.ae">
     <title lang="ar">داخل القصة</title>
     <desc lang="ar">, الحلقة 361. ما وراء العناوين إلى قلب الأخبار اليومية. تحصل الجزيرة على القصة الداخلية من أفضل العقول العالمية. ليبي كيسي، راي سواريز، شيولي غوش، فيرونيكا بيدروسا، جين داتون، عمران جاردا.</desc>
@@ -37257,13 +36912,6 @@
     <date>2026</date>
     <category lang="en">News</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/no-img.svg" />
-  </programme>
-  <programme start="20261227230000 +0000" stop="20261227233000 +0000" channel="Al.Hiwar.TV.HD.ae">
-    <title lang="ar">أخبار حية</title>
-    <desc lang="ar">. آخر الأخبار والتحليلات من جميع أنحاء العالم.</desc>
-    <date>2026</date>
-    <category lang="en">News</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images3/epg-2948495.jpg" />
   </programme>
   <programme start="20261227233000 +0000" stop="20261228000000 +0000" channel="Al.Hiwar.TV.HD.ae">
     <title lang="ar">داخل القصة</title>
@@ -38099,13 +37747,6 @@
     <category lang="en">News</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/no-img.svg" />
   </programme>
-  <programme start="20261227230000 +0000" stop="20261227233000 +0000" channel="Mekameleen.ae">
-    <title lang="ar">أخبار حية</title>
-    <desc lang="ar">. آخر الأخبار والتحليلات من جميع أنحاء العالم.</desc>
-    <date>2026</date>
-    <category lang="en">News</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images3/epg-2948495.jpg" />
-  </programme>
   <programme start="20261227233000 +0000" stop="20261228000000 +0000" channel="Mekameleen.ae">
     <title lang="ar">داخل القصة</title>
     <desc lang="ar">, الحلقة 361. ما وراء العناوين إلى قلب الأخبار اليومية. تحصل الجزيرة على القصة الداخلية من أفضل العقول العالمية. ليبي كيسي، راي سواريز، شيولي غوش، فيرونيكا بيدروسا، جين داتون، عمران جاردا.</desc>
@@ -38939,13 +38580,6 @@
     <date>2026</date>
     <category lang="en">News</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/no-img.svg" />
-  </programme>
-  <programme start="20261227230000 +0000" stop="20261227233000 +0000" channel="Palestine.HD.ae">
-    <title lang="ar">أخبار حية</title>
-    <desc lang="ar">. آخر الأخبار والتحليلات من جميع أنحاء العالم.</desc>
-    <date>2026</date>
-    <category lang="en">News</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images3/epg-2948495.jpg" />
   </programme>
   <programme start="20261227233000 +0000" stop="20261228000000 +0000" channel="Palestine.HD.ae">
     <title lang="ar">داخل القصة</title>
@@ -39781,13 +39415,6 @@
     <category lang="en">News</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/no-img.svg" />
   </programme>
-  <programme start="20261227230000 +0000" stop="20261227233000 +0000" channel="Palestine.Today.ae">
-    <title lang="ar">أخبار حية</title>
-    <desc lang="ar">. آخر الأخبار والتحليلات من جميع أنحاء العالم.</desc>
-    <date>2026</date>
-    <category lang="en">News</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images3/epg-2948495.jpg" />
-  </programme>
   <programme start="20261227233000 +0000" stop="20261228000000 +0000" channel="Palestine.Today.ae">
     <title lang="ar">داخل القصة</title>
     <desc lang="ar">, الحلقة 361. ما وراء العناوين إلى قلب الأخبار اليومية. تحصل الجزيرة على القصة الداخلية من أفضل العقول العالمية. ليبي كيسي، راي سواريز، شيولي غوش، فيرونيكا بيدروسا، جين داتون، عمران جاردا.</desc>
@@ -40621,13 +40248,6 @@
     <date>2026</date>
     <category lang="en">News</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/no-img.svg" />
-  </programme>
-  <programme start="20261227230000 +0000" stop="20261227233000 +0000" channel="Kurdsat.News.HD.ae">
-    <title lang="ar">أخبار حية</title>
-    <desc lang="ar">. آخر الأخبار والتحليلات من جميع أنحاء العالم.</desc>
-    <date>2026</date>
-    <category lang="en">News</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images3/epg-2948495.jpg" />
   </programme>
   <programme start="20261227233000 +0000" stop="20261228000000 +0000" channel="Kurdsat.News.HD.ae">
     <title lang="ar">داخل القصة</title>
@@ -41463,13 +41083,6 @@
     <category lang="en">News</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/no-img.svg" />
   </programme>
-  <programme start="20261227230000 +0000" stop="20261227233000 +0000" channel="Payam.TV.ae">
-    <title lang="ar">أخبار حية</title>
-    <desc lang="ar">. آخر الأخبار والتحليلات من جميع أنحاء العالم.</desc>
-    <date>2026</date>
-    <category lang="en">News</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images3/epg-2948495.jpg" />
-  </programme>
   <programme start="20261227233000 +0000" stop="20261228000000 +0000" channel="Payam.TV.ae">
     <title lang="ar">داخل القصة</title>
     <desc lang="ar">, الحلقة 361. ما وراء العناوين إلى قلب الأخبار اليومية. تحصل الجزيرة على القصة الداخلية من أفضل العقول العالمية. ليبي كيسي، راي سواريز، شيولي غوش، فيرونيكا بيدروسا، جين داتون، عمران جاردا.</desc>
@@ -42303,13 +41916,6 @@
     <date>2026</date>
     <category lang="en">News</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/no-img.svg" />
-  </programme>
-  <programme start="20261227230000 +0000" stop="20261227233000 +0000" channel="Rojava.TV.HD.ae">
-    <title lang="ar">أخبار حية</title>
-    <desc lang="ar">. آخر الأخبار والتحليلات من جميع أنحاء العالم.</desc>
-    <date>2026</date>
-    <category lang="en">News</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images3/epg-2948495.jpg" />
   </programme>
   <programme start="20261227233000 +0000" stop="20261228000000 +0000" channel="Rojava.TV.HD.ae">
     <title lang="ar">داخل القصة</title>
@@ -43145,18 +42751,6 @@
     <category lang="en">News</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/no-img.svg" />
   </programme>
-  <programme start="20261227224500 +0000" stop="20261227230000 +0000" channel="Koogi.TV.ae">
-    <title lang="ar">حياة صحية</title>
-    <desc lang="ar">اللياقة البدنية والصحة يسلط مشعل المالكي الضوء على أفضل الطرق لعيش حياة صحية، ويناقش العديد من الأمراض الشائعة وكيفية الوقاية منها، ويقدم نصائح لحمايتنا من الأمراض.</desc>
-    <category lang="en">Lifestyle</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2247697.jpg" />
-  </programme>
-  <programme start="20261227230000 +0000" stop="20261227233500 +0000" channel="Koogi.TV.ae">
-    <title lang="ar">قراءة الامام نافع</title>
-    <desc lang="ar">دين يتلو الإمام نافع آيات القرآن الكريم لمساعدة المسلمين على تحسين حياتهم اليومية. معاذ صفوت سالم.</desc>
-    <category lang="en">Show</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-222742.jpg" />
-  </programme>
   <programme start="20261227233500 +0000" stop="20261228000000 +0000" channel="Koogi.TV.ae">
     <title lang="ar">الفقه</title>
     <desc lang="ar">حوار ديني لتثقيف المسلمين حول الفقه الإسلامي في مختلف جوانب الحياة اليومية، وشرح حقوق الأفراد ومسؤولياتهم في الإسلام.</desc>
@@ -43882,18 +43476,6 @@
     <desc lang="ar">حوار ديني لتثقيف المسلمين حول الفقه الإسلامي في مختلف جوانب الحياة اليومية، وشرح حقوق الأفراد ومسؤولياتهم في الإسلام.</desc>
     <category lang="en">Show</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
-  </programme>
-  <programme start="20261227224500 +0000" stop="20261227230000 +0000" channel="Sat-7.Kids.ae">
-    <title lang="ar">حياة صحية</title>
-    <desc lang="ar">اللياقة البدنية والصحة يسلط مشعل المالكي الضوء على أفضل الطرق لعيش حياة صحية، ويناقش العديد من الأمراض الشائعة وكيفية الوقاية منها، ويقدم نصائح لحمايتنا من الأمراض.</desc>
-    <category lang="en">Lifestyle</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2247697.jpg" />
-  </programme>
-  <programme start="20261227230000 +0000" stop="20261227233500 +0000" channel="Sat-7.Kids.ae">
-    <title lang="ar">قراءة الامام نافع</title>
-    <desc lang="ar">دين يتلو الإمام نافع آيات القرآن الكريم لمساعدة المسلمين على تحسين حياتهم اليومية. معاذ صفوت سالم.</desc>
-    <category lang="en">Show</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-222742.jpg" />
   </programme>
   <programme start="20261227233500 +0000" stop="20261228000000 +0000" channel="Sat-7.Kids.ae">
     <title lang="ar">الفقه</title>
@@ -44621,18 +44203,6 @@
     <category lang="en">Show</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
   </programme>
-  <programme start="20261227224500 +0000" stop="20261227230000 +0000" channel="Falastini.TV.ae">
-    <title lang="ar">حياة صحية</title>
-    <desc lang="ar">اللياقة البدنية والصحة يسلط مشعل المالكي الضوء على أفضل الطرق لعيش حياة صحية، ويناقش العديد من الأمراض الشائعة وكيفية الوقاية منها، ويقدم نصائح لحمايتنا من الأمراض.</desc>
-    <category lang="en">Lifestyle</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-2247697.jpg" />
-  </programme>
-  <programme start="20261227230000 +0000" stop="20261227233500 +0000" channel="Falastini.TV.ae">
-    <title lang="ar">قراءة الامام نافع</title>
-    <desc lang="ar">دين يتلو الإمام نافع آيات القرآن الكريم لمساعدة المسلمين على تحسين حياتهم اليومية. معاذ صفوت سالم.</desc>
-    <category lang="en">Show</category>
-    <icon src="https://sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/epg-222742.jpg" />
-  </programme>
   <programme start="20261227233500 +0000" stop="20261228000000 +0000" channel="Falastini.TV.ae">
     <title lang="ar">الفقه</title>
     <desc lang="ar">حوار ديني لتثقيف المسلمين حول الفقه الإسلامي في مختلف جوانب الحياة اليومية، وشرح حقوق الأفراد ومسؤولياتهم في الإسلام.</desc>
@@ -45359,12 +44929,6 @@
     <category lang="en">Show</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6204.svg" />
   </programme>
-  <programme start="20261227230000 +0000" stop="20261228004600 +0000" channel="Al.Qamar.TV.ae">
-    <title lang="ar">مانكوس</title>
-    <desc lang="ar">العرض يتنافس الموهوبون على أداء لحن المنكوس أحد ألحان الشعر النبطي والذي يعد الأول من نوعه في الوطن العربي. الفائز هو من يستطيع اجتياز جميع مراحل المسابقة.</desc>
-    <category lang="en">Game</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6192.svg" />
-  </programme>
   <programme start="20261228004600 +0000" stop="20261228014300 +0000" channel="Al.Qamar.TV.ae">
     <title lang="ar">فهد البطل</title>
     <desc lang="ar">بعد أن شهد مقتل والده واختطاف أخيه، وسُجن دفاعًا عن شرف أخته، ينطلق فهد للانتقام، لكن أقرب من يثق بهم يخونونه، فيُجبر على خوض معركة لا رحمة فيها. أحمد العوضي، ميرنا نور الدين.</desc>
@@ -45761,12 +45325,6 @@
     <date>2026</date>
     <category lang="en">Game</category>
     <category lang="en">Show</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6192.svg" />
-  </programme>
-  <programme start="20261227230000 +0000" stop="20261228004600 +0000" channel="Imam.Hussein.TV.2.ae">
-    <title lang="ar">مانكوس</title>
-    <desc lang="ar">العرض يتنافس الموهوبون على أداء لحن المنكوس أحد ألحان الشعر النبطي والذي يعد الأول من نوعه في الوطن العربي. الفائز هو من يستطيع اجتياز جميع مراحل المسابقة.</desc>
-    <category lang="en">Game</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6192.svg" />
   </programme>
   <programme start="20261228004600 +0000" stop="20261228014300 +0000" channel="Imam.Hussein.TV.2.ae">
@@ -46167,12 +45725,6 @@
     <category lang="en">Show</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6192.svg" />
   </programme>
-  <programme start="20261227230000 +0000" stop="20261228004600 +0000" channel="Aghapy.TV.ae">
-    <title lang="ar">مانكوس</title>
-    <desc lang="ar">العرض يتنافس الموهوبون على أداء لحن المنكوس أحد ألحان الشعر النبطي والذي يعد الأول من نوعه في الوطن العربي. الفائز هو من يستطيع اجتياز جميع مراحل المسابقة.</desc>
-    <category lang="en">Game</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6192.svg" />
-  </programme>
   <programme start="20261228004600 +0000" stop="20261228014300 +0000" channel="Aghapy.TV.ae">
     <title lang="ar">فهد البطل</title>
     <desc lang="ar">بعد أن شهد مقتل والده واختطاف أخيه، وسُجن دفاعًا عن شرف أخته، ينطلق فهد للانتقام، لكن أقرب من يثق بهم يخونونه، فيُجبر على خوض معركة لا رحمة فيها. أحمد العوضي، ميرنا نور الدين.</desc>
@@ -46569,12 +46121,6 @@
     <date>2026</date>
     <category lang="en">Game</category>
     <category lang="en">Show</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6192.svg" />
-  </programme>
-  <programme start="20261227230000 +0000" stop="20261228004600 +0000" channel="Al.Kalema.ae">
-    <title lang="ar">مانكوس</title>
-    <desc lang="ar">العرض يتنافس الموهوبون على أداء لحن المنكوس أحد ألحان الشعر النبطي والذي يعد الأول من نوعه في الوطن العربي. الفائز هو من يستطيع اجتياز جميع مراحل المسابقة.</desc>
-    <category lang="en">Game</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6192.svg" />
   </programme>
   <programme start="20261228004600 +0000" stop="20261228014300 +0000" channel="Al.Kalema.ae">
@@ -46975,12 +46521,6 @@
     <category lang="en">Show</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6192.svg" />
   </programme>
-  <programme start="20261227230000 +0000" stop="20261228004600 +0000" channel="Al.Hayat.ae">
-    <title lang="ar">مانكوس</title>
-    <desc lang="ar">العرض يتنافس الموهوبون على أداء لحن المنكوس أحد ألحان الشعر النبطي والذي يعد الأول من نوعه في الوطن العربي. الفائز هو من يستطيع اجتياز جميع مراحل المسابقة.</desc>
-    <category lang="en">Game</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6192.svg" />
-  </programme>
   <programme start="20261228004600 +0000" stop="20261228014300 +0000" channel="Al.Hayat.ae">
     <title lang="ar">فهد البطل</title>
     <desc lang="ar">بعد أن شهد مقتل والده واختطاف أخيه، وسُجن دفاعًا عن شرف أخته، ينطلق فهد للانتقام، لكن أقرب من يثق بهم يخونونه، فيُجبر على خوض معركة لا رحمة فيها. أحمد العوضي، ميرنا نور الدين.</desc>
@@ -47377,12 +46917,6 @@
     <date>2026</date>
     <category lang="en">Game</category>
     <category lang="en">Show</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6192.svg" />
-  </programme>
-  <programme start="20261227230000 +0000" stop="20261228004600 +0000" channel="Al.Horreya.TV.ae">
-    <title lang="ar">مانكوس</title>
-    <desc lang="ar">العرض يتنافس الموهوبون على أداء لحن المنكوس أحد ألحان الشعر النبطي والذي يعد الأول من نوعه في الوطن العربي. الفائز هو من يستطيع اجتياز جميع مراحل المسابقة.</desc>
-    <category lang="en">Game</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6192.svg" />
   </programme>
   <programme start="20261228004600 +0000" stop="20261228014300 +0000" channel="Al.Horreya.TV.ae">
@@ -47783,12 +47317,6 @@
     <category lang="en">Show</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6192.svg" />
   </programme>
-  <programme start="20261227230000 +0000" stop="20261228004600 +0000" channel="Alkarma.TV.Middle.East.1.ae">
-    <title lang="ar">مانكوس</title>
-    <desc lang="ar">العرض يتنافس الموهوبون على أداء لحن المنكوس أحد ألحان الشعر النبطي والذي يعد الأول من نوعه في الوطن العربي. الفائز هو من يستطيع اجتياز جميع مراحل المسابقة.</desc>
-    <category lang="en">Game</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6192.svg" />
-  </programme>
   <programme start="20261228004600 +0000" stop="20261228014300 +0000" channel="Alkarma.TV.Middle.East.1.ae">
     <title lang="ar">فهد البطل</title>
     <desc lang="ar">بعد أن شهد مقتل والده واختطاف أخيه، وسُجن دفاعًا عن شرف أخته، ينطلق فهد للانتقام، لكن أقرب من يثق بهم يخونونه، فيُجبر على خوض معركة لا رحمة فيها. أحمد العوضي، ميرنا نور الدين.</desc>
@@ -48185,12 +47713,6 @@
     <date>2026</date>
     <category lang="en">Game</category>
     <category lang="en">Show</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6192.svg" />
-  </programme>
-  <programme start="20261227230000 +0000" stop="20261228004600 +0000" channel="Alkarma.Praise.ae">
-    <title lang="ar">مانكوس</title>
-    <desc lang="ar">العرض يتنافس الموهوبون على أداء لحن المنكوس أحد ألحان الشعر النبطي والذي يعد الأول من نوعه في الوطن العربي. الفائز هو من يستطيع اجتياز جميع مراحل المسابقة.</desc>
-    <category lang="en">Game</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6192.svg" />
   </programme>
   <programme start="20261228004600 +0000" stop="20261228014300 +0000" channel="Alkarma.Praise.ae">
@@ -48591,12 +48113,6 @@
     <category lang="en">Show</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6192.svg" />
   </programme>
-  <programme start="20261227230000 +0000" stop="20261228004600 +0000" channel="Ajman.TV.HD.ae">
-    <title lang="ar">مانكوس</title>
-    <desc lang="ar">العرض يتنافس الموهوبون على أداء لحن المنكوس أحد ألحان الشعر النبطي والذي يعد الأول من نوعه في الوطن العربي. الفائز هو من يستطيع اجتياز جميع مراحل المسابقة.</desc>
-    <category lang="en">Game</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6192.svg" />
-  </programme>
   <programme start="20261228004600 +0000" stop="20261228014300 +0000" channel="Ajman.TV.HD.ae">
     <title lang="ar">فهد البطل</title>
     <desc lang="ar">بعد أن شهد مقتل والده واختطاف أخيه، وسُجن دفاعًا عن شرف أخته، ينطلق فهد للانتقام، لكن أقرب من يثق بهم يخونونه، فيُجبر على خوض معركة لا رحمة فيها. أحمد العوضي، ميرنا نور الدين.</desc>
@@ -48993,12 +48509,6 @@
     <date>2026</date>
     <category lang="en">Game</category>
     <category lang="en">Show</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6192.svg" />
-  </programme>
-  <programme start="20261227230000 +0000" stop="20261228004600 +0000" channel="Musawa.HD.ae">
-    <title lang="ar">مانكوس</title>
-    <desc lang="ar">العرض يتنافس الموهوبون على أداء لحن المنكوس أحد ألحان الشعر النبطي والذي يعد الأول من نوعه في الوطن العربي. الفائز هو من يستطيع اجتياز جميع مراحل المسابقة.</desc>
-    <category lang="en">Game</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6192.svg" />
   </programme>
   <programme start="20261228004600 +0000" stop="20261228014300 +0000" channel="Musawa.HD.ae">
@@ -49399,12 +48909,6 @@
     <category lang="en">Show</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6192.svg" />
   </programme>
-  <programme start="20261227230000 +0000" stop="20261228004600 +0000" channel="Syria.TV.HD.ae">
-    <title lang="ar">مانكوس</title>
-    <desc lang="ar">العرض يتنافس الموهوبون على أداء لحن المنكوس أحد ألحان الشعر النبطي والذي يعد الأول من نوعه في الوطن العربي. الفائز هو من يستطيع اجتياز جميع مراحل المسابقة.</desc>
-    <category lang="en">Game</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6192.svg" />
-  </programme>
   <programme start="20261228004600 +0000" stop="20261228014300 +0000" channel="Syria.TV.HD.ae">
     <title lang="ar">فهد البطل</title>
     <desc lang="ar">بعد أن شهد مقتل والده واختطاف أخيه، وسُجن دفاعًا عن شرف أخته، ينطلق فهد للانتقام، لكن أقرب من يثق بهم يخونونه، فيُجبر على خوض معركة لا رحمة فيها. أحمد العوضي، ميرنا نور الدين.</desc>
@@ -49801,12 +49305,6 @@
     <date>2026</date>
     <category lang="en">Game</category>
     <category lang="en">Show</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6192.svg" />
-  </programme>
-  <programme start="20261227230000 +0000" stop="20261228004600 +0000" channel="Al.Maaref.TV.ae">
-    <title lang="ar">مانكوس</title>
-    <desc lang="ar">العرض يتنافس الموهوبون على أداء لحن المنكوس أحد ألحان الشعر النبطي والذي يعد الأول من نوعه في الوطن العربي. الفائز هو من يستطيع اجتياز جميع مراحل المسابقة.</desc>
-    <category lang="en">Game</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6192.svg" />
   </programme>
   <programme start="20261228004600 +0000" stop="20261228014300 +0000" channel="Al.Maaref.TV.ae">
@@ -50207,12 +49705,6 @@
     <category lang="en">Show</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6192.svg" />
   </programme>
-  <programme start="20261227230000 +0000" stop="20261228004600 +0000" channel="UTV.Iraq.ae">
-    <title lang="ar">مانكوس</title>
-    <desc lang="ar">العرض يتنافس الموهوبون على أداء لحن المنكوس أحد ألحان الشعر النبطي والذي يعد الأول من نوعه في الوطن العربي. الفائز هو من يستطيع اجتياز جميع مراحل المسابقة.</desc>
-    <category lang="en">Game</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6192.svg" />
-  </programme>
   <programme start="20261228004600 +0000" stop="20261228014300 +0000" channel="UTV.Iraq.ae">
     <title lang="ar">فهد البطل</title>
     <desc lang="ar">بعد أن شهد مقتل والده واختطاف أخيه، وسُجن دفاعًا عن شرف أخته، ينطلق فهد للانتقام، لكن أقرب من يثق بهم يخونونه، فيُجبر على خوض معركة لا رحمة فيها. أحمد العوضي، ميرنا نور الدين.</desc>
@@ -50609,12 +50101,6 @@
     <date>2026</date>
     <category lang="en">Game</category>
     <category lang="en">Show</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6192.svg" />
-  </programme>
-  <programme start="20261227230000 +0000" stop="20261228004600 +0000" channel="Waar.HD.ae">
-    <title lang="ar">مانكوس</title>
-    <desc lang="ar">العرض يتنافس الموهوبون على أداء لحن المنكوس أحد ألحان الشعر النبطي والذي يعد الأول من نوعه في الوطن العربي. الفائز هو من يستطيع اجتياز جميع مراحل المسابقة.</desc>
-    <category lang="en">Game</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6192.svg" />
   </programme>
   <programme start="20261228004600 +0000" stop="20261228014300 +0000" channel="Waar.HD.ae">
@@ -51015,12 +50501,6 @@
     <category lang="en">Show</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6192.svg" />
   </programme>
-  <programme start="20261227230000 +0000" stop="20261228004600 +0000" channel="Al.Wousta.TV.HD.ae">
-    <title lang="ar">مانكوس</title>
-    <desc lang="ar">العرض يتنافس الموهوبون على أداء لحن المنكوس أحد ألحان الشعر النبطي والذي يعد الأول من نوعه في الوطن العربي. الفائز هو من يستطيع اجتياز جميع مراحل المسابقة.</desc>
-    <category lang="en">Game</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6192.svg" />
-  </programme>
   <programme start="20261228004600 +0000" stop="20261228014300 +0000" channel="Al.Wousta.TV.HD.ae">
     <title lang="ar">فهد البطل</title>
     <desc lang="ar">بعد أن شهد مقتل والده واختطاف أخيه، وسُجن دفاعًا عن شرف أخته، ينطلق فهد للانتقام، لكن أقرب من يثق بهم يخونونه، فيُجبر على خوض معركة لا رحمة فيها. أحمد العوضي، ميرنا نور الدين.</desc>
@@ -51417,12 +50897,6 @@
     <date>2026</date>
     <category lang="en">Game</category>
     <category lang="en">Show</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6192.svg" />
-  </programme>
-  <programme start="20261227230000 +0000" stop="20261228004600 +0000" channel="Watan.TV.ae">
-    <title lang="ar">مانكوس</title>
-    <desc lang="ar">العرض يتنافس الموهوبون على أداء لحن المنكوس أحد ألحان الشعر النبطي والذي يعد الأول من نوعه في الوطن العربي. الفائز هو من يستطيع اجتياز جميع مراحل المسابقة.</desc>
-    <category lang="en">Game</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6192.svg" />
   </programme>
   <programme start="20261228004600 +0000" stop="20261228014300 +0000" channel="Watan.TV.ae">
@@ -51823,12 +51297,6 @@
     <category lang="en">Show</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6192.svg" />
   </programme>
-  <programme start="20261227230000 +0000" stop="20261228004600 +0000" channel="Rotana.Tarab.Jordan.ae">
-    <title lang="ar">مانكوس</title>
-    <desc lang="ar">العرض يتنافس الموهوبون على أداء لحن المنكوس أحد ألحان الشعر النبطي والذي يعد الأول من نوعه في الوطن العربي. الفائز هو من يستطيع اجتياز جميع مراحل المسابقة.</desc>
-    <category lang="en">Game</category>
-    <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6192.svg" />
-  </programme>
   <programme start="20261228004600 +0000" stop="20261228014300 +0000" channel="Rotana.Tarab.Jordan.ae">
     <title lang="ar">فهد البطل</title>
     <desc lang="ar">بعد أن شهد مقتل والده واختطاف أخيه، وسُجن دفاعًا عن شرف أخته، ينطلق فهد للانتقام، لكن أقرب من يثق بهم يخونونه، فيُجبر على خوض معركة لا رحمة فيها. أحمد العوضي، ميرنا نور الدين.</desc>
@@ -52227,11 +51695,6 @@
     <category lang="en">Show</category>
     <icon src="https://sat.tvhttps://www.sat.tv/wp-content/themes/twentytwenty-child/assets/img/prog-6192.svg" />
   </programme>
-  <programme start="20261227230000 +0000" stop="20261228010000 +0000" channel="en:.Abu.Dhabi.Sports.1.ae">
-    <title lang="ar">دوري أدنوك للمحترفين 2026-2027</title>
-    <category lang="en">Sports</category>
-    <icon src="http://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADSPORTS1Y2025MAR/ADMNADSPORTS1Y2025MAR-landscape-poster-v1.jpg" />
-  </programme>
   <programme start="20261228010000 +0000" stop="20261228013000 +0000" channel="en:.Abu.Dhabi.Sports.1.ae">
     <title lang="ar">الأعظم على الإطلاق 2026 : الموسم 2 (باللغة العربية)</title>
     <category lang="en">Sports</category>
@@ -52423,11 +51886,6 @@
     <category lang="en">Sports</category>
     <icon src="http://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADSPORTS1Y2025MAR/ADMNADSPORTS1Y2025MAR-landscape-poster-v1.jpg" />
   </programme>
-  <programme start="20261227230000 +0000" stop="20261228003500 +0000" channel="en:.Abu.Dhabi.Sports.2.ae">
-    <title lang="ar">🟢 LIVE | بطولة العالم للترايثلون - أبوظبي</title>
-    <category lang="en">Sports</category>
-    <icon src="http://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADSPORTS2Y2025MAR/ADMNADSPORTS2Y2025MAR-landscape-poster-v1.jpg" />
-  </programme>
   <programme start="20261228003500 +0000" stop="20261228010500 +0000" channel="en:.Abu.Dhabi.Sports.2.ae">
     <title lang="ar">الرياضة السرية 2026</title>
     <category lang="en">Sports</category>
@@ -52610,14 +52068,6 @@
     <title lang="ar">لا يقهر 2026: الموسم 2</title>
     <category lang="en">Sports</category>
     <icon src="http://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADSPORTS2Y2025MAR/ADMNADSPORTS2Y2025MAR-landscape-poster-v1.jpg" />
-  </programme>
-  <programme start="20261227230000 +0000" stop="20261227233000 +0000" channel="en:.Spacetoon.ae">
-    <title lang="ar">مونتي كريستو</title>
-    <desc lang="ar">الموسم 1، الحلقة 3 : في باريس، يشعر أصدقاء ألبرت المحميون بالشك عند وصول الكونت الغامض دي مونتي كريستو.</desc>
-    <category lang="en">Animation</category>
-    <category lang="en">Live</category>
-    <category lang="en">Streaming Channel</category>
-    <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/zi2jcBVl.jpg" />
   </programme>
   <programme start="20261227233000 +0000" stop="20261228000000 +0000" channel="en:.Spacetoon.ae">
     <title lang="ar">شولات ريكا</title>
@@ -54531,12 +53981,6 @@
     <category lang="en">Streaming Channel</category>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p22586106_b_h10_ab.jpg" />
   </programme>
-  <programme start="20261227230000 +0000" stop="20261228000000 +0000" channel="en:.LBC.Sat.ae">
-    <title lang="ar">المحافظة 15</title>
-    <desc lang="ar">S1، E28: يواجه المواطنون السوريون واللبنانيون قضايا وتحديات اجتماعية مختلفة في حياتهم اليومية، حيث يحاولون التغلب على العقبات التي تطرحها الحياة في طريقهم.</desc>
-    <category lang="en">Live</category>
-    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p32429244_b_h8_aa.jpg" />
-  </programme>
   <programme start="20261228000000 +0000" stop="20261228010000 +0000" channel="en:.LBC.Sat.ae">
     <title lang="ar">عرض ادي</title>
     <desc lang="ar">S2 , E13 : يقوم المضيفون بدعوة المشاهير من مختلف المجالات لتقديم مجموعة متنوعة من الشرائح وإجراء محادثات مليئة بالمرح حول مجموعة من المواضيع.</desc>
@@ -55571,12 +55015,6 @@
     <category lang="en">Comedy</category>
     <category lang="en">Romance</category>
   </programme>
-  <programme start="20261228015000 +0300" stop="20261228020000 +0300" channel="ARIRANG.tr">
-    <title lang="ar">يمشي التراث مع صديق صغير</title>
-  </programme>
-  <programme start="20261228020000 +0300" stop="20261228023000 +0300" channel="ARIRANG.tr">
-    <title lang="ar">فن الاقتران</title>
-  </programme>
   <programme start="20261228023000 +0300" stop="20261228025000 +0300" channel="ARIRANG.tr">
     <title lang="ar">دقائق الثقافة الكورية</title>
   </programme>
@@ -56044,10 +55482,6 @@
   </programme>
   <programme start="20261230235000 +0300" stop="20261231000000 +0300" channel="ARIRANG.tr">
     <title lang="ar">التراث الكبير فور سيزونز</title>
-  </programme>
-  <programme channel="Animal.Planet.cz" start="20261228000000 +0100" stop="20261228004500 +0100">
-    <title lang="ar">حديقة حيوان برونكس آي</title>
-    <desc lang="ar">(حديقة حيوان برونكس 1) ألقِ نظرة على الحياة اليومية في حديقة حيوان برونكس، وعمل الموظفين الذين يقدمون رعاية عالية الجودة للحيوانات أثناء تثقيف الجمهور حول الحيوانات والحفاظ عليها.</desc>
   </programme>
   <programme channel="Animal.Planet.cz" start="20261228004500 +0100" stop="20261228013000 +0100">
     <title lang="ar">إنقاذ المزرعة</title>
@@ -57279,14 +56713,6 @@
     <title lang="ar">اتحاد لاعبات التنس المحترفات 500 باد هومبورغ</title>
     <desc lang="ar">إيلا - ميرتنز، مباراة الجولة الأولى من سلسلة النخبة لتنس السيدات.</desc>
   </programme>
-  <programme channel="Discovery.Channel.cz" start="20261228000000 +0100" stop="20261228010000 +0100">
-    <title lang="ar">لا شيء مخفي</title>
-    <date>2023</date>
-    <category lang="cs">Dokument</category>
-    <icon src="https://www.sms.cz/~tri65dnigalerie/porad_booklet/600/4/4667cd9c1dacce4914d3dd87cb7a764b.jpg" />
-    <country lang="cs">Spojené státy americké</country>
-    <episode-num system="onscreen">S1 E6</episode-num>
-  </programme>
   <programme channel="Discovery.Channel.cz" start="20261228010000 +0100" stop="20261228020000 +0100">
     <title lang="ar">اندفاع الذهب</title>
     <credits>
@@ -58404,10 +57830,6 @@
     <icon src="https://www.sms.cz/~tri65dnigalerie/porad_booklet/600/2/2e64bd05e3cbb7e0fa218c5e54acbe33.jpg" />
     <country lang="cs">Spojené státy americké</country>
     <episode-num system="onscreen">S2 E8</episode-num>
-  </programme>
-  <programme channel="History.Channel.cz" start="20261228000000 +0100" stop="20261228004500 +0100">
-    <title lang="ar">لعنة جزيرة أوك</title>
-    <desc lang="ar">على مقربة من الهدف بينما يواصل الفريق البحث عن قبو تشابيل الأسطوري في منجم المال، يتم الكشف عن هياكل جديدة في المستنقع الغامض الذي يعزز النظرية النامية.</desc>
   </programme>
   <programme channel="History.Channel.cz" start="20261228004500 +0100" stop="20261228013000 +0100">
     <title lang="ar">نجوم متجر البيدق</title>
@@ -59638,46 +59060,6 @@
     <icon src="https://www.sms.cz/~tri65dnigalerie/porad_booklet/600/b/b6880a997b8d5fb8d92f19a0042e7a1c.jpg" />
     <country lang="cs">Spojené státy americké</country>
     <episode-num system="onscreen">S7 E9</episode-num>
-  </programme>
-  <programme channel="Jim.Jam.cz" start="20261227234400 +0100" stop="20261227235100 +0100">
-    <title lang="ar">تروجتشاتا</title>
-    <date>2013</date>
-    <category lang="cs">Animovaný</category>
-    <icon src="https://www.sms.cz/~tri65dnigalerie/porad_booklet/600/e/e5781281639de49b2ba27d637c3a872c.jpg" />
-    <country lang="cs">Francie</country>
-    <episode-num system="onscreen">S1 E61</episode-num>
-  </programme>
-  <programme channel="Jim.Jam.cz" start="20261227235100 +0100" stop="20261227235800 +0100">
-    <title lang="ar">تروجتشاتا</title>
-    <date>2013</date>
-    <category lang="cs">Animovaný</category>
-    <icon src="https://www.sms.cz/~tri65dnigalerie/porad_booklet/600/e/e5781281639de49b2ba27d637c3a872c.jpg" />
-    <country lang="cs">Francie</country>
-    <episode-num system="onscreen">S1 E62</episode-num>
-  </programme>
-  <programme channel="Jim.Jam.cz" start="20261227235800 +0100" stop="20261228000500 +0100">
-    <title lang="ar">تروجتشاتا</title>
-    <date>2013</date>
-    <category lang="cs">Animovaný</category>
-    <icon src="https://www.sms.cz/~tri65dnigalerie/porad_booklet/600/e/e5781281639de49b2ba27d637c3a872c.jpg" />
-    <country lang="cs">Francie</country>
-    <episode-num system="onscreen">S1 E63</episode-num>
-  </programme>
-  <programme channel="Jim.Jam.cz" start="20261228000500 +0100" stop="20261228001200 +0100">
-    <title lang="ar">تروجتشاتا</title>
-    <date>2013</date>
-    <category lang="cs">Animovaný</category>
-    <icon src="https://www.sms.cz/~tri65dnigalerie/porad_booklet/600/e/e5781281639de49b2ba27d637c3a872c.jpg" />
-    <country lang="cs">Francie</country>
-    <episode-num system="onscreen">S1 E64</episode-num>
-  </programme>
-  <programme channel="Jim.Jam.cz" start="20261228001200 +0100" stop="20261228001900 +0100">
-    <title lang="ar">تروجتشاتا</title>
-    <date>2013</date>
-    <category lang="cs">Animovaný</category>
-    <icon src="https://www.sms.cz/~tri65dnigalerie/porad_booklet/600/e/e5781281639de49b2ba27d637c3a872c.jpg" />
-    <country lang="cs">Francie</country>
-    <episode-num system="onscreen">S1 E65</episode-num>
   </programme>
   <programme channel="Jim.Jam.cz" start="20261228001900 +0100" stop="20261228002600 +0100">
     <title lang="ar">تروجتشاتا</title>
@@ -63895,20 +63277,6 @@
     <country lang="cs">Francie</country>
     <episode-num system="onscreen">S1 E3</episode-num>
   </programme>
-  <programme channel="Love.Nature.cz" start="20261227234000 +0100" stop="20261228003500 +0100">
-    <title lang="ar">فرقة القرش</title>
-    <sub-title lang="ar">مختبر جزر البهاما القرش</sub-title>
-    <desc lang="ar">وفي عام 2011، حظرت جزر البهاما صيد أسماك القرش. اليوم، تعج المياه الزرقاء الصافية قبالة بيميني بأكثر من 40 نوعًا، تتراوح من أسماك القرش البيضاء المحيطية إلى أسماك القرش النمر. بفضل تقنية وضع العلامات بالموجات فوق الصوتية الحديثة، يتعلم العلماء المزيد عن حركة ودوافع هذه الكائنات البحرية المخيفة.</desc>
-    <credits>
-      <actor>R. Huguet</actor>
-      <director>D. Haydn-Jones</director>
-    </credits>
-    <date>2018</date>
-    <category lang="cs">Dokument</category>
-    <icon src="https://www.sms.cz/~tri65dnigalerie/porad_booklet/600/b/bced86ae3452465b1eb559d3e5e05939.jpg" />
-    <country lang="cs">Kanada</country>
-    <episode-num system="onscreen">S1 E3</episode-num>
-  </programme>
   <programme channel="Love.Nature.cz" start="20261228003500 +0100" stop="20261228012500 +0100">
     <title lang="ar">فيلق من أسماك القرش</title>
     <desc lang="ar">(فيلق القرش) عندما تنهار العوالم. اكتشف قصة الأصل الملحمية لأصعب الناجين على وجه الأرض. اكتشف كيف نجا أسلاف القرش الأبيض الكبير، وسمك القرش الأبيض الكبير، وأنواع أخرى من أسماك القرش من خمسة انقراضات جماعية وطوروا المهارات التي يحتاجونها للبقاء على قيد الحياة.</desc>
@@ -64483,10 +63851,6 @@
     <icon src="https://www.sms.cz/~tri65dnigalerie/porad_booklet/600/e/e26535502febc39be8f1de198200c295.jpg" />
     <country lang="cs">Kanada</country>
     <episode-num system="onscreen">S1 E1</episode-num>
-  </programme>
-  <programme channel="National.Geographic.Wild.cz" start="20261227235500 +0100" stop="20261228004100 +0100">
-    <title lang="ar">جواهر البرية الأوروبية I</title>
-    <desc lang="ar">(عجائب أوروبا البرية I) جبال ألمانيا 2025 توفر جبال أوروبا مناظر رائعة، لكن الحياة فيها ليست سهلة بالتأكيد. يجب أن تطير النسور الصلعاء عالياً فوق جبال الألب للعثور على الطعام. تتقاتل الغزلان في المرتفعات الاسكتلندية فيما بينها من أجل المراعي. في جبل طارق، يعد اختطاف الصغار أمرًا شائعًا بين قرود المكاك، وفي المرتفعات النرويجية، لا تستطيع قرود المسك الهروب من الشتاء القاسي. في التضاريس القاسية والطقس القاسي، ليس أمام الحيوانات التي تعيش على ارتفاعات عالية سوى خيارين. تأقلم...أو تموت. (عجائب أوروبا البرية I) جبال ألمانيا 2025 توفر جبال أوروبا مناظر رائعة، لكن الحياة فيها ليست سهلة بالتأكيد. يجب أن تطير النسور الصلعاء عالياً فوق جبال الألب للعثور على الطعام. تتقاتل الغزلان في المرتفعات الاسكتلندية فيما بينها من أجل المراعي. في جبل طارق، يعد اختطاف الصغار أمرًا شائعًا بين قرود المكاك، وفي المرتفعات النرويجية، لا تستطيع قرود المسك الهروب من الشتاء القاسي. في التضاريس الوعرة وأكثر</desc>
   </programme>
   <programme channel="National.Geographic.Wild.cz" start="20261228004100 +0100" stop="20261228012600 +0100">
     <title lang="ar">جواهر البرية الأوروبية I</title>
@@ -65229,20 +64593,6 @@
     <icon src="https://www.sms.cz/~tri65dnigalerie/porad_booklet/600/a/ad98b374efc20bb75928dfba421f6ec5.jpg" />
     <country lang="cs">Nový Zéland</country>
     <episode-num system="onscreen">S1 E1</episode-num>
-  </programme>
-  <programme channel="Spektrum.cz" start="20261228000500 +0100" stop="20261228005000 +0100">
-    <title lang="ar">الشرطة تتدخل</title>
-    <sub-title lang="ar">الحلقة رقم 1.5</sub-title>
-    <credits>
-      <actor>J. Brennan</actor>
-      <actor>G. Broadhurst</actor>
-      <actor>D. Wallace</actor>
-    </credits>
-    <date>2022</date>
-    <category lang="cs">Drama</category>
-    <icon src="https://www.sms.cz/~tri65dnigalerie/porad_booklet/600/a/aba4f6abd39b70ae5da2231aeb9d6a11.jpg" />
-    <country lang="cs">Austrálie</country>
-    <episode-num system="onscreen">S1 E5</episode-num>
   </programme>
   <programme channel="Spektrum.cz" start="20261228005000 +0100" stop="20261228014000 +0100">
     <title lang="ar">لا يريد أن يصدق</title>
@@ -66104,10 +65454,6 @@
     <country lang="cs">Maďarsko</country>
     <episode-num system="onscreen">S1 E7</episode-num>
   </programme>
-  <programme channel="Viasat.Explore.cz" start="20261227235500 +0100" stop="20261228005500 +0100">
-    <title lang="ar">أبطال إيست هاربور II</title>
-    <desc lang="ar">(East Harbour Heroes II) كل شيء أو لا شيء يحاول الأبطال إنقاذ سفينة تقطعت بها السبل. حطام سفينة غامضة عمرها 200 عام جرفتها الأمواج إلى الشاطئ.</desc>
-  </programme>
   <programme channel="Viasat.Explore.cz" start="20261228005500 +0100" stop="20261228015000 +0100">
     <title lang="ar">أبطال إيست هاربور II</title>
     <desc lang="ar">(East Harbour Heroes II) Bound to the Ocean يواجه بحاران مخضرمان عاصفة شتوية في شمال المحيط الأطلسي. ويقوم قبطان القاطرة وطاقمه بمرافقة سفينة حربية ضخمة إلى الميناء.</desc>
@@ -66717,10 +66063,6 @@
     <icon src="https://www.sms.cz/~tri65dnigalerie/porad_booklet/600/1/10aefc53bbe84ae9ca3bf8740fdbf2fe.jpg" />
     <country lang="cs">Velká Británie</country>
     <episode-num system="onscreen">S3 E4</episode-num>
-  </programme>
-  <programme channel="Viasat.History.cz" start="20261227235000 +0100" stop="20261228010000 +0100">
-    <title lang="ar">إمحوتب، باني هرم زوسر الأول</title>
-    <desc lang="ar">(مقابر مصر: إمحوتب، خالق الهرم الأول) يأمل عالم آثار المومياء الذهبية زاهي حواس في اكتشاف مقبرة إمحوتب مهندس هرم زوسر المدرج. ويحاول هو وفريقه الكشف عن أسرار أخرى للمومياوات المصرية.</desc>
   </programme>
   <programme channel="Viasat.History.cz" start="20261228010000 +0100" stop="20261228020500 +0100">
     <title lang="ar">إمحوتب، باني هرم زوسر الأول</title>
@@ -67983,10 +67325,6 @@
   <programme channel="Viasat.Nature.cz" start="20261230234000 +0100" stop="20261231005000 +0100">
     <title lang="ar">ساحة المعركة البرية I</title>
     <desc lang="ar">(Wild Battlegrounds I) Cold Fury تنبض القلوب الباردة بغضب شديد وحار في عالم متجمد من الثلج والمياه الجليدية والرياح الشديدة. نمور الثلج والدببة القطبية يتقاتلون مع بعضهم البعض.</desc>
-  </programme>
-  <programme channel="History2.cz" start="20261228000000 +0100" stop="20261228004500 +0100">
-    <title lang="ar">الهندسة التي بنت العالم</title>
-    <desc lang="ar">كابل عبر البحر قبل قرن من ظهور الإنترنت، يتحمل اثنان من أصحاب الرؤى الشجعان، بيري كولينز وسيروس ويست فيلد، الفشل والألم بينما يخاطران بكل شيء لربط الولايات المتحدة ببقية العالم عبر كابل تحت المحيط.</desc>
   </programme>
   <programme channel="History2.cz" start="20261228004500 +0100" stop="20261228013000 +0100">
     <title lang="ar">صيادو الأجسام الطائرة المجهولة</title>
@@ -70391,12 +69729,6 @@
     <episode-num system="onscreen">S1 E3</episode-num>
     <star-rating>
       <value>1</value>
-    </star-rating>
-  </programme>
-  <programme start="20261228000000 +0100" stop="20261228050000 +0100" channel="Babyfirst.hu">
-    <title lang="ar">سويت دريمز</title>
-    <star-rating>
-      <value>3</value>
     </star-rating>
   </programme>
   <programme start="20261228050000 +0100" stop="20261228060000 +0100" channel="Babyfirst.hu">
@@ -73904,13 +73236,6 @@
       <value>Tous Publics</value>
     </rating>
   </programme>
-  <programme channel="Rotana.Comedy.fr" start="20261227230000 +0000" stop="20261228010000 +0000">
-    <title lang="ar">ملكة جمال الأم</title>
-    <sub-title lang="ar">أنيسة مامي</sub-title>
-    <desc lang="ar">نبيلة امرأة ناجحة ومهنية، ترفض الزواج حتى مع حبها الحقيقي خالد، حتى لا تتعرض حياتها المهنية للخطر. أثناء الرحلة تحلم أنها تزوجت خالد وأنجبت أطفالاً وأن حياتها تغيرت تماماً.</desc>
-    <category lang="fr">Comédie</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/2/3/15175323.jpg" />
-  </programme>
   <programme channel="Rotana.Comedy.fr" start="20261228010000 +0000" stop="20261228030000 +0000">
     <title lang="ar">عفريت ميراتي</title>
     <desc lang="ar">وبسبب انشغال صالح بعمله، تعاني زوجته عايدة من الوحدة، وتتجه إلى السينما وتأخذ ملامح البطلات، مما يسبب مشاكل جديدة لزوجها الذي يحاول بمساعدة أصدقائه إخراجها من هذه الحالة.</desc>
@@ -74133,11 +73458,6 @@
     <category lang="fr">Comédie</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/2/3/15175323.jpg" />
   </programme>
-  <programme channel="Iqraa.International.fr" start="20261227230000 +0000" stop="20261228050000 +0000">
-    <title lang="ar">اقرأ الدولية</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/1/15193162.jpg" />
-  </programme>
   <programme channel="Iqraa.International.fr" start="20261228050000 +0000" stop="20261228080000 +0000">
     <title lang="ar">اقرأ الدولية</title>
     <category lang="fr">Magazine d'information</category>
@@ -74243,11 +73563,6 @@
     <category lang="fr">Magazine d'information</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/6/1/15193164.jpg" />
   </programme>
-  <programme channel="Iqraa.TV.fr" start="20261227230000 +0000" stop="20261228050000 +0000">
-    <title lang="ar">اقرأ</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/6/4/15185468.jpg" />
-  </programme>
   <programme channel="Iqraa.TV.fr" start="20261228050000 +0000" stop="20261228080000 +0000">
     <title lang="ar">اقرأ</title>
     <category lang="fr">Magazine d'information</category>
@@ -74352,21 +73667,6 @@
     <title lang="ar">اقرأ</title>
     <category lang="fr">Magazine d'information</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/4/4/15195448.jpg" />
-  </programme>
-  <programme channel="beIN.SPORTS.2.fr" start="20261227230000 +0000" stop="20261227231500 +0000">
-    <title lang="ar">يحدث ذلك على قناة beIN SPORTS</title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/6/1/15179166.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/6/1/15179163.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/6/1/15179161.jpg" />
-  </programme>
-  <programme channel="beIN.SPORTS.2.fr" start="20261227231500 +0000" stop="20261228001000 +0000">
-    <title lang="ar">الدوري الاميركي للمحترفين اضافية</title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/1/4/16008415.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/1/4/16008410.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/4/16008412.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/0/4/16008407.jpg" />
   </programme>
   <programme channel="beIN.SPORTS.2.fr" start="20261228001000 +0000" stop="20261228024500 +0000">
     <title lang="ar">كرة السلة: الدوري الاميركي للمحترفين</title>
@@ -74745,17 +74045,6 @@
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/2/5/15313528.jpg" />
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/3/5/15313534.jpg" />
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/4/4/15617444.jpg" />
-  </programme>
-  <programme channel="Animaux.fr" start="20261227230500 +0000" stop="20261227235000 +0000">
-    <title lang="ar">وحوش الأعماق مع ستيف باكشال</title>
-    <sub-title lang="ar">عمالقة الهاوية</sub-title>
-    <desc lang="ar">يستكشف ستيف باكشال مخلوقات أعماق البحار. تسلط هذه الحلقة الضوء على العمالقة مثل الحبار العملاق والميجالودون.</desc>
-    <category lang="fr">Documentaire</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/9/7/15201796.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/2/0/16803024.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/2/0/16803026.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/1/8/15201817.jpg" />
-    <episode-num system="onscreen">S1 E2</episode-num>
   </programme>
   <programme channel="Animaux.fr" start="20261227235000 +0000" stop="20261228003500 +0000">
     <title lang="ar">طبيب شاطئ بوندي البيطري</title>
@@ -75872,17 +75161,6 @@
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/1/8/15201814.jpg" />
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/1/8/15201818.jpg" />
   </programme>
-  <programme channel="Ushuaia.TV.fr" start="20261227230500 +0000" stop="20261228000000 +0000">
-    <title lang="ar">كوكب الأرض: مغامرة الحياة</title>
-    <sub-title lang="ar">منطقة البشر</sub-title>
-    <desc lang="ar">يستكشف الفيلم الوثائقي تطور الأرض منذ تكوينها وحتى تطور البشرية، ويلقي الضوء على كيفية بقاء الحياة وتطورها.</desc>
-    <category lang="fr">Documentaire scientifique</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/1/1/16191115.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/1/1/16191113.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/2/7/16459721.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/1/1/16191114.jpg" />
-    <episode-num system="onscreen">S1 E5</episode-num>
-  </programme>
   <programme channel="Ushuaia.TV.fr" start="20261228000000 +0000" stop="20261228014500 +0000">
     <title lang="ar">طبيعة أوشوايا</title>
     <sub-title lang="ar">الحياة خطوة بخطوة</sub-title>
@@ -76551,13 +75829,6 @@
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/5/2/15726251.jpg" />
     <episode-num system="onscreen">S1 E1</episode-num>
   </programme>
-  <programme channel="Takbeer.TV.uk" start="20261227230000 +0000" stop="20261228000000 +0000">
-    <title lang="ar">نداء خيري</title>
-    <desc lang="ar">نداء خيري مباشر.</desc>
-    <category lang="en">News &amp; Documentary</category>
-    <category lang="en">Religion</category>
-    <icon src="https://images.metadata.sky.com/pd-image/4c4130c9-9c83-487e-9a71-af1d37daa3af/16-9" />
-  </programme>
   <programme channel="Takbeer.TV.uk" start="20261228000000 +0000" stop="20261228010000 +0000">
     <title lang="ar">اسان نا كشمير</title>
     <desc lang="ar">عرض جديد عن الوضع الحالي للبلاد.</desc>
@@ -77061,13 +76332,6 @@
     <category lang="en">News &amp; Documentary</category>
     <category lang="en">Religion</category>
     <icon src="https://images.metadata.sky.com/pd-image/40b889e1-bdfb-4d5c-bf75-9b8e5862914d/16-9" />
-  </programme>
-  <programme channel="Cartoon.Net.HD.uk" start="20261227230000 +0000" stop="20261228000000 +0000">
-    <title lang="ar">عالم غامبول المدهش</title>
-    <desc lang="ar">تعرفوا على عائلة واترسون: الأم والأب وأنايس وداروين وبالطبع غامبول، القط البالغ من العمر 12 عاماً والمولع بالمغامرات الطائشة.</desc>
-    <category lang="en">Children</category>
-    <category lang="en">Cartoon</category>
-    <icon src="https://images.metadata.sky.com/pd-image/d95f3ce3-a071-45d1-a1fc-8a17657bb0e6/16-9" />
   </programme>
   <programme channel="Cartoon.Net.HD.uk" start="20261228000000 +0000" stop="20261228013000 +0000">
     <title lang="ar">عالم غامبول المدهش</title>
@@ -77778,51 +77042,6 @@
     <category lang="en">Children</category>
     <category lang="en">Cartoon</category>
     <icon src="https://images.metadata.sky.com/pd-image/f5bed417-edca-37ae-bfab-20f004b6e6f5/16-9" />
-  </programme>
-  <programme channel="Nick.Jr..HD.uk" start="20261227224500 +0000" stop="20261227225000 +0000">
-    <title lang="ar">بيبا بيغ</title>
-    <sub-title lang="ar">الانتقال للداخل</sub-title>
-    <desc lang="ar">تلعب Peppa مع Candy Cat عندما تنتقل جدة Emily Elephant من الشقة. عندما يصل الجيران الجدد، تتعرف بيبا على صديقتها في العطلة روهان رينو.</desc>
-    <category lang="en">Children</category>
-    <category lang="en">Under 5</category>
-    <icon src="https://images.metadata.sky.com/pd-image/f9458132-7672-3f6a-aa06-7437e2be6c9d/16-9" />
-    <episode-num system="xmltv_ns">6.31.</episode-num>
-  </programme>
-  <programme channel="Nick.Jr..HD.uk" start="20261227225000 +0000" stop="20261227230000 +0000">
-    <title lang="ar">بيبا بيغ</title>
-    <sub-title lang="ar">الجميع ينام!</sub-title>
-    <desc lang="ar">تقضي بيبا وجميع أصدقائها حفلة نوم - أصدقاء مختلفون في كل شقة في الشارع الرئيسي. لذلك يلعبون لعبة الغميضة في جميع الغرف.</desc>
-    <category lang="en">Children</category>
-    <category lang="en">Under 5</category>
-    <icon src="https://images.metadata.sky.com/pd-image/b442c49a-47cb-3a8f-8a62-921927332dd9/16-9" />
-    <episode-num system="xmltv_ns">6.32.</episode-num>
-  </programme>
-  <programme channel="Nick.Jr..HD.uk" start="20261227230000 +0000" stop="20261227230500 +0000">
-    <title lang="ar">بيبا بيغ</title>
-    <sub-title lang="ar">حافلة المشي</sub-title>
-    <desc lang="ar">يجب على الأطفال المشي إلى المدرسة في حافلة المشي! ترتدي الآنسة رابيت سترة عالية الوضوح، لتقود بيبا وأصدقائها في تشكيل حافلة.</desc>
-    <category lang="en">Children</category>
-    <category lang="en">Under 5</category>
-    <icon src="https://images.metadata.sky.com/pd-image/33a66845-1ac0-3be9-843b-598959494bae/16-9" />
-    <episode-num system="xmltv_ns">6.33.</episode-num>
-  </programme>
-  <programme channel="Nick.Jr..HD.uk" start="20261227230500 +0000" stop="20261227231500 +0000">
-    <title lang="ar">بيبا بيغ</title>
-    <sub-title lang="ar">في سعادة دائمة</sub-title>
-    <desc lang="ar">في مجموعة اللعب، تقرأ مدام غزال قصة، لكن هناك صفحة مفقودة، لذا تقوم بتأليف النهاية. أثناء وقت اللعب، يقوم الأطفال بتأليف نهاياتهم الخاصة أيضًا.</desc>
-    <category lang="en">Children</category>
-    <category lang="en">Under 5</category>
-    <icon src="https://images.metadata.sky.com/pd-image/ba22f44e-58eb-3c3d-acbf-93ced15c2274/16-9" />
-    <episode-num system="xmltv_ns">6.34.</episode-num>
-  </programme>
-  <programme channel="Nick.Jr..HD.uk" start="20261227231500 +0000" stop="20261227232000 +0000">
-    <title lang="ar">بيبا بيغ</title>
-    <sub-title lang="ar">درس الغناء</sub-title>
-    <desc lang="ar">تقوم مدام غزال بإعطاء مجموعة اللعب درسًا في الغناء بمساعدة مامي وحيد القرن على البيانو. عند وصول الوالدين، يؤدي الأطفال أغنيتهم.</desc>
-    <category lang="en">Children</category>
-    <category lang="en">Under 5</category>
-    <icon src="https://images.metadata.sky.com/pd-image/cbb6018c-7da3-3031-b3a1-1aa7c8e32f82/16-9" />
-    <episode-num system="xmltv_ns">6.35.</episode-num>
   </programme>
   <programme channel="Nick.Jr..HD.uk" start="20261227232000 +0000" stop="20261227233000 +0000">
     <title lang="ar">بيبا بيغ</title>
@@ -80969,14 +80188,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/14e55cd8-9cf8-47f9-b519-215beb3c9592/16-9" />
     <episode-num system="xmltv_ns">0.24.</episode-num>
   </programme>
-  <programme channel="NickelodeonHD.uk" start="20261227230000 +0000" stop="20261227233100 +0000">
-    <title lang="ar">الطفل المدير: العودة إلى العمل</title>
-    <sub-title lang="ar">الصمت، الطفل الصغير</sub-title>
-    <desc lang="ar">عندما يحاول "فريدريك إستس" منع الأطفال من دخول المكتبة المحلية، يقاتل الأطفال في حرب من أجل وقت القصة.</desc>
-    <category lang="en">Children</category>
-    <icon src="https://images.metadata.sky.com/pd-image/6f974452-bdcd-42e4-8cc7-56d3c0f302c5/16-9" />
-    <episode-num system="xmltv_ns">0.16.</episode-num>
-  </programme>
   <programme channel="NickelodeonHD.uk" start="20261227233100 +0000" stop="20261228000000 +0000">
     <title lang="ar">حجر، ورقة، مقص</title>
     <desc lang="ar">فرانز رول وسروال قوس قزح المفقود من Atraxes the Apple Bottomed: يبحث موسيقى الروك عن قطعة أثرية قديمة لإثبات أنه يستحق العمل مع قدوته في عرض الأزياء، فرانز رول.</desc>
@@ -82145,14 +81356,6 @@
     <category lang="en">Comedy</category>
     <icon src="https://images.metadata.sky.com/pd-image/04af1151-1b5e-4004-8389-96930982ffb5/16-9" />
     <episode-num system="xmltv_ns">1.3.</episode-num>
-  </programme>
-  <programme channel="Nicktoons.uk" start="20261227230000 +0000" stop="20261227233100 +0000">
-    <title lang="ar">ألفين!!! والسناجب</title>
-    <desc lang="ar">يمسك ألفين بسيمون وهو يجري اختبارًا لاكتشاف توأم روحه في "Albrittina"، ثم في "Simon for President"، يقرر سايمون وألفين إطلاق حملتيهما الخاصة لمنصب رئيس الفصل.</desc>
-    <category lang="en">Children</category>
-    <category lang="en">Cartoon</category>
-    <icon src="https://images.metadata.sky.com/pd-image/f14f2346-167a-4fb9-9faf-37a16f2d68d5/16-9" />
-    <episode-num system="xmltv_ns">0.5.</episode-num>
   </programme>
   <programme channel="Nicktoons.uk" start="20261227233100 +0000" stop="20261228000000 +0000">
     <title lang="ar">ألفين!!! والسناجب</title>
@@ -87173,23 +86376,6 @@
     <icon src="https://guidatv.sky.it/uuid/cdc3e5c5-4722-460b-bdb1-503aaa92a9e6/cover?territory=IT&amp;md5ChecksumParam=3e55883a4afc4687790c0c75e45ad7ec" />
     <country lang="it">ITA</country>
   </programme>
-  <programme start="20261227224500 +0000" stop="20261227232000 +0000" channel="Sky.Crime.it">
-    <title lang="ar">يحكي نازي</title>
-    <sub-title lang="ar">لوكا ساكي</sub-title>
-    <desc lang="ar">تمت مقابلة والد الضحية لوكا ساكي حول هذه القضية وألمه. وانتهت حياة الشاب البالغ من العمر 24 عامًا برصاصة في منتصف الليل في روما عام 2019، تاركًا وراءه سلسلة من الأسئلة.</desc>
-    <credits>
-      <director>Marco Pisoni</director>
-    </credits>
-    <date>2026</date>
-    <category lang="it">Mondo e Tendenze</category>
-    <category lang="it">Documentario</category>
-    <icon src="https://guidatv.sky.it/uuid/f12d741e-9459-4d7b-86a7-1edf7f234e78/COVER_TITLE_TALL?territory=IT&amp;version=70f263ba-356d-3bdf-b07d-745001175259&amp;w=600&amp;h=800&amp;md5ChecksumParam=d5f3b1e74eabe0fd9a8883bad86a212e" />
-    <country lang="it">ITA</country>
-    <episode-num system="onscreen">S1 E5</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
   <programme start="20261227232000 +0000" stop="20261227235000 +0000" channel="Sky.Crime.it">
     <title lang="ar">يحكي نازي</title>
     <sub-title lang="ar">لوكا ساكي</sub-title>
@@ -88649,17 +87835,6 @@
     <rating>
       <value>12</value>
     </rating>
-  </programme>
-  <programme start="20261227225500 +0000" stop="20261227234500 +0000" channel="Sky.Arte.it">
-    <title lang="ar">33 جيري سادة إيطاليين</title>
-    <sub-title lang="ar">فاسكو روسي: لكن ماذا تريد أن تكون الأغنية؟</sub-title>
-    <desc lang="ar">"...ولكن ماذا تريد أن تكون الأغنية" - يأخذك Sky Arte لاكتشاف الألبومات التي ميزت تاريخ الموسيقى الإيطالية. في الحلقة يتحدث فاسكو روسي عن الألبوم "...ولكن ماذا تريد أن تكون الأغنية...".</desc>
-    <date>2018</date>
-    <category lang="it">Mondo e Tendenze</category>
-    <category lang="it">Musica</category>
-    <icon src="https://guidatv.sky.it/uuid/d0a4cc44-c5b6-4c2f-a88e-1a3b666ef399/cover?territory=IT&amp;md5ChecksumParam=6f845b58eecdcb973a29a9320ab02ff7" />
-    <country lang="it">ITA</country>
-    <episode-num system="onscreen">S2 E1</episode-num>
   </programme>
   <programme start="20261227234500 +0000" stop="20261228003500 +0000" channel="Sky.Arte.it">
     <title lang="ar">33 جيري سادة إيطاليين</title>
@@ -96537,15 +95712,6 @@
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261227224500 +0000" stop="20261227233000 +0000" channel="Sky.Sport.Uno.it">
-    <title lang="ar">ماسكالزوني لاتينو 26/12/2026</title>
-    <desc lang="ar">نابولي، 2001: قرر فينتشنزو أونوراتو اصطحاب مدينته إلى كأس أمريكا. من أوكلاند إلى فالنسيا، قصة ماسكالزوني لاتيني وما تركه وراءه إرثًا.</desc>
-    <date>2026</date>
-    <category lang="it">Sport</category>
-    <category lang="it">Vela</category>
-    <icon src="https://guidatv.sky.it/uuid/83cf316b-2af2-4319-8833-902fc2e95f22/cover?territory=IT&amp;md5ChecksumParam=445f4c4e4ec2458b6dd688bbfe79db6c" />
-    <country lang="it">ITA</country>
-  </programme>
   <programme start="20261227233000 +0000" stop="20261228013000 +0000" channel="Sky.Sport.Uno.it">
     <title lang="ar">🟢 LIVE | أوليمبيا ميلانو - ماكسيما روما</title>
     <desc lang="ar">من منتدى يونيبول في ميلانو بإيطاليا.</desc>
@@ -98009,15 +97175,6 @@
     <country lang="it">ITA</country>
     <episode-num system="onscreen">S2023 E5</episode-num>
   </programme>
-  <programme start="20261227225000 +0000" stop="20261227234500 +0000" channel="Sky.Sport.Tennis.it">
-    <title lang="ar">الفيلم الرسمي لبطولة ويمبلدون 2026</title>
-    <desc lang="ar">التكرار واللحظات البارزة في 139 من طبعة تورنيو.</desc>
-    <date>2026</date>
-    <category lang="it">Sport</category>
-    <category lang="it">Tennis</category>
-    <icon src="https://guidatv.sky.it/uuid/7e698030-3263-4330-a8a3-d4353f5240da/cover?territory=IT&amp;md5ChecksumParam=42b75074014dc60ac86c4731038c8007" />
-    <country lang="it">GBR</country>
-  </programme>
   <programme start="20261227234500 +0000" stop="20261228034500 +0000" channel="Sky.Sport.Tennis.it">
     <title lang="ar">🟢 LIVE | زفيريف - نهائي شيلتون للرجال</title>
     <desc lang="ar">من مركز USTA Billie Jean King الوطني للتنس في نيويورك، الولايات المتحدة.</desc>
@@ -98497,15 +97654,6 @@
     <icon src="https://guidatv.sky.it/uuid/3fe7dd24-7ff3-42e4-ad7f-b169be165c1a/cover?territory=IT&amp;md5ChecksumParam=43bd9acc0c92def743a40eda2821686b" />
     <country lang="it">GBR</country>
     <episode-num system="onscreen">S2024 E3</episode-num>
-  </programme>
-  <programme start="20261227230000 +0000" stop="20261227233500 +0000" channel="Sky.Sport.MotoGP.it">
-    <title lang="ar">أفضل ما في حياة بادوك 2026</title>
-    <desc lang="ar">في موسم 2026، تعرفنا بشكل أفضل على بعض أبطال بطولة العالم للدراجات النارية، من خلال قصص خلف الكواليس عن حياتهم في الحلبة. نخبركم عن أحلام أبطال المستقبل مع روزاريو تريولو.</desc>
-    <date>2026</date>
-    <category lang="it">Sport</category>
-    <category lang="it">Motori</category>
-    <icon src="https://guidatv.sky.it/uuid/993f71be-d6b8-4028-8118-4b9392cc73c1/cover?territory=IT&amp;md5ChecksumParam=27a6118361da7f11e6481c8163ee2c5a" />
-    <country lang="it">ITA</country>
   </programme>
   <programme start="20261227233500 +0000" stop="20261228003000 +0000" channel="Sky.Sport.MotoGP.it">
     <title lang="ar">عام واحد من Superbike 2026</title>
@@ -99555,16 +98703,6 @@
     <country lang="it">ITA</country>
     <episode-num system="onscreen">S2026 E3</episode-num>
   </programme>
-  <programme start="20261227225500 +0000" stop="20261228011500 +0000" channel="Sky.Sport.NBA.it">
-    <title lang="ar">🟢 LIVE | فيرتوس بولونيا - ديرثونا باسكت</title>
-    <desc lang="ar">يستضيف فيرتوس، المتجدد من سبعة انتصارات متتالية والأول في ترتيب الدوري الإيطالي، تورتونا الذي يلعب على آماله الأخيرة في التأهل إلى الدور الثامن من كأس إيطاليا. TC: سوليني ماتشي.</desc>
-    <date>2026</date>
-    <category lang="it">Sport</category>
-    <category lang="it">Basket</category>
-    <icon src="https://guidatv.sky.it/uuid/a49250ad-f45b-4ccf-a866-30c9a46a5a48/cover?territory=IT&amp;md5ChecksumParam=93b5fffcea9d04ef376a07d554722d80" />
-    <country lang="it">ITA</country>
-    <episode-num system="onscreen">S2026 E25</episode-num>
-  </programme>
   <programme start="20261228011500 +0000" stop="20261228015500 +0000" channel="Sky.Sport.NBA.it">
     <title lang="ar">🟢 LIVE | أكثر من مجرد وعد - رحلة لويجي سويجو</title>
     <desc lang="ar">من Tradate إلى حلم NBA: الرحلة الإنسانية والرياضية للويجي سويجو، اللاعب الشاب الواعد في كرة السلة الإيطالية، يرويها صوته وشهادات من رأوه ينمو.</desc>
@@ -99622,7 +98760,7 @@
     <country lang="it">ITA</country>
   </programme>
   <programme start="20261228050000 +0000" stop="20261228070000 +0000" channel="Sky.Sport.NBA.it">
-    <title lang="ar">فيرتوس بولونيا - ديرثونا باسكت</title>
+    <title lang="ar">🟢 LIVE | فيرتوس بولونيا - ديرثونا باسكت</title>
     <desc lang="ar">يستضيف فيرتوس، المتجدد من سبعة انتصارات متتالية والأول في ترتيب الدوري الإيطالي، تورتونا الذي يلعب على آماله الأخيرة في التأهل إلى الدور الثامن من كأس إيطاليا. TC: سوليني ماتشي.</desc>
     <date>2026</date>
     <category lang="it">Sport</category>
@@ -100193,16 +99331,6 @@
     <category lang="it">Basket</category>
     <icon src="https://guidatv.sky.it/uuid/7b1f2666-fc2b-430e-acf8-f25134dcd2aa/cover?territory=IT&amp;md5ChecksumParam=ffced99525ca70b86b7eb82b06cdf912" />
     <country lang="it">ITA</country>
-  </programme>
-  <programme start="20261227230000 +0000" stop="20261227233000 +0000" channel="Sky.Sport.Max.it">
-    <title lang="ar">أمريكانا</title>
-    <desc lang="ar">في Tavullia Ranch، يكون التحدي بين السائقين على المسار البيضاوي الذي يعد جزءًا من المسار، حيث يتنافس السائقون في سباق إقصائي مذهل للغاية. تعليق روزاريو تريولو.</desc>
-    <date>2026</date>
-    <category lang="it">Sport</category>
-    <category lang="it">Motori</category>
-    <icon src="https://guidatv.sky.it/uuid/45926cf2-d401-4de6-a5c8-81d1e2c4da4a/cover?territory=IT&amp;md5ChecksumParam=53ca973fe8da87b675dff6c7b7ff6c8c" />
-    <country lang="it">ITA</country>
-    <episode-num system="onscreen">S2026 E1</episode-num>
   </programme>
   <programme start="20261227233000 +0000" stop="20261228000000 +0000" channel="Sky.Sport.Max.it">
     <title lang="ar">Pregara e Sprint</title>
@@ -104597,13 +103725,6 @@
     <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003NM1N2.jpg?w=960&amp;h=540" />
     <premiere lang="sv" />
   </programme>
-  <programme channel="Polsat.Viasat.History.HD.pl" start="20261227165500 -0600" stop="20261227175500 -0600">
-    <title lang="ar">مقابر مصر: إمحوتب خالق الأهرامات</title>
-    <sub-title lang="ar">المومياء الذهبية</sub-title>
-    <date>2023</date>
-    <category lang="pl">serial dokumentalny</category>
-    <episode-num system="onscreen">S1E1</episode-num>
-  </programme>
   <programme channel="Polsat.Viasat.History.HD.pl" start="20261227175500 -0600" stop="20261227185000 -0600">
     <title lang="ar">مقابر مصر: إمحوتب خالق الأهرامات</title>
     <sub-title lang="ar">اسرار مقابر الفراعنة</sub-title>
@@ -105480,21 +104601,6 @@
     <date>2021</date>
     <category lang="pl">serial dokumentalny</category>
     <episode-num system="onscreen">S7E5</episode-num>
-  </programme>
-  <programme channel="Polsat.Viasat.Explore.HD.pl" start="20261227165500 -0600" stop="20261227175000 -0600">
-    <title lang="ar">دروال ض جزيرة فانكوفر</title>
-    <sub-title lang="ar">Wóz albo przewóz</sub-title>
-    <desc lang="ar">يدير الحطاب كيفن وينستوب منشرة الخشب الخاصة به. في بعض الأحيان يواجه مواقف خطيرة. وعلى الرغم من ذلك، فهو يبذل قصارى جهده للحفاظ على أعمال العائلة وعدم التخلي عن أسلوب حياته الفريد.</desc>
-    <credits>
-      <actor>Self - Coleman Willner</actor>
-      <actor>Self - Erik Wenstob</actor>
-      <actor>Self - Sarah Fleming</actor>
-      <actor>Self - Kevin Wenstob</actor>
-      <actor>Self - Jack Wenstob</actor>
-    </credits>
-    <date>2020</date>
-    <category lang="pl">reality show</category>
-    <episode-num system="onscreen">S1E5</episode-num>
   </programme>
   <programme channel="Polsat.Viasat.Explore.HD.pl" start="20261227175000 -0600" stop="20261227183500 -0600">
     <title lang="ar">دروال ض جزيرة فانكوفر</title>
@@ -110551,10 +109657,6 @@
     <desc lang="ar">في غابات أستراليا العملاقة، يواجه النظام البيئي الهش المتكيف مع الحرائق خطر الانقراض بسبب الحرائق التي يحركها الإنسان.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1729693624_0_20260327T091426796Z_62_imageprocessorclient-tvplus-linear-74d4c47476-kqnm8.jpeg" />
   </programme>
-  <programme start="20261227231400 +0000" stop="20261228000000 +0000" channel="DAZN.1.es">
-    <title lang="ar">كود MotoGP</title>
-    <icon src="https://cdn.sincroguia.tv/storage/series/1546063/image-5ec082d2.jpg" />
-  </programme>
   <programme start="20261228000000 +0000" stop="20261228002600 +0000" channel="DAZN.1.es">
     <title lang="ar">دازن 1</title>
     <desc lang="ar">دازن 1.</desc>
@@ -112675,12 +111777,6 @@
     <category>Series</category>
     <category>Sports</category>
   </programme>
-  <programme start="20261227220000 -0100" stop="20261227223000 -0100" channel="FastandfunBox.lu">
-    <title lang="ar">مغامرات XTERRA</title>
-    <desc lang="ar">XTERRA هو الحدث الرياضي المتعدد الأول في العالم على الطرق الوعرة. يجمع تنسيق XTERRA، وهو سباق متطرف، بين السباحة وركوب الدراجات الجبلية والجري على الطرق الوعرة. وقد وُصفت بأنها جزء واحد من الترياتلون، وجزء واحد من سباق الدراجات الجبلية، وجزء واحد من "بقاء الأقدر". المسافات النموذجية هي سباحة لمسافة 1.5 كم، وركوب الدراجات الجبلية لمسافة 30 كم، والجري على الطرق الوعرة لمسافة 10 كم.</desc>
-    <date>2019</date>
-    <category lang="en">Magazine</category>
-  </programme>
   <programme start="20261227223000 -0100" stop="20261227230000 -0100" channel="FastandfunBox.lu">
     <title lang="ar">مغامرات XTERRA</title>
     <desc lang="ar">XTERRA هو الحدث الرياضي المتعدد الأول في العالم على الطرق الوعرة. يجمع تنسيق XTERRA، وهو سباق متطرف، بين السباحة وركوب الدراجات الجبلية والجري على الطرق الوعرة. وقد وُصفت بأنها جزء واحد من الترياتلون، وجزء واحد من سباق الدراجات الجبلية، وجزء واحد من "بقاء الأقدر". المسافات النموذجية هي سباحة لمسافة 1.5 كم، وركوب الدراجات الجبلية لمسافة 30 كم، والجري على الطرق الوعرة لمسافة 10 كم.</desc>
@@ -113545,4 +112641,4 @@
     <date>2019</date>
     <category lang="en">Sailing</category>
   </programme>
-  <programme start="20261228043000 +0200" stop="20261228053000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">حرائق صغيرة في كل مكان</title></programme><programme start="20261228053000 +0200" stop="20261228060000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">عنوان الحلقة :</title></programme><programme start="20261228060000 +0200" stop="20261228063000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">عنوان الحلقة :</title></programme><programme start="20261228063000 +0200" stop="20261228070000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">إلى الطريق المفتوح !</title></programme><programme start="20261228070000 +0200" stop="20261228073000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">إلى الطريق المفتوح !</title></programme><programme start="20261228073000 +0200" stop="20261228080000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">إلى الطريق المفتوح !</title></programme><programme start="20261228083000 +0200" stop="20261228093000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">فندق الكوكايين</title></programme><programme start="20261228093000 +0200" stop="20261228100000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">مارك موريارتي، الشيف خارج أوقات العمل: إحضاره إلى المنزل</title></programme><programme start="20261228100000 +0200" stop="20261228110000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">فندق الكوكايين</title></programme><programme start="20261228110000 +0200" stop="20261228120000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">قطار النوم الليلي</title></programme><programme start="20261228120000 +0200" stop="20261228123000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">عنوان الحلقة :</title></programme><programme start="20261228123000 +0200" stop="20261228130000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">عنوان الحلقة :</title></programme><programme start="20261228130000 +0200" stop="20261228133000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">عنوان الحلقة :</title></programme><programme start="20261228133000 +0200" stop="20261228140000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">عنوان الحلقة :</title></programme><programme start="20261228140000 +0200" stop="20261228150000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">فندق الكوكايين</title></programme><programme start="20261228150000 +0200" stop="20261228160000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">قطار النوم الليلي</title></programme><programme start="20261228160000 +0200" stop="20261228163000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">عنوان الحلقة :</title></programme><programme start="20261228163000 +0200" stop="20261228170000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">عنوان الحلقة :</title></programme><programme start="20261229170000 +0200" stop="20261229173000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">عنوان الحلقة :</title></programme><programme start="20261229173000 +0200" stop="20261229180000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">عنوان الحلقة :</title></programme><programme start="20261229180000 +0200" stop="20261229183000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">مارك موريارتي، الشيف خارج أوقات العمل: إحضاره إلى المنزل</title></programme><programme start="20261229183000 +0200" stop="20261229190000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="en">برنامج Mark Moriarty Off Duty Chef: Bringing It Home</title></programme><programme start="20261229190000 +0200" stop="20261229194000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">مارك موريارتي، الشيف خارج أوقات العمل: إحضاره إلى المنزل</title></programme><programme start="20261229194000 +0200" stop="20261229202500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">مارك موريارتي، الشيف خارج أوقات العمل: إحضاره إلى المنزل</title></programme><programme start="20261229202500 +0200" stop="20261229211000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">مارك موريارتي، الشيف خارج أوقات العمل: إحضاره إلى المنزل</title></programme><programme start="20261229211000 +0200" stop="20261229221000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">فندق الكوكايين</title></programme><programme start="20261229221000 +0200" stop="20261229233000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">قطار النوم الليلي</title></programme><programme start="20261229233000 +0200" stop="20261230001000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">عنوان الحلقة :</title></programme><programme start="20261230001000 +0200" stop="20261230010000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">عنوان الحلقة :</title></programme><programme start="20261230010000 +0200" stop="20261230021500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">توب شيف الموسم 16</title></programme><programme start="20261230021500 +0200" stop="20261230032500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">فندق الكوكايين</title></programme><programme start="20261230032500 +0200" stop="20261230044000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">قطار النوم الليلي</title></programme><programme start="20261230044000 +0200" stop="20261230051500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">عنوان الحلقة :</title></programme><programme start="20261230051500 +0200" stop="20261230055500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">عنوان الحلقة :</title></programme><programme start="20261230055500 +0200" stop="20261230062500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">إلى الطريق المفتوح !</title></programme><programme start="20261230065500 +0200" stop="20261230075500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">حرائق صغيرة في كل مكان</title></programme><programme start="20261230075500 +0200" stop="20261230085500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">فندق الكوكايين</title></programme><programme start="20261230085500 +0200" stop="20261230095500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">توب شيف الموسم 16</title></programme><programme start="20261230095500 +0200" stop="20261230110000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">السباق المذهل</title></programme><programme start="20261230110000 +0200" stop="20261230120000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">إمكانية عالية</title></programme><programme start="20261230120000 +0200" stop="20261230130000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">إمكانية عالية</title></programme><programme start="20261230130000 +0200" stop="20261230140500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">السباق المذهل</title></programme><programme start="20261230140500 +0200" stop="20261230150500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">إمكانية عالية</title></programme><programme start="20261230150500 +0200" stop="20261230160500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">إمكانية عالية</title></programme><programme start="20261230160500 +0200" stop="20261230170500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">توب شيف الموسم 16</title></programme><programme start="20261230170500 +0200" stop="20261230174000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">إلى الطريق المفتوح !</title></programme><programme start="20261230174000 +0200" stop="20261230181500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">إلى الطريق المفتوح !</title></programme><programme start="20261230181500 +0200" stop="20261230190000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="en">برنامج Mark Moriarty Off Duty Chef: Bringing It Home</title></programme><programme start="20261230190000 +0200" stop="20261230194500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">مارك موريارتي، الشيف خارج أوقات العمل: إحضاره إلى المنزل</title></programme><programme start="20261230194500 +0200" stop="20261230210000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">توب شيف الموسم 16</title></programme><programme start="20261230210000 +0200" stop="20261230222000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">السباق المذهل</title></programme><programme start="20261230222000 +0200" stop="20261230233500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">إمكانية عالية</title></programme><programme start="20261230233500 +0200" stop="20261231010000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">إمكانية عالية</title></programme><programme start="20261231010000 +0200" stop="20261231015000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">توب شيف الموسم 16</title></programme><programme start="20261231015000 +0200" stop="20261231025500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">السباق المذهل</title></programme><programme start="20261231025500 +0200" stop="20261231035500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">إمكانية عالية</title></programme><programme start="20261231035500 +0200" stop="20261231045500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">إمكانية عالية</title></programme><programme start="20261231045500 +0200" stop="20261231055500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">إمكانية عالية</title></programme><programme start="20261231055500 +0200" stop="20261231065500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">إمكانية عالية</title></programme><programme start="20261231065500 +0200" stop="20261231075500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">حرائق صغيرة في كل مكان</title></programme><programme start="20261231075500 +0200" stop="20261231090000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">السباق المذهل</title></programme><programme start="20261231090000 +0200" stop="20261231100000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">توب شيف الموسم 16</title></programme><programme start="20261231100000 +0200" stop="20261231110000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">فقدت S5</title></programme><programme start="20261231110000 +0200" stop="20261231120000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">قطار النوم الليلي</title></programme><programme start="20261231120000 +0200" stop="20261231123000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">عنوان الحلقة :</title></programme><programme start="20261231123000 +0200" stop="20261231130000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">عنوان الحلقة :</title></programme><programme start="20261231130000 +0200" stop="20261231140000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">فقدت S5</title></programme><programme start="20261231140000 +0200" stop="20261231150000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">قطار النوم الليلي</title></programme></tv>
+  <programme start="20261228053000 +0200" stop="20261228060000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">عنوان الحلقة :</title></programme><programme start="20261228060000 +0200" stop="20261228063000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">عنوان الحلقة :</title></programme><programme start="20261228063000 +0200" stop="20261228070000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">إلى الطريق المفتوح !</title></programme><programme start="20261228070000 +0200" stop="20261228073000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">إلى الطريق المفتوح !</title></programme><programme start="20261228073000 +0200" stop="20261228080000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">إلى الطريق المفتوح !</title></programme><programme start="20261228083000 +0200" stop="20261228093000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">فندق الكوكايين</title></programme><programme start="20261228093000 +0200" stop="20261228100000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">مارك موريارتي، الشيف خارج أوقات العمل: إحضاره إلى المنزل</title></programme><programme start="20261228100000 +0200" stop="20261228110000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">فندق الكوكايين</title></programme><programme start="20261228110000 +0200" stop="20261228120000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">قطار النوم الليلي</title></programme><programme start="20261228120000 +0200" stop="20261228123000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">عنوان الحلقة :</title></programme><programme start="20261228123000 +0200" stop="20261228130000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">عنوان الحلقة :</title></programme><programme start="20261228130000 +0200" stop="20261228133000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">عنوان الحلقة :</title></programme><programme start="20261228133000 +0200" stop="20261228140000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">عنوان الحلقة :</title></programme><programme start="20261228140000 +0200" stop="20261228150000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">فندق الكوكايين</title></programme><programme start="20261228150000 +0200" stop="20261228160000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">قطار النوم الليلي</title></programme><programme start="20261228160000 +0200" stop="20261228163000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">عنوان الحلقة :</title></programme><programme start="20261228163000 +0200" stop="20261228170000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">عنوان الحلقة :</title></programme><programme start="20261229170000 +0200" stop="20261229173000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">عنوان الحلقة :</title></programme><programme start="20261229173000 +0200" stop="20261229180000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">عنوان الحلقة :</title></programme><programme start="20261229180000 +0200" stop="20261229183000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">مارك موريارتي، الشيف خارج أوقات العمل: إحضاره إلى المنزل</title></programme><programme start="20261229183000 +0200" stop="20261229190000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="en">برنامج Mark Moriarty Off Duty Chef: Bringing It Home</title></programme><programme start="20261229190000 +0200" stop="20261229194000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">مارك موريارتي، الشيف خارج أوقات العمل: إحضاره إلى المنزل</title></programme><programme start="20261229194000 +0200" stop="20261229202500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">مارك موريارتي، الشيف خارج أوقات العمل: إحضاره إلى المنزل</title></programme><programme start="20261229202500 +0200" stop="20261229211000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">مارك موريارتي، الشيف خارج أوقات العمل: إحضاره إلى المنزل</title></programme><programme start="20261229211000 +0200" stop="20261229221000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">فندق الكوكايين</title></programme><programme start="20261229221000 +0200" stop="20261229233000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">قطار النوم الليلي</title></programme><programme start="20261229233000 +0200" stop="20261230001000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">عنوان الحلقة :</title></programme><programme start="20261230001000 +0200" stop="20261230010000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">عنوان الحلقة :</title></programme><programme start="20261230010000 +0200" stop="20261230021500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">توب شيف الموسم 16</title></programme><programme start="20261230021500 +0200" stop="20261230032500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">فندق الكوكايين</title></programme><programme start="20261230032500 +0200" stop="20261230044000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">قطار النوم الليلي</title></programme><programme start="20261230044000 +0200" stop="20261230051500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">عنوان الحلقة :</title></programme><programme start="20261230051500 +0200" stop="20261230055500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">عنوان الحلقة :</title></programme><programme start="20261230055500 +0200" stop="20261230062500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">إلى الطريق المفتوح !</title></programme><programme start="20261230065500 +0200" stop="20261230075500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">حرائق صغيرة في كل مكان</title></programme><programme start="20261230075500 +0200" stop="20261230085500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">فندق الكوكايين</title></programme><programme start="20261230085500 +0200" stop="20261230095500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">توب شيف الموسم 16</title></programme><programme start="20261230095500 +0200" stop="20261230110000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">السباق المذهل</title></programme><programme start="20261230110000 +0200" stop="20261230120000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">إمكانية عالية</title></programme><programme start="20261230120000 +0200" stop="20261230130000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">إمكانية عالية</title></programme><programme start="20261230130000 +0200" stop="20261230140500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">السباق المذهل</title></programme><programme start="20261230140500 +0200" stop="20261230150500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">إمكانية عالية</title></programme><programme start="20261230150500 +0200" stop="20261230160500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">إمكانية عالية</title></programme><programme start="20261230160500 +0200" stop="20261230170500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">توب شيف الموسم 16</title></programme><programme start="20261230170500 +0200" stop="20261230174000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">إلى الطريق المفتوح !</title></programme><programme start="20261230174000 +0200" stop="20261230181500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">إلى الطريق المفتوح !</title></programme><programme start="20261230181500 +0200" stop="20261230190000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="en">برنامج Mark Moriarty Off Duty Chef: Bringing It Home</title></programme><programme start="20261230190000 +0200" stop="20261230194500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">مارك موريارتي، الشيف خارج أوقات العمل: إحضاره إلى المنزل</title></programme><programme start="20261230194500 +0200" stop="20261230210000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">توب شيف الموسم 16</title></programme><programme start="20261230210000 +0200" stop="20261230222000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">السباق المذهل</title></programme><programme start="20261230222000 +0200" stop="20261230233500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">إمكانية عالية</title></programme><programme start="20261230233500 +0200" stop="20261231010000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">إمكانية عالية</title></programme><programme start="20261231010000 +0200" stop="20261231015000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">توب شيف الموسم 16</title></programme><programme start="20261231015000 +0200" stop="20261231025500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">السباق المذهل</title></programme><programme start="20261231025500 +0200" stop="20261231035500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">إمكانية عالية</title></programme><programme start="20261231035500 +0200" stop="20261231045500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">إمكانية عالية</title></programme><programme start="20261231045500 +0200" stop="20261231055500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">إمكانية عالية</title></programme><programme start="20261231055500 +0200" stop="20261231065500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">إمكانية عالية</title></programme><programme start="20261231065500 +0200" stop="20261231075500 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">حرائق صغيرة في كل مكان</title></programme><programme start="20261231075500 +0200" stop="20261231090000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">السباق المذهل</title></programme><programme start="20261231090000 +0200" stop="20261231100000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">توب شيف الموسم 16</title></programme><programme start="20261231100000 +0200" stop="20261231110000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">فقدت S5</title></programme><programme start="20261231110000 +0200" stop="20261231120000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">قطار النوم الليلي</title></programme><programme start="20261231120000 +0200" stop="20261231123000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">عنوان الحلقة :</title></programme><programme start="20261231123000 +0200" stop="20261231130000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">عنوان الحلقة :</title></programme><programme start="20261231130000 +0200" stop="20261231140000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">فقدت S5</title></programme><programme start="20261231140000 +0200" stop="20261231150000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">قطار النوم الليلي</title></programme><programme start="20261231150000 +0200" stop="20261231153000 +0200" channel="StarWorldMiddleEast.elcinema"><title lang="ar">عنوان الحلقة :</title></programme></tv>
