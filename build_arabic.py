@@ -361,6 +361,10 @@ SKY_ITALIE = [
  ("Sky Arte", "sky-arte", 1080, "https://i.imgur.com/IK4Hlwt.png"),
 ]
 SKY_ORDER = {nm.lower(): i for i, (nm, _s, _p, _l) in enumerate(SKY_ITALIE)}
+# Hussein, 2027-01-02: delete the old omxx Sky Italie channels while
+# they are stopped; if their source returns and passes the normal
+# playback test in a later daily build, add them back automatically.
+SKY_OLD_OMXX_NAMES = set(SKY_ORDER)
 SKY_EXCLUDE = {"sky cinema uno", "sky primafila 3", "sky primafila 8",
                "sky primafila 15", "sky primafila 16",
                # 2026-12-20 monitor: pool copy pointing at the NBA feed
@@ -634,7 +638,7 @@ for ch, p, ok, err in results:
         # Auth-gate retention (see PREV_OMXX above): a previously
         # published omxx channel that now only fails with HTTP 401 is
         # kept exactly as published, not deleted on probe evidence.
-        if err == 401 and "omxx" in ch["url"]:
+        if err == 401 and "omxx" in ch["url"] and _base(ch["name"]) not in SKY_OLD_OMXX_NAMES:
             prev = PREV_OMXX.get(ch["url"]) or PREV_OMXX_BY_NAME.get(clean(ch["name"]).lower())
             if prev:
                 nm = clean(prev["name"])
@@ -663,7 +667,7 @@ print("kept tested:", len(kept))
 # answers HTTP 401 (auth gate, not a confirmed stoppage in Basra),
 # restore those exact published entries; explicit exclusions and
 # channels already kept/pinned under the same name are not duplicated.
-_prev_exclude = SKY_EXCLUDE | CANAL_EXCLUDE | V_SPORT_EXCLUDE | DAZN_EXCLUDE | {"osn"}
+_prev_exclude = SKY_EXCLUDE | SKY_OLD_OMXX_NAMES | CANAL_EXCLUDE | V_SPORT_EXCLUDE | DAZN_EXCLUDE | {"osn"}
 _kept_names_now = {clean(r[0]).lower() for r in kept}
 _kept_urls_now = {r[1] for r in kept}
 _pinned_names_now = {clean(e["name"]).lower() for e in pinned}
@@ -1355,16 +1359,22 @@ kept.extend(_CH_CHANNELS)
 # ordered box; future new Sky channels from the pool stay and sort into
 # their section automatically.
 kept = [r for r in kept if _base(r[0]) not in SKY_ORDER and _base(r[0]) not in SKY_EXCLUDE]
-for _nm, _slug, _p, _lg in SKY_ITALIE:
-    # Sky Sport Uno (2026-12-20): Hussein reported intermittent/repeated
-    # broadcast, then stopped entirely on the edge02 reroute. No better
-    # public live source exists (iptv-org carries only this omxx feed).
-    # Both edge01/edge02 playlists advance and frame-verify the real
-    # sky sport uno logo from here, but edge02 does not play on his TV
-    # in Basra; BUT 2026-12-20 edge01 went 403 for all omxx at peak
-    # and Hussein approved edge02 if stable, so Uno moves too (risk noted).
-    _host = "edge02"
-    kept.append((_nm, f"http://{_host}.cdn.omxx.net/live/it/it/unit/{_slug}/index.m3u8", _p, _lg))
+_sky_old_candidates = [
+    {"name": _nm,
+     "url": f"http://edge02.cdn.omxx.net/live/it/it/unit/{_slug}/index.m3u8",
+     "p": _p, "logo": _lg}
+    for _nm, _slug, _p, _lg in SKY_ITALIE
+]
+with ThreadPoolExecutor(max_workers=13) as _ex:
+    _sky_old_results = list(_ex.map(test, _sky_old_candidates))
+_sky_old_kept = 0
+for _ch, _measured_p, _ok, _err in _sky_old_results:
+    if _ok:
+        kept.append((_ch["name"], _ch["url"], _ch["p"], _ch["logo"]))
+        _sky_old_kept += 1
+    else:
+        print("old Sky Italie omitted while stopped:", _ch["name"], _err)
+print("old Sky Italie working and kept:", _sky_old_kept, "/", len(SKY_ITALIE))
 # CANAL+ pinned set: exact ordered box; future new Canal+ channels from
 # the pool stay and sort after the pinned channels automatically,
 # except verified-dead ones in CANAL_EXCLUDE.
